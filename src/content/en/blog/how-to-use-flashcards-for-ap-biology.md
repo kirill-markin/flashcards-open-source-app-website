@@ -138,6 +138,8 @@ Then try the [RNA splicing flashcards](/catalog/packages/rna-splicing-exon-junct
 
 For focused mitosis and meiosis practice, try the [Chromosome and Chromatid Counting Flashcards](/catalog/packages/chromosome-chromatid-counting-flashcards/). Work out chromosome and DNA-molecule counts for a specified cell, nucleus, or pole, then return to your course questions.
 
+If you mix up meiosis I and II errors, use the [nondisjunction flashcards](/catalog/packages/nondisjunction-meiosis-flashcards/) to work backward from all four chromosome counts and identify the division that failed.
+
 ## Experimental design and graph interpretation deserve their own deck slice
 
 AP Biology is one of those subjects where students can know plenty of biology and still get pushed around by data.
