@@ -693,6 +693,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-reposition-new-cards.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0ad296c5cd02a31e35a3671f14dfe667e9546aa7d94f3402844fb7b7dc4ed302.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "0ad296c5cd02a31e35a3671f14dfe667e9546aa7d94f3402844fb7b7dc4ed302",
+    "bytes": 174878,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b8d1c34b805e475b316714cc861d7eaa357781308fcf3828805d188c14a3614a.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "b8d1c34b805e475b316714cc861d7eaa357781308fcf3828805d188c14a3614a",
+      "bytes": 2473514
+    }
+  },
+  {
     "publicPath": "/blog/anki-resize-images.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/720414c618bb82de1244fcd45cd993495e55db163687d5abd681e9daba2c800e.webp",
     "width": 1672,
