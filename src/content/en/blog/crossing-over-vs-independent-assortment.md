@@ -184,6 +184,8 @@ The visible patterns are **EFD, EfD, eFD, efD**: **four** in total. Either pair-
 
 The correct set is **ABC, AbC, abc, aBc**. In the specified orientation, L receives the C homolog, so both L products must carry C. R receives the c homolog, so both R products must carry c. The proposed Abc and aBC attach the wrong pair-2 markers to those pair-1 chromatids. They still contain one chromosome from each pair, which is why a chromosome count alone can't expose the mistake.
 
+For a trace where the chromosome counts change, try the [nondisjunction flashcards](/catalog/packages/nondisjunction-meiosis-flashcards/). Follow both branches after homologs or sister chromatids fail to separate.
+
 ## Turn a missed step into a recall prompt
 
 Close the article and reconstruct the crossover table from **AB/ab**. Then reverse pair 2's orientation and list the four products again. Rebuilding the route shows whether you can apply the mechanism to a changed condition.

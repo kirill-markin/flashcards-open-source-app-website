@@ -192,4 +192,6 @@ Save the missed decision as a card. The [guide to making better flashcards](/blo
 | Meiosis I is normal, then one meiosis II cell has a nondisjunction event. Why are two products normal? | The other meiosis I cell completes meiosis II normally. |
 | An n−1 gamete combines with a normal n gamete. What's the zygote count? | 2n−1. The normal partner adds one copy of the chromosome the first gamete lacks. |
 
+The [nondisjunction flashcards](/catalog/packages/nondisjunction-meiosis-flashcards/) give you 48 short drills to practice predicting chromosome counts and identifying the division that failed.
+
 Next time, change 2n and draw before calculating. For alleles in normal gametes, try [monohybrid cross practice](/blog/monohybrid-cross-practice/).

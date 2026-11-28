@@ -160,6 +160,8 @@ Put the phase and boundary on the front of every counting card. “How many chro
 
 For more practice, use the [Chromosome and Chromatid Counting Flashcards](/catalog/packages/chromosome-chromatid-counting-flashcards/). The deck asks you to calculate counts for stated boundaries, work backward from given counts, and correct common counting mistakes.
 
+Once you can count the products of normal meiosis, use the [nondisjunction flashcards](/catalog/packages/nondisjunction-meiosis-flashcards/) to predict how one separation error changes the four final counts.
+
 You can keep these prompts on paper or add the ones you need to a Nibomo deck. Preserve the reasoning step you missed instead of copying a whole worksheet; [making better flashcards](/blog/how-to-make-better-flashcards/) covers keeping each prompt focused.
 
 On your next review, change the starting chromosome number and solve a fresh question before looking at the table. Write the boundary beside the answer. If you can explain what separated and whether DNA was copied, you can rebuild the counts without memorizing a row of numbers.
