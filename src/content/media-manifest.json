@@ -2735,6 +2735,21 @@
     "bytes": 2111101
   },
   {
+    "publicPath": "/blog/future-in-the-past-exercises.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3b38cc0dab9feda343e10f5beae4031a8774a548460520ee0ac53a1c5ac546f3.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3b38cc0dab9feda343e10f5beae4031a8774a548460520ee0ac53a1c5ac546f3",
+    "bytes": 172802,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/647c628f62c859b3394cacd265955f28fc6b99855db3bc637349eb1d0d307a8a.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "647c628f62c859b3394cacd265955f28fc6b99855db3bc637349eb1d0d307a8a",
+      "bytes": 2363197
+    }
+  },
+  {
     "publicPath": "/blog/gemini-guided-learning-to-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c32f64df579bc59c457331a4caf5847b5873a8586d3da00743546ff7f812301a.png",
     "width": 1672,
