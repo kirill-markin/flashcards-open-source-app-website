@@ -1499,6 +1499,21 @@
     "bytes": 3449502
   },
   {
+    "publicPath": "/blog/claude-artifacts-interactive-quiz.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c2f4579b52ef8ae67ad865cf727823635ff44ba82e046361b40436902973b00c.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c2f4579b52ef8ae67ad865cf727823635ff44ba82e046361b40436902973b00c",
+    "bytes": 199438,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5a5033bb0952874ab63d3b54aa7d7d686c395dbbac20f9fc12f5eafe41663d52.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5a5033bb0952874ab63d3b54aa7d7d686c395dbbac20f9fc12f5eafe41663d52",
+      "bytes": 2480637
+    }
+  },
+  {
     "publicPath": "/blog/claude-mcp-flashcards-connector-settings.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ea29e19fa023fd20d5764a0cefdc24d2f5a641061aa3807a2ca2579aef7999d6.jpg",
     "width": 1281,
