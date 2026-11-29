@@ -1389,6 +1389,21 @@
     }
   },
   {
+    "publicPath": "/blog/calcular-carga-ion.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b4a90ca85bb218f11d5c55b6872ed108fb113246cc09d8dc2f49e4e052547231.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "b4a90ca85bb218f11d5c55b6872ed108fb113246cc09d8dc2f49e4e052547231",
+    "bytes": 132248,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9ab2546c176ddeb1f465e404ab623a9a57f5af5697cd348a920bdfcfa87e72d8.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9ab2546c176ddeb1f465e404ab623a9a57f5af5697cd348a920bdfcfa87e72d8",
+      "bytes": 2213087
+    }
+  },
+  {
     "publicPath": "/blog/california-permit-test-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f08e7d8c1653c521157f6d2660f77327c82559117bbf68272b4e8b63525fb3ed.png",
     "width": 1672,
