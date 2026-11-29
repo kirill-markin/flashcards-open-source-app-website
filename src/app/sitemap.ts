@@ -1,21 +1,13 @@
 import type { MetadataRoute } from "next";
-import { join } from "path";
-import { getTranslatedBlogPostSlugs } from "@/data/blog";
 import { DOC_SLUGS } from "@/data/docs";
-import {
-  getBlogDirectory,
-  getBlogFilePath,
-  getDocFilePath,
-  getDocsDirectory,
-} from "@/lib/content/paths";
+import { listBlogPosts } from "@/lib/blog";
 import { hasDocTranslation } from "@/lib/docs";
 import {
   getAbsoluteUrl,
   getLocalizedPathname,
   SUPPORTED_LOCALES,
-  type AppLocale,
 } from "@/lib/i18n";
-import { getGlobalActivitySnapshotGeneratedFilePath } from "@/lib/globalActivitySnapshot";
+import { readGeneratedGlobalActivitySnapshot } from "@/lib/globalActivitySnapshot";
 import { DASHBOARDS_ROUTE_PATHNAME } from "@/lib/dashboardsPage";
 import { MCP_ROUTE_PATHNAME } from "@/lib/mcpPage";
 import {
@@ -23,18 +15,11 @@ import {
   hasRouteTranslation,
 } from "@/lib/routeTranslations";
 import {
-  getMarketingPageSourceFilePath,
   hasMarketingPageTranslation,
   MARKETING_PAGE_SLUGS,
 } from "@/lib/content/readPageContent";
-import {
-  getFileLastModified,
-  getNewestDirectoryFileLastModified,
-} from "@/lib/sitemap/getLastModified";
 import { readPublicCatalog } from "@/lib/publicCatalogData";
 import { createPublicCatalogSitemapEntries } from "@/lib/publicCatalogSitemap";
-
-const DEFAULT_ROUTES_DIR = join(process.cwd(), "src/app", "(default)");
 
 function getMarketingRoutePathname(
   slug: (typeof MARKETING_PAGE_SLUGS)[number]
@@ -88,7 +73,6 @@ function getMarketingEntries(): MetadataRoute.Sitemap {
       hasMarketingPageTranslation(slug, locale)
     ).map((locale) => ({
       url: getAbsoluteUrl(getLocalizedPathname(locale, routePathname)),
-      lastModified: getFileLastModified(getMarketingPageSourceFilePath(slug, locale)),
       changeFrequency: getMarketingChangeFrequency(slug),
       priority: getMarketingPriority(slug),
       alternates: {
@@ -99,24 +83,13 @@ function getMarketingEntries(): MetadataRoute.Sitemap {
 }
 
 function getDashboardsEntries(): MetadataRoute.Sitemap {
+  const snapshot = readGeneratedGlobalActivitySnapshot(process.cwd());
+
   return getLocalizedContentEntries(
     DASHBOARDS_ROUTE_PATHNAME,
     0.7,
     "daily",
-    () =>
-      getFileLastModified(
-        getGlobalActivitySnapshotGeneratedFilePath(process.cwd())
-      )
-  );
-}
-
-function getMcpEntries(): MetadataRoute.Sitemap {
-  return getLocalizedContentEntries(
-    MCP_ROUTE_PATHNAME,
-    0.6,
-    "monthly",
-    // The page's endpoint caption comes from the locale's home content.
-    (locale) => getFileLastModified(getMarketingPageSourceFilePath("home", locale))
+    snapshot.asOfUtc.slice(0, 10)
   );
 }
 
@@ -124,13 +97,13 @@ function getLocalizedContentEntries(
   routePathname: string,
   priority: number,
   changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"],
-  getLastModified: (locale: AppLocale) => Date
+  lastModified?: string
 ): MetadataRoute.Sitemap {
   return SUPPORTED_LOCALES.filter((locale) =>
     hasRouteTranslation(routePathname, locale)
   ).map((locale) => ({
     url: getAbsoluteUrl(getLocalizedPathname(locale, routePathname)),
-    lastModified: getLastModified(locale),
+    ...(lastModified === undefined ? {} : { lastModified }),
     changeFrequency,
     priority,
     alternates: {
@@ -140,28 +113,12 @@ function getLocalizedContentEntries(
 }
 
 function getDocsEntries(): MetadataRoute.Sitemap {
-  const docsIndexEntries = getLocalizedContentEntries(
-    "/docs/",
-    0.7,
-    "monthly",
-    (locale) => {
-      const lastModified = getNewestDirectoryFileLastModified(getDocsDirectory(locale));
-
-      if (lastModified === null) {
-        throw new Error(
-          `Missing localized docs markdown files for sitemap locale: ${locale}`
-        );
-      }
-
-      return lastModified;
-    }
-  );
+  const docsIndexEntries = getLocalizedContentEntries("/docs/", 0.7, "monthly");
 
   const docEntries = DOC_SLUGS.flatMap((slug) =>
     SUPPORTED_LOCALES.filter((locale) => hasDocTranslation(slug, locale)).map(
       (locale) => ({
         url: getAbsoluteUrl(getLocalizedPathname(locale, `/docs/${slug}/`)),
-        lastModified: getFileLastModified(getDocFilePath(locale, slug)),
         changeFrequency: "monthly" as const,
         priority: 0.5,
         alternates: {
@@ -175,29 +132,19 @@ function getDocsEntries(): MetadataRoute.Sitemap {
 }
 
 function getBlogEntries(): MetadataRoute.Sitemap {
-  const blogIndexEntries = getLocalizedContentEntries(
-    "/blog/",
-    0.7,
-    "weekly",
-    (locale) => {
-      const lastModified =
-        getNewestDirectoryFileLastModified(getBlogDirectory(locale)) ??
-        getFileLastModified(join(DEFAULT_ROUTES_DIR, "blog", "page.tsx"));
-
-      return lastModified;
-    }
-  );
-
+  const blogIndexEntries = getLocalizedContentEntries("/blog/", 0.7, "weekly");
   const blogEntries = SUPPORTED_LOCALES.flatMap((locale) =>
-    getTranslatedBlogPostSlugs(locale).map((slug) => ({
-      url: getAbsoluteUrl(getLocalizedPathname(locale, `/blog/${slug}/`)),
-      lastModified: getFileLastModified(getBlogFilePath(locale, slug)),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-      alternates: {
-        languages: getLanguageAlternates(`/blog/${slug}/`),
-      },
-    }))
+    listBlogPosts(locale)
+      .toSorted((left, right) => left.slug.localeCompare(right.slug))
+      .map((post) => ({
+        url: getAbsoluteUrl(getLocalizedPathname(locale, `/blog/${post.slug}/`)),
+        lastModified: post.updated ?? post.date,
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+        alternates: {
+          languages: getLanguageAlternates(`/blog/${post.slug}/`),
+        },
+      }))
   );
 
   return [...blogIndexEntries, ...blogEntries];
@@ -209,7 +156,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...getMarketingEntries(),
     ...getDashboardsEntries(),
-    ...getMcpEntries(),
+    ...getLocalizedContentEntries(MCP_ROUTE_PATHNAME, 0.6, "monthly"),
     ...getDocsEntries(),
     ...getBlogEntries(),
     ...(publicCatalog === null
