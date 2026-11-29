@@ -116,6 +116,8 @@ The general rule is `P(A given D) = P(A ∩ D) / P(D)`, with `P(D) > 0`, as give
 
 Our [two-way-table practice](/blog/conditional-probability-two-way-tables/) gives more exercises on choosing the given group. Overlapping circles alone don't tell you whether events are independent; the [mutually exclusive vs independent events guide](/blog/mutually-exclusive-vs-independent-events/) explains how to check that separately.
 
+Try the [mutually exclusive vs. independent events flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/) to practice comparing an actual overlap, like the 18 photos in both B and C, with what independence would predict.
+
 ## Seven three-set Venn diagram practice questions
 
 Keep the full calculations on paper. For each dataset, draw the three circles inside a rectangle and copy the eight membership rows without their answers. For probabilities, name the given group before writing a fraction. Try each question before reading its explained answer below.

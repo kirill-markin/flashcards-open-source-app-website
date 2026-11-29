@@ -70,6 +70,8 @@ Here is the complete expected table:
 
 For example, morning textiles is **50 × 48 / 120 = 20**; evening woodwork is **70 × 36 / 120 = 21**. The expected table preserves every observed row and column total. Check both directions before calculating contributions: mismatched totals can reveal a wrong denominator or a cell used in place of a margin.
 
+The same product rule gives the overlap that independence would require in an exact probability table. Practice that calculation with the [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/).
+
 An expected count is a model quantity. It can be fractional even though observed member counts must be whole numbers. Keep fractions or full calculator precision until the final result. Rounding expected counts to whole numbers can break their margins and alter χ². The practice tables below include expected counts of 7.5 and 0.8.
 
 ## Check conditions using expected counts

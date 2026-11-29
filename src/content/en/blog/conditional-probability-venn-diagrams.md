@@ -76,6 +76,8 @@ An exhibit has 24 posters. Nine were printed in blue, seven were signed, and eig
 7. **Undefined.** The condition selects the overlap itself. It contains zero posters, so the fraction would be 0/0.
 8. **The overlap is 12 and the requested probability is 20/31.** The number inside at least one circle is 60 − 11 = 49. Adding the two circle totals gives 29 + 32 = 61. Each photograph in the overlap appears twice in that sum, so the extra 61 − 49 = 12 gives the overlap. Bridge only has 29 − 12 = 17, night only has 32 − 12 = 20, and neither has 11. Check that 17 + 12 + 20 + 11 = 60. Outside the bridge circle, there are 20 + 11 = 31 photographs and 20 were taken at night.
 
+The signed posters and the blue posters form two nonempty groups with an empty overlap. Practice classifying pairs like this with the [mutually exclusive vs. independent events flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/).
+
 ## Make a card for a missed step
 
 If you left the “neither” count out of Bᶜ, put “Which two Venn regions belong to Bᶜ?” on the front of a card and “A only and outside both circles” on the back. Try recalling the answer tomorrow and again a few days later. Spacing out recall can help you remember the step. [Karpicke and Bauernschmidt’s study on spaced recall](https://pubmed.ncbi.nlm.nih.gov/21574747/)

@@ -110,6 +110,8 @@ Seeing one S reveals that every other position is S. The results are dependent, 
 
 Both counts nevertheless have mean 2. For the switch model, `0 × 3/5 + 5 × 2/5 = 2`. Equal individual success rates and equal means can hide very different distributions.
 
+In the switch model, the first two positions are both S with probability 2/5. Independence would give 4/25. Practice checking a joint probability against that product with the [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/).
+
 The other condition can fail separately too. Take two independent trials with success probabilities 1/5 and 4/5. The probability of exactly one success is:
 
 **(1/5)(1/5) + (4/5)(4/5) = 17/25 = 0.68.**

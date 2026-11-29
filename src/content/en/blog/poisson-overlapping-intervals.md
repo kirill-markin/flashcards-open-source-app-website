@@ -54,6 +54,8 @@ A covers 20 minutes and has a Poisson mean of 2. B covers 30 minutes and has a P
 
 Multiplying those probabilities would give **9e⁻⁵ ≈ 0.06064**. That product assumes independence between the window totals. An arrival in the overlap increases both totals, so the joint calculation accounts for that arrival through their shared count S.
 
+The [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/) give you the same check with simple fractions. Compare a joint probability with the product of the individual probabilities.
+
 ## When the first report already shows one arrival
 
 What’s the probability the second report shows two? In `P(B = 2 | A = 1)`, the vertical bar means “given that.” Divide the joint probability by P(A = 1) to restrict the calculation to runs where the first report shows one arrival.

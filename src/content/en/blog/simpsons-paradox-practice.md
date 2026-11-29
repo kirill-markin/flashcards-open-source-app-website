@@ -137,6 +137,8 @@ Return to the original repair table. A report says: “Assigning every future re
 
 **3. Routine shares are 20/100 = 20% for A and 90/100 = 90% for B.** Equal total job counts don't equalize those shares. If the teams had identical subgroup shares, their pooled rates would use the same weights. A's strict lead in both categories would then produce a strict pooled lead too, so a reversal would be impossible.
 
+Among all 200 repairs, 110 were routine. For a randomly chosen repair, knowing that team A handled it changes the chance of a routine job from 55% to 20%. Practice this independence check with the [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/).
+
 **4. A = 52.5%; B = 42.5%.** A gets 0.25 × 90% + 0.75 × 40% = 22.5% + 30%. B gets 0.25 × 80% + 0.75 × 30% = 20% + 22.5%. Neither equals the team's original pooled rate. Both answer the stated common-mix question using the supplied subgroup rates.
 
 **5. A's new pooled rate is 82%.** Its complex rate becomes 64/80 = **80%**, and (18 + 64)/100 = **82%** overall. B remains at 75%. A now leads within both categories and overall, despite the unchanged 20/80 and 90/10 subgroup mixes. Unequal shares can enable a reversal, but they don't guarantee one.
