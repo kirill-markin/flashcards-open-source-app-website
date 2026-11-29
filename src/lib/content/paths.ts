@@ -3,7 +3,6 @@ import type { AppLocale } from "@/lib/i18n";
 
 const CONTENT_ROOT_DIR = join(process.cwd(), "src/content");
 
-type StructuredMarketingPageSlug = "home" | "pricing";
 type MarkdownBackedPageSlug = "privacy" | "support" | "terms";
 
 function getPagesDirectory(locale: AppLocale): string {
@@ -24,13 +23,6 @@ export function getBlogDirectory(locale: AppLocale): string {
 
 export function getBlogFilePath(locale: AppLocale, slug: string): string {
   return join(getBlogDirectory(locale), `${slug}.md`);
-}
-
-export function getStructuredMarketingPageFilePath(
-  locale: AppLocale,
-  slug: StructuredMarketingPageSlug
-): string {
-  return join(getPagesDirectory(locale), `${slug}.ts`);
 }
 
 export function getMarkdownMarketingPageFilePath(

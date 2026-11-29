@@ -2,10 +2,7 @@ import { existsSync, readFileSync } from "fs";
 import matter from "gray-matter";
 import { applyHomeExperienceContent } from "./homeExperienceContent";
 import { STRUCTURED_PAGE_CONTENT_BY_LOCALE } from "@/content/structuredPageModules";
-import {
-  getMarkdownMarketingPageFilePath,
-  getStructuredMarketingPageFilePath,
-} from "@/lib/content/paths";
+import { getMarkdownMarketingPageFilePath } from "@/lib/content/paths";
 import {
   SUPPORTED_LOCALES,
   type AppLocale,
@@ -39,20 +36,6 @@ const STRUCTURED_PAGE_SLUGS: ReadonlyArray<StructuredMarketingPageSlug> = [
   "home",
   "pricing",
 ] as const;
-
-const STRUCTURED_PAGE_SOURCE_FILE_PATHS: Readonly<
-  Record<AppLocale, Readonly<Record<StructuredMarketingPageSlug, string>>>
-> = Object.fromEntries(
-  SUPPORTED_LOCALES.map((locale) => [
-    locale,
-    {
-      home: getStructuredMarketingPageFilePath(locale, "home"),
-      pricing: getStructuredMarketingPageFilePath(locale, "pricing"),
-    },
-  ])
-) as Readonly<
-  Record<AppLocale, Readonly<Record<StructuredMarketingPageSlug, string>>>
->;
 
 export const MARKETING_PAGE_SLUGS: ReadonlyArray<MarketingPageSlug> = [
   "home",
@@ -413,17 +396,6 @@ export function hasMarketingPageTranslation(
   }
 
   return existsSync(getMarkdownPageFilePath(slug as MarkdownBackedPageSlug, locale));
-}
-
-export function getMarketingPageSourceFilePath(
-  slug: MarketingPageSlug,
-  locale: AppLocale
-): string {
-  if (isStructuredMarketingPageSlug(slug)) {
-    return STRUCTURED_PAGE_SOURCE_FILE_PATHS[locale][slug];
-  }
-
-  return getMarkdownPageFilePath(slug as MarkdownBackedPageSlug, locale);
 }
 
 export function getMarketingPagePath(
