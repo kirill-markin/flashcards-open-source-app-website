@@ -2423,6 +2423,21 @@
     }
   },
   {
+    "publicPath": "/blog/find-hard-links-samefile.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1abc42ca300fff37ae4decdf484ef40bab4e11cff0463fbf85a966c627a7a3cd.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "1abc42ca300fff37ae4decdf484ef40bab4e11cff0463fbf85a966c627a7a3cd",
+    "bytes": 306908,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/e8f67671b075da192aaf56a45377ffc983954b6c94549823cf815f021950d0ae.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e8f67671b075da192aaf56a45377ffc983954b6c94549823cf815f021950d0ae",
+      "bytes": 2965055
+    }
+  },
+  {
     "publicPath": "/blog/find-maxdepth-mindepth.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d5820bdadaee34496d118827e9973912d23d4f78817066d17ee759e03271641b.webp",
     "width": 1672,
