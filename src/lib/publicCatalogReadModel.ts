@@ -15,6 +15,7 @@ export type PublicCatalogPackageView = Readonly<{
   packageMetadata: PublicCatalogPackage;
   author: PublicCatalogAuthor;
   latestVersion: PublicCatalogPackageVersion;
+  originalTitle?: string;
   cards: ReadonlyArray<PublicCatalogCard>;
   mediaAssets: ReadonlyArray<PublicCatalogMediaAsset>;
   coverMediaAsset: PublicCatalogMediaAsset | null;
@@ -47,6 +48,7 @@ export type PublicCatalogPackageCardView = Readonly<{
 export type PublicCatalogReadModel = Readonly<{
   schemaVersion: PublicCatalogDump["schemaVersion"];
   generatedAt: string;
+  audienceByLocale?: PublicCatalogDump["audienceByLocale"];
   packages: ReadonlyArray<PublicCatalogPackageView>;
   packageBySlug: ReadonlyMap<string, PublicCatalogPackageView>;
   authorBySlug: ReadonlyMap<string, PublicCatalogAuthor>;
@@ -178,13 +180,15 @@ export function createPublicCatalogReadModel(dump: PublicCatalogDump): PublicCat
       );
     }
 
+    const websiteVersion = getPublicCatalogPackageVersionWithWebsiteTitle(
+      packageMetadata.slug,
+      latestVersion,
+    );
     const packageView: PublicCatalogPackageView = {
       packageMetadata,
       author,
-      latestVersion: getPublicCatalogPackageVersionWithWebsiteTitle(
-        packageMetadata.slug,
-        latestVersion,
-      ),
+      latestVersion: websiteVersion,
+      originalTitle: websiteVersion === latestVersion ? undefined : latestVersion.title,
       cards,
       mediaAssets,
       coverMediaAsset,
@@ -261,6 +265,7 @@ export function createPublicCatalogReadModel(dump: PublicCatalogDump): PublicCat
   return {
     schemaVersion: dump.schemaVersion,
     generatedAt: dump.generatedAt,
+    audienceByLocale: dump.audienceByLocale,
     packages,
     packageBySlug: new Map(
       packages.map((packageView) => [packageView.packageMetadata.slug, packageView]),

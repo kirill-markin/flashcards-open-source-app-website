@@ -1,7 +1,18 @@
-import { getLocaleSearchAliases, type AppLocale } from "./localeConfig";
-import { getPublicCatalogAudienceTag } from "./publicCatalogAudience";
+import { getLocaleSearchAliases, isSupportedLocale, type AppLocale } from "./localeConfig";
 import {
+  getDefaultPublicCatalogLanguage,
+  isPublicCatalogExactAudienceTag,
+  isPublicCatalogSplitLanguageTag,
+  matchesPublicCatalogAudienceLanguage,
+  normalizePublicCatalogAudienceLocale,
+  resolvePublicCatalogAudienceLocale,
+  type PublicCatalogAudienceByLocale,
+  type PublicCatalogExactAudienceTag,
+} from "./publicCatalogAudience";
+import {
+  createPublicCatalogAudienceNamer,
   formatPublicCatalogLanguageLabel,
+  getPublicCatalogAudienceNativeName,
   getPublicCatalogLanguageName,
   getPublicCatalogLanguageNames,
   type PublicCatalogLanguageName,
@@ -28,12 +39,16 @@ export type PublicCatalogBrowseChoice = Readonly<{
 
 export type PublicCatalogBrowsePackage = Readonly<{
   packageView: PublicCatalogPackageCardView;
+  originalTitle?: string;
+  audienceLanguageTags?: ReadonlyArray<PublicCatalogExactAudienceTag>;
+  audienceNames?: ReadonlyArray<string>;
   languageNames: ReadonlyArray<PublicCatalogLanguageName>;
   collections: ReadonlyArray<PublicCatalogBrowseChoice>;
 }>;
 
 export type PublicCatalogBrowseData = Readonly<{
   packages: ReadonlyArray<PublicCatalogBrowsePackage>;
+  audienceByLocale?: PublicCatalogAudienceByLocale;
   languages: ReadonlyArray<PublicCatalogBrowseChoice>;
   authors: ReadonlyArray<PublicCatalogBrowseChoice>;
   collections: ReadonlyArray<PublicCatalogBrowseChoice>;
@@ -42,6 +57,10 @@ export type PublicCatalogBrowseData = Readonly<{
 export type PublicCatalogQueryState = Readonly<{
   q: string;
   languages: ReadonlyArray<string>;
+  audienceQuery?: Readonly<{
+    locale: string | null;
+    requestedLanguages: ReadonlyArray<string>;
+  }>;
   author: string | null;
   collections: ReadonlyArray<string>;
   sort: PublicCatalogSort | null;
@@ -96,11 +115,43 @@ function getUniqueSortedChoices(
   return [...choiceByValue.values()].sort(compareChoices);
 }
 
+function createLegacyLanguageChoice(language: string): PublicCatalogBrowseChoice {
+  return {
+    value: language,
+    label: formatPublicCatalogLanguageLabel(getPublicCatalogLanguageName(language)),
+  };
+}
+
+function getCatalogAudienceTags(item: PublicCatalogBrowsePackage): ReadonlyArray<string> {
+  return item.audienceLanguageTags ?? item.packageView.latestVersion.languageTags;
+}
+
 export function createPublicCatalogBrowseData(
   catalog: PublicCatalogReadModel,
   locale: AppLocale,
 ): PublicCatalogBrowseData {
+  const nameAudience = createPublicCatalogAudienceNamer(locale);
+  const nameAudienceInEnglish = createPublicCatalogAudienceNamer("en");
+  const searchNamesByAudience = new Map<PublicCatalogExactAudienceTag, ReadonlyArray<string>>();
+  const getAudienceSearchNames = (tag: PublicCatalogExactAudienceTag): ReadonlyArray<string> => {
+    const existingNames = searchNamesByAudience.get(tag);
+
+    if (existingNames !== undefined) {
+      return existingNames;
+    }
+
+    const names = [
+      nameAudience(tag),
+      nameAudienceInEnglish(tag),
+      getPublicCatalogAudienceNativeName(tag),
+      ...(isSupportedLocale(tag) ? getLocaleSearchAliases(tag) : []),
+    ];
+    searchNamesByAudience.set(tag, names);
+
+    return names;
+  };
   const packages = catalog.packages.map((packageView): PublicCatalogBrowsePackage => {
+    const { audienceLanguageTags } = packageView.latestVersion;
     const collections = (catalog.collectionsByPackageId.get(
       packageView.packageMetadata.packageId,
     ) ?? []).map((collection): PublicCatalogBrowseChoice => ({
@@ -134,6 +185,9 @@ export function createPublicCatalogBrowseData(
               mimeType: packageView.coverMediaAsset.mimeType,
             },
       },
+      originalTitle: packageView.originalTitle,
+      audienceLanguageTags,
+      audienceNames: audienceLanguageTags?.flatMap(getAudienceSearchNames),
       languageNames: getPublicCatalogLanguageNames(packageView.latestVersion.languageTags),
       collections: [...collections].sort(compareChoices),
     };
@@ -147,18 +201,20 @@ export function createPublicCatalogBrowseData(
   const collections = getUniqueSortedChoices(
     packages.flatMap((catalogPackage) => catalogPackage.collections),
   );
+  const hasExactAudiences = catalog.audienceByLocale !== undefined
+    || packages.some((item) => item.audienceLanguageTags !== undefined);
 
   return {
     packages,
+    audienceByLocale: catalog.audienceByLocale,
     languages: getUniqueSortedValues(
       [
-        getPublicCatalogAudienceTag(locale),
-        ...packages.flatMap(({ packageView }) => packageView.latestVersion.languageTags),
+        getDefaultPublicCatalogLanguage(locale, catalog.audienceByLocale),
+        ...packages.flatMap(getCatalogAudienceTags),
       ],
-    ).map((language): PublicCatalogBrowseChoice => ({
-      value: language,
-      label: formatPublicCatalogLanguageLabel(getPublicCatalogLanguageName(language)),
-    })),
+    ).map((language) => hasExactAudiences && isPublicCatalogExactAudienceTag(language)
+      ? { value: language, label: nameAudience(language) }
+      : createLegacyLanguageChoice(language)),
     authors,
     collections,
   };
@@ -168,9 +224,35 @@ function matchesAudienceLanguages(
   item: PublicCatalogBrowsePackage,
   languages: ReadonlyArray<string>,
 ): boolean {
-  const { languageTags } = item.packageView.latestVersion;
+  return languages.length === 0 || languages.some((language) =>
+    matchesPublicCatalogAudienceLanguage(
+      language,
+      item.packageView.latestVersion.languageTags,
+      item.audienceLanguageTags,
+    ),
+  );
+}
 
-  return languages.length === 0 || languages.some((language) => languageTags.includes(language));
+export function getPublicCatalogLanguageChoices(
+  data: PublicCatalogBrowseData,
+  selection: ReadonlyArray<string>,
+  locale: AppLocale,
+): ReadonlyArray<PublicCatalogBrowseChoice> {
+  const missingChoices = selection.filter((language) =>
+    !data.languages.some((choice) => choice.value === language),
+  );
+
+  if (missingChoices.length === 0) {
+    return data.languages;
+  }
+
+  const nameAudience = createPublicCatalogAudienceNamer(locale);
+
+  return [...data.languages, ...missingChoices.map((language) =>
+    isPublicCatalogExactAudienceTag(language)
+      ? { value: language, label: nameAudience(language) }
+      : createLegacyLanguageChoice(language),
+  )].sort((left, right) => compareStrings(left.value, right.value));
 }
 
 export function getPublicCatalogCollectionChoices(
@@ -210,11 +292,10 @@ export function resolvePublicCatalogSort(
 }
 
 function parseRepeatedChoice(
-  searchParams: URLSearchParams,
-  key: "language" | "collection",
+  values: ReadonlyArray<string>,
   choices: ReadonlyArray<string>,
 ): ReadonlyArray<string> {
-  const requestedValues = new Set(searchParams.getAll(key));
+  const requestedValues = new Set(values);
 
   return choices.filter((choice) => requestedValues.has(choice));
 }
@@ -242,37 +323,72 @@ function parsePage(searchParams: URLSearchParams): number {
   return Number.isSafeInteger(page) ? page : 1;
 }
 
+function parseCatalogLanguages(
+  requestedLanguages: ReadonlyArray<string>,
+  audienceLocale: string | null,
+  data: PublicCatalogBrowseData,
+  locale: AppLocale,
+): ReadonlyArray<string> {
+  const defaultLanguage = getDefaultPublicCatalogLanguage(locale, data.audienceByLocale);
+  const hasExactAudiences = data.audienceByLocale !== undefined
+    || data.packages.some((item) => item.audienceLanguageTags !== undefined);
+
+  if (!hasExactAudiences) {
+    return requestedLanguages.length === 0
+      ? [defaultLanguage]
+      : parseRepeatedChoice(requestedLanguages, data.languages.map((choice) => choice.value));
+  }
+
+  const explicitLanguages = getUniqueSortedValues(requestedLanguages.flatMap((value) => {
+    const language = normalizePublicCatalogAudienceLocale(value);
+
+    if (isPublicCatalogSplitLanguageTag(language) || isPublicCatalogExactAudienceTag(language)) {
+      return [language];
+    }
+
+    const audience = resolvePublicCatalogAudienceLocale(language, data.audienceByLocale);
+
+    return audience === undefined ? [] : [audience];
+  }));
+
+  if (explicitLanguages.length > 0 || requestedLanguages.includes("")) {
+    return explicitLanguages;
+  }
+
+  const preferredAudience = audienceLocale === null
+    ? undefined
+    : resolvePublicCatalogAudienceLocale(audienceLocale, data.audienceByLocale);
+
+  return [preferredAudience ?? defaultLanguage];
+}
+
 export function parsePublicCatalogQuery(
   search: string,
   data: PublicCatalogBrowseData,
   locale: AppLocale,
 ): PublicCatalogQueryState {
-  const defaultAudienceLanguage = getPublicCatalogAudienceTag(locale);
-  const languageValues = data.languages.map((choice) => choice.value);
-
-  if (languageValues.includes(defaultAudienceLanguage) === false) {
-    throw new Error(
-      `Public catalog default audience language must be an available choice. received=${defaultAudienceLanguage}`,
-    );
-  }
-
   const searchParams = new URLSearchParams(search.startsWith("?") ? search.slice(1) : search);
   const q = searchParams.get("q") ?? "";
   const requestedSort = searchParams.get("sort");
   const supportedSort = PUBLIC_CATALOG_SORT_VALUES.find(
     (sortValue) => sortValue === requestedSort,
   ) ?? null;
-  const languages = searchParams.has("language")
-    ? parseRepeatedChoice(searchParams, "language", languageValues)
-    : [defaultAudienceLanguage];
+  const audienceLocale = searchParams.get("audienceLocale");
+  const requestedLanguages = searchParams.getAll("language");
+  const languages = parseCatalogLanguages(requestedLanguages, audienceLocale, data, locale);
+  // A newer snapshot may recognize language tokens missing from the current choices.
+  const retainAudienceQuery = audienceLocale !== null
+    || requestedLanguages.some((language) => language !== "" && !languages.includes(language));
 
   return {
     q,
     languages,
+    ...(retainAudienceQuery ? {
+      audienceQuery: { locale: audienceLocale, requestedLanguages },
+    } : {}),
     author: parseAuthor(searchParams, data.authors.map((choice) => choice.value)),
     collections: parseRepeatedChoice(
-      searchParams,
-      "collection",
+      searchParams.getAll("collection"),
       getPublicCatalogCollectionChoices(data, languages).map((choice) => choice.value),
     ),
     sort: supportedSort === getDefaultPublicCatalogSort(q) ? null : supportedSort,
@@ -303,7 +419,15 @@ export function serializePublicCatalogQuery(state: PublicCatalogQueryState): str
     searchParams.set("page", String(state.page));
   }
 
-  if (state.languages.length === 0) {
+  if (state.audienceQuery !== undefined) {
+    const { locale, requestedLanguages } = state.audienceQuery;
+
+    if (locale !== null) {
+      searchParams.set("audienceLocale", locale);
+    }
+
+    requestedLanguages.forEach((language) => searchParams.append("language", language));
+  } else if (state.languages.length === 0) {
     searchParams.append("language", "");
   } else {
     [...state.languages].sort(compareStrings).forEach((language) => {
@@ -347,7 +471,11 @@ function scoreSearchField(value: string, term: string, weight: number): number {
   return 0;
 }
 
-function getSearchScore(item: PublicCatalogBrowsePackage, query: string): number | null {
+function getSearchScore(
+  item: PublicCatalogBrowsePackage,
+  query: string,
+  audienceByLocale: PublicCatalogAudienceByLocale | undefined,
+): number | null {
   const normalizedQuery = normalizePublicCatalogSearchText(query);
 
   if (normalizedQuery === "") {
@@ -355,39 +483,49 @@ function getSearchScore(item: PublicCatalogBrowsePackage, query: string): number
   }
 
   const { latestVersion } = item.packageView;
-  const title = normalizePublicCatalogSearchText(latestVersion.title);
+  const titles = (item.originalTitle === undefined
+    ? [latestVersion.title]
+    : [latestVersion.title, item.originalTitle]).map(normalizePublicCatalogSearchText);
+  const languageSearchText = item.audienceNames ?? [
+    ...latestVersion.languageTags,
+    ...item.languageNames.flatMap((languageName) => [
+      languageName.nativeName,
+      languageName.englishName,
+      ...getLocaleSearchAliases(languageName.tag),
+    ]),
+  ];
+  const languageFields = languageSearchText.map(normalizePublicCatalogSearchText);
+  const languageWeight = 25;
   const fields = [
-    { value: title, weight: 100 },
+    ...titles.map((value) => ({ value, weight: 100 })),
     { value: normalizePublicCatalogSearchText(latestVersion.summary), weight: 35 },
     { value: normalizePublicCatalogSearchText(item.packageView.author.displayName), weight: 45 },
-    ...latestVersion.languageTags.map((value) => ({
-      value: normalizePublicCatalogSearchText(value),
-      weight: 25,
-    })),
-    ...item.languageNames.flatMap((languageName) => [
-      { value: normalizePublicCatalogSearchText(languageName.nativeName), weight: 25 },
-      { value: normalizePublicCatalogSearchText(languageName.englishName), weight: 25 },
-      ...getLocaleSearchAliases(languageName.tag).map((alias) => ({
-        value: normalizePublicCatalogSearchText(alias),
-        weight: 25,
-      })),
-    ]),
     { value: normalizePublicCatalogSearchText(latestVersion.license), weight: 20 },
     ...item.collections.flatMap((collection) => [
       { value: normalizePublicCatalogSearchText(collection.label), weight: 30 },
       { value: normalizePublicCatalogSearchText(collection.value), weight: 20 },
     ]),
   ];
-  const tokenScores = normalizedQuery.split(" ").map((term) =>
-    Math.max(...fields.map((field) => scoreSearchField(field.value, term, field.weight))),
-  );
+  const tokenScores = normalizedQuery.split(" ").map((term) => {
+    const audience = item.audienceLanguageTags === undefined
+      ? undefined
+      : resolvePublicCatalogAudienceLocale(term, audienceByLocale);
+    const languageScore = audience === undefined
+      ? Math.max(0, ...languageFields.map((field) => scoreSearchField(field, term, languageWeight)))
+      : (item.audienceLanguageTags?.includes(audience) ? languageWeight * 4 : 0);
+
+    return Math.max(
+      languageScore,
+      ...fields.map((field) => scoreSearchField(field.value, term, field.weight)),
+    );
+  });
 
   if (tokenScores.some((score) => score === 0)) {
     return null;
   }
 
   return tokenScores.reduce((total, score) => total + score, 0)
-    + scoreSearchField(title, normalizedQuery, 150);
+    + Math.max(...titles.map((title) => scoreSearchField(title, normalizedQuery, 150)));
 }
 
 function compareByTitle(
@@ -417,12 +555,12 @@ function compareByNewest(
 }
 
 export function queryPublicCatalogPackages(
-  packages: ReadonlyArray<PublicCatalogBrowsePackage>,
+  data: PublicCatalogBrowseData,
   state: PublicCatalogQueryState,
 ): PublicCatalogQueryResult {
-  const rankedPackages = packages
+  const rankedPackages = data.packages
     .filter((item) => matchesFilters(item, state))
-    .map((item) => ({ item, score: getSearchScore(item, state.q) }))
+    .map((item) => ({ item, score: getSearchScore(item, state.q, data.audienceByLocale) }))
     .filter((rankedItem): rankedItem is Readonly<{
       item: PublicCatalogBrowsePackage;
       score: number;

@@ -1,7 +1,10 @@
 import { remark } from "remark";
 import {
   isPublicCatalogAudienceTag,
+  isPublicCatalogExactAudienceTag,
   PUBLIC_CATALOG_AUDIENCE_TAGS,
+  type PublicCatalogAudienceByLocale,
+  type PublicCatalogExactAudienceTag,
 } from "./publicCatalogAudience";
 import { canonicalizeHttpsUrl } from "./markdownLinks";
 import {
@@ -66,6 +69,32 @@ function assertSupportedLanguageTag(value: unknown, context: string): string {
   }
 
   return languageTag;
+}
+
+function assertExactAudienceTag(value: unknown, context: string): PublicCatalogExactAudienceTag {
+  const tag = assertString(value, context);
+
+  if (!isPublicCatalogExactAudienceTag(tag)) {
+    throw new Error(
+      `Public catalog ${context} must be a canonical catalog audience ID. received=${tag}`,
+    );
+  }
+
+  return tag;
+}
+
+function parseAudienceByLocale(value: unknown): PublicCatalogAudienceByLocale {
+  const record = assertRecord(value, "audienceByLocale");
+
+  return Object.fromEntries(Object.entries(record).map(([locale, audience]) => {
+    if (!/^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/u.test(locale) || locale !== locale.trim()) {
+      throw new Error(
+        `Public catalog audienceByLocale keys must be lowercase, hyphenated locale codes. received=${locale}`,
+      );
+    }
+
+    return [locale, assertExactAudienceTag(audience, `audienceByLocale.${locale}`)];
+  }));
 }
 
 function assertUuid(value: unknown, context: string): string {
@@ -198,11 +227,11 @@ function assertMarkdown(value: unknown, context: string): string {
   return markdown;
 }
 
-function parseUniqueStringArray(
+function parseUniqueStringArray<T extends string>(
   value: unknown,
   context: string,
-  parseItem: (item: unknown, itemContext: string) => string,
-): ReadonlyArray<string> {
+  parseItem: (item: unknown, itemContext: string) => T,
+): ReadonlyArray<T> {
   const values = assertArray(value, context).map((item, index) =>
     parseItem(item, `${context}[${index}]`),
   );
@@ -217,6 +246,19 @@ function parseUniqueStringArray(
   });
 
   return values;
+}
+
+function parseAudienceLanguageTags(
+  value: unknown,
+  context: string,
+): ReadonlyArray<PublicCatalogExactAudienceTag> {
+  const tags = parseUniqueStringArray(value, context, assertExactAudienceTag);
+
+  if (tags.length === 0) {
+    throw new Error(`Public catalog ${context} must contain at least one audience ID.`);
+  }
+
+  return tags;
 }
 
 function parseAuthor(value: unknown, index: number): PublicCatalogAuthor {
@@ -283,6 +325,12 @@ function parsePackageVersion(value: unknown, index: number): PublicCatalogPackag
       `${context}.languageTags`,
       assertSupportedLanguageTag,
     ),
+    ...(record.audienceLanguageTags === undefined ? {} : {
+      audienceLanguageTags: parseAudienceLanguageTags(
+        record.audienceLanguageTags,
+        `${context}.audienceLanguageTags`,
+      ),
+    }),
     license: assertNonEmptyString(record.license, `${context}.license`),
     contentWarning: assertNullableString(record.contentWarning, `${context}.contentWarning`),
     coverMediaAssetId: record.coverMediaAssetId === null
@@ -669,6 +717,9 @@ export function parsePublicCatalogDump(value: unknown): PublicCatalogDump {
   const dump: PublicCatalogDump = {
     schemaVersion,
     generatedAt: assertCanonicalUtcTimestamp(record.generatedAt, "generatedAt"),
+    ...(record.audienceByLocale === undefined ? {} : {
+      audienceByLocale: parseAudienceByLocale(record.audienceByLocale),
+    }),
     authors: assertArray(record.authors, "authors").map(parseAuthor),
     packages: assertArray(record.packages, "packages").map(parsePackage),
     packageVersions: assertArray(record.packageVersions, "packageVersions").map(
