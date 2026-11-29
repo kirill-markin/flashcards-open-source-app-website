@@ -138,6 +138,8 @@ In all three rows, P(aa) = P(bb) = 1/4. To find A_B_, subtract offspring recessi
 
 Coupling gives 1 − 0.25 − 0.25 + 0.16 = 0.66. Repulsion gives 0.51. Then P(A_bb) = P(bb) − P(aabb), and similarly for aaB_.
 
+For more cases where the individual probabilities stay fixed while the overlap changes, try the [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/).
+
 A 16-cell square remains usable for these linked crosses, but its cells need weights. In coupling, AB × AB has probability 0.16, while Ab × Ab has probability 0.01. Sixteen cells don't guarantee sixteen equal chances.
 
 ## Six dihybrid cross practice problems

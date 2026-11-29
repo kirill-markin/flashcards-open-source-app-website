@@ -134,6 +134,8 @@ If you got a classification wrong, check where your reasoning broke. Another car
 | You thought disjoint events had to cover all outcomes | Must mutually exclusive events cover the sample space? | No. They need only have no shared outcomes. |
 | You used all 30 tokens after being told the token was red | A collection has ten red tokens, six of them round. Given that a selected token is red, what fraction are round? | 6/10. The denominator counts only the red tokens. |
 
+For more pairs to classify, try the [mutually exclusive vs. independent events flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/). They include tables with the same totals and different overlaps.
+
 Keep one decision per card; the [guide to making better flashcards](/blog/how-to-make-better-flashcards/) gives more examples of narrow prompts. If your setup was correct and you only multiplied fractions incorrectly, practice that calculation on paper.
 
 Then solve a fresh pair with different numbers. For a broader course plan, use the [AP Statistics flashcard guide](/blog/ap-statistics-flashcards/). Keep full calculations in your practice work, and use cards to recall the exact step you previously skipped.

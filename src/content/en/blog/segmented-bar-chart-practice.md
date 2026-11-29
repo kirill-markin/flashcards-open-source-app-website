@@ -76,6 +76,8 @@ For each fictional data set below, find the shift totals, calculate the percenta
 1. The totals are 20 for Day and 40 for Evening. The shares are **50%, 40%, 10%** for Day and **50%, 10%, 40%** for Evening. The Clothing segments both end at 50%. Small appliance ends at 90% for Day and 60% for Evening, giving Day the larger share of small appliances. The space left for Other is wider in the Evening bar, so the full distributions differ even though the clothing shares match.
 2. The totals are 20 for Day and 50 for Evening. Both shifts are **40%, 30%, 30%**. The boundaries line up at 40% and 70%, so the observed item mix is the same in both shifts. The count table still shows 30 more visitors for Evening.
 
+In exercise 1, the clothing share stays at 50% whichever shift you pick. Check other pairs of events one at a time with the [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/).
+
 ## Try one question from memory
 
 A segment starts at 55% and ends at 80%. What share does it represent, and how many people is that in a group of 40? Say your answer before checking. The segment spans 25 percentage points, so it represents 25% of the group, or 10 people.

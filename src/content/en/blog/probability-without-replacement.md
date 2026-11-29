@@ -116,6 +116,8 @@ Change the procedure: return the first token, remix all five, then make a fresh 
 
 The last row stays the same even though the joint probabilities change. In this replacement procedure, knowing the first color leaves the second-red probability at 3/5. Replacement restores the collection; the fresh uniform selection makes the next draw independent of the first. A procedure that uses the first result to change the next selection probabilities would require a different calculation.
 
+You can use the same independence check for two events in a single draw. The [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/) let you practice comparing a conditional probability with the overall probability.
+
 ## Without replacement practice questions
 
 Before reading the answers, write the remaining counts and include every permitted order. Draws are uniform, with remixing and no replacement.

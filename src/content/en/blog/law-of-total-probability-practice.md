@@ -61,6 +61,8 @@ The plain average of the four group rates is 66.25%. That gives each group a 25%
 2. **40%.** First turn the overall rate into a count. There are 200 × 0.64 = 128 on-time loans. The three groups with known rates account for 42 + 30 + 36 = 108, leaving 20 on-time loans in the “neither” group. Divide those 20 by the 50 loans in that group to get 40%.
 3. **The overlap can change the answer.** With 20 loans getting both reminders, there are 90 email-only loans, 60 text-only loans, and 30 with neither. Multiply each of the four group sizes by its rate to get 54 + 45 + 18 + 12 = 129 on-time loans. That gives 129 / 200 = 64.5%. An overlap of 40 gives 128 / 200 = 64%. Both groupings fit the reported totals and the given rates, so the reported numbers leave the overall rate undetermined.
 
+The reminder totals alone give a separate check. With 110 email reminders and 80 text reminders among 200 loans, independence would require 44 loans with both reminders. The original table has 40. Practice finding the overlap required for independence with the [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/).
+
 To remember the rule, try recalling it tomorrow and again a few days later. Before looking at the table, name the four groups and explain what 0.35 × 0.60 measures. Then check your answer. The [English Bayes' theorem flashcards](/catalog/packages/bayes-theorem-base-rate-flashcards/) include short prompts on multiplying within a branch and adding across branches.
 
 *Nibomo produced this worksheet with AI assistance and checked the example and answer calculations.*

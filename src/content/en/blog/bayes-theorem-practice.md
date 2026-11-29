@@ -113,6 +113,8 @@ For two events, the general branch likelihood is **P(E₁ ∩ E₂ | O) = P(E₁
 
 Check that assumption for **every** origin. Independence given S alone wouldn't justify multiplication on T's branch. Independence without conditioning is a separate property; the [independent-events practice](/blog/mutually-exclusive-vs-independent-events/) covers that check.
 
+For a warm-up with one selection, try the [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/) and compare the chance of both events with the product of their individual chances.
+
 ### A copied result adds no new evidence
 
 Change the model: spin once and show the same result on two screens. The second screen is an exact copy, so both screens always agree. The likelihood of both showing blue is 3/4 under S and 1/4 under T.

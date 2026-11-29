@@ -82,6 +82,8 @@ Consider a second hypothetical census: 72 AA, 96 Aa, and 32 aa organisms. Count 
 
 The two censuses have identical allele frequencies. Their genotypes are distributed differently: the first has 60 heterozygotes; the second has 96. These are two constructed groups, not observations of a population changing over time.
 
+The aa share is 25% in the first group and 16% in the second, which matches the independent-pairing calculation. The [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/) give you more cases where individual probabilities stay fixed and the overlap changes.
+
 This distinction matters when interpreting a mismatch. Genotype proportions can differ without allele frequencies differing, as [Berkeley's population-genetics notes explain](https://ib.berkeley.edu/courses/ib162/HWDeriv.htm). In a finite sample, chance variation also matters. A mismatch alone doesn't identify natural selection, establish a change across generations, or demonstrate statistical significance. Conversely, matching the expected proportions doesn't prove that all biological assumptions hold.
 
 ## When q² really is the starting point

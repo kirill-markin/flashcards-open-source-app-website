@@ -126,6 +126,8 @@ There is no online group in which to calculate a proportion. Keep the requiremen
 
 For questions about relationships between events, use the separate [mutually exclusive vs independent events practice](/blog/mutually-exclusive-vs-independent-events/). The exercises here focus on finding the given group, reversing conditions, and reconstructing counts from rates.
 
+In the session table, 36/48 morning attendees finished, compared with 60/120 overall. Practice checking whether the given group changes the rate with the [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/).
+
 ## Conditional probability practice
 
 Work these on paper before reading the answers. For each probability, write the given group, numerator, and denominator. Every selection is uniform over the stated collection.

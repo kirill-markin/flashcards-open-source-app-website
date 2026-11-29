@@ -133,6 +133,8 @@ A single fair coin toss selects an infinite sequence: heads gives all S, tails g
 
 **Answer: no.** The trials are dependent. Half the time T = 2; otherwise the second success never arrives. Thus P(T = 2) = 1/2, whereas independent p = 1/2 trials give 1/4. Equal individual probabilities don't establish independence.
 
+The [event independence flashcards](/catalog/packages/mutually-exclusive-vs-independent-events-flashcards/) use single selections to practice this check. Compare the chance that both events occur with the product of their individual chances.
+
 ## Turn one mistake into a recall prompt
 
 If you missed the coefficient, save: “For independent trials with constant p, why does P(T = n) use C(n − 1, r − 1)?” The answer is that **trial n is fixed as a success, leaving r − 1 success positions to choose among the first n − 1 trials**.
