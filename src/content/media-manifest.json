@@ -3059,6 +3059,21 @@
     }
   },
   {
+    "publicPath": "/blog/gizmo-move-cards-between-decks.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d8d283f5de7ade77c7b2513b0e9aa543a9fb681b1560f3ad3112b4a4194325c7.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "d8d283f5de7ade77c7b2513b0e9aa543a9fb681b1560f3ad3112b4a4194325c7",
+    "bytes": 188350,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8fb2e2869d18824a06311706cd61b0524e6c046b70989ad47e96d38fd7573c73.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "8fb2e2869d18824a06311706cd61b0524e6c046b70989ad47e96d38fd7573c73",
+      "bytes": 2507009
+    }
+  },
+  {
     "publicPath": "/blog/gizmo-to-anki.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5ad1d1a70bb2123be8ded5fe90b93ba1daec68dd1a6d554edd37388b70790273.webp",
     "width": 1672,
