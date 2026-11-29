@@ -1,6 +1,8 @@
 "use client";
 
+import { useSearchParams } from "next/navigation";
 import {
+  Suspense,
   useCallback,
   useEffect,
   useMemo,
@@ -20,6 +22,7 @@ import type { PublicCatalogUiCopy } from "@/lib/publicCatalogCopy";
 import { formatPublicCatalogNumber } from "@/lib/publicCatalogFormatting";
 import {
   getPublicCatalogCollectionChoices,
+  getPublicCatalogLanguageChoices,
   getPublicCatalogUrl,
   parsePublicCatalogQuery,
   queryPublicCatalogPackages,
@@ -57,12 +60,25 @@ interface PublicCatalogBrowserProps {
   readonly copy: PublicCatalogUiCopy;
   readonly data: PublicCatalogBrowseData;
   readonly heading: React.ReactNode;
-  readonly initialSearch: string;
   readonly locale: AppLocale;
 }
 
 function getBrowserSearch(): string {
   return window.location.search;
+}
+
+function getServerSearch(): string {
+  return "";
+}
+
+function CatalogNavigationListener({ onChange }: { readonly onChange: () => void }): null {
+  const searchParams = useSearchParams();
+
+  useEffect(() => {
+    onChange();
+  }, [onChange, searchParams]);
+
+  return null;
 }
 
 function notifyCatalogUrlChange(): void {
@@ -167,7 +183,6 @@ export function PublicCatalogBrowser({
   copy,
   data,
   heading,
-  initialSearch,
   locale,
 }: PublicCatalogBrowserProps): React.JSX.Element {
   const searchAnalyticsSchedulerRef = useRef<PublicCatalogSearchAnalyticsScheduler | null>(null);
@@ -223,27 +238,34 @@ export function PublicCatalogBrowser({
         searchAnalyticsScheduler.cancel();
       },
     ), []);
-  const getServerSearch = useCallback((): string => initialSearch, [initialSearch]);
   const search = useSyncExternalStore(
     subscribeToCatalogUrl,
     getBrowserSearch,
     getServerSearch,
   );
+  const handleRouterSearchChange = useCallback(() => {
+    if (getBrowserSearch() !== search) {
+      searchAnalyticsSchedulerRef.current?.cancel();
+      notifyCatalogUrlChange();
+    }
+  }, [search]);
   const state = parsePublicCatalogQuery(search, data, locale);
+  const languageOptions = getPublicCatalogLanguageChoices(data, state.languages, locale);
   const collectionOptions = getPublicCatalogCollectionChoices(data, state.languages);
-  const result = queryPublicCatalogPackages(data.packages, state);
+  const result = queryPublicCatalogPackages(data, state);
   const hasNarrowingFacets = state.languages.length > 0
     || state.author !== null
     || state.collections.length > 0;
   const allDecksState: PublicCatalogQueryState = {
     ...state,
     languages: [],
+    audienceQuery: undefined,
     author: null,
     collections: [],
     page: 1,
   };
   const allDecksCount = hasNarrowingFacets
-    ? queryPublicCatalogPackages(data.packages, allDecksState).totalCount
+    ? queryPublicCatalogPackages(data, allDecksState).totalCount
     : null;
   const sortOptions = useMemo<ReadonlyArray<PublicCatalogPickerOption<PublicCatalogSort>>>(
     () => [
@@ -272,11 +294,11 @@ export function PublicCatalogBrowser({
   }, []);
 
   useEffect(() => {
-    const searchParams = new URLSearchParams(
-      search.startsWith("?") ? search.slice(1) : search,
-    );
+    if (search !== getBrowserSearch()) {
+      return;
+    }
 
-    if (searchParams.has("language") === false) {
+    if (state.audienceQuery === undefined && !new URLSearchParams(search).has("language")) {
       replaceCatalogState(state);
     }
   }, [search, state]);
@@ -316,7 +338,7 @@ export function PublicCatalogBrowser({
   };
   const updateSearch = (q: string): void => {
     const nextState = { ...state, q, page: 1 };
-    const nextResult = queryPublicCatalogPackages(data.packages, nextState);
+    const nextResult = queryPublicCatalogPackages(data, nextState);
     const searchAnalyticsScheduler = searchAnalyticsSchedulerRef.current;
 
     replaceCatalogState(nextState);
@@ -336,7 +358,7 @@ export function PublicCatalogBrowser({
     action: PublicCatalogFilterAction,
     selectedCount: number,
   ): void => {
-    const nextResult = queryPublicCatalogPackages(data.packages, nextState);
+    const nextResult = queryPublicCatalogPackages(data, nextState);
 
     pushCatalogState(nextState);
     updatePendingSearchAnalytics(nextState, nextResult.totalCount);
@@ -377,6 +399,7 @@ export function PublicCatalogBrowser({
     updateFilter({
       ...state,
       languages,
+      audienceQuery: undefined,
       collections,
       page: 1,
     }, "language", isSelected ? "add" : "remove", languages.length);
@@ -415,7 +438,7 @@ export function PublicCatalogBrowser({
   };
   const updateSort = (sort: PublicCatalogSort): void => {
     const nextState = { ...state, sort, page: 1 };
-    const nextResult = queryPublicCatalogPackages(data.packages, nextState);
+    const nextResult = queryPublicCatalogPackages(data, nextState);
 
     pushCatalogState(nextState);
     updatePendingSearchAnalytics(nextState, nextResult.totalCount);
@@ -434,6 +457,7 @@ export function PublicCatalogBrowser({
   const showAiDeckCard = topic !== "" && (hasNoResults || result.page === result.totalPages);
   const hasActiveControls = topic !== ""
     || hasNarrowingFacets
+    || state.audienceQuery?.requestedLanguages.some((language) => language !== "") === true
     || state.sort !== null
     || state.page > 1;
   const activeFilterCount = state.languages.length
@@ -443,6 +467,9 @@ export function PublicCatalogBrowser({
 
   return (
     <>
+      <Suspense fallback={null}>
+        <CatalogNavigationListener onChange={handleRouterSearchChange} />
+      </Suspense>
       <header className={styles.toolbar}>
         {heading}
       </header>
@@ -519,7 +546,7 @@ export function PublicCatalogBrowser({
 
                   updateLanguage(change.value, change.isSelected);
                 }}
-                options={data.languages}
+                options={languageOptions}
                 searchLabel={copy.browse.languageSearchLabel}
                 searchPlaceholder={copy.browse.languageSearchPlaceholder}
                 values={state.languages}

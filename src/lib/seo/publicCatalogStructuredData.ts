@@ -1,6 +1,9 @@
 import type { AppLocale } from "@/lib/i18n";
 import { getAbsoluteUrl, getLocalizedPathname } from "@/lib/i18n";
-import { getPublicCatalogAudienceTag } from "@/lib/publicCatalogAudience";
+import {
+  getDefaultPublicCatalogLanguage,
+  matchesPublicCatalogAudienceLanguage,
+} from "@/lib/publicCatalogAudience";
 import { getPublicCatalogCardMediaDownloadUrls } from "@/lib/publicCatalogCardMedia";
 import { getPublicCatalogCoverImage } from "@/lib/publicCatalogCover";
 import { getPublicCatalogUiCopy } from "@/lib/publicCatalogCopy";
@@ -338,15 +341,20 @@ export function createPublicCatalogRootJsonLd(
   locale: AppLocale,
 ): CatalogCollectionPageJsonLd {
   const copy = getPublicCatalogUiCopy(locale);
+  const defaultLanguage = getDefaultPublicCatalogLanguage(locale, catalog.audienceByLocale);
+  const packages = catalog.packages.filter(({ latestVersion }) =>
+    matchesPublicCatalogAudienceLanguage(
+      defaultLanguage,
+      latestVersion.languageTags,
+      latestVersion.audienceLanguageTags,
+    ),
+  );
 
   return createCatalogCollectionPageJsonLd({
     dateModified: null,
     datePublished: null,
     description: copy.intro,
-    entities: createPackageListEntities(
-      catalog.packagesByLanguageTag.get(getPublicCatalogAudienceTag(locale)) ?? [],
-      locale,
-    ),
+    entities: createPackageListEntities(packages, locale),
     locale,
     name: copy.title,
     ordered: false,

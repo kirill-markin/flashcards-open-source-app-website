@@ -2,12 +2,14 @@ import {
   getIntlLocale,
   getLocaleEnglishName,
   getLocaleNativeName,
+  isSupportedLocale,
   type AppLocale,
 } from "./localeConfig";
 import {
   getPublicCatalogAudienceTag,
   isPublicCatalogAudienceTag,
   type PublicCatalogAudienceTag,
+  type PublicCatalogExactAudienceTag,
 } from "./publicCatalogAudience";
 
 /** Labels use the site language menu's names so the catalog and the menu name a language identically. */
@@ -27,15 +29,12 @@ function assertSupportedLanguageTag(tag: string): PublicCatalogAudienceTag {
   return tag;
 }
 
-function getLanguageDisplayName(displayLocale: string, tag: string): string {
-  const name = new Intl.DisplayNames([displayLocale], {
-    type: "language",
-    fallback: "none",
-  }).of(tag);
+function getLanguageDisplayName(names: Intl.DisplayNames, tag: string): string {
+  const name = names.of(tag);
 
   if (name === undefined) {
     throw new Error(
-      `Cannot name public catalog language ${tag} in ${displayLocale}: Intl.DisplayNames has no name for it. Correct the language tag.`,
+      `Cannot name public catalog language ${tag} in ${names.resolvedOptions().locale}: Intl.DisplayNames has no name for it. Correct the language tag.`,
     );
   }
 
@@ -70,5 +69,25 @@ export function getPublicCatalogLanguageNameInLocale(tag: string, locale: AppLoc
 
   return getPublicCatalogAudienceTag(locale) === "en"
     ? getLocaleEnglishName(supportedTag)
-    : getLanguageDisplayName(getIntlLocale(locale), supportedTag);
+    : getLanguageDisplayName(new Intl.DisplayNames([getIntlLocale(locale)], {
+        type: "language",
+        fallback: "none",
+      }), supportedTag);
+}
+
+export function createPublicCatalogAudienceNamer(
+  locale: AppLocale | PublicCatalogExactAudienceTag,
+): (tag: PublicCatalogExactAudienceTag) => string {
+  const displayLocale = isSupportedLocale(locale) ? getIntlLocale(locale) : locale;
+  const names = new Intl.DisplayNames([displayLocale], {
+    type: "language",
+    languageDisplay: "standard",
+    fallback: "none",
+  });
+
+  return (tag) => getLanguageDisplayName(names, tag === "zh" ? "zh-Hans" : tag);
+}
+
+export function getPublicCatalogAudienceNativeName(tag: PublicCatalogExactAudienceTag): string {
+  return isSupportedLocale(tag) ? getLocaleNativeName(tag) : createPublicCatalogAudienceNamer(tag)(tag);
 }

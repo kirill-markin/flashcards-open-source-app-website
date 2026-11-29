@@ -8,7 +8,6 @@ import { getPublicCatalogUiCopy } from "@/lib/publicCatalogCopy";
 import type { PublicCatalogReadModel } from "@/lib/publicCatalogReadModel";
 import { createPublicCatalogBrowseData } from "@/lib/publicCatalogBrowse";
 import {
-  getPublicCatalogRootSearch,
   getPublicCatalogRootUrl,
   PUBLIC_CATALOG_ROUTE_PATHNAME,
 } from "@/lib/publicCatalogUrls";
@@ -44,7 +43,6 @@ export function PublicCatalogBrowsePageView({
           copy={copy}
           data={browseData}
           heading={<MarketingHeading badge={getMarketingHeadingBadge(locale, "catalog")} title={copy.title} />}
-          initialSearch={getPublicCatalogRootSearch(locale)}
           locale={locale}
         />
       </div>

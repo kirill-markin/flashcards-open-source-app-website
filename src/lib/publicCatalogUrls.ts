@@ -148,14 +148,8 @@ export function getPublicCatalogLanguageRoutePathname(
   return `/catalog/languages/${encodePublicCatalogFacetRouteSegment(languageTag)}/`;
 }
 
-export function getPublicCatalogRootSearch(locale: AppLocale): string {
-  const searchParams = new URLSearchParams({ language: getPublicCatalogAudienceTag(locale) });
-
-  return `?${searchParams}`;
-}
-
 export function getPublicCatalogRootUrl(locale: AppLocale): string {
-  return `${getLocalizedPathname(locale, PUBLIC_CATALOG_ROUTE_PATHNAME)}${getPublicCatalogRootSearch(locale)}`;
+  return getLocalizedPathname(locale, PUBLIC_CATALOG_ROUTE_PATHNAME);
 }
 
 export function isPublicCatalogPageRoutePathname(

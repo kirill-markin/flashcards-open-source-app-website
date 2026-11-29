@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  getPublicCatalogLanguageChoices,
   getPublicCatalogUrl,
   parsePublicCatalogQuery,
   PUBLIC_CATALOG_PAGE_SIZE,
@@ -432,6 +433,7 @@ test("parses known query values and predictably ignores unknown values", () => {
   assert.deepEqual(state, {
     q: "Alpha Grammar",
     languages: ["en", "es", "fr"],
+    audienceQuery: { locale: null, requestedLanguages: ["zz", "es", "en", "es", "fr"] },
     author: null,
     collections: ["advanced", "starter"],
     sort: null,
@@ -465,8 +467,8 @@ test("applies OR within languages and collections and AND between different filt
     languages: ["en", "es", "fr"],
     collections: ["starter", "advanced"],
   };
-  const result = queryPublicCatalogPackages(packages, state);
-  const narrowed = queryPublicCatalogPackages(packages, {
+  const result = queryPublicCatalogPackages(data, state);
+  const narrowed = queryPublicCatalogPackages(data, {
     ...state,
     languages: ["en", "fr"],
     author: "author-one",
@@ -483,7 +485,7 @@ test("applies OR within languages and collections and AND between different filt
 });
 
 test("ranks exact, prefix, and contains title matches deterministically", () => {
-  const result = queryPublicCatalogPackages(packages, {
+  const result = queryPublicCatalogPackages(data, {
     ...createEmptyState(),
     q: "Grämmar",
   });
@@ -497,27 +499,27 @@ test("ranks exact, prefix, and contains title matches deterministically", () => 
 
 test("searches author, language, license, and collection membership text", () => {
   assert.deepEqual(
-    queryPublicCatalogPackages(packages, { ...createEmptyState(), q: "author two" })
+    queryPublicCatalogPackages(data, { ...createEmptyState(), q: "author two" })
       .packages.map((item) => item.packageView.packageMetadata.slug),
     ["advanced-grammar"],
   );
   assert.deepEqual(
-    queryPublicCatalogPackages(packages, { ...createEmptyState(), q: "MIT es" })
+    queryPublicCatalogPackages(data, { ...createEmptyState(), q: "MIT es" })
       .packages.map((item) => item.packageView.packageMetadata.slug),
     ["grammar-basics"],
   );
   assert.deepEqual(
-    queryPublicCatalogPackages(packages, { ...createEmptyState(), q: "starter" })
+    queryPublicCatalogPackages(data, { ...createEmptyState(), q: "starter" })
       .packages.map((item) => item.packageView.packageMetadata.slug),
     ["grammar", "grammar-basics"],
   );
   assert.deepEqual(
-    queryPublicCatalogPackages(packages, { ...createEmptyState(), q: "Spanish" })
+    queryPublicCatalogPackages(data, { ...createEmptyState(), q: "Spanish" })
       .packages.map((item) => item.packageView.packageMetadata.slug),
     ["grammar-basics"],
   );
   assert.deepEqual(
-    queryPublicCatalogPackages(packages, { ...createEmptyState(), q: "francais" })
+    queryPublicCatalogPackages(data, { ...createEmptyState(), q: "francais" })
       .packages.map((item) => item.packageView.packageMetadata.slug),
     ["advanced-grammar"],
   );
@@ -545,12 +547,12 @@ test("supports explicit title and newest ordering with stable slug ties", () => 
   }));
 
   assert.deepEqual(
-    queryPublicCatalogPackages(packages, { ...createEmptyState(), sort: "title" })
+    queryPublicCatalogPackages(data, { ...createEmptyState(), sort: "title" })
       .packages.map((item) => item.packageView.packageMetadata.slug),
     ["advanced-grammar", "grammar", "grammar-basics"],
   );
   assert.deepEqual(
-    queryPublicCatalogPackages(sameDatePackages, createEmptyState())
+    queryPublicCatalogPackages({ ...data, packages: sameDatePackages }, createEmptyState())
       .packages.map((item) => item.packageView.packageMetadata.slug),
     ["advanced-grammar", "grammar", "grammar-basics"],
   );
@@ -570,7 +572,7 @@ test("uses a fixed page size and clamps oversized pages to the final page", () =
       starterCollection,
     ),
   );
-  const result = queryPublicCatalogPackages(manyPackages, {
+  const result = queryPublicCatalogPackages({ ...data, packages: manyPackages }, {
     ...createEmptyState(),
     page: 999,
   });
@@ -620,7 +622,7 @@ test("round-trips locale defaults, explicit selections, and cleared languages", 
 
   assert.deepEqual(defaultState.languages, ["de"]);
   assert.deepEqual(defaultState.collections, []);
-  assert.equal(queryPublicCatalogPackages(packages, defaultState).totalCount, 0);
+  assert.equal(queryPublicCatalogPackages(data, defaultState).totalCount, 0);
   assert.equal(serializePublicCatalogQuery(defaultState), "?language=de");
   assert.deepEqual(explicitState.languages, ["en", "fr"]);
   assert.equal(
@@ -633,5 +635,105 @@ test("round-trips locale defaults, explicit selections, and cleared languages", 
     serializePublicCatalogQuery(clearedState),
     "?collection=advanced&collection=starter&language=",
   );
-  assert.equal(queryPublicCatalogPackages(packages, clearedState).totalCount, 3);
+  assert.equal(queryPublicCatalogPackages(data, clearedState).totalCount, 3);
+});
+
+test("resolves audience preferences after explicit filters and keeps empty exact selections removable", () => {
+  const localizedData = {
+    ...data,
+    audienceByLocale: { es: "es-es", "zh-tw": "zh-hant", no: "nb" },
+  } satisfies PublicCatalogBrowseData;
+  const zeroResults = parsePublicCatalogQuery("?q=grammar&language=es-mx", localizedData, "es");
+  const cleared = parsePublicCatalogQuery("?q=grammar&language=&audienceLocale=es-mx", localizedData, "es");
+
+  assert.deepEqual(parsePublicCatalogQuery("?audienceLocale=ZH_TW", localizedData, "es").languages, ["zh-hant"]);
+  assert.deepEqual(parsePublicCatalogQuery("?audienceLocale=NO", localizedData, "es").languages, ["nb"]);
+  assert.deepEqual(parsePublicCatalogQuery("?audienceLocale=missing", localizedData, "es").languages, ["es-es"]);
+  assert.deepEqual(parsePublicCatalogQuery("?language=bogus", localizedData, "es").languages, ["es-es"]);
+  assert.deepEqual(
+    parsePublicCatalogQuery("?language=bogus&audienceLocale=es-mx", localizedData, "es").languages,
+    ["es-mx"],
+  );
+  assert.deepEqual(
+    parsePublicCatalogQuery("?language=bogus&language=es&audienceLocale=es-mx", localizedData, "es").languages,
+    ["es"],
+  );
+  assert.deepEqual(
+    parsePublicCatalogQuery("?language=bogus&language=&audienceLocale=es-mx", localizedData, "es").languages,
+    [],
+  );
+  assert.deepEqual(zeroResults.languages, ["es-mx"]);
+  assert.equal(queryPublicCatalogPackages(localizedData, zeroResults).totalCount, 0);
+  assert.ok(getPublicCatalogLanguageChoices(localizedData, zeroResults.languages, "es")
+    .some((choice) => choice.value === "es-mx"));
+  assert.equal(serializePublicCatalogQuery(zeroResults), "?q=grammar&language=es-mx");
+  assert.deepEqual(cleared.languages, []);
+  assert.equal(cleared.q, "grammar");
+  assert.equal(queryPublicCatalogPackages(localizedData, cleared).totalCount, 3);
+});
+
+test("round-trips app preferences through legacy and additive snapshots", () => {
+  const localizedData = {
+    ...data,
+    audienceByLocale: { es: "es-es", "es-mx": "es-mx" },
+  } satisfies PublicCatalogBrowseData;
+  const legacyState = parsePublicCatalogQuery("?audienceLocale=ES_MX", data, "es");
+
+  assert.deepEqual(legacyState.languages, ["es"]);
+  assert.equal(serializePublicCatalogQuery(legacyState), "?audienceLocale=ES_MX");
+  assert.equal(
+    serializePublicCatalogQuery(parsePublicCatalogQuery("", localizedData, "es")),
+    "?language=es-es",
+  );
+
+  const search = serializePublicCatalogQuery({ ...legacyState, q: "grammar", sort: "title", page: 2 });
+  const upgradedState = parsePublicCatalogQuery(search, localizedData, "es");
+
+  assert.deepEqual(parsePublicCatalogQuery(search, data, "es").languages, ["es"]);
+  assert.deepEqual(upgradedState.languages, ["es-mx"]);
+  assert.equal(upgradedState.q, "grammar");
+  assert.equal(upgradedState.sort, "title");
+  assert.equal(upgradedState.page, 2);
+  assert.equal(serializePublicCatalogQuery(upgradedState), search);
+
+  const legacyInvalid = parsePublicCatalogQuery("?language=bogus&audienceLocale=es-mx", data, "es");
+  const legacyRegional = parsePublicCatalogQuery("?language=es-es&audienceLocale=es-mx", data, "es");
+
+  assert.deepEqual(legacyInvalid.languages, []);
+  assert.deepEqual(
+    parsePublicCatalogQuery(serializePublicCatalogQuery(legacyInvalid), localizedData, "es").languages,
+    ["es-mx"],
+  );
+  assert.deepEqual(legacyRegional.languages, []);
+  assert.deepEqual(
+    parsePublicCatalogQuery(serializePublicCatalogQuery(legacyRegional), localizedData, "es").languages,
+    ["es-es"],
+  );
+  assert.equal(
+    serializePublicCatalogQuery({ ...upgradedState, languages: ["es-es"], audienceQuery: undefined }),
+    "?q=grammar&sort=title&page=2&language=es-es",
+  );
+  assert.equal(
+    serializePublicCatalogQuery({ ...upgradedState, languages: [], audienceQuery: undefined }),
+    "?q=grammar&sort=title&page=2&language=",
+  );
+});
+
+test("retains an explicit regional filter across search edits on a legacy snapshot", () => {
+  const localizedData = {
+    ...data,
+    audienceByLocale: { es: "es-es", "es-mx": "es-mx", "zh-tw": "zh-hant" },
+  } satisfies PublicCatalogBrowseData;
+
+  for (const [requested, resolved] of [["es-mx", "es-mx"], ["ZH_TW", "zh-hant"]]) {
+    const legacyState = parsePublicCatalogQuery(`?language=${requested}`, data, "es");
+    const search = serializePublicCatalogQuery({ ...legacyState, q: "grammar" });
+    const cleared = serializePublicCatalogQuery({ ...legacyState, q: "grammar", audienceQuery: undefined });
+
+    assert.deepEqual(legacyState.languages, []);
+    assert.equal(search, `?q=grammar&language=${requested}`);
+    assert.deepEqual(parsePublicCatalogQuery(search, localizedData, "es").languages, [resolved]);
+    assert.equal(cleared, "?q=grammar&language=");
+    assert.deepEqual(parsePublicCatalogQuery(cleared, localizedData, "es").languages, []);
+  }
 });

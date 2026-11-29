@@ -1,3 +1,5 @@
+import type { PublicCatalogAudienceByLocale, PublicCatalogExactAudienceTag } from "./publicCatalogAudience";
+
 export const publicCatalogSchemaVersions = [1, 2, 3] as const;
 
 export type PublicCatalogSchemaVersion =
@@ -35,6 +37,7 @@ export type PublicCatalogPackageVersion = Readonly<{
   educationalFramework: string | null;
   educationalLevel: string | null;
   languageTags: ReadonlyArray<string>;
+  audienceLanguageTags?: ReadonlyArray<PublicCatalogExactAudienceTag>;
   license: string;
   contentWarning: string | null;
   coverMediaAssetId: string | null;
@@ -89,6 +92,7 @@ export type PublicCatalogCollectionPackage = Readonly<{
 export type PublicCatalogDump = Readonly<{
   schemaVersion: PublicCatalogSchemaVersion;
   generatedAt: string;
+  audienceByLocale?: PublicCatalogAudienceByLocale;
   authors: ReadonlyArray<PublicCatalogAuthor>;
   packages: ReadonlyArray<PublicCatalogPackage>;
   packageVersions: ReadonlyArray<PublicCatalogPackageVersion>;

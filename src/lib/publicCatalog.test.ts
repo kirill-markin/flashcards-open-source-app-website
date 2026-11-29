@@ -11,8 +11,12 @@ import type { GlobalActivitySnapshot } from "./globalActivitySnapshot";
 import { SUPPORTED_LOCALES } from "./localeConfig";
 import { resolveBlogDeckResource } from "./blogDeckResource";
 import { PUBLIC_CATALOG_AUDIENCE_TAGS } from "./publicCatalogAudience";
-import { parsePublicCatalogBuildConfiguration } from "./publicCatalogBuild";
-import { createPublicCatalogBrowseData } from "./publicCatalogBrowse";
+import { parsePublicCatalogBuildConfiguration, serializePublicCatalogDump } from "./publicCatalogBuild";
+import {
+  createPublicCatalogBrowseData,
+  parsePublicCatalogQuery,
+  queryPublicCatalogPackages,
+} from "./publicCatalogBrowse";
 import {
   formatPublicCatalogLanguageLabel,
   getPublicCatalogLanguageName,
@@ -994,8 +998,9 @@ test("overrides only the U.S. citizenship package title in the website read mode
   citizenshipInput.packages[0].slug = "us-citizenship-test";
   citizenshipInput.packageVersions[1].title = "Catalog citizenship title";
   const citizenshipDump = parsePublicCatalogDump(citizenshipInput);
+  const citizenshipCatalog = createPublicCatalogReadModel(citizenshipDump);
   const citizenshipPackage = getPublicCatalogPackageBySlug(
-    createPublicCatalogReadModel(citizenshipDump),
+    citizenshipCatalog,
     "us-citizenship-test",
   );
 
@@ -1005,6 +1010,10 @@ test("overrides only the U.S. citizenship package title in the website read mode
     title: "U.S. Citizenship Test Flashcards (2025-2026): All 128 Official Questions",
   });
   assert.equal(citizenshipDump.packageVersions[1].title, "Catalog citizenship title");
+  const browseData = createPublicCatalogBrowseData(citizenshipCatalog, "en");
+  const searchState = parsePublicCatalogQuery("?q=Catalog+citizenship+title", browseData, "en");
+
+  assert.equal(queryPublicCatalogPackages(browseData, searchState).totalCount, 1);
 
   const otherDump = parsePublicCatalogDump(createValidDump());
   const otherPackage = getPublicCatalogPackageBySlug(
@@ -1872,6 +1881,165 @@ test("accepts every supported audience tag as a package and collection language"
   assert.deepEqual(dump.collections[0]?.languageTags, supportedTags);
 });
 
+test("carries declared audiences through the build without changing written catalog routes or metadata", () => {
+  const input = createValidDump();
+  appendRecommendationPackage(input, {
+    index: 1,
+    slug: "spanish-review",
+    title: "Repaso de ciencias",
+    summary: "",
+    description: "",
+    languageTags: ["es"],
+    publishedAt: "2026-08-05T10:00:00.000Z",
+    cardTags: [],
+    cardContent: "",
+  });
+  const legacyDump = parsePublicCatalogDump(
+    JSON.parse(serializePublicCatalogDump(parsePublicCatalogDump(input))),
+  );
+  const legacyModel = createPublicCatalogReadModel(legacyDump);
+  const legacyBrowse = createPublicCatalogBrowseData(legacyModel, "es");
+  const legacyDefault = parsePublicCatalogQuery("?audienceLocale=es-mx", legacyBrowse, "es");
+
+  assert.equal(Object.hasOwn(legacyDump, "audienceByLocale"), false);
+  assert.equal(Object.hasOwn(legacyDump.packageVersions[1], "audienceLanguageTags"), false);
+  assert.deepEqual(legacyDefault.languages, ["es"]);
+  assert.equal(queryPublicCatalogPackages(legacyBrowse, legacyDefault).totalCount, 2);
+
+  input.audienceByLocale = { es: "es-es", "es-mx": "es-mx", "zh-tw": "zh-hant" };
+  input.packageVersions[0].audienceLanguageTags = ["en-au"];
+  input.packageVersions[1].audienceLanguageTags = ["es-mx", "zh-hant"];
+  input.packageVersions[2].audienceLanguageTags = ["es-es"];
+
+  const dump = parsePublicCatalogDump(
+    JSON.parse(serializePublicCatalogDump(parsePublicCatalogDump(input))),
+  );
+  const model = createPublicCatalogReadModel(dump);
+  const browseData = createPublicCatalogBrowseData(model, "es");
+  const packageView = getPublicCatalogPackageBySlug(model, "canonical-package");
+  const slugsMatching = (search: string): ReadonlyArray<string> => {
+    const state = parsePublicCatalogQuery(search, browseData, "es");
+    return queryPublicCatalogPackages(browseData, state).packages.map(
+      (item) => item.packageView.packageMetadata.slug,
+    );
+  };
+
+  assert.ok(packageView);
+  assert.equal(dump.schemaVersion, legacyDump.schemaVersion);
+  assert.deepEqual(browseData.audienceByLocale, input.audienceByLocale);
+  assert.deepEqual(packageView.latestVersion.audienceLanguageTags, ["es-mx", "zh-hant"]);
+  assert.deepEqual(browseData.languages, [
+    { value: "es-es", label: "español (España)" },
+    { value: "es-mx", label: "español (México)" },
+    { value: "zh-hant", label: "chino (tradicional)" },
+  ]);
+  assert.deepEqual(slugsMatching(""), ["spanish-review"]);
+  assert.deepEqual(slugsMatching("?audienceLocale=ES_MX"), ["canonical-package"]);
+  assert.deepEqual(slugsMatching("?language=zh-TW"), ["canonical-package"]);
+  assert.deepEqual(slugsMatching("?language=zh"), []);
+  assert.deepEqual(slugsMatching("?language=es"), ["spanish-review", "canonical-package"]);
+  assert.deepEqual(slugsMatching("?language=&q=es-mx"), ["canonical-package"]);
+  assert.deepEqual(slugsMatching("?language=&q=tradicional"), ["canonical-package"]);
+  assert.deepEqual(slugsMatching("?language=&q=zh"), []);
+
+  const legacyRootItems = createPublicCatalogRootJsonLd(legacyModel, "es")["@graph"][1];
+  const spanishRootItems = createPublicCatalogRootJsonLd(model, "es")["@graph"][1];
+  const traditionalRootItems = createPublicCatalogRootJsonLd(model, "zh-hant")["@graph"][1];
+
+  assert.equal(legacyRootItems.numberOfItems, 2);
+  assert.equal(spanishRootItems.numberOfItems, 1);
+  assert.deepEqual(spanishRootItems.itemListElement.map(({ item }) => item.url), [
+    "https://nibomo.com/es/catalog/packages/spanish-review/",
+  ]);
+  assert.equal(traditionalRootItems.numberOfItems, 1);
+  assert.deepEqual(traditionalRootItems.itemListElement.map(({ item }) => item.url), [
+    "https://nibomo.com/catalog/packages/canonical-package/",
+  ]);
+
+  assert.deepEqual(
+    createPublicCatalogPackageJsonLd([], "es", packageView)["@graph"][0].inLanguage,
+    ["en", "es"],
+  );
+  assert.equal(getPublicCatalogPackagesByLanguageTag(model, "es").length, 2);
+  assert.deepEqual(createPublicCatalogSitemapEntries(model), createPublicCatalogSitemapEntries(legacyModel));
+});
+
+test("searches declared audience codes, aliases, and native names alongside catalog text", () => {
+  const input = createValidDump();
+  prepareRecommendationTarget(input, "World History", ["en"]);
+  input.audienceByLocale = { en: "en-us", no: "nb", "zh-tw": "zh-hant" };
+  input.packageVersions[0].audienceLanguageTags = ["zh"];
+  input.packageVersions[1].audienceLanguageTags = ["en-us"];
+
+  const fixtures = [
+    { audience: "it", title: "Algebra", summary: "" },
+    { audience: "de", title: "Science", summary: "" },
+    { audience: "zh-hant", title: "Poetry", summary: "" },
+    { audience: "nb", title: "Grammar", summary: "" },
+    { audience: "en-gb", title: "No Excuses", summary: "Make it work" },
+  ] as const;
+
+  fixtures.forEach(({ audience, title, summary }, index) => {
+    appendRecommendationPackage(input, {
+      index: index + 1,
+      slug: `audience-${audience}`,
+      title,
+      summary,
+      description: "",
+      languageTags: ["en"],
+      publishedAt: "2026-08-05T10:00:00.000Z",
+      cardTags: [],
+      cardContent: "",
+    });
+    input.packageVersions[index + 2].audienceLanguageTags = [audience];
+  });
+
+  const model = createPublicCatalogReadModel(parsePublicCatalogDump(input));
+  const data = createPublicCatalogBrowseData(model, "en");
+  const slugsMatching = (query: string): ReadonlyArray<string> => {
+    const state = parsePublicCatalogQuery(`?language=&q=${encodeURIComponent(query)}`, data, "en");
+    return queryPublicCatalogPackages(data, state).packages.map(
+      (item) => item.packageView.packageMetadata.slug,
+    );
+  };
+
+  assert.deepEqual(slugsMatching("it"), ["audience-it", "audience-en-gb"]);
+  assert.deepEqual(slugsMatching("no"), ["audience-en-gb", "audience-nb"]);
+  assert.deepEqual(slugsMatching("no excuses"), ["audience-en-gb"]);
+  assert.deepEqual(slugsMatching("ZH_TW"), ["audience-zh-hant"]);
+  assert.deepEqual(slugsMatching("zh-hant"), ["audience-zh-hant"]);
+  assert.deepEqual(slugsMatching("繁體中文"), ["audience-zh-hant"]);
+  assert.deepEqual(slugsMatching("Deutsch"), ["audience-de"]);
+});
+
+test("rejects malformed declared audience fields with their source paths", () => {
+  const input = createValidDump();
+
+  assert.throws(
+    () => parsePublicCatalogDump({ ...input, audienceByLocale: [] }),
+    /audienceByLocale must be an object/,
+  );
+  assert.throws(
+    () => parsePublicCatalogDump({ ...input, audienceByLocale: { ES_MX: "es-mx" } }),
+    /audienceByLocale keys must be lowercase/,
+  );
+  assert.throws(
+    () => parsePublicCatalogDump({ ...input, audienceByLocale: { es: "es" } }),
+    /audienceByLocale\.es must be a canonical catalog audience ID/,
+  );
+
+  for (const [tags, error] of [
+    [null, /audienceLanguageTags must be an array/],
+    [[], /audienceLanguageTags must contain at least one audience ID/],
+    [["es-MX"], /audienceLanguageTags\[0\] must be a canonical catalog audience ID/],
+    [["zh-cn"], /audienceLanguageTags\[0\] must be a canonical catalog audience ID/],
+    [["es-mx", "es-mx"], /audienceLanguageTags contains duplicate value es-mx/],
+  ] as const) {
+    const packageVersions = input.packageVersions.map((version) => ({ ...version, audienceLanguageTags: tags }));
+    assert.throws(() => parsePublicCatalogDump({ ...input, packageVersions }), error);
+  }
+});
+
 test("rejects unsupported package and collection language tags, including regional interface locales", () => {
   const rejectedTags = [
     unsupportedLanguageTag,
@@ -2126,11 +2294,11 @@ test("builds canonical catalog destinations and identifies current catalog pages
     getPublicCatalogFacetInternalPathname("es", "language", "history world"),
     /^\/catalog-facet-static\/es\/language\/[0-9a-f]{64}\/$/,
   );
-  assert.equal(getPublicCatalogRootUrl("en"), "/catalog/?language=en");
-  assert.equal(getPublicCatalogRootUrl("es"), "/es/catalog/?language=es");
+  assert.equal(getPublicCatalogRootUrl("en"), "/catalog/");
+  assert.equal(getPublicCatalogRootUrl("es"), "/es/catalog/");
   assert.equal(
     getLocaleSwitcherEntries("/catalog/").find((entry) => entry.locale === "es")?.href,
-    "/es/catalog/?language=es",
+    "/es/catalog/",
   );
   assert.deepEqual(
     getLocaleSwitcherEntriesForLocales(
@@ -3965,7 +4133,7 @@ test("validates and canonically serializes the compact static delivery manifest"
   );
 });
 
-test("derives catalog discovery links with an explicit root language", () => {
+test("derives catalog discovery links with the locale-default root", () => {
   const model = createPublicCatalogReadModel(parsePublicCatalogDump(createValidDump()));
   const section = renderPublicCatalogLlmsSection(model);
 
@@ -3974,7 +4142,7 @@ test("derives catalog discovery links with an explicit root language", () => {
   assert.match(section, /\/catalog\/authors\/author-one\//);
   assert.match(section, /\/catalog\/collections\//);
   assert.match(section, /\/catalog\/collections\/starter-collection\//);
-  assert.match(section, /\/catalog\/\?language=en/);
+  assert.match(section, /\[Public catalog\]\(<https:\/\/nibomo\.com\/catalog\/>\)/);
   assert.equal(section.includes("/catalog/import/"), false);
 });
 
