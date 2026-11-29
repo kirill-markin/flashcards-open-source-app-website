@@ -1030,6 +1030,21 @@
     }
   },
   {
+    "publicPath": "/blog/area-volume-unit-conversion-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c411f703418ca9a6cdc1f463522f2a7ab4aca301c5c75f9a4654ade6042ed383.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c411f703418ca9a6cdc1f463522f2a7ab4aca301c5c75f9a4654ade6042ed383",
+    "bytes": 191186,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f18b189f72ee63be1f6b5ca9552a714916b713aeda3b92771800f9ef0234ec8c.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f18b189f72ee63be1f6b5ca9552a714916b713aeda3b92771800f9ef0234ec8c",
+      "bytes": 2468199
+    }
+  },
+  {
     "publicPath": "/blog/asvab-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4ef48e6c9bd3bd170e7265c9a83f36c58aa3d77e55665e970849cdb4587def58.png",
     "width": 1200,
