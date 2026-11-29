@@ -875,6 +875,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-subdeck-daily-limits.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a5e81c25b9f121a32a8506ce203cf029df28a9eeac956835d2453dc80d629db8.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "a5e81c25b9f121a32a8506ce203cf029df28a9eeac956835d2453dc80d629db8",
+    "bytes": 146528,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/6cd075a4edb765c303fc5e2e2c239b522d0e08de6fb6102fcac2585f19ccb958.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "6cd075a4edb765c303fc5e2e2c239b522d0e08de6fb6102fcac2585f19ccb958",
+      "bytes": 2283661
+    }
+  },
+  {
     "publicPath": "/blog/anki-sync-upload-or-download.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/cbe2d63a4f1e76fe49ee0e0ca97238617092153b9fb8263110d025ca6b4fb10c.png",
     "width": 1672,
