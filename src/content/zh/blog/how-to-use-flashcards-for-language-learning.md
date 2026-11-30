@@ -106,6 +106,8 @@ keywords:
 
 对 **词汇抽认卡** 来说，这通常比无休止的纯翻译卡更有价值。
 
+比如，[高考英语词汇闪卡](/zh/catalog/packages/gaokao-english-context-vocabulary-chinese/) 会让你根据句子判断 *run a workshop* 里的 *run* 是什么意思，也会用填空题练习搭配和词形。
+
 ## 不要让卡组变成“你根本不会用的词”的陈列馆
 
 这在 AI 生成卡组和导入式词表里尤其常见。
