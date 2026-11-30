@@ -4694,6 +4694,21 @@
     "bytes": 2069888
   },
   {
+    "publicPath": "/blog/kak-nayti-chislo-neytronov.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8005be169432daea378ed17c12c6af69f6dc5fb835bc51365e756e82a6a2f52f.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "8005be169432daea378ed17c12c6af69f6dc5fb835bc51365e756e82a6a2f52f",
+    "bytes": 238280,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a1ebf46acf225b20d3ae25b9b694daef602a08018e2462095bc24114f5643269.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a1ebf46acf225b20d3ae25b9b694daef602a08018e2462095bc24114f5643269",
+      "bytes": 2691712
+    }
+  },
+  {
     "publicPath": "/blog/karst-glacial-landforms-bilingual-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b95fd0809efd58dd63b7b11755ea87c601502f6cc77308b95cdd77b7129241e2.webp",
     "width": 1672,
