@@ -12,7 +12,7 @@ keywords:
   - "find -type l"
 ---
 
-> Practice the foundations with the [100-card Linux command-line deck in English](/catalog/packages/linux-command-line-flashcards/). It covers commands including `find` and `ln -s`; this article supplies the specific symlink exercises.
+> Use the [GNU find symlink flashcards](/catalog/packages/gnu-find-symlink-flashcards/) to practice choosing `-P`, `-H`, or `-L` and predicting which paths a command prints.
 
 `find -L ./project -type f -print` can return three paths even when they reach only two files. One of those files can live outside `project`. Following symbolic links changes both where `find` walks and what its type tests examine.
 
