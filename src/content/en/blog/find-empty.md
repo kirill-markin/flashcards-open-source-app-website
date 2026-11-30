@@ -120,7 +120,7 @@ find -L ./find-empty-lab -type f -empty -print
 find -L ./find-empty-lab -type d -empty -print
 ```
 
-The first command prints `blank-link` alongside `blank.log` and `staged/.keep`. The second prints `leaf-link` alongside `queue/leaf` and `unused`. `-print` uses the path that `find` reached, so a target can appear under its own path and under an alias. [See how `-P`, `-H`, and `-L` handle symlinks](/blog/find-follow-symlinks/).
+The first command prints `blank-link` alongside `blank.log` and `staged/.keep`. The second prints `leaf-link` alongside `queue/leaf` and `unused`. `-print` uses the path that `find` reached, so a target can appear under its own path and under an alias. [See how `-P`, `-H`, and `-L` handle symlinks](/blog/find-follow-symlinks/). The [GNU find symlink flashcards](/catalog/packages/gnu-find-symlink-flashcards/) give you more practice predicting which alias paths `find` prints.
 
 ## Recall the depth-zero case
 

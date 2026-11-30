@@ -79,7 +79,7 @@ This prints only `./archive/april.txt`. The link count stays at `3` because the 
 find -L . -type f -samefile reports/current.txt -print
 ```
 
-This adds `./shortcut.txt` to the three paths from the opening search. `-L` makes `find` examine the symlink's target, `reports/current.txt`. The link count stays at `3` because `shortcut.txt` is a symlink. To see how `-L` also affects which directories the search enters, read [Make find Follow Symlinks](/blog/find-follow-symlinks/).
+This adds `./shortcut.txt` to the three paths from the opening search. `-L` makes `find` examine the symlink's target, `reports/current.txt`. The link count stays at `3` because `shortcut.txt` is a symlink. To see how `-L` also affects which directories the search enters, read [Make find Follow Symlinks](/blog/find-follow-symlinks/). The [GNU find symlink flashcards](/catalog/packages/gnu-find-symlink-flashcards/) include drills on when following a link changes whether `-type f` matches.
 
 ## Try it again from memory
 
