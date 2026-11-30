@@ -150,6 +150,8 @@ Yo usaría tarjetas de producción de forma selectiva:
 
 Así el mazo sigue siendo útil sin convertirse en teatro de deberes.
 
+El [mazo de inglés básico para hispanohablantes](/es/catalog/packages/ingles-basico-vocabulario-hispanohablantes/) combina los dos tipos de práctica. Una tarjeta te pide entender *comes with* en la descripción de un plato. Otra te da una situación en español y te pide decir en inglés cómo pedirías que te señalaran un lugar en el mapa.
+
 ## FSRS encaja muy bien en idiomas porque el vocabulario se comporta de forma rara con el tiempo
 
 Hay palabras que se fijan enseguida.
