@@ -37,6 +37,8 @@ On the window update in step 4, B's shift of 7 gives a multiplier of `2⁷ = 128
 
 Each SYN takes one sequence position. That's why these ACKs start at 1001 and 9001 when each side is still expecting its first data byte. [TCP sequence and acknowledgment number practice](/blog/tcp-sequence-acknowledgment-numbers/)
 
+To practice keeping the two directions straight during the handshake, try the [TCP Seq and Ack flashcards](/catalog/packages/tcp-sequence-acknowledgment-number-flashcards/).
+
 ## Work out how much more data fits
 
 A receives B's window update in step 4, then sends 16,000 bytes of TCP payload starting at sequence number 1001. The snapshot is from A's side. A has received no later ACK or window update from B, so all 16,000 bytes are outstanding and the latest ACK is still 1001. Assume A's congestion window allowed that much data to go out.

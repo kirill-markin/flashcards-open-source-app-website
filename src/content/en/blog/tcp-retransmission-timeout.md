@@ -53,6 +53,8 @@ An ACK arrives at `t = 5,800 ms` and covers all outstanding bytes. The sender sw
 
 Can you also use that ACK to measure RTT? With TCP timestamps disabled, all three sends could have prompted it. Measuring from the original send gives `3,800 ms`. Measuring from the last retry gives `125 ms`. The sender has no way to pick the right send, so **Karn’s algorithm** tells it to skip the sample. [RFC 6298, RTT sampling](https://datatracker.ietf.org/doc/html/rfc6298#section-3)
 
+For more practice working out which bytes an ACK covers, try the [TCP Seq and Ack flashcards](/catalog/packages/tcp-sequence-acknowledgment-number-flashcards/).
+
 With more data in flight, three duplicate ACKs can trigger **fast retransmit** before the timer expires. A receiver can report the byte ranges that arrived out of order using selective acknowledgments (SACK) if the sender advertised SACK support. [RFC 5681, fast retransmit](https://datatracker.ietf.org/doc/html/rfc5681#section-3.2), [Worked TCP SACK example](/blog/tcp-sack-example/)
 
 ## Try three more calculations
