@@ -131,3 +131,5 @@ If you got a question wrong, make a small repair card about that particular mist
 Then change the numbers and solve a new trace. For a transfer check, B expects 80, retains 110–129, and receives 80–109. It sends `Seq=400` with nine data bytes and an ACK. Write its Seq, Ack, and next unused position before reading on.
 
 The answer is **Seq=400, Ack=130, next unused position=409**. Filling 80–109 connects the buffered range through 129; B's own nine outgoing bytes occupy 400–408. Explain those two directions separately. That's the calculation to retain.
+
+To keep practicing with fresh traces, try the [TCP sequence and acknowledgment number flashcards](/catalog/packages/tcp-sequence-acknowledgment-number-flashcards/). They cover both directions of the connection, including handshakes, FIN, cumulative ACKs with gaps, and Wireshark's relative numbers.

@@ -48,6 +48,8 @@ B’s ACK also carries an advertised receive window. The cumulative ACK gives th
 
 Use the same assumptions as in the table. Sketch the ranges before looking at the answers.
 
+If you're still getting used to cumulative ACKs, the [TCP Seq and Ack flashcards](/catalog/packages/tcp-sequence-acknowledgment-number-flashcards/) give you short traces to practice finding the first missing byte.
+
 1. B sends `Ack=2000` and reports its only buffered block as `SACK [2048,2112)`. How long is the first gap, and what’s the last byte in the reported block?
 2. B expects `7000` and has buffered `[7020,7055)` and `[7090,7120)`. A segment arrives with `Seq=7000` and 20 payload bytes. What ACK and SACK does B send?
 3. B expects `8960` and has buffered `[9000,9040)` and `[9060,9100)`. A segment arrives with `Seq=9040` and 20 payload bytes. What ACK and SACK does B send?
