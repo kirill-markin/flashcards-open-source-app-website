@@ -6,6 +6,8 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "nod
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import test from "node:test";
+import { PHASE_PRODUCTION_SERVER } from "next/constants";
+import { NextFetchEvent } from "next/dist/server/web/spec-extension/fetch-event";
 import { NextRequest } from "next/server";
 import { unstable_doesMiddlewareMatch, unstable_getResponseFromNextConfig } from "next/experimental/testing/server";
 import type { GlobalActivitySnapshot } from "./globalActivitySnapshot";
@@ -112,7 +114,8 @@ test("localized retirement excludes publication while retaining sources and serv
   process.env.MARKDOWN_ASSET_MANIFEST_JSON = manifest;
   mkdirSync(join(directory, ".generated"));
   writeFileSync(join(directory, ".generated/markdown-asset-manifest.json"), manifest);
-  const { default: nextConfig } = await import("../../next.config");
+  const { default: getNextConfig } = await import("../../next.config");
+  const nextConfig = getNextConfig(PHASE_PRODUCTION_SERVER);
   assert.equal(nextConfig.skipTrailingSlashRedirect, true);
   for (const pathname of ["/blog/shared", "/blog/shared/", "/blog/shared.md", "/blog/shared.md/"]) {
     const configResponse = await unstable_getResponseFromNextConfig({ url: `https://nibomo.com${pathname}`, nextConfig });
@@ -147,7 +150,10 @@ test("localized retirement excludes publication while retaining sources and serv
     assert.equal(configResponse.status, 308);
     assert.equal(configResponse.headers.get("Location"), `https://nibomo.com${destination}`);
   }
-  const { config: proxyConfig, proxy } = await import("../proxy");
+  const { config: proxyConfig, proxy: handleProxy } = await import("../proxy");
+  const proxy = (request: NextRequest) => handleProxy(request, new NextFetchEvent({
+    request, page: "/proxy", context: undefined,
+  }));
   for (const [pathname, destination] of [
     ["/FR/features.md", "/fr.md"],
     ["/FR/Features.MD/", "/fr.md"],
