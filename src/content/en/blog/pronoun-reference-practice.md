@@ -106,6 +106,8 @@ A review prompt that says only “Fix *it*” can force you to guess the answer 
 | The library's booking team cancelled the appointment. An email must identify the responsible team. Repair: “They cancelled the appointment.” | **The library's booking team cancelled the appointment.** |
 | Missing the train connection caused the passengers' extra expense. Clarify their account: “Our bus arrived late, and we missed our connecting train. This cost us extra.” | **Our bus arrived late, and we missed our connecting train. Missing the train connection cost us extra.** The bus arrived late, the passengers missed the train, and the intended cause of the expense is explicit. |
 
+The [42-card Pronoun Reference Flashcards deck](/catalog/packages/pronoun-reference-flashcards/) gives you practice identifying antecedents, repairing ambiguous references without changing the facts, and asking a clarifying question when context is missing.
+
 Save useful repairs in Nibomo or another review tool. [How to make better flashcards](/blog/how-to-make-better-flashcards/) covers keeping each prompt self-contained. After reviewing a card, try the same meaning check on a sentence from your own writing: name the intended referent, make the repair, then check that the facts survived.
 
 *How this article was made: AI assisted substantially with research, drafting, and exercise design, and generated the hero illustration. The fictional examples are original practice material, not copied test questions. The exercises haven't been trialled with a class or learner group.*
