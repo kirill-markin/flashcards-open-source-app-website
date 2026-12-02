@@ -152,7 +152,7 @@ De forma predeterminada, Anki puede encontrar una nota existente del mismo tipo 
 
 La vía oficial de Quizlet termina en **Copy text** para los sets propios abiertos desde la web. Los scripts de scraping, los supuestos endpoints privados y los descargadores de terceros son métodos distintos sin soporte oficial. No convierten un set copiado o de solo lectura en una exportación oficial.
 
-Si necesitas automatizar el proceso en vez de hacer una copia puntual, el artículo sobre el [estado actual de la API de Quizlet](/blog/quizlet-api/) explica dónde están los límites oficiales. Si el set no es tuyo, pide al creador un archivo fuente o reconstruye un mazo más pequeño a partir de tus propios apuntes. Formula preguntas concretas y respuestas breves en vez de copiar todas las filas antiguas.
+Si el set no es tuyo, pide al creador un archivo fuente o reconstruye un mazo más pequeño a partir de tus propios apuntes. Formula preguntas concretas y respuestas breves en vez de copiar todas las filas antiguas.
 
 No elimines el set original de Quizlet hasta que:
 

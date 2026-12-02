@@ -32,7 +32,7 @@ El [anuncio oficial de Quizlet sobre ChatGPT](https://quizlet.com/blog/quizlet-c
 
 Sirve cuando la tarea es «convertir esta conversación de ChatGPT en un set de Quizlet». El anuncio no publica un endpoint MCP general de Quizlet, no permite que Claude ni Codex accedan a tu biblioteca de Quizlet y tampoco ofrece credenciales reutilizables para desarrolladores.
 
-Esto no permite sacar conclusiones sobre la infraestructura privada o interna de Quizlet. Solo describe la interfaz que Quizlet ofrece en su documentación pública. El límite más general del acceso para desarrolladores se explica en [¿Quizlet tiene una API pública en 2026?](/blog/quizlet-api/).
+Esto no permite sacar conclusiones sobre la infraestructura privada o interna de Quizlet. Solo describe la interfaz que Quizlet ofrece en su documentación pública.
 
 La diferencia esencial es esta:
 

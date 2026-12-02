@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ru~1blog~1how-to-use-ai-for-active-recall.md"
 title: "Как использовать AI для active recall в 2026 году: пусть репетитор сначала спрашивает, а в памяти остаются слабые места"
 description: "Практичный сценарий active recall с AI в 2026 году: сначала вопросы, потом ответы своими словами, затем только ошибки в карточки с FSRS вместо сохранения всего чата."
 date: "2026-05-30"

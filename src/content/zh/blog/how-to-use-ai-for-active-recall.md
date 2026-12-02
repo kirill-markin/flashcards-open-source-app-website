@@ -144,7 +144,7 @@ Google 在 **Learn Your Way** 的公告里把这个方向推得更明显：使�
 
 别的都可以留在聊天记录里。
 
-导师式工作流，包括 ChatGPT Study Mode 和 [Gemini Guided Learning](/zh/blog/gemini-guided-learning-to-flashcards/)，都可以采用同一原则：保留值得复习的那一小份答错清单。
+用 ChatGPT Study Mode 或 Gemini Guided Learning 做导师时，可以采用同一原则：保留值得复习的那一小份答错清单。
 
 ## 最好的卡片，保留的是你答错的地方，不是 AI 打磨过的解释
 

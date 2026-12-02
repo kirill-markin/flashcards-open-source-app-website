@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1zh~1blog~1quizlet-api.md"
 title: "2026 年 Quizlet 有公开 API 吗？现状与安全替代方案"
 description: "Quizlet 有 API 吗？截至 2026 年 8 月 18 日，Quizlet 尚未提供有公开文档的自助式 API。本文对比官方支持的替代途径。"
 image: "/blog/quizlet-api.png"

@@ -270,7 +270,7 @@ Diese Version würde ich behalten:
 
 Das ist ein glaubwürdigerer Workflow, als so zu tun, als wäre Claude selbst der Ort für langfristiges Behalten.
 
-Wenn sich dein KI-generiertes Deck schon aufgebläht anfühlt, würde ich als Nächstes [Wie du 2026 KI-Flashcards reparierst](/de/blog/how-to-fix-ai-flashcards/) lesen.
+Wenn dein KI-generiertes Deck schon aufgebläht ist, streiche Dubletten und teile überladene Karten vor der ersten Wiederholung auf.
 
 ## Die bessere Regel für Claude als Lernkarten-Helfer
 

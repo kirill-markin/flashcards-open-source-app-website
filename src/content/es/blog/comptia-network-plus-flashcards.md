@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1es~1blog~1comptia-network-plus-flashcards.md"
 title: "Flashcards para CompTIA Network+ (N10-009): puertos, subnetting y PBQ"
 description: "Crea flashcards útiles para CompTIA Network+ N10-009 sobre puertos, subnetting, comandos y resolución de problemas, y combínalas con laboratorios y práctica de PBQ."
 date: "2026-08-26"

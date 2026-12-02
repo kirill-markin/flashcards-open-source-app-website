@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ar~1blog~1eu-ai-act-2026-flashcards.md"
 title: "الجدول الزمني لقانون الاتحاد الأوروبي للذكاء الاصطناعي لعام 2026: كيف تدرسه بالبطاقات التعليمية"
 description: "تعلّم الجدول الزمني لقانون الاتحاد الأوروبي للذكاء الاصطناعي لعام 2026 باستخدام بطاقات تعليمية دقيقة، والتكرار المتباعد، والمصادر الرسمية للاتحاد الأوروبي، من دون الخلط بين الدراسة والمشورة القانونية."
 date: "2026-07-29"

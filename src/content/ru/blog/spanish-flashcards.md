@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ru~1blog~1spanish-flashcards.md"
 title: "Карточки для изучения испанского в 2026 году: лексика, род, глаголы и полезные фразы"
 description: "Как составлять карточки по испанскому для лексики, рода, форм глагола, ударений, полезных фраз и региональных вариантов — без огромной универсальной колоды."
 date: "2026-08-10"

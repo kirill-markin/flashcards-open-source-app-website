@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1de~1blog~1remnote-alternative.md"
 title: "RemNote-Alternativen 2026: kostenlos und Open Source"
 description: "Vergleiche RemNote-Alternativen nach Notizen, PDFs, Lernkarten, Preis und Self-Hosting. Erfahre, was sich übertragen lässt, was verloren geht und wie du den Wechsel sicher testest."
 date: "2026-03-19"

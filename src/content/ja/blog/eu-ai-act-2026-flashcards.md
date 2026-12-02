@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ja~1blog~1eu-ai-act-2026-flashcards.md"
 title: "EU AI Actの2026年タイムラインをフラッシュカードで学ぶ方法"
 description: "EU AI Actの2026年タイムラインを、正確なフラッシュカード、間隔反復、EU公式資料で学ぶ方法。学習を法的助言と取り違えないための注意点も解説します。"
 date: "2026-07-29"

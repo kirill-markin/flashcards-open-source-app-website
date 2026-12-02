@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1hi~1blog~1quizlet-api.md"
 title: "क्या Quizlet की Public API है? 2026 की मौजूदा स्थिति और सुरक्षित विकल्प"
 description: "क्या Quizlet की API है? 18 अगस्त 2026 तक किसी documented self-service public API का रास्ता उपलब्ध नहीं है। समर्थित विकल्पों की तुलना करें।"
 image: "/blog/quizlet-api.png"

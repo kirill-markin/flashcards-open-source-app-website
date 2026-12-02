@@ -278,10 +278,7 @@ AI 起草卡片，常见的问题几乎都很固定：
 
 如果一张卡和 FE 考试规范、参考手册或你的真实错题没有明确关系，它大概率就不该留。
 
-针对清理这一步，这两篇配套文章刚好接得上：
-
-- [2026 年如何做出更好的抽认卡](/zh/blog/how-to-make-better-flashcards/)
-- [2026 年如何修正 AI 生成的抽认卡](/zh/blog/how-to-fix-ai-flashcards/)
+整理卡片时，可以参考[如何做出更好的抽认卡](/zh/blog/how-to-make-better-flashcards/)。
 
 ## 一套足够现实、每周做得下去的 FE 工作流
 

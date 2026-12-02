@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ru~1blog~1how-to-use-flashcards-for-security-plus.md"
 title: "Как использовать карточки для CompTIA Security+ в 2026 году: SY0-701, PBQ, порты и акронимы, которые действительно запоминаются"
 description: "Готовитесь к CompTIA Security+ SY0-701 в 2026 году? Вот практичный подход к карточкам для PBQ, портов, акронимов и ошибок в тренировочных вопросах с повторением по FSRS."
 date: "2026-05-03"

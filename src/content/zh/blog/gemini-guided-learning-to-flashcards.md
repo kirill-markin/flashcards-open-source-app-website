@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1zh~1blog~1gemini-guided-learning-to-flashcards.md"
 title: "2026 年如何把 Gemini Guided Learning 变成闪卡：保留导师，用 FSRS 复习薄弱点"
 description: "如果你正在使用 2026 年的 Gemini Guided Learning，这里有一套实用流程：把辅导会话用于理解内容，再把反复答错、回答过慢和概念不稳的地方整理成真正能用 FSRS 复习的闪卡。"
 date: "2026-05-18"

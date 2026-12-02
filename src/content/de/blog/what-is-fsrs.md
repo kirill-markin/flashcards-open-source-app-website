@@ -36,7 +36,7 @@ Produkt und Scheduler haben unterschiedliche Aufgaben:
 | FSRS-Optimizer | Passt Modellparameter an die Wiederholungshistorie an, sofern die Host-App eine Optimierung anbietet |
 | Du | Entscheidest, was die Karte abfragen soll, gibst eine Antwort und bewertest den Versuch ehrlich |
 
-Diese Unterscheidung erklärt Formulierungen wie **Anki FSRS**: Anki ist die App, FSRS der darin aktivierte Scheduler. Sie ist auch wichtig, wenn du [Anki, SuperMemo und FSRS vergleichst](/de/blog/anki-vs-supermemo-vs-fsrs/). Anki und SuperMemo sind Produkte, FSRS dagegen kann Bestandteil eines Produkts sein.
+Diese Unterscheidung erklärt Formulierungen wie **Anki FSRS**: Anki ist die App, FSRS der darin aktivierte Scheduler. Bei SuperMemo kann der Name je nach Kontext ein Produkt oder eine Familie von Algorithmen bezeichnen.
 
 Optimizer und Scheduler sind getrennte Bestandteile. Der Scheduler kann zunächst mit Standardparametern arbeiten. Später kann ein Optimizer eine kompatible Wiederholungshistorie analysieren und Parameter finden, die besser zu diesen Wiederholungen passen. Er schreibt weder deine Karten um noch entscheidet er, wie wichtig dir der Lernstoff ist.
 

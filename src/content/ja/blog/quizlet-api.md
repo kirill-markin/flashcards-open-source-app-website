@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ja~1blog~1quizlet-api.md"
 title: "Quizletに公開APIはある？ 2026年の現状と安全な代替手段"
 description: "QuizletにAPIはあるのか。2026年8月18日時点で、ドキュメント化されたセルフサービス型の公開APIはありません。利用できる代替手段を比較します。"
 image: "/blog/quizlet-api.png"

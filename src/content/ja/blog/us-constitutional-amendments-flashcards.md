@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ja~1blog~1us-constitutional-amendments-flashcards.md"
 title: "米国憲法修正条項フラッシュカード：全27条を覚える"
 description: "米国憲法の全27修正条項を、番号と要点の両方向から覚えるための54枚組の無料デッキ。非公式の時代別グループと対比練習を使った学習法も解説します。"
 date: "2026-08-24"

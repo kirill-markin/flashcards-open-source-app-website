@@ -32,7 +32,7 @@ Quizlets [offizielle Ankündigung zur ChatGPT-App](https://quizlet.com/blog/quiz
 
 Das ist praktisch, wenn die Aufgabe lautet: „Verwandle diese ChatGPT-Unterhaltung in ein Quizlet-Set.“ Die Ankündigung nennt jedoch keinen allgemeinen Quizlet-MCP-Endpunkt, gibt Claude oder Codex keinen Zugriff auf deine Quizlet-Bibliothek und stellt keine wiederverwendbaren Zugangsdaten für Entwickler bereit.
 
-Daraus lässt sich nichts über die private oder interne Infrastruktur von Quizlet ableiten. Es geht allein um die Schnittstellen in der öffentlichen Quizlet-Dokumentation. Wo die Grenzen des Entwicklerzugriffs darüber hinaus liegen, erklärt [Hat Quizlet 2026 eine öffentliche API?](/blog/quizlet-api/).
+Daraus lässt sich nichts über die private oder interne Infrastruktur von Quizlet ableiten. Es geht allein um die Schnittstellen in der öffentlichen Quizlet-Dokumentation.
 
 Der Unterschied lässt sich knapp zusammenfassen:
 

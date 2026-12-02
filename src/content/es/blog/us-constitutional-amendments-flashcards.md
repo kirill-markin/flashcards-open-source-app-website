@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1es~1blog~1us-constitutional-amendments-flashcards.md"
 title: "Flashcards de las enmiendas constitucionales: memoriza las 27"
 description: "Aprende las 27 enmiendas de la Constitución de EE. UU. por número y significado esencial con un mazo gratuito de 54 tarjetas, grupos informales por épocas y ejercicios de contraste."
 date: "2026-08-24"

@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ar~1blog~1comptia-a-plus-flashcards.md"
 title: "بطاقات CompTIA A+ لعام 2026: Core 1 وCore 2 وأسئلة PBQ"
 description: "أنشئ بطاقات CompTIA A+ مفيدة لاختباري V15 Core 1 (220-1201) وCore 2 (220-1202)، وللأوامر واستكشاف الأعطال ومراجعة أخطاء PBQ."
 date: "2026-08-01"
