@@ -122,6 +122,8 @@ The opening *after the volunteers had sorted the coats* is a clause with its own
 
 *After checking the meter* describes Rafi. The main subject is empty *it*, which names no person doing the checking. The phrase dangles; mentioning Rafi later doesn't fix its attachment. **“After checking the meter, Rafi could clearly see that the display was dim”** makes Rafi the subject and retains both the dim display and Rafi's clear perception of it. This doesn't make empty *it* wrong in every construction.
 
+To practice deciding when *it* points to something in context, try the [Pronoun Reference Flashcards](/catalog/packages/pronoun-reference-flashcards/).
+
 ### 10. Keep the sequence already expressed
 
 *Before opening the kiln* describes Inez, and *Inez* is the main subject. **No repair is needed:** “Before opening the kiln, Inez put on gloves.” Inez performs both actions, and *before* says the gloves went on first. Changing it to *after* would preserve subject matching while reversing the sequence.

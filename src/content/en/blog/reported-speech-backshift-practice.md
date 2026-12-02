@@ -115,4 +115,6 @@ A card saying only “tomorrow → ___” hides the decision. Keep the original 
 
 Keep the reporting date at 5 September, but let Chen report it to someone else. The answer becomes “Ana said she would call **Bo** today.” A clear name avoids an uncertain *him* or *her*. Include accepted alternatives so the card preserves the meaning you're practicing.
 
+To practice spotting an ambiguous pronoun and making its meaning clear, try the [Pronoun Reference Flashcards](/catalog/packages/pronoun-reference-flashcards/).
+
 *Production note: AI contributed substantially to the research, writing, original exercises, and two editorial passes on this article. The illustration was also AI-generated.*

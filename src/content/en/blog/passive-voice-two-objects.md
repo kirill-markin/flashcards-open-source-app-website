@@ -41,6 +41,8 @@ In the library’s equipment log, the entry is about the recorders.
 
 Either subject choice gives a grammatical passive. In these examples, starting with the person or equipment already mentioned makes the second sentence easier to follow. The writers can leave out *by the library* because the source of the loan is clear. See [Cambridge’s guide to passives with and without an agent](https://dictionary.cambridge.org/grammar/british-grammar/passives).
 
+To practice tracing pronouns to earlier nouns and spotting references with more than one possible meaning, try the [Pronoun Reference Flashcards](/catalog/packages/pronoun-reference-flashcards/).
+
 ## Write both versions before you choose
 
 1. Find the doer, the recipient and the thing in the active sentence. An offer has a recipient even if they haven’t accepted it yet.
