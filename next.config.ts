@@ -1,4 +1,6 @@
+import { withSentryConfig } from "@sentry/nextjs/config";
 import type { NextConfig } from "next";
+import { PHASE_PRODUCTION_BUILD } from "next/constants";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import {
@@ -12,6 +14,9 @@ import {
 import { marketingMediaManifest } from "./src/lib/marketingMedia";
 import { BLOG_ARTICLE_PROXY_PATH_PATTERN } from "./src/lib/blogRouting";
 import { createUnprefixedLegacyRedirects, LOCALIZED_LEGACY_PATH_PATTERN } from "./src/lib/legacyRedirects";
+import { isSentryEnvironment, requirePublicSentryDsn } from "./src/lib/sentryTransport";
+
+const NIBOMO_SENTRY_PROJECT_ID = "4512531232391248";
 
 function createTrailingSlashRedirects(proxyPathPatterns: readonly string[]): Array<{
   source: string;
@@ -171,4 +176,43 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default function getNextConfig(phase: string): NextConfig {
+  const environment = process.env.VERCEL_ENV;
+  if (phase !== PHASE_PRODUCTION_BUILD || !isSentryEnvironment(environment)) return nextConfig;
+
+  const dsn = process.env.NEXT_PUBLIC_SENTRY_DSN;
+  const authToken = process.env.SENTRY_AUTH_TOKEN;
+  if (dsn === undefined && authToken === undefined) return nextConfig;
+  if (!dsn || !authToken?.trim()) {
+    throw new Error("Set both NEXT_PUBLIC_SENTRY_DSN and SENTRY_AUTH_TOKEN in the Vercel build environment for Nibomo monitoring.");
+  }
+  if (!requirePublicSentryDsn(dsn).endsWith(`/${NIBOMO_SENTRY_PROJECT_ID}`)) {
+    throw new Error("NEXT_PUBLIC_SENTRY_DSN must belong to the nibomo-website Sentry project.");
+  }
+
+  return withSentryConfig({
+    ...nextConfig,
+    compiler: { ...nextConfig.compiler },
+    env: { ...nextConfig.env, NIBOMO_SENTRY_ENVIRONMENT: environment },
+  }, {
+    org: "samo-danni-eood",
+    project: "nibomo-website",
+    sentryUrl: "https://de.sentry.io/",
+    authToken,
+    errorHandler: (error) => {
+      const message = error.message.replaceAll(authToken, "[redacted]").replaceAll(dsn, "[redacted]");
+      throw new Error(`Nibomo Sentry build integration failed: ${message}`);
+    },
+    telemetry: false,
+    buildTimeInstrumentation: false,
+    routeManifestInjection: false,
+    suppressOnRouterTransitionStartWarning: true,
+    bundleSizeOptimizations: { excludeTracing: true },
+    webpack: {
+      autoInstrumentServerFunctions: false,
+      autoInstrumentMiddleware: false,
+      autoInstrumentAppDirectory: false,
+    },
+    sourcemaps: { deleteSourcemapsAfterUpload: true },
+  });
+}

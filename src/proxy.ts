@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import type { NextRequest } from "next/server";
+import type { NextFetchEvent, NextRequest } from "next/server";
 import {
   LLMS_ASSET_PATHNAME,
   getMarkdownPathnameFromPagePathname,
@@ -120,7 +120,7 @@ function isPrivatePathname(pathname: string): boolean {
     || pathname.startsWith("/api/page-markdown/");
 }
 
-export function proxy(request: NextRequest): NextResponse {
+function negotiateMarketingResponse(request: NextRequest): NextResponse {
   const { pathname } = request.nextUrl;
   const host = request.headers.get("host") ?? "";
 
@@ -200,6 +200,27 @@ export function proxy(request: NextRequest): NextResponse {
   }
 
   return response;
+}
+
+export function proxy(request: NextRequest, event: NextFetchEvent): NextResponse {
+  try {
+    return negotiateMarketingResponse(request);
+  } catch (error) {
+    const environment = process.env.NIBOMO_SENTRY_ENVIRONMENT;
+    const dsn = process.env.NEXT_PUBLIC_SENTRY_DSN;
+    if (environment && dsn) {
+      try {
+        event.waitUntil(
+          import("./sentry.server.config")
+            .then(({ captureServerError }) => captureServerError(error, "auto.function.nextjs.proxy", environment, dsn))
+            .catch(() => console.error("Nibomo Sentry could not report a Proxy error.")),
+        );
+      } catch {
+        console.error("Nibomo Sentry could not schedule Proxy error reporting.");
+      }
+    }
+    throw error;
+  }
 }
 
 export const config = {
