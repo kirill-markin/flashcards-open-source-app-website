@@ -32,7 +32,7 @@ Quizlet 的 [ChatGPT 官方公告](https://quizlet.com/blog/quizlet-comes-to-cha
 
 如果你要做的正是“把这段 ChatGPT 对话变成 Quizlet 学习集”，这项功能很合适。但该公告没有公开通用的 Quizlet MCP 端点，没有让 Claude 或 Codex 访问你的 Quizlet 资料库，也没有提供可重复使用的开发者凭据。
 
-上述结论不涉及 Quizlet 的私有或内部基础设施，只针对 Quizlet 在公开文档中提供的接口。关于开发者接入的完整边界，请参阅[2026 年 Quizlet 有公开 API 吗？](/blog/quizlet-api/)。
+上述结论不涉及 Quizlet 的私有或内部基础设施，只针对 Quizlet 在公开文档中提供的接口。
 
 最清楚的区别如下：
 

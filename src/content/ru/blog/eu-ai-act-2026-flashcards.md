@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ru~1blog~1eu-ai-act-2026-flashcards.md"
 title: "Хронология Акта ЕС об ИИ на 2026 год: как изучать её с помощью карточек"
 description: "Изучайте хронологию Акта ЕС об ИИ на 2026 год с помощью точных карточек, интервального повторения и официальных источников ЕС, не подменяя этим юридическую консультацию."
 date: "2026-07-29"

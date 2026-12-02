@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1es~1blog~1comptia-a-plus-flashcards.md"
 title: "Flashcards de CompTIA A+ en 2026: Core 1, Core 2 y PBQ"
 description: "Crea flashcards útiles de CompTIA A+ V15 para Core 1 (220-1201), Core 2 (220-1202), resolución de problemas, comandos y repaso después de las PBQ."
 date: "2026-08-01"

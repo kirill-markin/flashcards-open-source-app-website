@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1en~1blog~1how-to-use-flashcards-for-pharmacology.md"
 title: "How to Use Flashcards for Pharmacology in 2026: Drug Classes, Side Effects, and Medication Confusions That Actually Stick"
 description: "Need a practical pharmacology flashcards workflow for 2026? Here is how to study drug classes, mechanisms, adverse effects, contraindications, and common medication mix-ups with FSRS without turning every drug into a paragraph card."
 date: "2026-06-29"

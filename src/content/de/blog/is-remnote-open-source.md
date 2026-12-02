@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1de~1blog~1is-remnote-open-source.md"
 title: "Ist RemNote 2026 Open Source? Quellcode, lokale Daten und Self-Hosting"
 description: "Die RemNote-Kernanwendung ist derzeit nicht Open Source. Erfahre, was der öffentliche GitHub-Code enthält, welche Kontrolle lokale Wissensdatenbanken und Exporte bieten und was sich nicht selbst hosten lässt."
 date: "2026-08-21"

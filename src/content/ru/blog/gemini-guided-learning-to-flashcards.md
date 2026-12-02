@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ru~1blog~1gemini-guided-learning-to-flashcards.md"
 title: "Как превратить Gemini Guided Learning в карточки в 2026 году: оставить репетитора, а промахи повторять с FSRS"
 description: "Пользуетесь Gemini Guided Learning в 2026 году? Вот практичный сценарий: оставьте сессию с ИИ для понимания темы, а ошибки, медленные ответы и хрупкие места превратите в аккуратные карточки и повторяйте их с FSRS, чтобы материал не исчез через неделю."
 date: "2026-05-18"

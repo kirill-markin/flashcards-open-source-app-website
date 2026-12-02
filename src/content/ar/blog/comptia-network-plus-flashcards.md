@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ar~1blog~1comptia-network-plus-flashcards.md"
 title: "بطاقات CompTIA Network+ التعليمية (N10-009): المنافذ وتقسيم الشبكات وأسئلة PBQ"
 description: "أنشئ بطاقات تعليمية فعّالة لاختبار CompTIA Network+ N10-009 تغطي المنافذ وتقسيم الشبكات والأوامر واستكشاف الأعطال، واستخدمها مع المختبرات وتدريبات PBQ."
 date: "2026-08-26"

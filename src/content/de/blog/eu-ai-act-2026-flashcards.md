@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1de~1blog~1eu-ai-act-2026-flashcards.md"
 title: "Zeitplan der EU-KI-Verordnung 2026: Mit Lernkarten lernen"
 description: "Lerne den Zeitplan der EU-KI-Verordnung 2026 mit korrekten Lernkarten, Spaced Repetition und offiziellen EU-Quellen – und verwechsle Lernen nicht mit Rechtsberatung."
 date: "2026-07-29"

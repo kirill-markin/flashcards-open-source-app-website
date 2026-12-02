@@ -36,7 +36,7 @@ El producto y el planificador cumplen funciones distintas:
 | Optimizador de FSRS | Ajusta los parámetros del modelo al historial de repasos cuando la aplicación ofrece esta opción |
 | Tú | Decides qué debe evaluar la tarjeta, das una respuesta y valoras el intento con honestidad |
 
-Esta diferencia aclara expresiones como **Anki FSRS**. Anki es la aplicación; FSRS es el planificador que se activa en ella. También importa al comparar [Anki, SuperMemo y FSRS](/es/blog/anki-vs-supermemo-vs-fsrs/): Anki y SuperMemo son productos, mientras que FSRS puede formar parte de un producto.
+Esta diferencia aclara expresiones como **Anki FSRS**. Anki es la aplicación y FSRS es el planificador que se activa en ella. Según el contexto, SuperMemo puede referirse a un producto o a una familia de algoritmos.
 
 El optimizador no interviene directamente en la planificación diaria. El planificador puede empezar con los parámetros predeterminados. Más adelante, un optimizador puede analizar un historial de repasos compatible y encontrar parámetros que se ajusten mejor a esos datos. No reescribe tus tarjetas ni decide qué importancia tiene el material para ti.
 

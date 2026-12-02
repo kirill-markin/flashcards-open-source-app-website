@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1de~1blog~1us-constitutional-amendments-flashcards.md"
 title: "Karteikarten zu den US-Verfassungszusätzen: alle 27 lernen"
 description: "Lerne alle 27 Zusatzartikel zur US-Verfassung nach Nummer und Kernaussage – mit einem kostenlosen Stapel aus 54 Karten, Epochengruppen und Vergleichsübungen."
 date: "2026-08-24"

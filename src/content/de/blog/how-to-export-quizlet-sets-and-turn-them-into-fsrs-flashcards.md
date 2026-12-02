@@ -114,7 +114,7 @@ Soll die KI den Inhalt überarbeiten oder dir vor dem Speichern eine Stichprobe 
 
 > Lies diese Datei als tabulatorgetrennte Paare aus Begriff und Definition. Speichere noch keine Karten. Erstelle zunächst eine kleine Stichprobe, behalte den Wortlaut der Quelle und nichtlateinische Zeichen bei und führe fehlerhafte, leere oder mehrdeutige Zeilen separat auf, statt zu raten.
 
-Das ist praktisch, wenn die alten Karten ohnehin bereinigt werden müssen. Es beweist allerdings nicht, dass jede Zeile korrekt übertragen wurde. Arbeite deshalb die Prüfliste in [So korrigierst du KI-generierte Flashcards](/blog/how-to-fix-ai-flashcards/) durch und teste einen kleinen Kartensatz, bevor du den Rest erstellst.
+Das ist praktisch, wenn die alten Karten ohnehin bereinigt werden müssen. Prüfe an einem kleinen Kartensatz, ob Fragen und Antworten auf der richtigen Seite stehen und Sonderzeichen erhalten geblieben sind. Übernimm danach den Rest.
 
 In Nibomo erstellte Karten beginnen mit einem neuen Lernverlauf. Der Quizlet-Text enthält weder die bisherigen Wiederholungen noch den Planungsstatus, die für die Fortsetzung des alten Wiederholungsplans nötig wären.
 
@@ -143,7 +143,7 @@ Anki kann eine importierte Notiz standardmäßig anhand ihres ersten Feldes mit 
 
 Der offizielle Quizlet-Weg endet bei selbst erstellten Sets auf der Website mit **Text kopieren**. Scraping-Skripte, mutmaßliche private Endpunkte und Downloader von Drittanbietern sind davon getrennte, nicht unterstützte Verfahren. Sie machen aus einer Kopie oder einem Set, das du nur ansehen kannst, keinen offiziellen Export.
 
-Wenn du statt einer einmaligen Kopie eine wiederkehrende Automatisierung brauchst, erklärt der [aktuelle Stand der Quizlet-API](/blog/quizlet-api/), welche Möglichkeiten offiziell unterstützt werden. Gehört das Set nicht dir, bitte den Ersteller um eine Quelldatei oder baue aus deinen eigenen Notizen einen kleineren Kartensatz neu auf. [So erstellst du bessere Flashcards](/blog/how-to-make-better-flashcards/) hilft dir, diesen neuen Kartensatz zu verbessern, statt jede alte Zeile zu kopieren.
+Gehört das Set nicht dir, bitte den Ersteller um eine Quelldatei oder baue aus deinen eigenen Notizen einen kleineren Kartensatz neu auf. [So erstellst du bessere Flashcards](/blog/how-to-make-better-flashcards/) hilft dir, diesen neuen Kartensatz zu verbessern, statt jede alte Zeile zu kopieren.
 
 Lösche das ursprüngliche Quizlet-Set erst, wenn:
 

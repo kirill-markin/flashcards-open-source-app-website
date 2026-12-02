@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ru~1blog~1is-anki-open-source.md"
 title: "Открыт ли исходный код Anki в 2026 году: версия для компьютера, AnkiMobile, AnkiDroid и AnkiWeb"
 description: "У Anki для компьютера и AnkiDroid открытый исходный код, у AnkiMobile и AnkiWeb — закрытый. Сравниваем лицензии, цену, офлайн-работу и собственный сервер синхронизации."
 date: "2026-08-20"

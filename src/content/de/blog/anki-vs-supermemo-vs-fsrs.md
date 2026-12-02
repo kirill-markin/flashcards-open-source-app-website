@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1de~1blog~1anki-vs-supermemo-vs-fsrs.md"
 title: "Anki vs SuperMemo vs FSRS (2026): Was jeweils dahintersteckt und was du wählen solltest"
 description: "Anki vs SuperMemo vs FSRS erklärt: Vergleiche Anki, zwei aktuelle SuperMemo-Produkte, den FSRS-Scheduler, Bewertungsskalen und die passende Wahl für deinen Workflow."
 date: "2026-08-03"

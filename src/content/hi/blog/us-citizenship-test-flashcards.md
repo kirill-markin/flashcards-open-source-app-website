@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1hi~1blog~1us-citizenship-test-flashcards.md"
 title: "U.S. नागरिकता परीक्षा के फ़्लैशकार्ड: 2026 में 2025 नागरिक शास्त्र परीक्षा की तैयारी"
 description: "2025 की नागरिक शास्त्र परीक्षा के लिए सही U.S. नागरिकता परीक्षा फ़्लैशकार्ड बनाएँ, बोलकर अभ्यास करें और साक्षात्कार से पहले बदल सकने वाले जवाब दोबारा जाँचें।"
 date: "2026-07-24"

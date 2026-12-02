@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ja~1blog~1studyfetch-alternative.md"
 title: "StudyFetchの代替アプリ（2026年版）：Anki・Nibomoと比較"
 description: "StudyFetchの代替アプリを探している方向けに、StudyFetch・Anki・Nibomoを比較。AI学習、間隔反復、オフライン利用、プライバシー、データ管理の違いを解説します。"
 date: "2026-08-17"

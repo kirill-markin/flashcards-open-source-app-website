@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1en~1blog~1how-to-use-the-blurting-method-with-flashcards.md"
 title: "How to Use the Blurting Method With Flashcards in 2026: Turn Blank-Page Recall Into FSRS Reviews"
 description: "A practical 2026 guide to the blurting method with flashcards: use blank-page recall to expose weak spots, turn only the misses into clear cards, and let FSRS handle the follow-up."
 date: "2026-06-19"

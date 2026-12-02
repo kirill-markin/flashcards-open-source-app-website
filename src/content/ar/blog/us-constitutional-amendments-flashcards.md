@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ar~1blog~1us-constitutional-amendments-flashcards.md"
 title: "بطاقات تعليمية للتعديلات الدستورية الأمريكية: احفظ التعديلات الـ27"
 description: "تعلّم أرقام التعديلات الـ27 للدستور الأمريكي ومعانيها الأساسية باستخدام مجموعة مجانية من 54 بطاقة، ومجموعات زمنية غير رسمية، وتمارين للمقارنة."
 date: "2026-08-24"

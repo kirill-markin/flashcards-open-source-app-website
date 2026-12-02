@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1es~1blog~1us-citizenship-test-flashcards.md"
 title: "Flashcards para el examen de ciudadanía de EE. UU.: estudia el examen de educación cívica de 2025 en 2026"
 description: "Crea flashcards precisas para el examen de educación cívica de 2025, con práctica oral y respuestas que debes verificar antes de la entrevista de naturalización."
 date: "2026-07-24"

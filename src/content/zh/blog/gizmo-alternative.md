@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1zh~1blog~1gizmo-alternative.md"
 title: "Gizmo 闪卡评测（2026）：免费版限制、Magic Import 与替代方案"
 description: "这篇基于官方资料核查的 Gizmo 闪卡评测，涵盖免费版 Magic Import 的等待限制、AI Tutor、卡片类型、导出、离线证据，以及一个实用替代方案。"
 date: "2026-08-03"

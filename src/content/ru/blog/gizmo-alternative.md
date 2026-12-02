@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ru~1blog~1gizmo-alternative.md"
 title: "Gizmo Flashcards: обзор 2026 года, бесплатные лимиты, Magic Import и альтернативы"
 description: "Обзор Gizmo Flashcards по официальным источникам: лимиты бесплатного тарифа, Magic Import, AI Tutor, типы карточек, экспорт, офлайн-режим и практичная альтернатива."
 date: "2026-08-03"

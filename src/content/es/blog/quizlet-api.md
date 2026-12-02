@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1es~1blog~1quizlet-api.md"
 title: "¿Quizlet tiene una API pública en 2026? Estado actual y alternativas seguras"
 description: "¿Quizlet tiene una API? A 18 de agosto de 2026, no hay una API pública de autoservicio documentada. Compara las alternativas con soporte oficial."
 image: "/blog/quizlet-api.png"

@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1es~1blog~1eu-ai-act-2026-flashcards.md"
 title: "Calendario 2026 de la Ley de IA de la UE: cómo estudiarlo con flashcards"
 description: "Aprende el calendario 2026 de la Ley de IA de la UE con flashcards precisas, repetición espaciada y fuentes oficiales de la UE, sin confundir el estudio con el asesoramiento jurídico."
 date: "2026-07-29"

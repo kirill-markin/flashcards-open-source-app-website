@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ar~1blog~1quizlet-api.md"
 title: "هل لدى Quizlet واجهة API عامة في 2026؟ الوضع الحالي والبدائل الآمنة"
 description: "هل يوفّر Quizlet واجهة API؟ حتى 18 أغسطس 2026، لا توجد واجهة API عامة موثّقة يمكن للمطورين استخدامها بالخدمة الذاتية. تعرّف إلى البدائل المدعومة."
 image: "/blog/quizlet-api.png"

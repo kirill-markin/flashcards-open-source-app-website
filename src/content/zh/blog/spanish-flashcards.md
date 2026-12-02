@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1zh~1blog~1spanish-flashcards.md"
 title: "2026 年西班牙语闪卡：词汇、名词阴阳性、动词与实用短语"
 description: "如何制作实用的西班牙语闪卡：练习词汇、名词阴阳性、动词变位、重音符号、常用短语和地区变体，不必依赖庞大笼统的卡组。"
 date: "2026-08-10"

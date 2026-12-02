@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1ja~1blog~1how-to-use-chatgpt-voice-for-language-learning.md"
 title: "2026年版 ChatGPT Voice で語学学習する方法: 会話練習を本当に身につくフラッシュカードに変える"
 description: "2026年に ChatGPT Voice を語学学習へ活用するなら、実践的なのはこの流れです。短い音声セッションで話し、修正された表現を残し、間違いを FSRS で復習できるフラッシュカードに変えます。"
 date: "2026-04-06"

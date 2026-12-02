@@ -32,7 +32,7 @@ Quizlet की [आधिकारिक ChatGPT घोषणा](https://quizle
 
 यह तब उपयोगी है, जब आपका काम “इस ChatGPT बातचीत को Quizlet set में बदलना” हो। घोषणा में कोई सामान्य Quizlet MCP endpoint प्रकाशित नहीं किया गया है। वह Claude या Codex को आपकी Quizlet library तक पहुँच भी नहीं देती और दोबारा इस्तेमाल किए जा सकने वाले developer credentials भी उपलब्ध नहीं कराती।
 
-इससे Quizlet के निजी या अंदरूनी infrastructure के बारे में कुछ साबित नहीं होता। यहाँ केवल उस interface की बात है जिसे Quizlet अपने सार्वजनिक दस्तावेज़ों में उपलब्ध कराता है। Developer access की व्यापक सीमा [क्या 2026 में Quizlet की Public API है?](/blog/quizlet-api/) में समझाई गई है।
+इससे Quizlet के निजी या अंदरूनी infrastructure के बारे में कुछ साबित नहीं होता। यहाँ केवल उस interface की बात है जिसे Quizlet अपने सार्वजनिक दस्तावेज़ों में उपलब्ध कराता है।
 
 सीधा फर्क यह है:
 

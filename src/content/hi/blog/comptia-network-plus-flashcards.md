@@ -1,4 +1,8 @@
 ---
+status: retired
+retiredAt: "2026-12-02"
+retirementReason: "Below the per-URL search and engagement thresholds after 90 days with no confirmed material use."
+retirementEvidence: "docs/content-retirement/2026-12-02.json#/records/src~1content~1hi~1blog~1comptia-network-plus-flashcards.md"
 title: "CompTIA Network+ फ़्लैशकार्ड (N10-009): पोर्ट, सबनेटिंग और PBQ अभ्यास"
 description: "CompTIA Network+ N10-009 के लिए पोर्ट, सबनेटिंग, कमांड और ट्रबलशूटिंग के उपयोगी फ़्लैशकार्ड बनाएँ—और उन्हें लैब व PBQ अभ्यास के साथ सही तरह इस्तेमाल करें।"
 date: "2026-08-26"
