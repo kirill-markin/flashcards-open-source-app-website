@@ -25,6 +25,8 @@
   },
   "dependencies": {
     "@floating-ui/react-dom": "^2.1.9",
+    "@sentry/core": "11.22.0",
+    "@sentry/nextjs": "11.22.0",
     "@vercel/analytics": "^2.0.1",
     "gray-matter": "^4.0.3",
     "hast-util-sanitize": "^5.0.2",
