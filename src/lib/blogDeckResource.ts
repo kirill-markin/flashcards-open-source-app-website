@@ -86,6 +86,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "english-word-meaning-in-context-practice": {
     "zh-hant": "english-context-vocabulary-traditional-chinese",
   },
+  "hkdse-english-writing-collocation-practice": {
+    "zh-hant": "hkdse-english-writing-collocations",
+  },
   "russian-adjective-agreement-describing-people-practice": {
     en: "russian-adjective-agreement-describing-people",
   },
