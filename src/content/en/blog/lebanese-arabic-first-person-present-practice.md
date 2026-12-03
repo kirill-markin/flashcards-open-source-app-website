@@ -59,6 +59,6 @@ Pick two real habits and say each one with **أنا** and a time phrase such as 
 
 For more “I” forms, use the deck to recall spoken Lebanese Arabic verbs from English cues and check your answer in script and Latin letters. [First-Person Present in Lebanese Arabic flashcards](/catalog/packages/lebanese-arabic-first-person-present-flashcards/)
 
-To practice changing the time of the action as well, try the [Levantine Arabic worksheet for past and present verbs](/blog/levantine-arabic-verb-forms-practice/).
+To practice changing the time of the action as well, try the [Levantine Arabic worksheet for past and present verbs](/blog/levantine-arabic-verb-forms-practice/). To say how you feel, keep **أنا** and change the adjective to match the speaker. Try the [Lebanese Arabic adjective agreement flashcards](/catalog/packages/lebanese-arabic-adjective-agreement-flashcards/).
 
 The practice scenes were drafted with AI assistance. The linked Lebanese Arabic teaching materials are the references for the verb forms.

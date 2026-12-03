@@ -28,6 +28,8 @@ The verb **надева́ть** is the imperfective partner of **наде́ть*
 
 When the item is already on, **На мне си́няя ку́ртка** and **Я в си́ней ку́ртке** both work. In **на мне**, **на** goes with **мне** (“me”), and the garment stays in the nominative, the form you’d look up in a dictionary. In **в си́ней ку́ртке**, the preposition **в** goes with the garment and puts both the adjective and noun in the prepositional case. [Prepositional case guide from Между нами](https://mezhdunami.org/cases.shtml)
 
+If you paused over the **-яя** in **си́няя ку́ртка**, try the [Russian adjective agreement flashcards](/catalog/packages/russian-adjective-agreement-describing-people/). They give you a noun and an adjective stem and ask you to supply the nominative ending.
+
 ## Watch what happens to the ending
 
 In these examples, the item you wear or put on is the direct object of the verb, so it takes the accusative. With **ку́ртка**, you can hear the change to **ку́ртку**. With **джи́нсы**, the nominative and accusative sound the same. [Direct-object endings from Между нами](https://mezhdunami.org/unit03/3_3/language.shtml)

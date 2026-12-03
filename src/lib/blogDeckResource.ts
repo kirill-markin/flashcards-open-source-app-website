@@ -22,9 +22,11 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "real-vs-nominal-gdp-practice": { ru: "ege-social-studies-terms-flashcards-russian" },
   "ege-history-chronology-practice": { ru: "ege-history-dates-personalities-flashcards-russian" },
   "ege-history-match-events-and-years": { ru: "ege-history-dates-personalities-flashcards-russian" },
+  "kazakh-khanate-ent-history-practice": { ru: "kazakh-khanate-ent-history-russian" },
   "ege-word-stress-task-4-practice": { ru: "ege-2026-russian-orthoepy-flashcards" },
   "ege-word-stress-letter-yo": { ru: "ege-2026-russian-orthoepy-flashcards" },
   "meiji-diet-chronology-practice": { ja: "common-test-japanese-history-chronology-flashcards" },
+  "us-agricultural-regions-japanese-geography-practice": { ja: "us-agricultural-regions-geography-japanese" },
   "recombination-frequency-practice": { en: "ap-biology-flashcards-complete-course-review" },
   "chargaff-rule-practice": { en: "ap-biology-flashcards-complete-course-review" },
   "dna-reverse-complement-practice": { en: "dna-reverse-complement-flashcards" },
@@ -59,6 +61,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "lebanese-arabic-first-person-present-practice": {
     en: "lebanese-arabic-first-person-present-flashcards",
   },
+  "lebanese-arabic-adjective-agreement-practice": {
+    en: "lebanese-arabic-adjective-agreement-flashcards",
+  },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
   "spanish-market-cafe-french-practice": { fr: "spanish-market-cafe-vocabulary-french-speakers" },
   "rioplatense-spanish-voseo-household": {
@@ -75,14 +80,22 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "gmdss-goc-hf-distress-channels": { en: "gmdss-goc-hf-distress-channels" },
   "english-sentence-rewrite-practice": { ru: "english-sentence-rewrites-russian-speakers" },
   "maritime-english-wheel-orders-practice": { ru: "maritime-english-wheel-orders-russian-speakers" },
+  "english-oral-concession-french-practice": { fr: "english-oral-concession-french-speakers" },
   "english-client-discovery-call-practice": { vi: "english-client-discovery-calls-vietnamese-speakers" },
   "special-relativity-reference-frame-practice": { en: "special-relativity-reference-frames-flashcards" },
   "everyday-english-vocabulary-practice": {
     ru: "everyday-english-vocabulary-russian-speakers",
   },
   "english-vocabulary-polish-speakers": { pl: "english-everyday-vocabulary-polish-speakers" },
+  "turkish-greetings-polish-practice": { pl: "turkish-greetings-polish-speakers" },
   "english-word-meaning-in-context-practice": {
     "zh-hant": "english-context-vocabulary-traditional-chinese",
+  },
+  "hkdse-english-writing-collocation-practice": {
+    "zh-hant": "hkdse-english-writing-collocations",
+  },
+  "russian-adjective-agreement-describing-people-practice": {
+    en: "russian-adjective-agreement-describing-people",
   },
   "russian-beginner-vocabulary-flashcards": { en: "russian-beginner-everyday-vocabulary" },
   "russian-clothing-wear-put-on-practice": { en: "russian-clothes-wear-put-on-flashcards" },
@@ -238,6 +251,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     zh: "anatomical-directional-terms-zh",
     zu: "anatomical-directional-terms-zu",
   },
+  "lower-limb-bones-czech-latin-practice": { cs: "lower-limb-bones-czech-latin-flashcards" },
   "planes-of-movement": { en: "anatomical-planes-movements-flashcards" },
   "amino-acid-side-chain-chart": { en: "amino-acid-side-chain-properties-flashcards" },
   "cytoskeleton-structure-and-function": { en: "cytoskeleton-flashcards" },

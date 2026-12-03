@@ -59,6 +59,8 @@ keywords:
 
 翻面前先試著回想詞義，隔一段時間再答一次。把回想練習分散在不同時間做，有助於把詞義記得更久。接著可以找一句沒看過的 **flat fee**，看看換了場景還能不能讀懂。 [外語詞彙的提取練習研究](https://doi.org/10.1126/science.1152408) · [間隔提取練習研究](https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf)
 
+如果你也要準備香港 DSE 英文寫作，可以用這組 [DSE 英文寫作搭配詞卡](/zh-hant/catalog/packages/hkdse-english-writing-collocations/)，看繁體中文提示，練習在句子裡寫出合適的搭配詞。
+
 想換一批句子練習，可以試試這組[英文詞義與常見搭配閃卡（附繁體中文解答）](/zh-hant/catalog/packages/english-context-vocabulary-traditional-chinese/)。
 
 本文的例句與練習由 AI 協助編寫，詞義與用法依文中所列資料核對。插圖由 AI 生成。

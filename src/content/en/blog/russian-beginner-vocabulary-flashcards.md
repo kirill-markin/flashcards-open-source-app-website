@@ -37,6 +37,8 @@ Here is a small set to learn before trying the questions below:
 
 These words and contexts appear in the deck. The gender labels are reference information: if a question asks what *ключ* means, answering **key** completes that task. Save a gender question for a separate attempt when you want to practise it deliberately.
 
+The **-ая** in **холо́дная** goes with the feminine noun **вода́**. Use the [Russian adjective agreement flashcards](/catalog/packages/russian-adjective-agreement-describing-people/) to practise choosing endings and checking stress when you describe people.
+
 ## Keep the stress mark with the word
 
 The acute mark in **вода́** points to the stressed vowel. Say the word with that syllable prominent, rather than treating the mark as decoration. In **окно́** and **магази́н**, stress also falls on the final syllable. A one-syllable word such as **ключ** needs no added mark. These marks are learning aids; ordinary Russian writing usually leaves them out.
