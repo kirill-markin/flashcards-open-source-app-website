@@ -474,6 +474,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-fsrs-reschedule-check.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5fa45db2383c36c8e5f462fb9ca6a559326f09e7113dbed1ddd6a6839716c82f.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "5fa45db2383c36c8e5f462fb9ca6a559326f09e7113dbed1ddd6a6839716c82f",
+    "bytes": 190612,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/2b04c14bc4eff159be8fe9be878fff72925fee33f5d0231082ec894947f092a1.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "2b04c14bc4eff159be8fe9be878fff72925fee33f5d0231082ec894947f092a1",
+      "bytes": 2383507
+    }
+  },
+  {
     "publicPath": "/blog/anki-hint-fields.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3b087a310eb8140551020afe31c37268af67892b0fd0604b1f91213e577a8a78.webp",
     "width": 1672,
