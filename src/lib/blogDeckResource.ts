@@ -84,6 +84,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "english-word-meaning-in-context-practice": {
     "zh-hant": "english-context-vocabulary-traditional-chinese",
   },
+  "russian-adjective-agreement-describing-people-practice": {
+    en: "russian-adjective-agreement-describing-people",
+  },
   "russian-beginner-vocabulary-flashcards": { en: "russian-beginner-everyday-vocabulary" },
   "russian-clothing-wear-put-on-practice": { en: "russian-clothes-wear-put-on-flashcards" },
   "german-noun-gender-plurals": { ru: "german-noun-gender-plurals-russian-speakers" },
