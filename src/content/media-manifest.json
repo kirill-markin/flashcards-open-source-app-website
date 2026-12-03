@@ -7566,6 +7566,21 @@
     "bytes": 2407937
   },
   {
+    "publicPath": "/blog/turkish-greetings-polish-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/7398c664ca4ec36142807538d271141c8b90906edc79975b840a861b55e6eb61.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "7398c664ca4ec36142807538d271141c8b90906edc79975b840a861b55e6eb61",
+    "bytes": 174790,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/edab651d78899c6cdfbe0c81999c4cf4197f25cb8f6bd56475cc082e51c41159.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "edab651d78899c6cdfbe0c81999c4cf4197f25cb8f6bd56475cc082e51c41159",
+      "bytes": 2484349
+    }
+  },
+  {
     "publicPath": "/blog/type-i-vs-type-ii-errors.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ad94908b941e658dee47323d3dac13a7312e0785c4f93304a9c743a421495bb7.png",
     "width": 1672,

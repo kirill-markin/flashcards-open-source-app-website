@@ -82,6 +82,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     ru: "everyday-english-vocabulary-russian-speakers",
   },
   "english-vocabulary-polish-speakers": { pl: "english-everyday-vocabulary-polish-speakers" },
+  "turkish-greetings-polish-practice": { pl: "turkish-greetings-polish-speakers" },
   "english-word-meaning-in-context-practice": {
     "zh-hant": "english-context-vocabulary-traditional-chinese",
   },
