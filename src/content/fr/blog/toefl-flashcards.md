@@ -98,6 +98,8 @@ Les cartes utiles vous font produire la structure :
 
 Gardez au verso une seule réponse claire, ou un très petit nombre de réponses acceptables. Un e-mail entier est trop long pour une carte et se prête trop facilement à une évaluation vague.
 
+Pour vous entraîner à concéder un point à l’oral, essayez les [cartes pour nuancer un argument en anglais](/fr/catalog/packages/english-oral-concession-french-speakers/). Lisez la consigne en français, puis répondez à voix haute en anglais.
+
 Pour Write an Email et Write for an Academic Discussion, utilisez des questions de vérification plutôt que des textes complets à réciter :
 
 - À qui est-ce que je m’adresse, et quel ton convient ?

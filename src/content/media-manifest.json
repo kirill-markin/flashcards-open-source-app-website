@@ -2257,6 +2257,21 @@
     }
   },
   {
+    "publicPath": "/blog/english-oral-concession-french-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/49eebfe5f95b4a60ffbaa17246a8f86dadab34778b187d535dfbc385d688f2b1.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "49eebfe5f95b4a60ffbaa17246a8f86dadab34778b187d535dfbc385d688f2b1",
+    "bytes": 238638,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/7da8e01ec944946af2a4b283597f35576a75a471569cf2ab97cfd7396181a8cb.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "7da8e01ec944946af2a4b283597f35576a75a471569cf2ab97cfd7396181a8cb",
+      "bytes": 2666533
+    }
+  },
+  {
     "publicPath": "/blog/english-sentence-rewrite-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f0764dcca1c4c0cd7f6229ca22d21887beee53e8ea2bb80bc2ef7422db5cfc07.webp",
     "width": 1672,
