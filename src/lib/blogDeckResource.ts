@@ -251,6 +251,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     zh: "anatomical-directional-terms-zh",
     zu: "anatomical-directional-terms-zu",
   },
+  "lower-limb-bones-czech-latin-practice": { cs: "lower-limb-bones-czech-latin-flashcards" },
   "planes-of-movement": { en: "anatomical-planes-movements-flashcards" },
   "amino-acid-side-chain-chart": { en: "amino-acid-side-chain-properties-flashcards" },
   "cytoskeleton-structure-and-function": { en: "cytoskeleton-flashcards" },
