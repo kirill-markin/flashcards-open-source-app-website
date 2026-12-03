@@ -27,6 +27,8 @@ Start with *byiktub*, “he writes.” If she takes over the same weekly job, it
 
 To practice saying what you do yourself, try [changing everyday habits from “he” or “she” to “I”](/blog/lebanese-arabic-first-person-present-practice/). Recall more “I” forms from English cues with the [First-Person Present in Lebanese Arabic flashcards](/catalog/packages/lebanese-arabic-first-person-present-flashcards/).
 
+Try the same subject switch with a description. The [Lebanese Arabic adjective agreement flashcards](/catalog/packages/lebanese-arabic-adjective-agreement-flashcards/) let you practice choosing the form for one person or a group.
+
 “Come” needs its own pair. **جيت** (*jīt*) is “I came,” and **بجي** (*biji*) is “I come.” For “he came,” use **إجا** (*ija*). Here *j* sounds like the *s* in “measure,” *sh* as in “ship,” and *ḥ* is the deeper throat sound written ح. A bar over a vowel, as in *jīt*, marks a long vowel. [Lingualism’s pronunciation guide and Table 1](https://files.lingualism.com/samples/SAMPLE-Levantine-Arabic-Verbs-Lingualism.pdf)
 
 ## Ten scenes to try aloud

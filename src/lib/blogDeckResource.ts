@@ -60,6 +60,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "lebanese-arabic-first-person-present-practice": {
     en: "lebanese-arabic-first-person-present-flashcards",
   },
+  "lebanese-arabic-adjective-agreement-practice": {
+    en: "lebanese-arabic-adjective-agreement-flashcards",
+  },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
   "spanish-market-cafe-french-practice": { fr: "spanish-market-cafe-vocabulary-french-speakers" },
   "rioplatense-spanish-voseo-household": {
