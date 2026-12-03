@@ -4769,6 +4769,21 @@
     }
   },
   {
+    "publicPath": "/blog/kazakh-khanate-ent-history-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8479238184920b96db0dd7d58054eb4c36ceaf40f4986508714b983ab3ffe663.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "8479238184920b96db0dd7d58054eb4c36ceaf40f4986508714b983ab3ffe663",
+    "bytes": 289354,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/e8f673dfc8d83449fb76094d7e60f0c49f77f9801fc47b119b57b60dd3408d8a.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e8f673dfc8d83449fb76094d7e60f0c49f77f9801fc47b119b57b60dd3408d8a",
+      "bytes": 3102281
+    }
+  },
+  {
     "publicPath": "/blog/knowt-alternative-v2.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c8ba712331d732bef0e3aae481bd40502676ab3603447b19cd2422b54ac9ef8a.png",
     "width": 1536,

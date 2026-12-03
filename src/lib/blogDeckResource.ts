@@ -22,6 +22,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "real-vs-nominal-gdp-practice": { ru: "ege-social-studies-terms-flashcards-russian" },
   "ege-history-chronology-practice": { ru: "ege-history-dates-personalities-flashcards-russian" },
   "ege-history-match-events-and-years": { ru: "ege-history-dates-personalities-flashcards-russian" },
+  "kazakh-khanate-ent-history-practice": { ru: "kazakh-khanate-ent-history-russian" },
   "ege-word-stress-task-4-practice": { ru: "ege-2026-russian-orthoepy-flashcards" },
   "ege-word-stress-letter-yo": { ru: "ege-2026-russian-orthoepy-flashcards" },
   "meiji-diet-chronology-practice": { ja: "common-test-japanese-history-chronology-flashcards" },
