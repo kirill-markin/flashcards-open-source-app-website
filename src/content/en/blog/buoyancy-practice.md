@@ -141,6 +141,8 @@ Use this table to check which force changed between states. The release row uses
 
 When you revisit the worksheet, cover the answers and explain why the floating block has 11.76 N of buoyancy but the fully submerged block has 19.6 N. Then explain why lowering the dense sample farther doesn't change its scale reading. Those explanations check whether you're choosing the displaced volume and force balance for each situation.
 
+Between worksheet attempts, try the [buoyancy and Archimedes' principle flashcards](/catalog/packages/buoyancy-archimedes-principle-flashcards/) for short questions on the fraction submerged, apparent weight, and the force needed to hold an object underwater.
+
 The [AP Physics 1 flashcards in English](/catalog/packages/ap-physics-1-flashcards/) contain 400 cards, including floating equilibrium, fraction submerged, depth, and initial acceleration direction. Answering before revealing a card practices recall; spacing reviews over time helps long-term retention. Keep solving full problems too, because selecting forces and calculating displacement require more than recalling a formula. Kirill Markin owns Nibomo, which publishes this article and hosts the deck.
 
 *Created with AI assistance for research, drafting, and editing. The original worksheet's arithmetic was checked in Python using exact rational values. This is a worked mathematical model, not a physical experiment or independent human physics review. The illustration is AI-generated.*

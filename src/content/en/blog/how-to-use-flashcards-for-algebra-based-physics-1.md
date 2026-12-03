@@ -143,6 +143,8 @@ Try prompts such as:
 
 Put the condition in the prompt when a relationship is not universal. That small habit prevents a correct formula from becoming a wrong model.
 
+The [buoyancy flashcards](/catalog/packages/buoyancy-archimedes-principle-flashcards/) give you short prompts on which volume to use in Archimedes' principle and what determines whether an object floats, sinks, or is neutrally buoyant.
+
 ## Experiment cards should store decisions, not lab scripts
 
 Physics experiments ask you to connect a claim to measurements. Flashcards can keep those small decisions retrievable:
