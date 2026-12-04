@@ -88,6 +88,8 @@ This reconstruction uses exact group means. If the supplied means were rounded, 
 
 The same method combines success percentages: weight each percentage by the number of trials behind it. The [Simpson's paradox exercises](/blog/simpsons-paradox-practice/) show how changing subgroup shares can even reverse a comparison.
 
+With the [Simpson's paradox flashcards](/catalog/packages/simpsons-paradox-flashcards/), you can pool each team's counts and check whether the lead changes.
+
 ### Find a missing group size
 
 A group of 10 students has a mean of 72. A separate group has a mean of 84. Together their mean is 80. How many students are in the second group?
