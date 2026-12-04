@@ -11,6 +11,10 @@ keywords:
   - "التحضير للامتحان ببطاقات الذكاء الاصطناعي"
   - "كيفية استخدام FSRS للامتحانات"
   - "التكرار المتباعد للامتحانات"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1how-to-study-for-an-exam-with-fsrs.md"
 ---
 
 قبل الامتحان بتسعة عشر يومًا، يكون هذا من أسوأ الأوقات لاكتشاف أن أدواتك الدراسية المعتمدة على الذكاء الاصطناعي تتقن إنشاء البطاقات التعليمية أكثر بكثير مما تتقن مساعدتك على مراجعتها. فجأة صار لديك 420 بطاقة من ملاحظات المحاضرات، و160 بطاقة أخرى من ملف PDF، وخطة صادقة تقول: "سأنجز عددًا كبيرًا منها في عطلة نهاية الأسبوع."

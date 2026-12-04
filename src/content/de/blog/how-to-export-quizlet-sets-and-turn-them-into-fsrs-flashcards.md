@@ -11,6 +11,10 @@ keywords:
   - "Quizlet-Karteikarten herunterladen"
   - "Quizlet zu CSV"
   - "Quizlet zu Anki"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards.md"
 ---
 
 Wenn Quizlet die Schaltfläche **Exportieren** nicht anzeigt, prüfe zuerst zwei Dinge: Hast du das ursprüngliche Set erstellt, und verwendest du die Quizlet-Website? Nur der ursprüngliche Ersteller kann ein Set exportieren, und die Funktion gibt es ausschließlich auf der Website. Eine Kopie lässt sich nicht exportieren, selbst wenn sie inzwischen in deiner Bibliothek liegt.

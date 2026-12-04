@@ -13,6 +13,10 @@ keywords:
   - "التدرب على الخرائط المقطعية للجزء 107"
   - "بطاقات الطقس للجزء 107"
   - "صور الخرائط المضمّنة في UAG"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1faa-part-107-flashcards.md"
 ---
 
 تتضمن بعض أسئلة اختبار إدارة الطيران الفيدرالية (FAA) المعروف باسم Unmanned Aircraft General – Small (UAG) صور خرائط مضمّنة في السؤال نفسه. استخدم **بطاقات FAA للجزء 107** لاسترجاع رموز المجال الجوي ومفاهيم الطقس وقواعد التشغيل، ثم طبّق ما تعلّمته على مقتطفات من خرائط غير مألوفة.

@@ -13,6 +13,10 @@ keywords:
   - "ChatGPT flashcards MCP"
   - "MCP flashcard review"
   - "AI के साथ FSRS रिव्यू"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1ai-flashcard-tutor-due-cards.md"
 ---
 
 Claude से कहें कि आपके due कार्ड पर आपका quiz ले, और Nibomo connector उसे बस एक सवाल देता है: कार्ड की ID और front text। उस response में back होता ही नहीं। आप जवाब दे दें, तो tutor सेव किया हुआ जवाब लाता है, बताता है कि आपसे क्या छूट गया, और Again, Hard, Good या Easy को असली FSRS रिव्यू के रूप में दर्ज कर देता है। आपके phone के sync होने के बाद उस कार्ड की अगली due date पहले से तय मिलती है।

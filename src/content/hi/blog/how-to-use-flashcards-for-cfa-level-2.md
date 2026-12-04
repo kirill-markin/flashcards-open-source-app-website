@@ -12,6 +12,10 @@ keywords:
   - "CFA mock exam review"
   - "CFA के लिए spaced repetition"
   - "FSRS CFA study"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1how-to-use-flashcards-for-cfa-level-2.md"
 ---
 
 आप reading समझते हों, formula family पहचानते हों, फिर भी CFA Level II का सवाल छूट सकता है, क्योंकि vignette की सिर्फ एक लाइन पूरा setup बदल देती है। Pension adjustment ratio बदल देता है। Valuation assumption बदलते ही model में कौन-सा input लगना चाहिए, वह बदल जाता है। Ethics की एक detail tempting answer को गलत बना देती है।

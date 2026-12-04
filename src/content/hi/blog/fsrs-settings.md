@@ -13,6 +13,10 @@ keywords:
   - "FSRS Simulator"
   - "FSRS parameters optimize करें"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1fsrs-settings.md"
 ---
 
 Anki में **Desired retention** को 90% से 95% करना मामूली बदलाव लगता है। मगर इससे काम सिर्फ़ पाँच प्रतिशत नहीं बढ़ता। लक्ष्य बढ़ने पर FSRS को अंतराल छोटे करने पड़ते हैं, इसलिए पुराने कलेक्शन की रिव्यू कतार काफ़ी भारी हो सकती है। साथ में **Reschedule cards on change** चालू कर दिया, तो इस अतिरिक्त काम का एक हिस्सा तुरंत भी सामने आ सकता है।

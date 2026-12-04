@@ -11,6 +11,10 @@ keywords:
   - "FSRS समीक्षा-भार"
   - "spaced repetition कार्यभार"
   - "रोज़ नए कार्ड"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1how-many-new-flashcards-per-day.md"
 ---
 
 रविवार रात मैंने AI से एक अध्याय को करीब दो मिनट में 186 फ्लैशकार्ड में बदलवा दिया। यह तब तक बहुत प्रभावशाली लगा, जब तक मैंने यह नहीं सोचा कि अगले कुछ हफ्तों में मुझे उन सभी 186 कार्डों से बार-बार मिलना होगा, जैसे मैंने गलती से बहुत पढ़ाकू भेड़ियों का एक झुंड पाल लिया हो।

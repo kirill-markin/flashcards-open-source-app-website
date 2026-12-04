@@ -58,7 +58,7 @@ Si una tarjeta intenta enseñarte la palabra, el género, el plural, el pasado i
 
 Es la misma regla que hace mejores a las tarjetas genéricas:
 
-- [Cómo hacer mejores tarjetas didácticas en 2026](https://nibomo.com/blog/how-to-make-better-flashcards/)
+- [Cómo escribir preguntas y respuestas que se puedan repasar (en inglés)](/blog/how-to-make-better-flashcards/)
 
 Solo que los mazos de idiomas castigan las tarjetas sobrecargadas todavía más rápido.
 
@@ -174,7 +174,7 @@ Por eso creo que el orden útil es este:
 
 Si quieres profundizar más en la parte de programación, empieza aquí:
 
-- [FSRS vs SM-2 en 2026: ¿Qué algoritmo de repetición espaciada le ayuda a recordar más?](https://nibomo.com/blog/fsrs-vs-sm-2/)
+- [FSRS frente a SM-2 (en inglés)](/blog/fsrs-vs-sm-2/)
 - [¿Cuántas tarjetas didácticas nuevas por día en 2026?](https://nibomo.com/blog/how-many-new-flashcards-per-day/)
 
 ## La carga de repaso importa más que el tamaño del mazo

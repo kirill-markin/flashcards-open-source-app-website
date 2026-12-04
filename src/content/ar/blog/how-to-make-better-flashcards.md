@@ -214,7 +214,7 @@ keywords:
 إذا أردت فهم جانب الجدولة بمزيد من التفصيل، فابدأ من هنا:
 
 - [FSRS مقابل SM-2 في عام 2026](https://nibomo.com/blog/fsrs-vs-sm-2/)
-- [كم عدد Flashcards الجديدة يوميًا في عام 2026](https://nibomo.com/blog/how-many-new-flashcards-per-day/)
+- [كيف تحدد عدد البطاقات الجديدة يوميًا؟ (بالإنجليزية)](/blog/how-many-new-flashcards-per-day/)
 
 ## أسرع تعديل هو الحذف
 

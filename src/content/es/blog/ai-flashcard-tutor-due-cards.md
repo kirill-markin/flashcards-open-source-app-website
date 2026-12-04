@@ -13,6 +13,10 @@ keywords:
   - "flashcards MCP con ChatGPT"
   - "repaso de flashcards con MCP"
   - "repaso de FSRS con IA"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1ai-flashcard-tutor-due-cards.md"
 ---
 
 Pídele a Claude que te pregunte tus tarjetas pendientes y el conector de Nibomo le pasa una sola pregunta: el ID de una tarjeta y el texto del anverso. El reverso no viene incluido. Cuando contestas, el tutor trae la respuesta guardada, te dice qué se te escapó y registra Again, Hard, Good o Easy como un repaso de FSRS de verdad. En cuanto tu móvil se sincroniza, esa tarjeta ya tiene su próxima fecha de repaso.

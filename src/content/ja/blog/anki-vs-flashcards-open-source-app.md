@@ -11,6 +11,10 @@ keywords:
   - "オープンソース Anki 代替"
   - "FSRS フラッシュカードアプリ"
   - "セルフホスト型フラッシュカードアプリ"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ja~1blog~1anki-vs-flashcards-open-source-app.md"
 ---
 
 すでにAnkiにカードと復習履歴が蓄積されているなら、アプリ選びは見た目の好みより先に、データ移行の問題になります。Ankiなら、スケジュールデータとメディアを含めて、デッキ単位でもコレクション全体でもエクスポートできます。NibomoのWebアプリで**ライブラリ > インポート > Ankiからインポート**を使うと、`.apkg`または`.colpkg`をAIチャットに送れます。カードは新規として登録されるため、現在の復習キューは引き継がれません。

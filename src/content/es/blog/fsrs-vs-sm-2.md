@@ -11,6 +11,10 @@ keywords:
   - "es FSRS mejor que SM2"
   - "cambiar Anki a FSRS"
   - "algoritmo de repetición espaciada"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1fsrs-vs-sm-2.md"
 ---
 
 Anki te permite cambiar de planificador y conservar tus tarjetas y tu historial de repasos. La comparación **FSRS vs SM-2** plantea, por tanto, una cuestión práctica: cómo se elegirá la fecha del próximo repaso y si la nueva rutina encajará contigo.

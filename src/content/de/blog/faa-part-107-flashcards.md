@@ -13,6 +13,10 @@ keywords:
   - "Part 107 Übungen mit Sectional Charts"
   - "Part 107 Wetter-Lernkarten"
   - "UAG-Fragen mit eingebetteten Luftfahrtkarten"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1faa-part-107-flashcards.md"
 ---
 
 Einige Fragen in der FAA-Prüfung Unmanned Aircraft General – Small (UAG) enthalten eingebettete Abbildungen von Luftfahrtkarten. Mit **FAA-Part-107-Lernkarten** übst du, Luftraumsymbole, Wetterkonzepte und Betriebsvorschriften abzurufen. Wende dieses Wissen an Kartenausschnitten an, die du noch nicht kennst.

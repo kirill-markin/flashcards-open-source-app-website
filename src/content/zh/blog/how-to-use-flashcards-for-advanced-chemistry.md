@@ -13,6 +13,10 @@ keywords:
   - "化学长答题复习"
   - "化学间隔重复"
   - "化学错因修正"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1zh~1blog~1how-to-use-flashcards-for-advanced-chemistry.md"
 ---
 
 高中进阶化学里最容易反复出现的失误，通常不是“这题我从没见过”。更常见的情况是：公式表你记得，单元你记得，老师举过的例子你可能也记得，可一到做题，还是会选错关系，或者漏掉那个会直接改答案的细节。`K` 和 `Q` 搞混。把“强”和“浓”当成一回事。分不清滴定终点和化学计量点。电池表示法一复杂，就把氧化和还原看反。

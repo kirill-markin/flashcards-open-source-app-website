@@ -154,7 +154,7 @@ Auch FSRS rettet keine schlechte Karte.
 
 Der Algorithmus kann „Erkläre alle Verwendungen von por und para“ sehr genau einplanen, aber die Frage bleibt zu breit. Er kann eine mehrdeutige Übersetzung häufiger zeigen, doch mehr Wiederholungen machen die Frage nicht eindeutiger. Zuerst kommt die Qualität der Karte, danach die Planung.
 
-Mehr über den Scheduler erfährst du unter [Was ist FSRS?](/blog/what-is-fsrs/). Formuliere jede Frage so, dass du eine einzelne Antwort ohne Blick auf die Rückseite abrufen kannst.
+In den [Anki-Einstellungen für FSRS](/de/blog/fsrs-settings/) kannst du die gewünschte Behaltensquote festlegen. Formuliere jede Frage so, dass du eine einzelne Antwort ohne Blick auf die Rückseite abrufen kannst.
 
 ## Brauchst du einen Export für Duolingo-Karteikarten?
 

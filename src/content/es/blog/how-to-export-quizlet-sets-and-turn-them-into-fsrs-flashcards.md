@@ -11,6 +11,10 @@ keywords:
   - "descargar tarjetas de Quizlet"
   - "Quizlet a CSV"
   - "Quizlet a Anki"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards.md"
 ---
 
 Si no aparece el botón **Export** en Quizlet, comprueba primero dos cosas: ¿creaste el set original y estás usando la web de Quizlet? Solo el creador original puede exportarlo, y la función no está disponible en la app móvil. Las copias tampoco se pueden exportar, aunque ya aparezcan en tu biblioteca.

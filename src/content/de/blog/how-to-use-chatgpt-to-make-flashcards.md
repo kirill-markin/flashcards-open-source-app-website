@@ -231,7 +231,7 @@ Einfache Blöcke aus Vorder- und Rückseite lassen sich leicht prüfen und in di
 
 Die gehostete Nibomo-App bietet einen KI-Chat mit Dateianhängen; gespeicherte Karten haben getrennte Felder für Vorder- und Rückseite. Du prüfst den vorgeschlagenen Inhalt und entscheidest, was gespeichert wird. Du kannst dort den gesamten Ablauf zur Quellenprüfung durchführen oder die genehmigte ChatGPT-Ausgabe in den Karteneditor kopieren. Die [Funktionsübersicht](/de/features/) zeigt die aktuellen Produktbereiche.
 
-Wenn Codex oder ein anderer MCP-Client genehmigte Karten direkt speichern soll, nutze den separaten [Lernablauf mit ChatGPT und Codex](/de/blog/how-to-use-chatgpt-codex-for-studying/) und die [Dokumentation zum MCP-Connector](/de/docs/mcp-connector/). Diese Einrichtung braucht eigene Sicherheits- und Genehmigungsprüfungen; sie muss hier nicht wiederholt werden. Geh nicht davon aus, dass ein normaler ChatGPT-Chat direkten Zugriff auf deine Karteikartensammlung hat.
+Wenn Codex oder ein anderer MCP-Client genehmigte Karten direkt speichern soll, richte den Zugriff und die Schreibfreigaben mit der [Dokumentation zum MCP-Connector](/de/docs/mcp-connector/) ein. Ein normaler ChatGPT-Chat hat dadurch noch keinen Zugriff auf deine Sammlung.
 
 ## Nach ChatGPT beginnt die Wiederholungsplanung
 

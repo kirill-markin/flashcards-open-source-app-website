@@ -12,6 +12,10 @@ keywords:
   - "مراجعة الاختبارات التجريبية CFA"
   - "التكرار المتباعد لـ CFA"
   - "FSRS لمذاكرة CFA"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1how-to-use-flashcards-for-cfa-level-2.md"
 ---
 
 قد تكون قرأت الفصل وفهمت عائلة الصيغة، ومع ذلك تخطئ في سؤال CFA Level II لأن سطرًا واحدًا في الحالة غيّر إعداد السؤال كله. تعديل في المعاشات يغيّر النسبة. وافتراض في التقييم يبدّل المُدخل الصحيح في النموذج. وتفصيل أخلاقي واحد يحوّل الإجابة المغرية إلى إجابة خاطئة.

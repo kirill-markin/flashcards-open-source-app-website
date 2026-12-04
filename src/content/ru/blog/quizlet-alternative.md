@@ -13,6 +13,10 @@ keywords:
   - "приложение для карточек с FSRS"
   - "приложение для карточек офлайн"
   - "self-hosted приложение для карточек"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1quizlet-alternative.md"
 ---
 
 **Альтернатива Quizlet с открытым исходным кодом** может заменить ежедневную очередь повторений. Но она не обязательно заменит режимы Learn и Test или библиотеку публичных наборов Quizlet. В этом главный нюанс [Nibomo](/features/): здесь есть документированный планировщик FSRS-6, локальное сохранение изменений в браузере и на мобильных устройствах с последующей синхронизацией и возможность самостоятельного развертывания по лицензии MIT. Однако это не Quizlet с открытым кодом.

@@ -11,6 +11,10 @@ keywords:
   - "بطاقات Codex عبر MCP"
   - "تطبيق ChatGPT لسطح المكتب وMCP"
   - "سير الدراسة باستخدام ChatGPT وCodex"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1how-to-use-chatgpt-codex-for-studying.md"
 ---
 
 بالأمس، سألني ChatGPT لماذا يؤدي ازدياد حجم العينة عادةً إلى تضييق فترة الثقة. أجبت بثلاث جمل واثقة، ونجحت بطريقة ما في تجنب عبارة «الخطأ المعياري». كانت هذه الفجوة تستحق الحفظ. أما بقية حديثنا عن الإحصاء، فكان يمكن أن يبقى في المحادثة.

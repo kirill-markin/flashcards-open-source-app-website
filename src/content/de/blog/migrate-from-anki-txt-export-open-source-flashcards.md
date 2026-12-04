@@ -146,7 +146,7 @@ Mit dieser kurzen Notiz lässt sich die Migration wiederholen. Zugleich hast du 
 
 Die letzte Zeile hat die größten Folgen. Karteninhalte und Lernplanung sind zwei getrennte Dinge. Ein erfolgreicher **Anki-TXT-Export** kann die Kartentexte bewahren und trotzdem den Lernstand jeder Karte zurücksetzen.
 
-Nur weil zwei Apps Scheduler aus derselben Familie verwenden, sind ihre Kartenverläufe noch lange nicht austauschbar. Aus bloßem Frage-und-Antwort-Text kann ein Zielsystem weder deine bisherigen Fälligkeitstermine noch Stabilität, Schwierigkeit oder Wiederholungsereignisse ableiten. Wenn dir dieser Verlauf wichtig ist, lies nach, [was FSRS speichert und berechnet](/de/blog/what-is-fsrs/), bevor du dich für einen Neustart entscheidest.
+Nur weil zwei Apps Scheduler aus derselben Familie verwenden, sind ihre Kartenverläufe noch lange nicht austauschbar. Aus bloßem Frage-und-Antwort-Text kann ein Zielsystem weder deine bisherigen Fälligkeitstermine noch Stabilität, Schwierigkeit oder Wiederholungsereignisse ableiten. Wenn dir dieser Verlauf wichtig ist, lies im [englischen FSRS-Leitfaden](/blog/what-is-fsrs/) nach, welche Schätzwerte der Scheduler aus deinen Antworten ableitet.
 
 ## Führe im Zielsystem einen reversiblen Test durch
 

@@ -11,6 +11,10 @@ keywords:
   - "локальная база знаний RemNote"
   - "экспорт RemNote"
   - "альтернатива RemNote с открытым исходным кодом"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1is-remnote-open-source.md"
 ---
 
 Открыт ли исходный код RemNote? **Нет — если речь об основном приложении.** По состоянию на 21 августа 2026 года RemNote не публикует исходный код основного клиента или сервера как проект под лицензией открытого ПО.

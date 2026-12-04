@@ -13,6 +13,10 @@ keywords:
   - "متى أختار Hard"
   - "تقييمات مراجعة البطاقات"
   - "مراجعة البطاقات بزرين"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1again-vs-hard-fsrs-flashcards.md"
 ---
 
 تقلب البطاقة، فترى الإجابة التي لم تستطع استحضارها قبل خمس ثوانٍ. تبدو مألوفة تمامًا. يبدو زر `Again` قاسيًا، بينما يعرض `Hard` فاصل مراجعة تالٍ أقل إيلامًا. ويبدأ مؤشر الفأرة بالمساومة.

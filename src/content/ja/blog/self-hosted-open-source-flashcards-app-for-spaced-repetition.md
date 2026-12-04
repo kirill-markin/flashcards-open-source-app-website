@@ -11,6 +11,10 @@ keywords:
   - "Anki 代替"
   - "Quizlet 代替"
   - "AI フラッシュカード"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ja~1blog~1self-hosted-open-source-flashcards-app-for-spaced-repetition.md"
 ---
 
 Nibomoはセルフホストできます。アプリケーションとインフラの全コードがMITライセンスでオープンソースとして公開されています。開発用に各サービスをローカルで動かすことも、リポジトリで文書化された本番スタックをAWSへデプロイすることもできます。インフラを自分で運用したくない場合は、引き続き[ホスト版アプリ](https://app.nibomo.com/)を利用できます。

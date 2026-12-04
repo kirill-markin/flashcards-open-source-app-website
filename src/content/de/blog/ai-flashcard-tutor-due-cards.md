@@ -13,6 +13,10 @@ keywords:
   - "ChatGPT Flashcards MCP"
   - "Karteikarten per MCP wiederholen"
   - "FSRS-Wiederholung mit KI"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1ai-flashcard-tutor-due-cards.md"
 ---
 
 Soll Claude dich deine fälligen Karten abfragen, liefert der Nibomo-Connector genau eine Frage: eine Karten-ID und den Text der Vorderseite. Die Rückseite steckt nicht darin. Sobald du geantwortet hast, holt der Tutor die gespeicherte Antwort, sagt dir, was dir gefehlt hat, und speichert Again, Hard, Good oder Easy als echte FSRS-Wiederholung. Synchronisiert dein Smartphone danach, hat die Karte dort schon ihren nächsten Fälligkeitstermin.

@@ -12,6 +12,10 @@ keywords:
   - "CFA 模考复盘"
   - "CFA 间隔重复"
   - "FSRS CFA 备考"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1zh~1blog~1how-to-use-flashcards-for-cfa-level-2.md"
 ---
 
 你可能已经学过那篇 reading，也记得那组公式，但在 CFA Level II 里还是会丢分，只因为 vignette 里有一句话把整道题的设定都改了。养老金调整会把比率方向带偏。某个估值假设会决定模型里到底该填哪个输入项。某个 ethics 细节，会让那个看起来最顺手的答案瞬间变成错项。

@@ -14,6 +14,10 @@ keywords:
   - "ASVAB 技術サブテスト"
   - "Arithmetic Reasoning フラッシュカード"
   - "Mathematics Knowledge フラッシュカード"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ja~1blog~1asvab-flashcards.md"
 ---
 
 ASVABは10のテストで構成されています。ただし、入隊資格の判定に使うAFQTの算出対象は、Word Knowledge、Paragraph Comprehension、Arithmetic Reasoning、Mathematics Knowledgeの4科目だけです。ASVAB全体の得点は、志願者を軍の職種別に分類する際にも使われます。すべてを「ASVAB」という巨大なデッキ一つにまとめると、この違いが見えなくなります。

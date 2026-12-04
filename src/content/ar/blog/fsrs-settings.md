@@ -13,6 +13,10 @@ keywords:
   - "محاكي FSRS"
   - "تحسين معاملات FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1fsrs-settings.md"
 ---
 
 قد يبدو رفع **Desired retention** (الاحتفاظ المستهدف) في Anki من 90% إلى 95% تعديلًا بسيطًا. لكن عبء العمل لن يزيد خمسة بالمئة فحسب. كلما ارتفع الهدف، اضطر FSRS إلى تقصير الفواصل بين المراجعات، وقد تصبح قائمة المراجعة في مجموعة ذات سجل طويل أثقل بكثير. وإذا فعّلت **Reschedule cards on change** أيضًا، فقد يظهر جزء من هذا العبء فورًا.

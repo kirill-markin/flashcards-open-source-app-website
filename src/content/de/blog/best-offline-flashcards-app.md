@@ -73,7 +73,7 @@ Normale Änderungen an Notizen und Wiederholungen werden später meist zusammeng
 
 [Quizlets offizielle Offline-Anleitung](https://help.quizlet.com/hc/en-us/articles/360030565412-Studying-offline-with-Quizlet-mobile-apps) verspricht Offline-Lernen nur in den iOS- und Android-Apps. Sie nennt Flashcards und Match als Offline-Lernmodi. Die Apps speichern automatisch acht zuletzt verwendete Lernsets und lassen dich weitere herunterladen. Offline vorgenommene Änderungen werden später veröffentlicht; der Lernfortschritt wird synchronisiert, nachdem du die Verbindung wiederhergestellt und die App aktualisiert hast.
 
-Mit entsprechender Vorbereitung ist das ein praktischer Reisemodus. Es ist kein Versprechen für die gesamte Bibliothek, und die Hilfeseite dokumentiert nicht vollständig, wie sich jede Art von Bild oder Audio verhält. Die ausführliche Anleitung zu [Quizlet offline](/blog/does-quizlet-work-offline/) führt dich durch die genauen Download-Prüfungen, ohne sie hier noch einmal zu wiederholen.
+Mit entsprechender Vorbereitung ist das ein praktischer Reisemodus. Die Hilfeseite verspricht weder die ganze Bibliothek noch, dass jedes Bild und jeder Ton offline bereitsteht. Prüfe beides vor der Abreise mit den Sets, die du mitnehmen willst.
 
 ### RemNote: starke installierte Apps, uneinheitliche Medienverfügbarkeit
 

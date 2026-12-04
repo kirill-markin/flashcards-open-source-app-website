@@ -11,6 +11,10 @@ keywords:
   - "FSRS algorithm"
   - "Anki FSRS"
   - "desired retention"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1what-is-fsrs.md"
 ---
 
 आप एक फ़्लैशकार्ड देखते हैं, थोड़ी कोशिश के बाद जवाब याद आ जाता है और आप Good दबाते हैं। वह कार्ड कुछ समय के लिए गायब हो जाता है। दूसरे कार्ड पर Again दबाते ही वह काफ़ी जल्दी लौट आता है। FSRS को नहीं पता कि एक जवाब शरीर रचना से जुड़ा था और दूसरा स्पैनिश से। वह सिर्फ़ समय, कार्ड की मौजूदा memory state और आपकी चुनी rating देखता है।

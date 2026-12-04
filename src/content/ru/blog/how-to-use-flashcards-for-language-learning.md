@@ -241,7 +241,7 @@ keywords:
 
 Если вы еще и сравниваете более широкие варианты продуктов, ближе всего сюда подходят такие материалы:
 
-- [Альтернатива Quizlet в 2026 году](https://nibomo.com/blog/quizlet-alternative/)
+- [Чем отличаются Quizlet и Nibomo (на английском)](/blog/quizlet-alternative/)
 - [Лучшее офлайн-приложение для карточек в 2026 году](https://nibomo.com/blog/best-offline-flashcards-app/)
 
 ## Так как же использовать карточки для изучения языка в 2026 году?

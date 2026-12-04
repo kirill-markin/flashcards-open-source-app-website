@@ -11,6 +11,10 @@ keywords:
   - "Claude ट्यूटर"
   - "Claude फ़्लैशकार्ड"
   - "Claude Learning Mode"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1how-to-use-claude-for-studying.md"
 ---
 
 अगर आप जानना चाहते हैं कि **पढ़ाई के लिए Claude का इस्तेमाल कैसे करें**, तो अपने कोर्स के नोट्स के एक छोटे हिस्से से शुरुआत करें। जाँचें कि नोट्स किन बातों की पुष्टि करते हैं और मदद देखने से पहले याददाश्त से एक-एक सवाल का जवाब दें। सुधार जाँचें, फिर उन कमज़ोरियों को सेव करें जिनका दोबारा अभ्यास चाहिए। इस आखिरी काम के लिए मैं [Claude के Nibomo प्लगइन](https://claude.ai/customize/plugins/id/d8c1028d-4318-4da5-8514-1ed3e0b9a09e%40anthropic-plugin-directory) की सलाह देता हूँ: इससे Claude को फ़्लैशकार्ड बनाने, तय समय पर कार्डों का रिव्यू कराने और उलझाने वाले कार्ड सुधारने के वर्कफ़्लो मिलते हैं।

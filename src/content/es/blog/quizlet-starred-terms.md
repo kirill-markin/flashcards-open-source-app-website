@@ -50,7 +50,7 @@ La tabla muestra seis fichas ficticias de una unidad de estudio para un curso de
 
 En este ejemplo, practica A y B y deja las correcciones de D y E como tareas aparte. C puede esperar al repaso general porque recordaste la respuesta. F queda fuera porque pertenece a una unidad posterior.
 
-Deja una nota breve, como «Ficha D. Añadir una frase con *light*» o «Ficha E. Comprobar la hoja actualizada de la prueba». Si no puedes editar la unidad de estudio, guarda la versión corregida en tus apuntes y practica con ellos. Si te cuesta concretar una pregunta, consulta la [guía para hacer mejores fichas de estudio](/es/blog/how-to-make-better-flashcards/).
+Deja una nota breve, como «Ficha D. Añadir una frase con *light*» o «Ficha E. Comprobar la hoja actualizada de la prueba». Si no puedes editar la unidad de estudio, guarda la versión corregida en tus apuntes y practica con ellos. Si te cuesta concretar una pregunta, elige una sola palabra, acepción o construcción que quieras recordar. Deja el resto para otra ficha.
 
 ## Comprueba una ficha que debe aparecer y otra que debe quedar fuera
 

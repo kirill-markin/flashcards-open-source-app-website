@@ -10,6 +10,10 @@ keywords:
   - "هل يعمل AnkiDroid دون إنترنت"
   - "مزامنة Anki بعد عودة الاتصال"
   - "هل يعمل AnkiWeb دون إنترنت"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1does-anki-work-offline.md"
 ---
 
 لا يحتاج Anki إلى الاتصال بخادم كي يعرض بطاقتك التالية. **في 2026، تعمل تطبيقات Anki المثبّتة دون اتصال بالإنترنت:** تطبيق Anki على Windows وmacOS وLinux، وAnkiMobile على iPhone وiPad، وAnkiDroid على Android. يحتفظ كل تطبيق بالمجموعة على الجهاز نفسه، لذا يمكنك مراجعة البطاقات وإنشاء الملاحظات وإجراء التعديلات المعتادة من دون إنترنت.

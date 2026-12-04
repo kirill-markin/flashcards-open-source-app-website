@@ -13,6 +13,10 @@ keywords:
   - "práctica con cartas seccionales para la Parte 107"
   - "flashcards de meteorología para la Parte 107"
   - "imágenes de cartas integradas en preguntas UAG"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1faa-part-107-flashcards.md"
 ---
 
 Algunas preguntas del examen Unmanned Aircraft General – Small (UAG) de la FAA incluyen imágenes de cartas dentro del propio enunciado. Usa **flashcards de la Parte 107 de la FAA** para recordar símbolos del espacio aéreo, conceptos meteorológicos y reglas operativas, y aplica lo aprendido a fragmentos de cartas que aún no conozcas.

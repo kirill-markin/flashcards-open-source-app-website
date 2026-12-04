@@ -111,4 +111,4 @@ Revisa también varios pares de término y respuesta que parezcan correctos. Que
 
 Quizlet también describe la creación de tarjetas con ayuda de IA a partir del material que proporciones en su [guía sobre la creación con IA](https://quizlet.com/content/create-flashcards-from-words-and-definitions-with-quizlet-ai). También tendrás que revisar el contenido de las tarjetas generadas. Si ya tienes una lista de términos y definiciones terminada, la importación estructurada te permite comprobar que se han transferido las parejas tal como las escribiste.
 
-Convierte los párrafos de tus apuntes en preguntas concretas y respuestas breves antes de preparar el texto para importar. ¿Quieres trasladar un conjunto en sentido contrario? Consulta la [guía para exportar desde Quizlet](/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/).
+Convierte los párrafos de tus apuntes en preguntas concretas y respuestas breves antes de preparar el texto para importar. Si necesitas sacar un set de Quizlet, consulta la [guía de exportación en inglés](/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/).

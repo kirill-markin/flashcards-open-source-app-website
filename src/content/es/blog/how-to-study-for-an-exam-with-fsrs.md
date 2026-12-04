@@ -11,6 +11,10 @@ keywords:
   - "preparación de exámenes con flashcards e IA"
   - "cómo usar FSRS para exámenes"
   - "repetición espaciada para exámenes"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1how-to-study-for-an-exam-with-fsrs.md"
 ---
 
 Descubrir diecinueve días antes de un examen que tu sistema de estudio con IA es mucho mejor creando flashcards que consiguiendo que las repases es una mala sorpresa. De repente tienes 420 tarjetas sacadas de apuntes, otras 160 de un PDF y un plan muy sincero de "ya haré mucho este fin de semana".

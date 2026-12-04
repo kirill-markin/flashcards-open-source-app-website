@@ -11,6 +11,10 @@ keywords:
   - "альтернатива Anki"
   - "альтернатива Quizlet"
   - "карточки с ИИ"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1self-hosted-open-source-flashcards-app-for-spaced-repetition.md"
 ---
 
 Да, Nibomo можно развернуть на собственной инфраструктуре. Весь код приложения и инфраструктуры открыт по лицензии MIT. Сервисы можно запустить локально для разработки или развернуть в AWS описанный в документации рабочий стек из репозитория. Если вы не хотите управлять инфраструктурой, по-прежнему доступно [облачное приложение](https://app.nibomo.com/).

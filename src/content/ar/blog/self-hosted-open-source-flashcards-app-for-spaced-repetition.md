@@ -11,6 +11,10 @@ keywords:
   - "بديل Anki"
   - "بديل Quizlet"
   - "بطاقات تعليمية بالذكاء الاصطناعي"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1self-hosted-open-source-flashcards-app-for-spaced-repetition.md"
 ---
 
 نعم، يمكن استضافة Nibomo ذاتيًا. فالشيفرة الكاملة للتطبيق والبنية التحتية مفتوحة المصدر بموجب ترخيص MIT. يمكنك تشغيل الخدمات محليًا لأغراض التطوير أو نشر مكدس الإنتاج الموثق في المستودع على AWS. وإذا كنت لا تريد تشغيل البنية التحتية بنفسك، يظل [التطبيق المستضاف](https://app.nibomo.com/) متاحًا.

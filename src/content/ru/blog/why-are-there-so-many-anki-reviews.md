@@ -12,6 +12,10 @@ keywords:
   - "desired retention anki"
   - "новые карточки и повторения anki"
   - "как уменьшить повторения anki"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1why-are-there-so-many-anki-reviews.md"
 ---
 
 Во вторник я открыл колоду, которая обычно дает мне около 140 повторений, и увидел 487. Та же колода. Та же тема. Тот же телефон. Изменилось только выражение лица.

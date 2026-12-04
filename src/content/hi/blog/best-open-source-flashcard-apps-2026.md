@@ -12,6 +12,10 @@ keywords:
   - "ऑफ़लाइन फ़्लैशकार्ड ऐप"
   - "Anki का ओपन सोर्स विकल्प"
   - "FOSS फ़्लैशकार्ड"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1best-open-source-flashcard-apps-2026.md"
 ---
 
 2026 में भी ज़्यादातर लोगों के लिए Anki सबसे अच्छा ओपन-सोर्स फ़्लैशकार्ड ऐप है। चुनाव तब पेचीदा होता है, जब “ओपन सोर्स” आपकी इकलौती अनिवार्य शर्त न हो।

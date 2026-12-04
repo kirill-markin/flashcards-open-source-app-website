@@ -13,6 +13,10 @@ keywords:
   - "cuándo pulsar Hard"
   - "valoraciones de repaso de flashcards"
   - "repaso de flashcards con dos botones"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1again-vs-hard-fsrs-flashcards.md"
 ---
 
 Das la vuelta a una tarjeta y ves la respuesta que no pudiste recordar hace cinco segundos. Ahora te resulta totalmente familiar. `Again` parece demasiado severo. `Hard` ofrece un intervalo siguiente menos doloroso. Tu cursor empieza a negociar.

@@ -106,7 +106,7 @@ Wenn dir ein Quizlet-Set wichtig ist, exportiere es also, solange es noch:
 
 Warte nicht bis zu dem Abend, an dem du migrieren willst. Warte nicht, bis du vergessen hast, welche Sets kopiert waren. Und geh nicht davon aus, dass Screenshots ein echtes Backup-Format sind.
 
-Deshalb gibt es im Repo bereits einen eigenen Leitfaden zum [Exportieren von Quizlet-Sets und Umwandeln in FSRS-Flashcards](/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/). Der Export-Schritt ist nicht glamourös, aber er entscheidet darüber, ob du später wirklich einen sauberen Ausweg hast.
+Der [englische Leitfaden zum Quizlet-Export](/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/) zeigt, wie du den Text sicherst und Trennzeichen prüfst, bevor du Karten importierst. Bewahre den unveränderten Export getrennt von deiner Arbeitskopie auf.
 
 ## Klartext ist das am meisten unterschätzte Flashcards-Backup
 
