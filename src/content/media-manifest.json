@@ -1606,6 +1606,21 @@
     "bytes": 116473
   },
   {
+    "publicPath": "/blog/claude-oral-exam-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/7bbf2fb72ac028b0a33bcd511fefc7a1abb6f8372875e88bb3aafa3f69791439.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "7bbf2fb72ac028b0a33bcd511fefc7a1abb6f8372875e88bb3aafa3f69791439",
+    "bytes": 142324,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/633a9e822da8151c7453f7172bd1d33750c8663b692cc9269e3f867c9135767e.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "633a9e822da8151c7453f7172bd1d33750c8663b692cc9269e3f867c9135767e",
+      "bytes": 2307001
+    }
+  },
+  {
     "publicPath": "/blog/cloze-deletion-vs-basic-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/deb95251f472dbbfc3fe74c37d59658631bd46b9d626fc8d07eab8d99b9b1692.png",
     "width": 1672,
