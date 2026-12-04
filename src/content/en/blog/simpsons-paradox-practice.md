@@ -155,4 +155,6 @@ If you averaged percentages without checking counts, save a short prompt: “Wha
 
 Make one focused card from a recurring mistake. Keep the full count tables for written practice. On your next attempt, hide the percentage columns in the repair example and rebuild the rates, weights, and claim from the counts.
 
+Try the [Simpson's paradox flashcards](/catalog/packages/simpsons-paradox-flashcards/) for short problems on spotting reversals and comparing teams with the same subgroup weights. Work out each answer before flipping the card to see the calculation or explanation.
+
 *Production note: AI assisted with research and writing, including two AI editorial passes and arithmetic verification. The invented examples were checked with exact fraction arithmetic in CPython 3.14.7. The illustration was AI-generated.*
