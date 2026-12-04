@@ -13,6 +13,10 @@ keywords:
   - "Part 107 セクショナルチャート 練習"
   - "Part 107 気象 フラッシュカード"
   - "UAG 埋め込みチャート画像"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ja~1blog~1faa-part-107-flashcards.md"
 ---
 
 FAAのUnmanned Aircraft General – Small（UAG）試験では、一部の問題にチャート画像が直接表示されます。**FAA Part 107フラッシュカード**で空域記号、気象の概念、運航規則をすぐ思い出せるようにし、初めて見るチャートの一部分でも、その知識を使えるように練習しましょう。

@@ -1,0 +1,733 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-04",
+  "action": "retire",
+  "baseline": {
+    "website_sha": "5901f9e472cdee5634b44e50630673eb6a6a87e2",
+    "app_sha": "55b7b777437e11941a5b4b46c25753ae73575a4c",
+    "deployed_admin_sha": "483ebfc6ce6e108a036451ddf102860d0c3653de",
+    "deployed_admin_query_files_identical": true
+  },
+  "policy": {
+    "minimum_age_days": 90,
+    "keep_search_clicks": 3,
+    "keep_engaged_visitor_days": 2,
+    "impressions": "diagnostic"
+  },
+  "age_basis": "Later of declared publication and first appearance in followed Git history.",
+  "search_window": {
+    "from": "2026-10-04",
+    "through": "2026-12-02",
+    "days_per_property": 60,
+    "latest": {
+      "new": "2026-12-02",
+      "old": "2026-12-02"
+    },
+    "properties": [
+      "sc-domain:nibomo.com",
+      "sc-domain:flashcards-open-source-app.com"
+    ],
+    "gaps": [],
+    "unmapped_positives": 0,
+    "unmapped_observation": "Two impressions and zero clicks on the older Hindi AP Chemistry path. The current Hindi rewrite was added as a separate source.",
+    "definition": "Page-level Web Search clicks and impressions, including anonymized rows and verified old-domain and slug aliases."
+  },
+  "engagement_window": {
+    "from": "2026-10-05",
+    "through": "2026-12-04",
+    "complete_through": "2026-12-03",
+    "complete_days": 60,
+    "queried_at_utc": "2026-12-04T21:55:55.805107+00:00",
+    "attribution_baseline": "2026-09-24",
+    "page_read_signal_from_utc": "2026-10-19T21:06:34Z",
+    "current_day_partial": true,
+    "gaps": [],
+    "unattributed_blog_views": 0,
+    "exclusions_refresh_verified_at_utc": "2026-12-04T21:50:36.036Z",
+    "definition": "Whole-site qualification uses a page view and at least two accepted facts. Article counts deduplicate each cohort, visitor and UTC date across verified aliases.",
+    "limitations": "Earlier single-page reads cannot be reconstructed before the October 19 visible-time and interaction signal. The final UTC day is partial."
+  },
+  "material_use": {
+    "scope": "Current localized article copy, project placement records, recent website publication and deck-link diffs, indexed public backlinks, and current public catalog descriptions. The only post-audit merge added the German Anki recovery guide without a link to this set.",
+    "catalog_snapshot_generated_at": "2026-12-03T23:37:38.663Z",
+    "catalog_description_links": 0,
+    "surviving_authored_links_repaired": 58,
+    "surviving_articles_repaired": 46
+  },
+  "approval": {
+    "approved_urls": 73,
+    "retire": 73,
+    "withdraw": 0,
+    "blocked": 0,
+    "already_retired": 940
+  },
+  "families": {
+    "again-vs-hard-fsrs-flashcards": {
+      "retired_here": [
+        "/ar/blog/again-vs-hard-fsrs-flashcards/",
+        "/de/blog/again-vs-hard-fsrs-flashcards/",
+        "/es/blog/again-vs-hard-fsrs-flashcards/",
+        "/hi/blog/again-vs-hard-fsrs-flashcards/"
+      ],
+      "live_siblings": [
+        "/blog/again-vs-hard-fsrs-flashcards/",
+        "/ja/blog/again-vs-hard-fsrs-flashcards/",
+        "/zh/blog/again-vs-hard-fsrs-flashcards/"
+      ]
+    },
+    "ai-flashcard-tutor-due-cards": {
+      "retired_here": [
+        "/ar/blog/ai-flashcard-tutor-due-cards/",
+        "/blog/ai-flashcard-tutor-due-cards/",
+        "/de/blog/ai-flashcard-tutor-due-cards/",
+        "/es/blog/ai-flashcard-tutor-due-cards/",
+        "/hi/blog/ai-flashcard-tutor-due-cards/",
+        "/ja/blog/ai-flashcard-tutor-due-cards/",
+        "/ru/blog/ai-flashcard-tutor-due-cards/"
+      ],
+      "live_siblings": [
+        "/zh/blog/ai-flashcard-tutor-due-cards/"
+      ]
+    },
+    "anki-vs-flashcards-open-source-app": {
+      "retired_here": [
+        "/ja/blog/anki-vs-flashcards-open-source-app/",
+        "/ru/blog/anki-vs-flashcards-open-source-app/"
+      ],
+      "live_siblings": [
+        "/blog/anki-vs-flashcards-open-source-app/",
+        "/zh/blog/anki-vs-flashcards-open-source-app/"
+      ]
+    },
+    "asvab-flashcards": {
+      "retired_here": [
+        "/ja/blog/asvab-flashcards/"
+      ],
+      "live_siblings": [
+        "/blog/asvab-flashcards/",
+        "/es/blog/asvab-flashcards/",
+        "/zh/blog/asvab-flashcards/"
+      ]
+    },
+    "best-anki-alternatives": {
+      "retired_here": [
+        "/ar/blog/best-anki-alternatives/",
+        "/hi/blog/best-anki-alternatives/"
+      ],
+      "live_siblings": [
+        "/bg/blog/best-anki-alternatives/",
+        "/blog/best-anki-alternatives/",
+        "/bn/blog/best-anki-alternatives/",
+        "/ca/blog/best-anki-alternatives/",
+        "/cs/blog/best-anki-alternatives/",
+        "/da/blog/best-anki-alternatives/",
+        "/de/blog/best-anki-alternatives/",
+        "/el/blog/best-anki-alternatives/",
+        "/es/blog/best-anki-alternatives/",
+        "/et/blog/best-anki-alternatives/",
+        "/fa/blog/best-anki-alternatives/",
+        "/fi/blog/best-anki-alternatives/",
+        "/fr/blog/best-anki-alternatives/",
+        "/gu/blog/best-anki-alternatives/",
+        "/he/blog/best-anki-alternatives/",
+        "/hr/blog/best-anki-alternatives/",
+        "/hu/blog/best-anki-alternatives/",
+        "/id/blog/best-anki-alternatives/",
+        "/is/blog/best-anki-alternatives/",
+        "/it/blog/best-anki-alternatives/",
+        "/ja/blog/best-anki-alternatives/",
+        "/kn/blog/best-anki-alternatives/",
+        "/ko/blog/best-anki-alternatives/",
+        "/lt/blog/best-anki-alternatives/",
+        "/lv/blog/best-anki-alternatives/",
+        "/ml/blog/best-anki-alternatives/",
+        "/mr/blog/best-anki-alternatives/",
+        "/nb/blog/best-anki-alternatives/",
+        "/nl/blog/best-anki-alternatives/",
+        "/pa/blog/best-anki-alternatives/",
+        "/pl/blog/best-anki-alternatives/",
+        "/pt/blog/best-anki-alternatives/",
+        "/ro/blog/best-anki-alternatives/",
+        "/ru/blog/best-anki-alternatives/",
+        "/sk/blog/best-anki-alternatives/",
+        "/sl/blog/best-anki-alternatives/",
+        "/sv/blog/best-anki-alternatives/",
+        "/sw/blog/best-anki-alternatives/",
+        "/ta/blog/best-anki-alternatives/",
+        "/te/blog/best-anki-alternatives/",
+        "/th/blog/best-anki-alternatives/",
+        "/tr/blog/best-anki-alternatives/",
+        "/uk/blog/best-anki-alternatives/",
+        "/ur/blog/best-anki-alternatives/",
+        "/vi/blog/best-anki-alternatives/",
+        "/zh/blog/best-anki-alternatives/",
+        "/zu/blog/best-anki-alternatives/"
+      ]
+    },
+    "best-offline-flashcards-app": {
+      "retired_here": [
+        "/ar/blog/best-offline-flashcards-app/"
+      ],
+      "live_siblings": [
+        "/blog/best-offline-flashcards-app/",
+        "/de/blog/best-offline-flashcards-app/",
+        "/es/blog/best-offline-flashcards-app/",
+        "/ja/blog/best-offline-flashcards-app/",
+        "/ru/blog/best-offline-flashcards-app/",
+        "/zh/blog/best-offline-flashcards-app/"
+      ]
+    },
+    "best-open-source-flashcard-apps-2026": {
+      "retired_here": [
+        "/hi/blog/best-open-source-flashcard-apps-2026/"
+      ],
+      "live_siblings": [
+        "/ar/blog/best-open-source-flashcard-apps-2026/",
+        "/bg/blog/best-open-source-flashcard-apps-2026/",
+        "/blog/best-open-source-flashcard-apps-2026/",
+        "/bn/blog/best-open-source-flashcard-apps-2026/",
+        "/ca/blog/best-open-source-flashcard-apps-2026/",
+        "/cs/blog/best-open-source-flashcard-apps-2026/",
+        "/da/blog/best-open-source-flashcard-apps-2026/",
+        "/de/blog/best-open-source-flashcard-apps-2026/",
+        "/el/blog/best-open-source-flashcard-apps-2026/",
+        "/es/blog/best-open-source-flashcard-apps-2026/",
+        "/et/blog/best-open-source-flashcard-apps-2026/",
+        "/fa/blog/best-open-source-flashcard-apps-2026/",
+        "/fi/blog/best-open-source-flashcard-apps-2026/",
+        "/fr/blog/best-open-source-flashcard-apps-2026/",
+        "/gu/blog/best-open-source-flashcard-apps-2026/",
+        "/he/blog/best-open-source-flashcard-apps-2026/",
+        "/hr/blog/best-open-source-flashcard-apps-2026/",
+        "/hu/blog/best-open-source-flashcard-apps-2026/",
+        "/id/blog/best-open-source-flashcard-apps-2026/",
+        "/is/blog/best-open-source-flashcard-apps-2026/",
+        "/it/blog/best-open-source-flashcard-apps-2026/",
+        "/ja/blog/best-open-source-flashcard-apps-2026/",
+        "/kn/blog/best-open-source-flashcard-apps-2026/",
+        "/ko/blog/best-open-source-flashcard-apps-2026/",
+        "/lt/blog/best-open-source-flashcard-apps-2026/",
+        "/lv/blog/best-open-source-flashcard-apps-2026/",
+        "/ml/blog/best-open-source-flashcard-apps-2026/",
+        "/mr/blog/best-open-source-flashcard-apps-2026/",
+        "/nb/blog/best-open-source-flashcard-apps-2026/",
+        "/nl/blog/best-open-source-flashcard-apps-2026/",
+        "/pa/blog/best-open-source-flashcard-apps-2026/",
+        "/pl/blog/best-open-source-flashcard-apps-2026/",
+        "/pt/blog/best-open-source-flashcard-apps-2026/",
+        "/ro/blog/best-open-source-flashcard-apps-2026/",
+        "/ru/blog/best-open-source-flashcard-apps-2026/",
+        "/sk/blog/best-open-source-flashcard-apps-2026/",
+        "/sl/blog/best-open-source-flashcard-apps-2026/",
+        "/sv/blog/best-open-source-flashcard-apps-2026/",
+        "/sw/blog/best-open-source-flashcard-apps-2026/",
+        "/ta/blog/best-open-source-flashcard-apps-2026/",
+        "/te/blog/best-open-source-flashcard-apps-2026/",
+        "/th/blog/best-open-source-flashcard-apps-2026/",
+        "/tr/blog/best-open-source-flashcard-apps-2026/",
+        "/uk/blog/best-open-source-flashcard-apps-2026/",
+        "/ur/blog/best-open-source-flashcard-apps-2026/",
+        "/vi/blog/best-open-source-flashcard-apps-2026/",
+        "/zh/blog/best-open-source-flashcard-apps-2026/",
+        "/zu/blog/best-open-source-flashcard-apps-2026/"
+      ]
+    },
+    "does-anki-work-offline": {
+      "retired_here": [
+        "/ar/blog/does-anki-work-offline/",
+        "/hi/blog/does-anki-work-offline/"
+      ],
+      "live_siblings": [
+        "/bg/blog/does-anki-work-offline/",
+        "/blog/does-anki-work-offline/",
+        "/bn/blog/does-anki-work-offline/",
+        "/ca/blog/does-anki-work-offline/",
+        "/cs/blog/does-anki-work-offline/",
+        "/da/blog/does-anki-work-offline/",
+        "/de/blog/does-anki-work-offline/",
+        "/el/blog/does-anki-work-offline/",
+        "/es/blog/does-anki-work-offline/",
+        "/et/blog/does-anki-work-offline/",
+        "/fa/blog/does-anki-work-offline/",
+        "/fi/blog/does-anki-work-offline/",
+        "/fr/blog/does-anki-work-offline/",
+        "/gu/blog/does-anki-work-offline/",
+        "/he/blog/does-anki-work-offline/",
+        "/hr/blog/does-anki-work-offline/",
+        "/hu/blog/does-anki-work-offline/",
+        "/id/blog/does-anki-work-offline/",
+        "/is/blog/does-anki-work-offline/",
+        "/it/blog/does-anki-work-offline/",
+        "/ja/blog/does-anki-work-offline/",
+        "/kn/blog/does-anki-work-offline/",
+        "/ko/blog/does-anki-work-offline/",
+        "/lt/blog/does-anki-work-offline/",
+        "/lv/blog/does-anki-work-offline/",
+        "/ml/blog/does-anki-work-offline/",
+        "/mr/blog/does-anki-work-offline/",
+        "/nb/blog/does-anki-work-offline/",
+        "/nl/blog/does-anki-work-offline/",
+        "/pa/blog/does-anki-work-offline/",
+        "/pl/blog/does-anki-work-offline/",
+        "/pt/blog/does-anki-work-offline/",
+        "/ro/blog/does-anki-work-offline/",
+        "/ru/blog/does-anki-work-offline/",
+        "/sk/blog/does-anki-work-offline/",
+        "/sl/blog/does-anki-work-offline/",
+        "/sv/blog/does-anki-work-offline/",
+        "/sw/blog/does-anki-work-offline/",
+        "/ta/blog/does-anki-work-offline/",
+        "/te/blog/does-anki-work-offline/",
+        "/th/blog/does-anki-work-offline/",
+        "/tr/blog/does-anki-work-offline/",
+        "/uk/blog/does-anki-work-offline/",
+        "/ur/blog/does-anki-work-offline/",
+        "/vi/blog/does-anki-work-offline/",
+        "/zh/blog/does-anki-work-offline/",
+        "/zu/blog/does-anki-work-offline/"
+      ]
+    },
+    "does-quizlet-work-offline": {
+      "retired_here": [
+        "/de/blog/does-quizlet-work-offline/",
+        "/zh/blog/does-quizlet-work-offline/"
+      ],
+      "live_siblings": [
+        "/blog/does-quizlet-work-offline/",
+        "/ja/blog/does-quizlet-work-offline/",
+        "/ru/blog/does-quizlet-work-offline/"
+      ]
+    },
+    "faa-part-107-flashcards": {
+      "retired_here": [
+        "/ar/blog/faa-part-107-flashcards/",
+        "/de/blog/faa-part-107-flashcards/",
+        "/es/blog/faa-part-107-flashcards/",
+        "/hi/blog/faa-part-107-flashcards/",
+        "/ja/blog/faa-part-107-flashcards/",
+        "/ru/blog/faa-part-107-flashcards/",
+        "/zh/blog/faa-part-107-flashcards/"
+      ],
+      "live_siblings": [
+        "/blog/faa-part-107-flashcards/"
+      ]
+    },
+    "fsrs-settings": {
+      "retired_here": [
+        "/ar/blog/fsrs-settings/",
+        "/hi/blog/fsrs-settings/"
+      ],
+      "live_siblings": [
+        "/bg/blog/fsrs-settings/",
+        "/blog/fsrs-settings/",
+        "/bn/blog/fsrs-settings/",
+        "/ca/blog/fsrs-settings/",
+        "/cs/blog/fsrs-settings/",
+        "/da/blog/fsrs-settings/",
+        "/de/blog/fsrs-settings/",
+        "/el/blog/fsrs-settings/",
+        "/es/blog/fsrs-settings/",
+        "/et/blog/fsrs-settings/",
+        "/fa/blog/fsrs-settings/",
+        "/fi/blog/fsrs-settings/",
+        "/fr/blog/fsrs-settings/",
+        "/gu/blog/fsrs-settings/",
+        "/he/blog/fsrs-settings/",
+        "/hr/blog/fsrs-settings/",
+        "/hu/blog/fsrs-settings/",
+        "/id/blog/fsrs-settings/",
+        "/is/blog/fsrs-settings/",
+        "/it/blog/fsrs-settings/",
+        "/ja/blog/fsrs-settings/",
+        "/kn/blog/fsrs-settings/",
+        "/ko/blog/fsrs-settings/",
+        "/lt/blog/fsrs-settings/",
+        "/lv/blog/fsrs-settings/",
+        "/ml/blog/fsrs-settings/",
+        "/mr/blog/fsrs-settings/",
+        "/nb/blog/fsrs-settings/",
+        "/nl/blog/fsrs-settings/",
+        "/pa/blog/fsrs-settings/",
+        "/pl/blog/fsrs-settings/",
+        "/pt/blog/fsrs-settings/",
+        "/ro/blog/fsrs-settings/",
+        "/ru/blog/fsrs-settings/",
+        "/sk/blog/fsrs-settings/",
+        "/sl/blog/fsrs-settings/",
+        "/sv/blog/fsrs-settings/",
+        "/sw/blog/fsrs-settings/",
+        "/ta/blog/fsrs-settings/",
+        "/te/blog/fsrs-settings/",
+        "/th/blog/fsrs-settings/",
+        "/tr/blog/fsrs-settings/",
+        "/uk/blog/fsrs-settings/",
+        "/ur/blog/fsrs-settings/",
+        "/vi/blog/fsrs-settings/",
+        "/zh/blog/fsrs-settings/",
+        "/zu/blog/fsrs-settings/"
+      ]
+    },
+    "fsrs-vs-sm-2": {
+      "retired_here": [
+        "/de/blog/fsrs-vs-sm-2/",
+        "/es/blog/fsrs-vs-sm-2/"
+      ],
+      "live_siblings": [
+        "/blog/fsrs-vs-sm-2/",
+        "/ja/blog/fsrs-vs-sm-2/",
+        "/ru/blog/fsrs-vs-sm-2/",
+        "/zh/blog/fsrs-vs-sm-2/"
+      ]
+    },
+    "how-many-new-flashcards-per-day": {
+      "retired_here": [
+        "/ar/blog/how-many-new-flashcards-per-day/",
+        "/de/blog/how-many-new-flashcards-per-day/",
+        "/hi/blog/how-many-new-flashcards-per-day/"
+      ],
+      "live_siblings": [
+        "/blog/how-many-new-flashcards-per-day/",
+        "/es/blog/how-many-new-flashcards-per-day/",
+        "/ja/blog/how-many-new-flashcards-per-day/",
+        "/ru/blog/how-many-new-flashcards-per-day/",
+        "/zh/blog/how-many-new-flashcards-per-day/"
+      ]
+    },
+    "how-to-back-up-flashcards": {
+      "retired_here": [
+        "/ar/blog/how-to-back-up-flashcards/",
+        "/es/blog/how-to-back-up-flashcards/",
+        "/hi/blog/how-to-back-up-flashcards/"
+      ],
+      "live_siblings": [
+        "/blog/how-to-back-up-flashcards/",
+        "/de/blog/how-to-back-up-flashcards/",
+        "/ja/blog/how-to-back-up-flashcards/"
+      ]
+    },
+    "how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards": {
+      "retired_here": [
+        "/de/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/es/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/"
+      ],
+      "live_siblings": [
+        "/bg/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/bn/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/ca/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/cs/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/da/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/el/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/et/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/fa/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/fi/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/fr/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/gu/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/he/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/hr/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/hu/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/id/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/is/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/it/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/ja/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/kn/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/ko/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/lt/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/lv/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/ml/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/mr/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/nb/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/nl/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/pa/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/pl/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/pt/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/ro/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/ru/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/sk/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/sl/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/sv/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/sw/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/ta/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/te/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/th/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/tr/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/uk/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/ur/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/vi/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/zh-hant/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/zh/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/",
+        "/zu/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/"
+      ]
+    },
+    "how-to-make-better-flashcards": {
+      "retired_here": [
+        "/es/blog/how-to-make-better-flashcards/"
+      ],
+      "live_siblings": [
+        "/ar/blog/how-to-make-better-flashcards/",
+        "/blog/how-to-make-better-flashcards/",
+        "/de/blog/how-to-make-better-flashcards/",
+        "/hi/blog/how-to-make-better-flashcards/",
+        "/ja/blog/how-to-make-better-flashcards/",
+        "/ru/blog/how-to-make-better-flashcards/",
+        "/zh/blog/how-to-make-better-flashcards/"
+      ]
+    },
+    "how-to-study-for-an-exam-with-fsrs": {
+      "retired_here": [
+        "/ar/blog/how-to-study-for-an-exam-with-fsrs/",
+        "/es/blog/how-to-study-for-an-exam-with-fsrs/",
+        "/hi/blog/how-to-study-for-an-exam-with-fsrs/",
+        "/ru/blog/how-to-study-for-an-exam-with-fsrs/"
+      ],
+      "live_siblings": [
+        "/blog/how-to-study-for-an-exam-with-fsrs/",
+        "/de/blog/how-to-study-for-an-exam-with-fsrs/",
+        "/ja/blog/how-to-study-for-an-exam-with-fsrs/",
+        "/zh/blog/how-to-study-for-an-exam-with-fsrs/"
+      ]
+    },
+    "how-to-use-chatgpt-codex-for-studying": {
+      "retired_here": [
+        "/ar/blog/how-to-use-chatgpt-codex-for-studying/",
+        "/de/blog/how-to-use-chatgpt-codex-for-studying/",
+        "/hi/blog/how-to-use-chatgpt-codex-for-studying/",
+        "/ja/blog/how-to-use-chatgpt-codex-for-studying/"
+      ],
+      "live_siblings": [
+        "/blog/how-to-use-chatgpt-codex-for-studying/",
+        "/es/blog/how-to-use-chatgpt-codex-for-studying/",
+        "/ru/blog/how-to-use-chatgpt-codex-for-studying/",
+        "/zh/blog/how-to-use-chatgpt-codex-for-studying/"
+      ]
+    },
+    "how-to-use-claude-for-studying": {
+      "retired_here": [
+        "/hi/blog/how-to-use-claude-for-studying/"
+      ],
+      "live_siblings": [
+        "/ar/blog/how-to-use-claude-for-studying/",
+        "/bg/blog/how-to-use-claude-for-studying/",
+        "/blog/how-to-use-claude-for-studying/",
+        "/bn/blog/how-to-use-claude-for-studying/",
+        "/ca/blog/how-to-use-claude-for-studying/",
+        "/cs/blog/how-to-use-claude-for-studying/",
+        "/da/blog/how-to-use-claude-for-studying/",
+        "/de/blog/how-to-use-claude-for-studying/",
+        "/el/blog/how-to-use-claude-for-studying/",
+        "/es/blog/how-to-use-claude-for-studying/",
+        "/et/blog/how-to-use-claude-for-studying/",
+        "/fa/blog/how-to-use-claude-for-studying/",
+        "/fi/blog/how-to-use-claude-for-studying/",
+        "/fr/blog/how-to-use-claude-for-studying/",
+        "/gu/blog/how-to-use-claude-for-studying/",
+        "/he/blog/how-to-use-claude-for-studying/",
+        "/hr/blog/how-to-use-claude-for-studying/",
+        "/hu/blog/how-to-use-claude-for-studying/",
+        "/id/blog/how-to-use-claude-for-studying/",
+        "/is/blog/how-to-use-claude-for-studying/",
+        "/it/blog/how-to-use-claude-for-studying/",
+        "/ja/blog/how-to-use-claude-for-studying/",
+        "/kn/blog/how-to-use-claude-for-studying/",
+        "/ko/blog/how-to-use-claude-for-studying/",
+        "/lt/blog/how-to-use-claude-for-studying/",
+        "/lv/blog/how-to-use-claude-for-studying/",
+        "/ml/blog/how-to-use-claude-for-studying/",
+        "/mr/blog/how-to-use-claude-for-studying/",
+        "/nb/blog/how-to-use-claude-for-studying/",
+        "/nl/blog/how-to-use-claude-for-studying/",
+        "/pa/blog/how-to-use-claude-for-studying/",
+        "/pl/blog/how-to-use-claude-for-studying/",
+        "/pt-pt/blog/how-to-use-claude-for-studying/",
+        "/pt/blog/how-to-use-claude-for-studying/",
+        "/ro/blog/how-to-use-claude-for-studying/",
+        "/ru/blog/how-to-use-claude-for-studying/",
+        "/sk/blog/how-to-use-claude-for-studying/",
+        "/sl/blog/how-to-use-claude-for-studying/",
+        "/sv/blog/how-to-use-claude-for-studying/",
+        "/sw/blog/how-to-use-claude-for-studying/",
+        "/ta/blog/how-to-use-claude-for-studying/",
+        "/te/blog/how-to-use-claude-for-studying/",
+        "/th/blog/how-to-use-claude-for-studying/",
+        "/tr/blog/how-to-use-claude-for-studying/",
+        "/uk/blog/how-to-use-claude-for-studying/",
+        "/ur/blog/how-to-use-claude-for-studying/",
+        "/vi/blog/how-to-use-claude-for-studying/",
+        "/zh-hant/blog/how-to-use-claude-for-studying/",
+        "/zh/blog/how-to-use-claude-for-studying/",
+        "/zu/blog/how-to-use-claude-for-studying/"
+      ]
+    },
+    "how-to-use-flashcards-for-advanced-chemistry": {
+      "retired_here": [
+        "/zh/blog/how-to-use-flashcards-for-advanced-chemistry/"
+      ],
+      "live_siblings": [
+        "/blog/how-to-use-flashcards-for-advanced-chemistry/"
+      ]
+    },
+    "how-to-use-flashcards-for-aws-solutions-architect-associate": {
+      "retired_here": [
+        "/zh/blog/how-to-use-flashcards-for-aws-solutions-architect-associate/"
+      ],
+      "live_siblings": []
+    },
+    "how-to-use-flashcards-for-cfa-level-2": {
+      "retired_here": [
+        "/ar/blog/how-to-use-flashcards-for-cfa-level-2/",
+        "/de/blog/how-to-use-flashcards-for-cfa-level-2/",
+        "/es/blog/how-to-use-flashcards-for-cfa-level-2/",
+        "/hi/blog/how-to-use-flashcards-for-cfa-level-2/",
+        "/ja/blog/how-to-use-flashcards-for-cfa-level-2/",
+        "/ru/blog/how-to-use-flashcards-for-cfa-level-2/",
+        "/zh/blog/how-to-use-flashcards-for-cfa-level-2/"
+      ],
+      "live_siblings": [
+        "/blog/how-to-use-flashcards-for-cfa-level-2/"
+      ]
+    },
+    "is-remnote-open-source": {
+      "retired_here": [
+        "/ru/blog/is-remnote-open-source/"
+      ],
+      "live_siblings": [
+        "/blog/is-remnote-open-source/",
+        "/zh/blog/is-remnote-open-source/"
+      ]
+    },
+    "quizlet-alternative": {
+      "retired_here": [
+        "/ru/blog/quizlet-alternative/"
+      ],
+      "live_siblings": [
+        "/blog/quizlet-alternative/",
+        "/zh/blog/quizlet-alternative/"
+      ]
+    },
+    "self-hosted-open-source-flashcards-app-for-spaced-repetition": {
+      "retired_here": [
+        "/ar/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/",
+        "/es/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/",
+        "/hi/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/",
+        "/ja/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/",
+        "/ru/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/"
+      ],
+      "live_siblings": [
+        "/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/",
+        "/de/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/",
+        "/fr/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/",
+        "/pt/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/",
+        "/zh/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/"
+      ]
+    },
+    "turn-notes-into-flashcards": {
+      "retired_here": [
+        "/de/blog/turn-notes-into-flashcards/"
+      ],
+      "live_siblings": [
+        "/blog/turn-notes-into-flashcards/",
+        "/zh/blog/turn-notes-into-flashcards/"
+      ]
+    },
+    "what-is-fsrs": {
+      "retired_here": [
+        "/de/blog/what-is-fsrs/",
+        "/es/blog/what-is-fsrs/",
+        "/hi/blog/what-is-fsrs/"
+      ],
+      "live_siblings": [
+        "/ar/blog/what-is-fsrs/",
+        "/blog/what-is-fsrs/",
+        "/ja/blog/what-is-fsrs/",
+        "/ru/blog/what-is-fsrs/",
+        "/zh/blog/what-is-fsrs/"
+      ]
+    },
+    "why-are-there-so-many-anki-reviews": {
+      "retired_here": [
+        "/de/blog/why-are-there-so-many-anki-reviews/",
+        "/ru/blog/why-are-there-so-many-anki-reviews/"
+      ],
+      "live_siblings": [
+        "/blog/why-are-there-so-many-anki-reviews/",
+        "/ja/blog/why-are-there-so-many-anki-reviews/",
+        "/zh/blog/why-are-there-so-many-anki-reviews/"
+      ]
+    }
+  },
+  "records": {
+    "src/content/ar/blog/again-vs-hard-fsrs-flashcards.md": {"route": "/ar/blog/again-vs-hard-fsrs-flashcards/", "family": "again-vs-hard-fsrs-flashcards", "published": "2026-07-17", "first_source": "2026-07-17", "first_commit": "f153e1ea7c379d9fa0b2ca45392695e8becbd7f4", "age_days": 140, "clicks": 0, "impressions": 0, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/ai-flashcard-tutor-due-cards.md": {"route": "/ar/blog/ai-flashcard-tutor-due-cards/", "family": "ai-flashcard-tutor-due-cards", "published": "2026-07-15", "first_source": "2026-07-15", "first_commit": "c3e5b9edcc7ca3b62442f600734b5c118dfb9d17", "age_days": 142, "clicks": 0, "impressions": 12, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/best-anki-alternatives.md": {"route": "/ar/blog/best-anki-alternatives/", "family": "best-anki-alternatives", "published": "2026-03-14", "first_source": "2026-04-12", "first_commit": "1000ad5aba892d9bc7f854a65116131646332bb1", "age_days": 236, "clicks": 0, "impressions": 3, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/best-offline-flashcards-app.md": {"route": "/ar/blog/best-offline-flashcards-app/", "family": "best-offline-flashcards-app", "published": "2026-03-16", "first_source": "2026-04-12", "first_commit": "1000ad5aba892d9bc7f854a65116131646332bb1", "age_days": 236, "clicks": 1, "impressions": 10, "engaged_visitor_days": 1, "engaged_views": 2, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/does-anki-work-offline.md": {"route": "/ar/blog/does-anki-work-offline/", "family": "does-anki-work-offline", "published": "2026-08-16", "first_source": "2026-08-16", "first_commit": "fd973f84df0afbd163cb5aed2461e0aee10798e9", "age_days": 110, "clicks": 0, "impressions": 60, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/faa-part-107-flashcards.md": {"route": "/ar/blog/faa-part-107-flashcards/", "family": "faa-part-107-flashcards", "published": "2026-07-26", "first_source": "2026-07-26", "first_commit": "7844cfe775400e2afefbd9f980b47c12f5ceba48", "age_days": 131, "clicks": 0, "impressions": 5, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/fsrs-settings.md": {"route": "/ar/blog/fsrs-settings/", "family": "fsrs-settings", "published": "2026-04-25", "first_source": "2026-04-25", "first_commit": "6923b4359ae5d41b5d6dcc95e55aee7bbc4a90fc", "age_days": 223, "clicks": 1, "impressions": 9, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/how-many-new-flashcards-per-day.md": {"route": "/ar/blog/how-many-new-flashcards-per-day/", "family": "how-many-new-flashcards-per-day", "published": "2026-03-31", "first_source": "2026-04-12", "first_commit": "1000ad5aba892d9bc7f854a65116131646332bb1", "age_days": 236, "clicks": 0, "impressions": 0, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/how-to-back-up-flashcards.md": {"route": "/ar/blog/how-to-back-up-flashcards/", "family": "how-to-back-up-flashcards", "published": "2026-06-15", "first_source": "2026-06-15", "first_commit": "2a0c8974ab5acadfb24cc54b1350e24ebb641d2a", "age_days": 172, "clicks": 0, "impressions": 0, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/how-to-study-for-an-exam-with-fsrs.md": {"route": "/ar/blog/how-to-study-for-an-exam-with-fsrs/", "family": "how-to-study-for-an-exam-with-fsrs", "published": "2026-04-01", "first_source": "2026-04-12", "first_commit": "1000ad5aba892d9bc7f854a65116131646332bb1", "age_days": 236, "clicks": 0, "impressions": 0, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/how-to-use-chatgpt-codex-for-studying.md": {"route": "/ar/blog/how-to-use-chatgpt-codex-for-studying/", "family": "how-to-use-chatgpt-codex-for-studying", "published": "2026-08-02", "first_source": "2026-08-02", "first_commit": "fa45a49d2c9ca24bf8c07c90439d89fc2ed33e38", "age_days": 124, "clicks": 1, "impressions": 15, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/how-to-use-flashcards-for-cfa-level-2.md": {"route": "/ar/blog/how-to-use-flashcards-for-cfa-level-2/", "family": "how-to-use-flashcards-for-cfa-level-2", "published": "2026-06-06", "first_source": "2026-06-06", "first_commit": "8fba1119342b2b900b4922f2b4a99e03cb00fc26", "age_days": 181, "clicks": 0, "impressions": 0, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ar/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition.md": {"route": "/ar/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/", "family": "self-hosted-open-source-flashcards-app-for-spaced-repetition", "published": "2026-03-08", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 0, "impressions": 0, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/again-vs-hard-fsrs-flashcards.md": {"route": "/de/blog/again-vs-hard-fsrs-flashcards/", "family": "again-vs-hard-fsrs-flashcards", "published": "2026-07-17", "first_source": "2026-07-17", "first_commit": "f153e1ea7c379d9fa0b2ca45392695e8becbd7f4", "age_days": 140, "clicks": 0, "impressions": 1, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/ai-flashcard-tutor-due-cards.md": {"route": "/de/blog/ai-flashcard-tutor-due-cards/", "family": "ai-flashcard-tutor-due-cards", "published": "2026-07-15", "first_source": "2026-07-15", "first_commit": "c3e5b9edcc7ca3b62442f600734b5c118dfb9d17", "age_days": 142, "clicks": 2, "impressions": 33, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/does-quizlet-work-offline.md": {"route": "/de/blog/does-quizlet-work-offline/", "family": "does-quizlet-work-offline", "published": "2026-08-14", "first_source": "2026-08-14", "first_commit": "1591825f8aedd05e81b19555956459ae1d8b0c5e", "age_days": 112, "clicks": 0, "impressions": 52, "engaged_visitor_days": 1, "engaged_views": 2, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/faa-part-107-flashcards.md": {"route": "/de/blog/faa-part-107-flashcards/", "family": "faa-part-107-flashcards", "published": "2026-07-26", "first_source": "2026-07-26", "first_commit": "7844cfe775400e2afefbd9f980b47c12f5ceba48", "age_days": 131, "clicks": 0, "impressions": 8, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/fsrs-vs-sm-2.md": {"route": "/de/blog/fsrs-vs-sm-2/", "family": "fsrs-vs-sm-2", "published": "2026-03-12", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 1, "impressions": 103, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/how-many-new-flashcards-per-day.md": {"route": "/de/blog/how-many-new-flashcards-per-day/", "family": "how-many-new-flashcards-per-day", "published": "2026-03-31", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 0, "impressions": 38, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards.md": {"route": "/de/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/", "family": "how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards", "published": "2026-06-10", "first_source": "2026-06-10", "first_commit": "754330e3e3eda4549b99ba4f12ba9645df0086d5", "age_days": 177, "clicks": 0, "impressions": 28, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/how-to-use-chatgpt-codex-for-studying.md": {"route": "/de/blog/how-to-use-chatgpt-codex-for-studying/", "family": "how-to-use-chatgpt-codex-for-studying", "published": "2026-08-02", "first_source": "2026-08-02", "first_commit": "fa45a49d2c9ca24bf8c07c90439d89fc2ed33e38", "age_days": 124, "clicks": 0, "impressions": 17, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/how-to-use-flashcards-for-cfa-level-2.md": {"route": "/de/blog/how-to-use-flashcards-for-cfa-level-2/", "family": "how-to-use-flashcards-for-cfa-level-2", "published": "2026-06-06", "first_source": "2026-06-06", "first_commit": "8fba1119342b2b900b4922f2b4a99e03cb00fc26", "age_days": 181, "clicks": 0, "impressions": 5, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/turn-notes-into-flashcards.md": {"route": "/de/blog/turn-notes-into-flashcards/", "family": "turn-notes-into-flashcards", "published": "2026-03-15", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 0, "impressions": 3, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/what-is-fsrs.md": {"route": "/de/blog/what-is-fsrs/", "family": "what-is-fsrs", "published": "2026-08-25", "first_source": "2026-08-25", "first_commit": "7affe0b181308fe0ce04306cd4a05b23f1b3d61a", "age_days": 101, "clicks": 0, "impressions": 320, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/de/blog/why-are-there-so-many-anki-reviews.md": {"route": "/de/blog/why-are-there-so-many-anki-reviews/", "family": "why-are-there-so-many-anki-reviews", "published": "2026-07-04", "first_source": "2026-07-04", "first_commit": "88d5e7960313ace88494f510428ac1b00d51dd50", "age_days": 153, "clicks": 0, "impressions": 8, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/en/blog/ai-flashcard-tutor-due-cards.md": {"route": "/blog/ai-flashcard-tutor-due-cards/", "family": "ai-flashcard-tutor-due-cards", "published": "2026-07-15", "first_source": "2026-07-15", "first_commit": "c3e5b9edcc7ca3b62442f600734b5c118dfb9d17", "age_days": 142, "clicks": 0, "impressions": 26, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/again-vs-hard-fsrs-flashcards.md": {"route": "/es/blog/again-vs-hard-fsrs-flashcards/", "family": "again-vs-hard-fsrs-flashcards", "published": "2026-07-17", "first_source": "2026-07-17", "first_commit": "f153e1ea7c379d9fa0b2ca45392695e8becbd7f4", "age_days": 140, "clicks": 0, "impressions": 8, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/ai-flashcard-tutor-due-cards.md": {"route": "/es/blog/ai-flashcard-tutor-due-cards/", "family": "ai-flashcard-tutor-due-cards", "published": "2026-07-15", "first_source": "2026-07-15", "first_commit": "c3e5b9edcc7ca3b62442f600734b5c118dfb9d17", "age_days": 142, "clicks": 0, "impressions": 98, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/faa-part-107-flashcards.md": {"route": "/es/blog/faa-part-107-flashcards/", "family": "faa-part-107-flashcards", "published": "2026-07-26", "first_source": "2026-07-26", "first_commit": "7844cfe775400e2afefbd9f980b47c12f5ceba48", "age_days": 131, "clicks": 1, "impressions": 11, "engaged_visitor_days": 1, "engaged_views": 2, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/fsrs-vs-sm-2.md": {"route": "/es/blog/fsrs-vs-sm-2/", "family": "fsrs-vs-sm-2", "published": "2026-03-12", "first_source": "2026-04-11", "first_commit": "49fe34ae912f042adbdfd122add7271bea8a48c9", "age_days": 237, "clicks": 0, "impressions": 26, "engaged_visitor_days": 1, "engaged_views": 2, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/how-to-back-up-flashcards.md": {"route": "/es/blog/how-to-back-up-flashcards/", "family": "how-to-back-up-flashcards", "published": "2026-06-15", "first_source": "2026-06-15", "first_commit": "2a0c8974ab5acadfb24cc54b1350e24ebb641d2a", "age_days": 172, "clicks": 0, "impressions": 76, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards.md": {"route": "/es/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/", "family": "how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards", "published": "2026-06-10", "first_source": "2026-06-10", "first_commit": "754330e3e3eda4549b99ba4f12ba9645df0086d5", "age_days": 177, "clicks": 0, "impressions": 5, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/how-to-make-better-flashcards.md": {"route": "/es/blog/how-to-make-better-flashcards/", "family": "how-to-make-better-flashcards", "published": "2026-04-02", "first_source": "2026-04-11", "first_commit": "49fe34ae912f042adbdfd122add7271bea8a48c9", "age_days": 237, "clicks": 0, "impressions": 1, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/how-to-study-for-an-exam-with-fsrs.md": {"route": "/es/blog/how-to-study-for-an-exam-with-fsrs/", "family": "how-to-study-for-an-exam-with-fsrs", "published": "2026-04-01", "first_source": "2026-04-11", "first_commit": "49fe34ae912f042adbdfd122add7271bea8a48c9", "age_days": 237, "clicks": 0, "impressions": 5, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/how-to-use-flashcards-for-cfa-level-2.md": {"route": "/es/blog/how-to-use-flashcards-for-cfa-level-2/", "family": "how-to-use-flashcards-for-cfa-level-2", "published": "2026-06-06", "first_source": "2026-06-06", "first_commit": "8fba1119342b2b900b4922f2b4a99e03cb00fc26", "age_days": 181, "clicks": 0, "impressions": 9, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition.md": {"route": "/es/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/", "family": "self-hosted-open-source-flashcards-app-for-spaced-repetition", "published": "2026-03-08", "first_source": "2026-04-11", "first_commit": "49fe34ae912f042adbdfd122add7271bea8a48c9", "age_days": 237, "clicks": 0, "impressions": 6, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/es/blog/what-is-fsrs.md": {"route": "/es/blog/what-is-fsrs/", "family": "what-is-fsrs", "published": "2026-08-25", "first_source": "2026-08-25", "first_commit": "7affe0b181308fe0ce04306cd4a05b23f1b3d61a", "age_days": 101, "clicks": 0, "impressions": 92, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/again-vs-hard-fsrs-flashcards.md": {"route": "/hi/blog/again-vs-hard-fsrs-flashcards/", "family": "again-vs-hard-fsrs-flashcards", "published": "2026-07-17", "first_source": "2026-07-17", "first_commit": "f153e1ea7c379d9fa0b2ca45392695e8becbd7f4", "age_days": 140, "clicks": 0, "impressions": 4, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/ai-flashcard-tutor-due-cards.md": {"route": "/hi/blog/ai-flashcard-tutor-due-cards/", "family": "ai-flashcard-tutor-due-cards", "published": "2026-07-15", "first_source": "2026-07-15", "first_commit": "c3e5b9edcc7ca3b62442f600734b5c118dfb9d17", "age_days": 142, "clicks": 0, "impressions": 3, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/best-anki-alternatives.md": {"route": "/hi/blog/best-anki-alternatives/", "family": "best-anki-alternatives", "published": "2026-03-14", "first_source": "2026-04-12", "first_commit": "1000ad5aba892d9bc7f854a65116131646332bb1", "age_days": 236, "clicks": 0, "impressions": 4, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/best-open-source-flashcard-apps-2026.md": {"route": "/hi/blog/best-open-source-flashcard-apps-2026/", "family": "best-open-source-flashcard-apps-2026", "published": "2026-08-02", "first_source": "2026-08-02", "first_commit": "ac112954702844267846fcc355efeffc231cc95c", "age_days": 124, "clicks": 0, "impressions": 1, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/does-anki-work-offline.md": {"route": "/hi/blog/does-anki-work-offline/", "family": "does-anki-work-offline", "published": "2026-08-16", "first_source": "2026-08-16", "first_commit": "fd973f84df0afbd163cb5aed2461e0aee10798e9", "age_days": 110, "clicks": 0, "impressions": 20, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/faa-part-107-flashcards.md": {"route": "/hi/blog/faa-part-107-flashcards/", "family": "faa-part-107-flashcards", "published": "2026-07-26", "first_source": "2026-07-26", "first_commit": "7844cfe775400e2afefbd9f980b47c12f5ceba48", "age_days": 131, "clicks": 0, "impressions": 3, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/fsrs-settings.md": {"route": "/hi/blog/fsrs-settings/", "family": "fsrs-settings", "published": "2026-04-25", "first_source": "2026-04-25", "first_commit": "6923b4359ae5d41b5d6dcc95e55aee7bbc4a90fc", "age_days": 223, "clicks": 0, "impressions": 11, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/how-many-new-flashcards-per-day.md": {"route": "/hi/blog/how-many-new-flashcards-per-day/", "family": "how-many-new-flashcards-per-day", "published": "2026-03-31", "first_source": "2026-04-12", "first_commit": "1000ad5aba892d9bc7f854a65116131646332bb1", "age_days": 236, "clicks": 0, "impressions": 11, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/how-to-back-up-flashcards.md": {"route": "/hi/blog/how-to-back-up-flashcards/", "family": "how-to-back-up-flashcards", "published": "2026-06-15", "first_source": "2026-06-15", "first_commit": "2a0c8974ab5acadfb24cc54b1350e24ebb641d2a", "age_days": 172, "clicks": 0, "impressions": 7, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/how-to-study-for-an-exam-with-fsrs.md": {"route": "/hi/blog/how-to-study-for-an-exam-with-fsrs/", "family": "how-to-study-for-an-exam-with-fsrs", "published": "2026-04-01", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 0, "impressions": 2, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/how-to-use-chatgpt-codex-for-studying.md": {"route": "/hi/blog/how-to-use-chatgpt-codex-for-studying/", "family": "how-to-use-chatgpt-codex-for-studying", "published": "2026-08-02", "first_source": "2026-08-02", "first_commit": "fa45a49d2c9ca24bf8c07c90439d89fc2ed33e38", "age_days": 124, "clicks": 0, "impressions": 22, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/how-to-use-claude-for-studying.md": {"route": "/hi/blog/how-to-use-claude-for-studying/", "family": "how-to-use-claude-for-studying", "published": "2026-05-28", "first_source": "2026-05-28", "first_commit": "1057a2d55477e5ca92cf33de435d0f34e0ae85a1", "age_days": 190, "clicks": 0, "impressions": 19, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/how-to-use-flashcards-for-cfa-level-2.md": {"route": "/hi/blog/how-to-use-flashcards-for-cfa-level-2/", "family": "how-to-use-flashcards-for-cfa-level-2", "published": "2026-06-06", "first_source": "2026-06-06", "first_commit": "8fba1119342b2b900b4922f2b4a99e03cb00fc26", "age_days": 181, "clicks": 0, "impressions": 10, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition.md": {"route": "/hi/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/", "family": "self-hosted-open-source-flashcards-app-for-spaced-repetition", "published": "2026-03-08", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 0, "impressions": 0, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/hi/blog/what-is-fsrs.md": {"route": "/hi/blog/what-is-fsrs/", "family": "what-is-fsrs", "published": "2026-08-25", "first_source": "2026-08-25", "first_commit": "7affe0b181308fe0ce04306cd4a05b23f1b3d61a", "age_days": 101, "clicks": 0, "impressions": 20, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ja/blog/ai-flashcard-tutor-due-cards.md": {"route": "/ja/blog/ai-flashcard-tutor-due-cards/", "family": "ai-flashcard-tutor-due-cards", "published": "2026-07-15", "first_source": "2026-07-15", "first_commit": "c3e5b9edcc7ca3b62442f600734b5c118dfb9d17", "age_days": 142, "clicks": 0, "impressions": 298, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ja/blog/anki-vs-flashcards-open-source-app.md": {"route": "/ja/blog/anki-vs-flashcards-open-source-app/", "family": "anki-vs-flashcards-open-source-app", "published": "2026-04-25", "first_source": "2026-04-25", "first_commit": "7b097f412ffd40fb827233566456e74218c6cb5d", "age_days": 223, "clicks": 0, "impressions": 0, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ja/blog/asvab-flashcards.md": {"route": "/ja/blog/asvab-flashcards/", "family": "asvab-flashcards", "published": "2026-08-11", "first_source": "2026-08-11", "first_commit": "54c7ff5cb5b824fcf684da959553f6d216f319e1", "age_days": 115, "clicks": 2, "impressions": 47, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ja/blog/faa-part-107-flashcards.md": {"route": "/ja/blog/faa-part-107-flashcards/", "family": "faa-part-107-flashcards", "published": "2026-07-26", "first_source": "2026-07-26", "first_commit": "7844cfe775400e2afefbd9f980b47c12f5ceba48", "age_days": 131, "clicks": 0, "impressions": 10, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ja/blog/how-to-use-chatgpt-codex-for-studying.md": {"route": "/ja/blog/how-to-use-chatgpt-codex-for-studying/", "family": "how-to-use-chatgpt-codex-for-studying", "published": "2026-08-02", "first_source": "2026-08-02", "first_commit": "fa45a49d2c9ca24bf8c07c90439d89fc2ed33e38", "age_days": 124, "clicks": 1, "impressions": 1, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ja/blog/how-to-use-flashcards-for-cfa-level-2.md": {"route": "/ja/blog/how-to-use-flashcards-for-cfa-level-2/", "family": "how-to-use-flashcards-for-cfa-level-2", "published": "2026-06-06", "first_source": "2026-06-06", "first_commit": "8fba1119342b2b900b4922f2b4a99e03cb00fc26", "age_days": 181, "clicks": 1, "impressions": 18, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ja/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition.md": {"route": "/ja/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/", "family": "self-hosted-open-source-flashcards-app-for-spaced-repetition", "published": "2026-03-08", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 0, "impressions": 15, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/ai-flashcard-tutor-due-cards.md": {"route": "/ru/blog/ai-flashcard-tutor-due-cards/", "family": "ai-flashcard-tutor-due-cards", "published": "2026-07-15", "first_source": "2026-07-15", "first_commit": "c3e5b9edcc7ca3b62442f600734b5c118dfb9d17", "age_days": 142, "clicks": 0, "impressions": 31, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/anki-vs-flashcards-open-source-app.md": {"route": "/ru/blog/anki-vs-flashcards-open-source-app/", "family": "anki-vs-flashcards-open-source-app", "published": "2026-04-25", "first_source": "2026-04-25", "first_commit": "7b097f412ffd40fb827233566456e74218c6cb5d", "age_days": 223, "clicks": 0, "impressions": 27, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/faa-part-107-flashcards.md": {"route": "/ru/blog/faa-part-107-flashcards/", "family": "faa-part-107-flashcards", "published": "2026-07-26", "first_source": "2026-07-26", "first_commit": "7844cfe775400e2afefbd9f980b47c12f5ceba48", "age_days": 131, "clicks": 1, "impressions": 13, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/how-to-study-for-an-exam-with-fsrs.md": {"route": "/ru/blog/how-to-study-for-an-exam-with-fsrs/", "family": "how-to-study-for-an-exam-with-fsrs", "published": "2026-04-01", "first_source": "2026-04-12", "first_commit": "1000ad5aba892d9bc7f854a65116131646332bb1", "age_days": 236, "clicks": 0, "impressions": 2, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/how-to-use-flashcards-for-cfa-level-2.md": {"route": "/ru/blog/how-to-use-flashcards-for-cfa-level-2/", "family": "how-to-use-flashcards-for-cfa-level-2", "published": "2026-06-06", "first_source": "2026-06-06", "first_commit": "8fba1119342b2b900b4922f2b4a99e03cb00fc26", "age_days": 181, "clicks": 0, "impressions": 18, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/is-remnote-open-source.md": {"route": "/ru/blog/is-remnote-open-source/", "family": "is-remnote-open-source", "published": "2026-08-21", "first_source": "2026-08-21", "first_commit": "60241e5dbf58e5caa3f0ea4fe07deb67a54388ed", "age_days": 105, "clicks": 0, "impressions": 13, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/quizlet-alternative.md": {"route": "/ru/blog/quizlet-alternative/", "family": "quizlet-alternative", "published": "2026-03-17", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 0, "impressions": 181, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition.md": {"route": "/ru/blog/self-hosted-open-source-flashcards-app-for-spaced-repetition/", "family": "self-hosted-open-source-flashcards-app-for-spaced-repetition", "published": "2026-03-08", "first_source": "2026-04-12", "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331", "age_days": 236, "clicks": 0, "impressions": 14, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/ru/blog/why-are-there-so-many-anki-reviews.md": {"route": "/ru/blog/why-are-there-so-many-anki-reviews/", "family": "why-are-there-so-many-anki-reviews", "published": "2026-07-04", "first_source": "2026-07-04", "first_commit": "88d5e7960313ace88494f510428ac1b00d51dd50", "age_days": 153, "clicks": 0, "impressions": 176, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/zh/blog/does-quizlet-work-offline.md": {"route": "/zh/blog/does-quizlet-work-offline/", "family": "does-quizlet-work-offline", "published": "2026-08-14", "first_source": "2026-08-14", "first_commit": "1591825f8aedd05e81b19555956459ae1d8b0c5e", "age_days": 112, "clicks": 0, "impressions": 1, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/zh/blog/faa-part-107-flashcards.md": {"route": "/zh/blog/faa-part-107-flashcards/", "family": "faa-part-107-flashcards", "published": "2026-07-26", "first_source": "2026-07-26", "first_commit": "7844cfe775400e2afefbd9f980b47c12f5ceba48", "age_days": 131, "clicks": 0, "impressions": 0, "engaged_visitor_days": 0, "engaged_views": 0, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/zh/blog/how-to-use-flashcards-for-advanced-chemistry.md": {"route": "/zh/blog/how-to-use-flashcards-for-advanced-chemistry/", "family": "how-to-use-flashcards-for-advanced-chemistry", "published": "2026-05-15", "first_source": "2026-08-26", "first_commit": "f0593c287fc0ba220180c6455b469e9bd6afcf0e", "age_days": 100, "clicks": 0, "impressions": 45, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/zh/blog/how-to-use-flashcards-for-aws-solutions-architect-associate.md": {"route": "/zh/blog/how-to-use-flashcards-for-aws-solutions-architect-associate/", "family": "how-to-use-flashcards-for-aws-solutions-architect-associate", "published": "2026-05-11", "first_source": "2026-05-11", "first_commit": "1898e5e265ccaa0a985b195b8e1e327e3b9cce67", "age_days": 207, "clicks": 0, "impressions": 19, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []},
+    "src/content/zh/blog/how-to-use-flashcards-for-cfa-level-2.md": {"route": "/zh/blog/how-to-use-flashcards-for-cfa-level-2/", "family": "how-to-use-flashcards-for-cfa-level-2", "published": "2026-06-06", "first_source": "2026-06-06", "first_commit": "8fba1119342b2b900b4922f2b4a99e03cb00fc26", "age_days": 181, "clicks": 0, "impressions": 11, "engaged_visitor_days": 1, "engaged_views": 1, "aliases": [], "decision": "retire", "material_use_vetoes": []}
+  }
+}

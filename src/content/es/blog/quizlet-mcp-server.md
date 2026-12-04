@@ -66,7 +66,7 @@ Para trasladar con cuidado un set que hayas creado, basta con seguir estos pasos
 5. Importa o adjunta la copia de trabajo, revisa algunos anversos y reversos en la vista previa y solo entonces guarda las tarjetas.
 6. Conserva el set de Quizlet y el archivo original hasta que hayas abierto y probado el mazo de destino.
 
-La guía completa de comprobaciones para separadores, CSV y archivos está en [Cómo exportar sets de Quizlet en 2026](/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/). Hay un límite importante que es fácil pasar por alto: la exportación transfiere el texto de las tarjetas, no las imágenes, las carpetas, el historial de estudio, el nivel de dominio ni la programación de repasos de Quizlet.
+La [guía de exportación de Quizlet en inglés](/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/) explica cómo comprobar los separadores y preparar el CSV. Hay un límite importante que es fácil pasar por alto: la exportación transfiere el texto de las tarjetas, no las imágenes, las carpetas, el historial de estudio, el nivel de dominio ni la programación de repasos de Quizlet.
 
 Por eso conviene que el traslado sea reversible. Si una definición con varias líneas acaba convertida en dos tarjetas o un separador desplaza los campos, el archivo original te ofrece una referencia fiable.
 

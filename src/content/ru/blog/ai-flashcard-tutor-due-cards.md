@@ -13,6 +13,10 @@ keywords:
   - "ChatGPT MCP карточки"
   - "повторение карточек через MCP"
   - "повторение по FSRS с ИИ"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1ai-flashcard-tutor-due-cards.md"
 ---
 
 Попросите Claude проверить вас по карточкам к повторению, и коннектор Nibomo выдаст ему один вопрос: ID карточки и текст лицевой стороны. Обратной стороны в этом ответе нет. Когда вы ответите, репетитор запросит сохранённый ответ, скажет, что вы упустили, и запишет Again, Hard, Good или Easy как настоящее повторение по FSRS. Как только телефон синхронизируется, у карточки там уже будет дата следующего повторения.

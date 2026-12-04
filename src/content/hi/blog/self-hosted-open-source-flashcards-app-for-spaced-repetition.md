@@ -11,6 +11,10 @@ keywords:
   - "Anki का विकल्प"
   - "Quizlet का विकल्प"
   - "AI फ्लैशकार्ड"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1self-hosted-open-source-flashcards-app-for-spaced-repetition.md"
 ---
 
 हाँ, Nibomo को स्व-होस्ट किया जा सकता है। पूरा ऐप्लिकेशन और इन्फ्रास्ट्रक्चर कोड MIT लाइसेंस के अंतर्गत ओपन सोर्स है। आप डेवलपमेंट के लिए सेवाओं को लोकल रूप से चला सकते हैं या रिपॉज़िटरी के दस्तावेज़ित प्रोडक्शन स्टैक को AWS पर डिप्लॉय कर सकते हैं। अगर आप इन्फ्रास्ट्रक्चर नहीं चलाना चाहते, तो [होस्टेड ऐप](https://app.nibomo.com/) उपलब्ध है।

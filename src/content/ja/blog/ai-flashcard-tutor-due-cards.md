@@ -13,6 +13,10 @@ keywords:
   - "ChatGPT フラッシュカード MCP"
   - "MCP フラッシュカード 復習"
   - "AI FSRS 復習"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ja~1blog~1ai-flashcard-tutor-due-cards.md"
 ---
 
 Claudeに復習対象カードから出題してほしいと頼むと、Nibomoコネクタが渡すのは1問分、つまりカードIDと表面のテキストだけです。裏面はそのレスポンスに入っていません。答えると、チューターは保存されている答えを取ってきて、足りなかった点を伝え、Again、Hard、Good、Easyのどれかを正式なFSRSの復習として記録します。スマホが同期すれば、そのカードにはもう次の復習日が付いています。

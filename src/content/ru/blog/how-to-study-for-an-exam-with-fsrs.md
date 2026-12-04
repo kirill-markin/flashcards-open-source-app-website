@@ -11,6 +11,10 @@ keywords:
   - "карточки с ИИ для экзамена"
   - "как использовать FSRS для экзамена"
   - "интервальное повторение для экзаменов"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1how-to-study-for-an-exam-with-fsrs.md"
 ---
 
 Девятнадцать дней до экзамена — очень неудачный момент, чтобы понять: ваш набор AI-инструментов для учебы гораздо лучше умеет создавать карточки, чем доводить вас до их регулярного повторения. Вдруг у вас уже 420 карточек из конспектов, еще 160 из PDF и вполне искренний план «ну я просто сделаю очень много на выходных».

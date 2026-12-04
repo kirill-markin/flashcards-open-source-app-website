@@ -10,6 +10,10 @@ keywords:
   - "Codex MCP फ़्लैशकार्ड्स"
   - "ChatGPT desktop app MCP"
   - "ChatGPT Codex study workflow"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1how-to-use-chatgpt-codex-for-studying.md"
 ---
 
 कल ChatGPT ने मुझसे पूछा कि बड़ा sample आम तौर पर confidence interval को संकरा क्यों कर देता है। मैंने पूरे भरोसे के साथ तीन वाक्य बोल दिए और किसी तरह “standard error” का नाम तक नहीं लिया। मेरी समझ की यही कमी सेव करने लायक थी। आँकड़ों पर हुई बाकी बातचीत चैट में ही रह सकती थी।

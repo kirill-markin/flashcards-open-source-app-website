@@ -12,6 +12,10 @@ keywords:
   - "Well-Architected flashcards"
   - "FSRS AWS 考试复习"
   - "AWS 模考错题 flashcards"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1zh~1blog~1how-to-use-flashcards-for-aws-solutions-architect-associate.md"
 ---
 
 一道 SAA-C03 题，可能在 20 秒内就丢掉一分。题干提到共享存储、跨 AZ 弹性、更低运维开销，结果 EBS、EFS 和 S3 一下子全都显得“好像都对一半”。通常也就是在这种时候，**AWS Solutions Architect Associate flashcards** 听起来不再像有点用力过猛，反而会立刻显得很实用。

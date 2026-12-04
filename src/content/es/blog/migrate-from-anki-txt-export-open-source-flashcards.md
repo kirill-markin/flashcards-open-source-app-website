@@ -146,7 +146,7 @@ Esa pequeña nota permite repetir la migración y te da una referencia concreta 
 
 La última fila es la que más cuesta. El contenido de las tarjetas y la programación son recursos distintos. Una **exportación de Anki a TXT** correcta puede conservar las palabras y, aun así, reiniciar el estado de aprendizaje de todas las tarjetas.
 
-Que dos aplicaciones utilicen planificadores de la misma familia no hace que los historiales de sus tarjetas sean intercambiables. La nueva aplicación no puede deducir las fechas de vencimiento anteriores, la estabilidad, la dificultad ni los eventos de repaso a partir del texto de las preguntas y respuestas. Si ese historial es importante, lee [qué almacena y calcula FSRS](/es/blog/what-is-fsrs/) antes de decidir si quieres reiniciarlo.
+Que dos aplicaciones utilicen planificadores de la misma familia no hace que los historiales de sus tarjetas sean intercambiables. La nueva aplicación no puede deducir las fechas de vencimiento anteriores, la estabilidad, la dificultad ni los eventos de repaso a partir del texto de las preguntas y respuestas. Si ese historial es importante, la [introducción a FSRS en inglés](/blog/what-is-fsrs/) explica cómo cambia la próxima fecha de repaso a partir de tus respuestas.
 
 ## Haz una prueba reversible en la aplicación de destino
 

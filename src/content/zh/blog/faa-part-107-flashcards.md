@@ -13,6 +13,10 @@ keywords:
   - "Part 107 分区航图练习"
   - "Part 107 天气闪卡"
   - "UAG 嵌入式航图图像"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1zh~1blog~1faa-part-107-flashcards.md"
 ---
 
 FAA 的 Unmanned Aircraft General – Small（UAG）考试中，部分试题会直接显示航图。用 **FAA Part 107 闪卡**练习回忆空域符号、天气概念和运行规则，再试着把这些知识用到没见过的航图节选上。

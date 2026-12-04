@@ -10,6 +10,10 @@ keywords:
   - "Quizlet ohne Internet"
   - "Quizlet-Sets herunterladen"
   - "Quizlet Offline-App"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1does-quizlet-work-offline.md"
 ---
 
 Nur weil sich ein Quizlet-Set bei bestehender Verbindung öffnen lässt, ist es noch lange nicht verfügbar, sobald das Netz weg ist. **Quizlet funktioniert 2026 offline, allerdings nur in klar umrissenem Umfang:** Du brauchst die iOS- oder Android-App, musst die benötigten Sets speichern und kannst sie dann mit Flashcards oder Match lernen. Für die Website dokumentiert Quizlet kein Offline-Lernen. Auch die gesamte Bibliothek steht nicht automatisch zur Verfügung.

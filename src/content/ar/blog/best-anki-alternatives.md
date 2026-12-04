@@ -12,6 +12,10 @@ keywords:
   - "بدائل Anki مجانية"
   - "بديل Anki لنظام iOS"
   - "الانتقال من Anki"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1best-anki-alternatives.md"
 ---
 
 قد يكتمل استيراد مجموعة Anki من دون أي خطأ، ومع ذلك يضيع السبب الذي جعلها فعّالة أصلًا. يصل النص وتُفتح البطاقات، ثم تكتشف أن CSS اختفى، أو أن أحد حقول الصوت فارغ، أو أن كل البطاقات عادت كأنها جديدة، أو أن ملاحظة واحدة لم تعد تولّد اتجاهات البطاقات التي توقعتها.

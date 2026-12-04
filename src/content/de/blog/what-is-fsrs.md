@@ -11,6 +11,10 @@ keywords:
   - "FSRS Algorithmus"
   - "Anki FSRS"
   - "Desired Retention"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1what-is-fsrs.md"
 ---
 
 Du lässt dir die Antwort einer Flashcard anzeigen, erinnerst dich mit etwas Mühe daran und drückst Good. Die Karte verschwindet eine Weile. Eine andere Karte bewertest du mit Again, und sie kehrt deutlich früher zurück. FSRS weiß nicht, dass es bei der einen Antwort um Anatomie und bei der anderen um Spanisch ging. In die Berechnung fließen der Zeitpunkt, der bisherige Gedächtniszustand der Karte und deine gewählte Bewertung ein.

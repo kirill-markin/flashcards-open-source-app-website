@@ -19,7 +19,7 @@ Ankis **Desired retention** von 90 % auf 95 % anzuheben, klingt nach einer klein
 
 Die besten FSRS-Einstellungen sind deshalb keine Parameterfolge, die du einfach kopierst. Entscheidend ist die Reihenfolge: Lege zuerst fest, welchen Arbeitsaufwand du dauerhaft bewältigen kannst. Wähle innerhalb dieses Rahmens dein Abrufziel, passe das Modell an deinen eigenen Wiederholungsverlauf an und lass bestehende Fälligkeitstermine in Ruhe, solange du sie nicht bewusst neu aufbauen willst.
 
-Die folgenden Bezeichnungen und Verhaltensweisen entsprechen [Anki 26.08](https://github.com/ankitects/anki/releases/tag/26.08) und den dortigen FSRS-6-Einstellungen. Wenn du zunächst das Modell statt der Einstellungen verstehen möchtest, lies [Was ist FSRS?](/blog/what-is-fsrs/). Falls du noch zwischen Schedulern wählst, beginne mit [FSRS vs. SM-2](/blog/fsrs-vs-sm-2/).
+Die folgenden Bezeichnungen und Verhaltensweisen entsprechen [Anki 26.08](https://github.com/ankitects/anki/releases/tag/26.08) und den dortigen FSRS-6-Einstellungen. Wie das Modell funktioniert und wann sich ein Wechsel lohnt, erklären [die Einführung in FSRS](/blog/what-is-fsrs/) und [der Vergleich mit SM-2](/blog/fsrs-vs-sm-2/), beide auf Englisch.
 
 > **Offenlegung:** Ich bin Kirill Markin und entwickle [Nibomo](/features/). Anki bietet eine personalisierte Parameteranpassung und experimentelle Simulatoren für den Arbeitsaufwand, die Nibomo derzeit nicht anbietet. Der Vergleich gegen Ende macht diese Unterschiede ausdrücklich deutlich.
 
@@ -101,7 +101,7 @@ Führe drei Szenarien durch, bevor du die aktive Konfiguration änderst:
 2. Das Behaltensziel, das du erwägst.
 3. Dasselbe Ziel mit weniger neuen Karten pro Tag.
 
-Der dritte Durchlauf prüft eine naheliegende Alternative: Behalte das Abrufziel bei und verlangsame den Zustrom neuen Materials. Ergibt das eine tragbare Prognose, musst du nicht mehr Vergessen in Kauf nehmen, nur um die Warteschlange zu beruhigen. Ausführlicher behandelt das der Leitfaden [Wie viele neue Karteikarten pro Tag?](/blog/how-many-new-flashcards-per-day/).
+Der dritte Durchlauf prüft eine naheliegende Alternative: Behalte das Abrufziel bei und verlangsame den Zustrom neuen Materials. Ergibt das eine tragbare Prognose, musst du nicht mehr Vergessen in Kauf nehmen, nur um die Warteschlange zu beruhigen. Der [englische Leitfaden zum täglichen Kartenlimit](/blog/how-many-new-flashcards-per-day/) zeigt, wie du die Zahl anhand deiner tatsächlichen Wiederholungszeit wählst.
 
 Beide Werkzeuge liefern Schätzungen. Ausgelassene Tage, bearbeitete Karten, neues Material und veränderte Bewertungsgewohnheiten können dazu führen, dass der tatsächliche Arbeitsaufwand von der Grafik abweicht. Nutze den Vergleich, um eine Richtung zu wählen – nicht als Versprechen für eine exakte Warteschlange in einigen Monaten.
 

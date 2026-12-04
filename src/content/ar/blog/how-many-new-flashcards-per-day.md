@@ -11,6 +11,10 @@ keywords:
   - "عبء المراجعة مع FSRS"
   - "عبء التكرار المتباعد"
   - "بطاقات جديدة يوميًا"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1how-many-new-flashcards-per-day.md"
 ---
 
 في إحدى الليالي، تركت الذكاء الاصطناعي يحوّل فصلًا واحدًا إلى 186 بطاقة تعليمية في نحو دقيقتين. بدا ذلك مبهرًا إلى أن تخيلت نفسي أواجه هذه البطاقات الـ186 مرة بعد مرة خلال الأسابيع التالية، وكأنني تبنيت بالخطأ قطيعًا شديد الجدية من الذئاب الدراسية.

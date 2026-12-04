@@ -169,7 +169,7 @@ Die stärksten Fälle sind:
 
 Das Muster ist wichtig, weil Claude hier kein Lernsystem aus dem Nichts erfindet. Es hilft dir, rohes Material in engere Abrufziele zu verwandeln.
 
-Wenn dein Input hauptsächlich aus Notizen besteht, geht [Wie du 2026 Notizen in Flashcards verwandelst](/de/blog/turn-notes-into-flashcards/) tiefer auf den Bereinigungsschritt ein.
+Wenn du vor allem mit Notizen arbeitest, zeigt der [englische Leitfaden zur Kartenarbeit mit Notizen](/blog/turn-notes-into-flashcards/), wie du den Rohtext vor dem ersten Entwurf aufbereitest.
 
 ## Lösche die Karten, die immer noch nach Claude klingen
 
@@ -235,7 +235,7 @@ FSRS kümmert sich ums Vergessen.
 
 Das sind unterschiedliche Aufgaben.
 
-Wenn du die Scheduling-Seite ausführlicher willst, ist [FSRS vs SM-2 im Jahr 2026](/de/blog/fsrs-vs-sm-2/) der direkte Begleitartikel.
+Mit den [FSRS-Einstellungen in Anki](/de/blog/fsrs-settings/) kannst du die Behaltensquote und die daraus entstehende Wiederholungslast abwägen.
 
 ## Geprüfte Karten in Nibomo speichern
 

@@ -12,6 +12,10 @@ keywords:
   - "मुफ़्त Anki विकल्प"
   - "iOS के लिए Anki विकल्प"
   - "Anki से माइग्रेट करें"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1best-anki-alternatives.md"
 ---
 
 Anki इंपोर्ट बिना किसी error के पूरा हो सकता है, फिर भी आपके डेक के काम करने की असली वजह मिट सकती है। टेक्स्ट आ जाता है। कार्ड खुलते हैं। फिर पता चलता है कि CSS गायब है, कोई audio field खाली है, हर कार्ड नया हो गया है या एक नोट अब उम्मीद के मुताबिक आगे-पीछे वाले कार्ड नहीं बनाता।

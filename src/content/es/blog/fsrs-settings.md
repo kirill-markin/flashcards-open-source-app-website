@@ -19,7 +19,7 @@ Subir la retención deseada de Anki del 90 % al 95 % parece un cambio pequeño. 
 
 Por eso, los mejores ajustes de FSRS no son una cadena de parámetros que puedas copiar. Son una serie de decisiones: partir de una carga de trabajo sostenible, elegir un objetivo de recuerdo que encaje en ese presupuesto, adaptar el modelo a tu propio historial y dejar intactas las fechas de repaso existentes, salvo que quieras reconstruirlas a propósito.
 
-Las etiquetas y el comportamiento que se explican a continuación corresponden a la [versión 26.08 de Anki](https://github.com/ankitects/anki/releases/tag/26.08) y a sus controles de FSRS-6. Si antes de configurar nada necesitas entender el modelo, lee [¿Qué es FSRS?](/blog/what-is-fsrs/). Si aún estás decidiendo qué planificador usar, empieza por [FSRS frente a SM-2](/blog/fsrs-vs-sm-2/).
+Las etiquetas y el comportamiento que se explican a continuación corresponden a la [versión 26.08 de Anki](https://github.com/ankitects/anki/releases/tag/26.08) y a sus controles de FSRS-6. Para entender el modelo antes de tocar los ajustes, consulta [la introducción a FSRS](/blog/what-is-fsrs/) o [la comparación con SM-2](/blog/fsrs-vs-sm-2/), ambas en inglés.
 
 > **Aviso:** Soy Kirill Markin y desarrollo [Nibomo](/features/). Anki ofrece un ajuste personalizado de parámetros y simuladores experimentales de carga de trabajo que Nibomo todavía no incluye. La comparación hacia el final del artículo deja claras estas diferencias.
 
@@ -161,7 +161,7 @@ Esta opción solo resulta útil cuando de verdad quieres reconstruir la programa
 3. Elige un único cambio de configuración; no combines varios experimentos.
 4. Al guardar, activa la reprogramación solo si quieres reescribir las fechas de repaso de inmediato y puedes asumir el resultado.
 
-Anki recomienda expresamente hacer una copia de seguridad al pasar desde SM-2 con la reprogramación activada. La guía más amplia sobre [copias de seguridad de tarjetas](/blog/how-to-back-up-flashcards/) explica por qué el proceso de recuperación importa tanto como el propio archivo de copia de seguridad.
+Anki recomienda expresamente hacer una copia de seguridad al pasar desde SM-2 con la reprogramación activada. La [guía de copias de seguridad en inglés](/blog/how-to-back-up-flashcards/) explica cómo comprobar que puedes restaurar el archivo que guardaste.
 
 ## Mantén un intervalo máximo amplio
 
@@ -169,7 +169,7 @@ El intervalo máximo predeterminado de Anki es de 100 años. Puede sonar extrañ
 
 Acortar ese límite hace que las tarjetas que ya conoces bien vuelvan antes y aumenta la carga de trabajo. Al alcanzar el máximo, **Hard**, **Good** y **Easy** pueden mostrar el mismo intervalo porque ninguno de ellos puede superarlo.
 
-Un intervalo máximo más corto puede ser razonable si un examen marca un horizonte real, el material cambia a menudo o una norma profesional exige exponerte a él periódicamente, al margen de la memoria estimada. Coordina ese límite con el calendario y el **Simulator**, en vez de elegir un número pequeño por ansiedad. [Cómo estudiar para un examen con FSRS](/blog/how-to-study-for-an-exam-with-fsrs/) aborda ese caso más concreto.
+Un intervalo máximo más corto puede ser razonable si un examen marca un horizonte real, el material cambia a menudo o una norma profesional exige exponerte a él periódicamente, al margen de la memoria estimada. Coordina ese límite con el calendario y el **Simulator**, en vez de elegir un número pequeño por ansiedad. La [guía en inglés para preparar exámenes con FSRS](/blog/how-to-study-for-an-exam-with-fsrs/) explica cómo ajustar las sesiones a una fecha de examen.
 
 Para el aprendizaje habitual a largo plazo, deja un límite amplio. La retención deseada ya controla cuándo debe programarse un repaso según la probabilidad de recordar.
 

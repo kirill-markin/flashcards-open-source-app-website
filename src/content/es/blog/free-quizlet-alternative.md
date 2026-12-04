@@ -114,7 +114,7 @@ Nibomo es la opción más especializada de esta lista. La aplicación alojada es
 
 La promesa a largo plazo es más limitada que la oferta de la beta. La creación y el repaso básicos de tarjetas seguirán siendo gratuitos. Un mayor uso de la IA podría requerir más adelante tu propia clave de proveedor o una opción de pago, y no se promete que todas las funciones alojadas vayan a ser gratuitas para siempre.
 
-En la app web, abre **Biblioteca → Importar → Importar desde Quizlet** y pega el texto exportado. El chat con IA crea tarjetas nuevas. Revisa las tarjetas que haya guardado. El [flujo de exportación desde Quizlet](/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/) explica la limpieza sin fingir que se puedan recuperar los archivos multimedia y el estado de estudio ausentes.
+En la app web, abre **Biblioteca → Importar → Importar desde Quizlet** y pega el texto exportado. El chat con IA crea tarjetas nuevas. Revisa las tarjetas que haya guardado. La [guía de exportación de Quizlet en inglés](/blog/how-to-export-quizlet-sets-and-turn-them-into-fsrs-flashcards/) explica cómo limpiar el texto. Las imágenes y el historial de estudio se quedan en Quizlet.
 
 El paquete nativo `flashcards.zip` mueve tarjetas, etiquetas y archivos multimedia relacionados entre espacios de trabajo de Nibomo. No mueve el historial de repasos, el estado del programador FSRS, los ajustes, las estructuras completas de los mazos ni los datos de la cuenta. El autoalojamiento te da el software con licencia MIT y el control del despliegue, pero la vía de producción documentada usa AWS y sigue generando costes de infraestructura, proveedores, mantenimiento, copias de seguridad y operación. La [guía de autoalojamiento](/docs/self-hosting/) explica ese límite.
 

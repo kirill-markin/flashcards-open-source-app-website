@@ -11,6 +11,10 @@ keywords:
   - "ist FSRS besser als SM2"
   - "Anki auf FSRS umstellen"
   - "Spaced-Repetition-Algorithmus"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1fsrs-vs-sm-2.md"
 ---
 
 In Anki kannst du den Algorithmus für die Wiederholungsplanung wechseln und deine Karten samt Wiederholungsverlauf behalten. Beim Vergleich **FSRS vs SM-2** geht es deshalb um eine praktische Frage: Wie wird der nächste Wiederholungstermin bestimmt, und passt die daraus entstehende Lernroutine zu dir?

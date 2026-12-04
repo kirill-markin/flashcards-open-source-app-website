@@ -12,6 +12,10 @@ keywords:
   - "repaso de simulacros CFA"
   - "repetición espaciada CFA"
   - "FSRS para CFA"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1how-to-use-flashcards-for-cfa-level-2.md"
 ---
 
 Puedes conocer la lectura y la familia de fórmulas, y aun así fallar una pregunta de CFA Level II porque una sola línea de la viñeta cambió todo el planteamiento. Un ajuste de pensiones mueve el ratio. Un supuesto de valoración cambia qué input entra en el modelo. Un detalle de ética convierte la respuesta tentadora en la incorrecta.

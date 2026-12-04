@@ -13,6 +13,10 @@ keywords:
   - "практика с секционными картами Part 107"
   - "карточки по авиационной погоде Part 107"
   - "встроенные изображения карт UAG"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1faa-part-107-flashcards.md"
 ---
 
 В некоторые вопросы экзамена FAA Unmanned Aircraft General – Small (UAG) встроены изображения карт. Используйте **карточки FAA Part 107**, чтобы быстро вспоминать условные обозначения воздушного пространства, сведения о погоде и правила эксплуатации, а затем применяйте эти знания на незнакомых фрагментах карт.

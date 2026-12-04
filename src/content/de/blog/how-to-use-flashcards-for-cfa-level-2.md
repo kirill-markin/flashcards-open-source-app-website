@@ -12,6 +12,10 @@ keywords:
   - "CFA Mock Exam Review"
   - "Spaced Repetition CFA"
   - "FSRS CFA lernen"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1how-to-use-flashcards-for-cfa-level-2.md"
 ---
 
 Du kannst das Reading kennen, die Formelfamilie verstanden haben und trotzdem eine Frage in CFA Level II verfehlen, weil eine einzige Zeile in der Vignette den kompletten Aufbau verschiebt. Eine Pensionsanpassung verändert die Kennzahl. Eine Bewertungsannahme entscheidet, welcher Input ins Modell gehört. Ein Ethics-Detail macht aus der verlockenden Antwort die falsche.

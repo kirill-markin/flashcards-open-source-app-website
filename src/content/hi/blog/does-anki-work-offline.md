@@ -10,6 +10,10 @@ keywords:
   - "क्या AnkiDroid ऑफ़लाइन चलता है"
   - "Anki ऑफ़लाइन सिंक"
   - "क्या AnkiWeb ऑफ़लाइन चलता है"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1does-anki-work-offline.md"
 ---
 
 अगला कार्ड दिखाने से पहले Anki को किसी सर्वर से जुड़ने की ज़रूरत नहीं होती। **2026 में Anki के इंस्टॉल किए गए ऐप ऑफ़लाइन चलते हैं:** Windows, macOS और Linux पर Anki, iPhone और iPad पर AnkiMobile, और Android पर AnkiDroid। हर ऐप अपने डिवाइस पर सहेजे कलेक्शन का इस्तेमाल करता है, इसलिए आप बिना इंटरनेट के कार्ड रिव्यू कर सकते हैं, नोट बना सकते हैं और सामान्य बदलाव कर सकते हैं।

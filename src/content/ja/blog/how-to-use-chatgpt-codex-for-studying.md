@@ -11,6 +11,10 @@ keywords:
   - "Codex MCP フラッシュカード"
   - "ChatGPT デスクトップ版 MCP"
   - "ChatGPT Codex 学習ワークフロー"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ja~1blog~1how-to-use-chatgpt-codex-for-studying.md"
 ---
 
 昨日、ChatGPTに「標本サイズが大きいと、一般に信頼区間が狭くなるのはなぜ？」と聞かれました。自信たっぷりに3文も答えたのに、どういうわけか「標準誤差」の一言だけを避けていました。この抜けだけは、カードに残す価値があります。ほかの内容は、そのままチャットに置いておけば十分です。

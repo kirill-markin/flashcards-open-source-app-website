@@ -10,6 +10,10 @@ keywords:
   - "Codex MCP Flashcards"
   - "MCP in der ChatGPT-Desktop-App"
   - "Lernen mit ChatGPT und Codex"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1how-to-use-chatgpt-codex-for-studying.md"
 ---
 
 Gestern fragte mich ChatGPT, warum eine größere Stichprobe normalerweise zu einem engeren Konfidenzintervall führt. Ich brachte drei überzeugend klingende Sätze zustande und schaffte es irgendwie, das Wort „Standardfehler“ zu vermeiden. Genau diese Lücke wollte ich festhalten. Der Rest unseres Gesprächs über Statistik konnte im Chat bleiben.

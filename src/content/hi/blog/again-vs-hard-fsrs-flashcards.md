@@ -13,6 +13,10 @@ keywords:
   - "Hard कब दबाएँ"
   - "flashcard review ratings"
   - "दो-बटन flashcard review"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1again-vs-hard-fsrs-flashcards.md"
 ---
 
 आप कार्ड पलटते हैं और वही जवाब सामने होता है जो पाँच सेकंड पहले याद नहीं आया था। अब वह बिल्कुल जाना-पहचाना लगता है। `Again` कुछ ज़्यादा सख़्त लगता है। `Hard` के सामने अगला interval कम तकलीफ़ वाला दिखता है। आपका cursor जैसे सौदेबाज़ी करने लगता है।

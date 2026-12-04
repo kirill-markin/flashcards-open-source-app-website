@@ -13,6 +13,10 @@ keywords:
   - "Part 107 सेक्शनल चार्ट अभ्यास"
   - "Part 107 मौसम फ़्लैशकार्ड"
   - "UAG एम्बेडेड चार्ट इमेज"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1hi~1blog~1faa-part-107-flashcards.md"
 ---
 
 FAA के Unmanned Aircraft General – Small (UAG) टेस्ट के कुछ प्रश्नों में चार्ट की इमेज सीधे दिखाई जाती हैं। एयरस्पेस के चिह्न, मौसम की अवधारणाएं और संचालन के नियम याद करने के लिए **FAA Part 107 फ़्लैशकार्ड** इस्तेमाल करें। फिर अनजान चार्ट अंशों पर अपनी समझ आज़माएं।

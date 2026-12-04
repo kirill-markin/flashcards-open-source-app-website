@@ -12,6 +12,10 @@ keywords:
   - "разбор пробников CFA"
   - "интервальное повторение CFA"
   - "FSRS для подготовки к CFA"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1how-to-use-flashcards-for-cfa-level-2.md"
 ---
 
 Можно знать reading, помнить семейство формул и все равно промахнуться в вопросе CFA Level II, потому что одна строка в vignette полностью меняет постановку. Корректировка по pension меняет коэффициент. Одно допущение в valuation меняет то, какой input вообще должен попасть в модель. Деталь из ethics превращает самый соблазнительный вариант в неправильный.

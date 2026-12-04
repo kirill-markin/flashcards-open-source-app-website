@@ -11,6 +11,10 @@ keywords:
   - "algoritmo FSRS"
   - "Anki FSRS"
   - "retención deseada"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1what-is-fsrs.md"
 ---
 
 Das la vuelta a una tarjeta, recuerdas la respuesta con cierto esfuerzo y pulsas Good. La tarjeta desaparece durante un tiempo. En otra pulsas Again y vuelve mucho antes. FSRS no sabe que una respuesta era de anatomía y la otra, de español. Solo tiene en cuenta cuándo repasaste, el estado de memoria actual de la tarjeta y la valoración que elegiste.

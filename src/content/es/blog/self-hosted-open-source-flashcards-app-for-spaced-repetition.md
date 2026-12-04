@@ -11,6 +11,10 @@ keywords:
   - "alternativa a Anki"
   - "alternativa a Quizlet"
   - "tarjetas con IA"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1self-hosted-open-source-flashcards-app-for-spaced-repetition.md"
 ---
 
 Sí, Nibomo se puede autoalojar. Todo el código de la aplicación y de la infraestructura es de código abierto y se distribuye bajo la licencia MIT. Puedes ejecutar los servicios en local para desarrollo o desplegar en AWS la pila de producción documentada del repositorio. Si no quieres gestionar infraestructura, la [aplicación alojada](https://app.nibomo.com/) sigue estando disponible.

@@ -11,6 +11,10 @@ keywords:
   - "fsrs wiederholungsaufwand"
   - "arbeitsaufwand spaced repetition"
   - "neue karten pro tag"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1how-many-new-flashcards-per-day.md"
 ---
 
 Am Sonntagabend habe ich eine KI aus einem Kapitel in ungefähr zwei Minuten 186 Flashcards machen lassen. Beeindruckend war das genau bis zu dem Moment, in dem ich mir vorgestellt habe, diesen 186 Karten in den nächsten Wochen immer wieder zu begegnen, als hätte ich versehentlich ein sehr nerdiges Wolfsrudel adoptiert.

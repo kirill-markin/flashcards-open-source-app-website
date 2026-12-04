@@ -12,6 +12,10 @@ keywords:
   - "Anki دون اتصال"
   - "Quizlet دون اتصال"
   - "تطبيق تكرار متباعد دون اتصال"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ar~1blog~1best-offline-flashcards-app.md"
 ---
 
 أي تطبيقات الدراسة تعمل دون اتصال؟ **تتيح التطبيقات الخمسة في هذه المقارنة مواصلة جزء واحد على الأقل من الدراسة بلا إنترنت، شرط استخدام النسخة المناسبة من كل تطبيق.** تطبيقات Anki المثبّتة هي الخيار العام الأضمن لمن يريد مجموعة بطاقات محلية كاملة، وتطبيقات Mochi المثبّتة هي أوضح خيار لا يتطلب حسابًا. ويعمل RemNote جيدًا دون اتصال عبر تطبيقاته المثبّتة، مع دعم جزئي للوسائط على الهاتف. أما Quizlet، فلا يتيح ذلك إلا في تطبيق iOS أو Android وبعد إعداد المجموعات المطلوبة. ويعتمد Nibomo نهج التخزين المحلي أولًا في تطبيقاته الأصلية، لكنه يتطلب الاتصال بالإنترنت لتسجيل الدخول وتنزيل بيانات مساحة العمل أول مرة.

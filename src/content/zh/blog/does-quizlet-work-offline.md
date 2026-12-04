@@ -10,6 +10,10 @@ keywords:
   - "无网络使用 Quizlet"
   - "下载 Quizlet 学习集"
   - "Quizlet 离线应用"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1zh~1blog~1does-quizlet-work-offline.md"
 ---
 
 联网时能打开某个 Quizlet 学习集，不代表断网后它还能用。**2026 年，Quizlet 确实支持离线使用，但官方明确支持的范围很窄：**你需要使用 iOS 或 Android 应用，提前保存所需的学习集，再通过 Flashcards 或 Match 学习。Quizlet 并未说明网页版支持离线学习，也不保证整个资料库都能离线访问。

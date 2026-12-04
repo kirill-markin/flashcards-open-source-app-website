@@ -17,6 +17,10 @@ keywords:
   - buenos ejemplos de flashcards
   - flashcards con fsrs
   - flashcards con ia
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1es~1blog~1how-to-make-better-flashcards.md"
 ---
 La semana pasada vi a alguien convertir doce páginas de apuntes en 187 flashcards generadas con IA en unos dos minutos. El mazo más rápido que he visto en mi vida. Para la tercera sesión de repaso, ya mascullaba contra media baraja como si las tarjetas le hubieran hecho algo personal.
 

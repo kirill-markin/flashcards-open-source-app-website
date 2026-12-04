@@ -11,6 +11,10 @@ keywords:
   - "lernnotizen in flashcards"
   - "spaced repetition flashcards"
   - "fsrs flashcards"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1turn-notes-into-flashcards.md"
 ---
 
 Karte 37 ist meistens der Moment, in dem der ganze Prozess, Notizen in Flashcards zu verwandeln, auseinanderfällt.

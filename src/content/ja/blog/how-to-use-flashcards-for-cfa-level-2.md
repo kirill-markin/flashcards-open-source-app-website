@@ -12,6 +12,10 @@ keywords:
   - "CFA 模試 復習"
   - "CFA 間隔反復"
   - "FSRS CFA 勉強法"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ja~1blog~1how-to-use-flashcards-for-cfa-level-2.md"
 ---
 
 リーディングも読んだし、式の系統も分かっている。それでもCFA Level IIで落とすことがあります。理由はたいてい、vignetteのたった1文が前提を丸ごとひっくり返していたからです。年金調整が比率を動かす。valuationの前提が変わって、モデルに入れる入力が変わる。倫理の細部ひとつで、いちばんもっともらしい選択肢が誤答になる。

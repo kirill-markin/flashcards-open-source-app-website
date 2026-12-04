@@ -13,6 +13,10 @@ keywords:
   - "wann Hard wählen"
   - "Bewertungen bei Karteikarten-Wiederholungen"
   - "Karteikarten mit zwei Buttons wiederholen"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1de~1blog~1again-vs-hard-fsrs-flashcards.md"
 ---
 
 Du deckst die Rückseite einer Karte auf und siehst die Antwort, die dir fünf Sekunden zuvor nicht eingefallen ist. Jetzt wirkt sie völlig vertraut. `Again` fühlt sich zu streng an, und bei `Hard` steht das weniger schmerzhafte nächste Intervall. Du fängst an, mit dem Zeitplan zu verhandeln.

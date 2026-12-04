@@ -10,6 +10,10 @@ keywords:
   - "open-source альтернатива Anki"
   - "приложение для карточек с FSRS"
   - "self-hosted приложение для карточек"
+status: retired
+retiredAt: "2026-12-04"
+retirementReason: "Below the per-URL search and engagement thresholds at 90 days or older, with no material use found"
+retirementEvidence: "docs/content-retirement/2026-12-04.json#/records/src~1content~1ru~1blog~1anki-vs-flashcards-open-source-app.md"
 ---
 
 Если ваши карточки и история повторений уже хранятся в Anki, переход в другое приложение — прежде всего вопрос миграции данных и только потом дизайна. Anki умеет экспортировать отдельную колоду или всю коллекцию вместе с данными планирования и медиафайлами. В веб-приложении Nibomo **Импорт из Anki** отправляет `.apkg` или `.colpkg` в ИИ-чат. Он создаёт карточки с новым расписанием. История повторений и текущая очередь остаются в Anki.
