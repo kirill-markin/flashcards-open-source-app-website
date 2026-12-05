@@ -101,6 +101,8 @@ Before reading the answers, identify the earlier intention, cue, and remembered 
 
 For a missed question, write a short scenario on a flashcard and ask about one specific demand. On the back, explain the intention, cue, and content. Include a case where “both” is correct and another where the evidence is insufficient. The [guide to making better flashcards](/blog/how-to-make-better-flashcards/) can help you keep prompts focused.
 
+After you've checked your answers, use the [prospective vs retrospective memory flashcards](/catalog/packages/prospective-vs-retrospective-memory-flashcards/) to practice 40 scenarios over several review sessions.
+
 For broader course practice, Nibomo's English [AP Psychology deck](/catalog/packages/ap-psychology-flashcards/) contains 705 cards, including a prospective-memory definition. It's a course resource rather than a copy of these ten questions. Recalling concepts regularly, with reviews spread over time, helps you retain that learned information in long-term memory. That doesn't guarantee remembering errands or completing an intended action outside a study session.
 
 Before choosing a label in a new scenario, write what must be remembered. “Do this when the cue arrives” and “recall this information now” describe different demands, and a single planned activity can contain both.
