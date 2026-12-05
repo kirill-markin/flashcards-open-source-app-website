@@ -14,6 +14,11 @@ import {
   serializeGlobalActivitySnapshot,
   type GlobalActivitySnapshot,
 } from "../src/lib/globalActivitySnapshot";
+import type { LevelOneDashboardSnapshot } from "../src/lib/levelOneDashboardSnapshot";
+import {
+  fetchLevelOneDashboardSnapshot,
+  getGeneratedLevelOneDashboardSnapshotPath,
+} from "../src/lib/levelOneDashboardSnapshotBuild";
 import {
   fetchPublicCatalogDump,
   getPublicCatalogGeneratedFilePath,
@@ -191,6 +196,7 @@ function dealPagesToWorkers(
 async function writeMarkdownPageAssets(
   pages: ReadonlyArray<MarkdownPageAsset>,
   snapshot: GlobalActivitySnapshot,
+  dashboardSnapshot: LevelOneDashboardSnapshot,
   catalogDump: PublicCatalogDump | null,
   stagingDirectory: string,
 ): Promise<void> {
@@ -209,7 +215,9 @@ async function writeMarkdownPageAssets(
   try {
     await Promise.all(
       dealPagesToWorkers(renderJobs, workerCount).map((workerPages) =>
-        runMarkdownRenderWorker({ catalogDump, pages: workerPages, snapshot }, runningWorkers)),
+        runMarkdownRenderWorker({
+          catalogDump, dashboardSnapshot, pages: workerPages, snapshot,
+        }, runningWorkers)),
     );
   } catch (error) {
     for (const worker of runningWorkers) {
@@ -301,8 +309,9 @@ async function main(): Promise<void> {
     process.env[publicCatalogEnabledEnvironmentVariable],
     process.env[publicCatalogDumpUrlEnvironmentVariable],
   );
-  const [snapshot, catalogDump, storeQrCodes] = await Promise.all([
+  const [snapshot, dashboardSnapshot, catalogDump, storeQrCodes] = await Promise.all([
     fetchGlobalActivitySnapshot(),
+    fetchLevelOneDashboardSnapshot(),
     catalogConfiguration.enabled
       ? fetchPublicCatalogDump(catalogConfiguration.dumpUrl)
       : Promise.resolve(null),
@@ -319,6 +328,11 @@ async function main(): Promise<void> {
   );
 
   writeGeneratedGlobalActivitySnapshot(snapshot);
+  writeFileSync(
+    getGeneratedLevelOneDashboardSnapshotPath(process.cwd()),
+    `${JSON.stringify(dashboardSnapshot, null, 2)}\n`,
+    "utf-8",
+  );
   writeGeneratedStoreQrCodes(storeQrCodes);
   if (catalogDump === null) {
     removeGeneratedPublicCatalogDump(process.cwd());
@@ -327,7 +341,7 @@ async function main(): Promise<void> {
   }
   rmSync(stagingDirectory, { recursive: true, force: true });
   mkdirSync(stagingDirectory, { recursive: true });
-  await writeMarkdownPageAssets(markdownPageAssets, snapshot, catalogDump, stagingDirectory);
+  await writeMarkdownPageAssets(markdownPageAssets, snapshot, dashboardSnapshot, catalogDump, stagingDirectory);
   writeGeneratedAsset(stagingDirectory, llmsAsset);
   mkdirSync(dirname(manifestFilePath), { recursive: true });
   writeFileSync(

@@ -7,7 +7,7 @@ import {
   getLocalizedPathname,
   SUPPORTED_LOCALES,
 } from "@/lib/i18n";
-import { readGeneratedGlobalActivitySnapshot } from "@/lib/globalActivitySnapshot";
+import { readGeneratedLevelOneDashboardSnapshot } from "@/lib/levelOneDashboardSnapshotBuild";
 import { DASHBOARDS_ROUTE_PATHNAME } from "@/lib/dashboardsPage";
 import { MCP_ROUTE_PATHNAME } from "@/lib/mcpPage";
 import {
@@ -83,13 +83,13 @@ function getMarketingEntries(): MetadataRoute.Sitemap {
 }
 
 function getDashboardsEntries(): MetadataRoute.Sitemap {
-  const snapshot = readGeneratedGlobalActivitySnapshot(process.cwd());
+  const snapshot = readGeneratedLevelOneDashboardSnapshot(process.cwd());
 
   return getLocalizedContentEntries(
     DASHBOARDS_ROUTE_PATHNAME,
     0.7,
     "daily",
-    snapshot.asOfUtc.slice(0, 10)
+    snapshot.generatedAtUtc.slice(0, 10)
   );
 }
 

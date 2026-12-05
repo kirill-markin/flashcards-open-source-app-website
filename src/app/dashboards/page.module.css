@@ -18,29 +18,14 @@
 .intro {
   display: grid;
   gap: 8px;
-  max-width: 760px;
-}
-
-.eyebrow {
-  margin: 0;
-  color: var(--text-secondary);
-  font-size: 12px;
-  line-height: 1.2;
-  letter-spacing: 0;
-  font-weight: 760;
-  text-transform: uppercase;
-}
-
-.title {
-  margin: 0;
-  text-align: start;
+  max-inline-size: 760px;
 }
 
 .sourceLink {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 38px;
+  min-block-size: 38px;
   padding-inline: 14px;
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
@@ -79,5 +64,178 @@
     padding-block-start: var(--page-intro-offset);
     padding-inline: 0;
     gap: 16px;
+  }
+}
+
+.snapshotInfo,
+.chartNote {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.snapshotInfo p {
+  margin: 0;
+  margin-block-end: 4px;
+}
+
+.chartGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.chartCard {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-inline-size: 0;
+  padding: clamp(12px, 2vw, 22px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.funnelCard {
+  grid-column: 1 / -1;
+}
+
+.chartTitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 650;
+}
+
+.chartLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.chartLegend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  display: inline-block;
+  inline-size: 10px;
+  block-size: 10px;
+  flex: none;
+  border-radius: 2px;
+}
+
+.chart {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  margin-block-start: 4px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.emptyReasons {
+  position: absolute;
+  inset-inline: 8px;
+  display: grid;
+  gap: 4px;
+  translate: 0 -50%;
+  color: var(--text-secondary);
+  font-size: 14px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.emptyReasons p {
+  margin: 0;
+}
+
+.yAxis {
+  display: grid;
+  justify-items: end;
+  padding-inline-end: 6px;
+}
+
+.yAxis span {
+  position: relative;
+  grid-area: 1 / 1;
+  align-self: start;
+  translate: 0 -50%;
+  font-variant-numeric: tabular-nums;
+}
+
+.chartScroller {
+  overflow: auto;
+  overscroll-behavior-inline: contain;
+}
+
+.chartScroller:focus-visible {
+  outline: 2px solid var(--border-strong);
+  outline-offset: 2px;
+}
+
+.chartCanvas {
+  min-inline-size: calc(var(--columns) * var(--minimum-column-width));
+}
+
+.plot {
+  position: relative;
+}
+
+.plotSvg {
+  display: block;
+  inline-size: 100%;
+}
+
+.gridLine,
+.zeroLine {
+  vector-effect: non-scaling-stroke;
+  stroke: var(--border);
+}
+
+.zeroLine {
+  stroke: var(--border-strong);
+}
+
+.statusTicks,
+.funnelTicks,
+.weeklyTicks {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  line-height: 1.2;
+}
+
+.statusTicks {
+  text-align: center;
+}
+
+.funnelTicks {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.funnelTick {
+  display: grid;
+  align-content: start;
+  gap: 3px;
+  padding-inline: 3px;
+}
+
+.weeklyTicks span {
+  grid-row: 1;
+  inline-size: max-content;
+  max-inline-size: calc(3 * var(--minimum-column-width));
+}
+
+@media (min-width: 920px) {
+  .chartGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

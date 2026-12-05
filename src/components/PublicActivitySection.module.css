@@ -385,6 +385,16 @@
   cursor: default;
 }
 
+button.tooltipHit {
+  border: 0;
+  padding: 0;
+}
+
+button.tooltipHit:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+
 .tooltipCard {
   position: fixed;
   z-index: 120;
@@ -397,6 +407,19 @@
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
   pointer-events: none;
   transition: opacity 120ms ease;
+}
+
+.hoverableTooltip {
+  pointer-events: auto;
+}
+
+/* Bridges the gap when the pointer moves between a column and the card. */
+.hoverableTooltip::before {
+  content: "";
+  position: absolute;
+  inset-block: calc(-1 * (var(--tooltip-anchor-gap) + 2px));
+  inset-inline: 0;
+  z-index: -1;
 }
 
 .tooltipCardContent {

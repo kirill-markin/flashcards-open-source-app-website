@@ -40,7 +40,6 @@ import {
   globalActivitySnapshotUrl,
   type GlobalActivitySnapshot,
   type GlobalActivitySnapshotDay,
-  serializeGlobalActivitySnapshot,
 } from "@/lib/globalActivitySnapshot";
 import {
   formatActivityDateRange,
@@ -50,9 +49,12 @@ import {
 import { getHomeShowcaseImagePath } from "@/lib/homeShowcaseImage";
 import {
   DASHBOARDS_ROUTE_PATHNAME,
+  getDashboardDisplay,
   getDashboardsPageDescription,
   getDashboardsPageTitle,
 } from "@/lib/dashboardsPage";
+import type { LevelOneDashboardSnapshot } from "@/lib/levelOneDashboardSnapshot";
+import { levelOneDashboardSnapshotUrl } from "@/lib/levelOneDashboardSnapshotBuild";
 import {
   getMcpPageDescription,
   MCP_PAGE_TITLE,
@@ -83,6 +85,7 @@ type MarkdownResult = {
 };
 
 export interface MarkdownRenderContext extends MarketingPageMarkdownContext {
+  readonly dashboardSnapshot?: LevelOneDashboardSnapshot;
   readonly publicCatalog: PublicCatalogReadModel | null;
 }
 
@@ -444,11 +447,10 @@ function renderMarketingPageMarkdownDocument(
 
 function renderDashboardsMarkdown(
   locale: AppLocale,
-  context: MarketingPageMarkdownContext
+  snapshot: LevelOneDashboardSnapshot,
 ): MarkdownResult {
   const uiCopy = getUiCopy(locale);
-  const activityCopy = uiCopy.home.activity;
-  const snapshot = context.globalActivitySnapshot;
+  const dashboard = getDashboardDisplay(locale, snapshot);
   const pagePath = getPagePath(
     getLocalizedPathname(locale, DASHBOARDS_ROUTE_PATHNAME)
   );
@@ -457,31 +459,35 @@ function renderDashboardsMarkdown(
     "",
     getDashboardsPageDescription(locale),
     "",
-    `- [${activityCopy.sourceLabel}](${globalActivitySnapshotUrl})`,
-    `- ${activityCopy.totalReviewEventsLabel}: ${formatActivityNumber(locale, snapshot.totals.reviewEvents.total)}`,
-    `- ${activityCopy.usersWithReviewEventsLabel}: ${formatActivityNumber(locale, snapshot.totals.uniqueReviewingUsers)}`,
-    `- ${activityCopy.dateRangeLabel}: ${formatActivityDateRange(locale, snapshot.from, snapshot.to)}`,
-    `- ${activityCopy.lastUpdatedLabel}: ${formatActivityTimestamp(locale, snapshot.generatedAtUtc)}`,
+    `- [${uiCopy.home.activity.sourceLabel}](${levelOneDashboardSnapshotUrl})`,
+    `- ${dashboard.dateRange}`,
+    `- ${uiCopy.home.activity.lastUpdatedLabel}: ${dashboard.generatedAt}`,
     "",
-    `## ${activityCopy.dailyUniqueUsersChartTitle}`,
-    "",
-    activityCopy.dailyUniqueUsersChartDescription,
-    "",
-    `## ${activityCopy.platformActivityChartTitle}`,
-    "",
-    activityCopy.platformActivityChartDescription,
-    "",
-    ...globalActivityPlatforms.map((platform) =>
-      `- ${activityCopy.platformLabels[platform]}: ${formatActivityNumber(locale, snapshot.totals.reviewEvents.byPlatform[platform])}`),
-    "",
-    `${activityCopy.rawSnapshotLabel}:`,
-    "",
-    "```json",
-    serializeGlobalActivitySnapshot(snapshot).trim(),
-    "```",
-    "",
-    `![${uiCopy.home.appPreviewAlt}](${getHomeShowcaseImagePath(locale)})`,
+    ...dashboard.statusLegend.map(({ mark, label }) => `- ${mark} ${label}`),
   ];
+
+  for (const chart of dashboard.charts) {
+    lines.push("", `## ${chart.title}`, "", chart.note, "");
+    if (chart.emptyReasons.length > 0) {
+      lines.push(chart.emptyReasons.join("\n\n"), "");
+    }
+    if (chart.id === "firstLaunch") {
+      lines.push(chart.range, "");
+      for (const column of chart.columns) {
+        const [count] = column.counts;
+        const values = [count.text, ...column.shares.map(({ text }) => text)];
+        lines.push(`- **${column.label}** — ${values.join(" · ")}`);
+      }
+    } else {
+      const header = ["UTC", ...chart.legend.map(({ label }) => label)];
+      const rows = chart.columns.map(({ label, counts }) => [label, ...counts.map(({ text }) => text)]);
+      for (const row of [header, header.map(() => "---"), ...rows]) {
+        lines.push(`| ${row.join(" | ")} |`);
+      }
+    }
+  }
+
+  lines.push("", `![${uiCopy.home.appPreviewAlt}](${getHomeShowcaseImagePath(locale)})`);
 
   return {
     markdown: appendMarkdownFooter(lines.join("\n"), locale, pagePath),
@@ -695,7 +701,10 @@ export function renderMarkdownDocument(
     normalizedRoutePathname === DASHBOARDS_NORMALIZED_ROUTE_PATHNAME &&
     hasRouteTranslation(DASHBOARDS_ROUTE_PATHNAME, locale)
   ) {
-    return renderDashboardsMarkdown(locale, context);
+    if (context.dashboardSnapshot === undefined) {
+      throw new Error(`The Level 1 dashboard snapshot is required to render Markdown for ${pagePathname}.`);
+    }
+    return renderDashboardsMarkdown(locale, context.dashboardSnapshot);
   }
 
   if (
