@@ -595,6 +595,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-merge-collections-before-sync.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4c8bde9aa695e6011dc429569efe39b898675ef681798dd37c81ef923e749114.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "4c8bde9aa695e6011dc429569efe39b898675ef681798dd37c81ef923e749114",
+    "bytes": 147458,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/708fbc525ae296395c71690b4d91ff6797c1ff47975558c181f5f086b0e9e0f1.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "708fbc525ae296395c71690b4d91ff6797c1ff47975558c181f5f086b0e9e0f1",
+      "bytes": 2396407
+    }
+  },
+  {
     "publicPath": "/blog/anki-nested-cloze.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/6c70710cbf3115c5bb51a98426bfe8146c79af8e79895406546f256eb603de1d.webp",
     "width": 1672,
