@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "fs";
 import { dirname } from "path";
 import type { GlobalActivitySnapshot } from "../src/lib/globalActivitySnapshot";
+import type { LevelOneDashboardSnapshot } from "../src/lib/levelOneDashboardSnapshot";
 import type { PublicCatalogDump } from "../src/lib/publicCatalogTypes";
 import { createPublicCatalogReadModel } from "../src/lib/publicCatalogReadModel";
 import { renderMarkdownDocument } from "../src/lib/markdownServe";
@@ -12,6 +13,7 @@ export interface MarkdownPageRenderJob {
 
 export interface MarkdownRenderTask {
   readonly catalogDump: PublicCatalogDump | null;
+  readonly dashboardSnapshot: LevelOneDashboardSnapshot;
   readonly pages: ReadonlyArray<MarkdownPageRenderJob>;
   readonly snapshot: GlobalActivitySnapshot;
 }
@@ -23,6 +25,7 @@ function renderAndWriteMarkdownPages(task: MarkdownRenderTask): void {
 
   task.pages.forEach((page) => {
     const result = renderMarkdownDocument(page.pagePath, {
+      dashboardSnapshot: task.dashboardSnapshot,
       globalActivitySnapshot: task.snapshot,
       publicCatalog,
     });
