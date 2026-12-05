@@ -6,7 +6,7 @@ import {
 } from "./levelOneDashboardSnapshot";
 import { PRODUCT_API_ORIGIN } from "./site";
 
-export const levelOneDashboardSnapshotUrl = `${PRODUCT_API_ORIGIN}/v1/global/level-1-dashboard`;
+export const levelOneDashboardSnapshotUrl = `${PRODUCT_API_ORIGIN}/v1/global/level-1-dashboard?schemaVersion=2`;
 const fetchAttempts = 3;
 
 function parseSnapshotJson(body: string, source: string): LevelOneDashboardSnapshot {
