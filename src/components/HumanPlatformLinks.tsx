@@ -87,7 +87,7 @@ export const HumanPlatformLinks: React.FC<HumanPlatformLinksProps> = ({
   const platforms = getHumanPlatforms(getAppUrl("/", locale), locale);
   const showBadges = appearance !== "cards";
   const orderedPlatforms = showBadges
-    ? platforms.toSorted((first, second) => getBadgeOrder(first) - getBadgeOrder(second))
+    ? [...platforms].sort((first, second) => getBadgeOrder(first) - getBadgeOrder(second))
     : platforms;
 
   return (
