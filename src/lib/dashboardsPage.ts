@@ -21,9 +21,7 @@ export function getDashboardsPageDescription(locale: AppLocale): string {
 }
 
 export const dashboardStatusMarks = {
-  rounded: "≈",
   provisional: "◐",
-  withheld: "×",
   unavailable: "–",
 } as const;
 
@@ -40,7 +38,6 @@ interface DashboardChartColumn {
   readonly label: string;
   readonly tick: string;
   readonly counts: ReadonlyArray<DashboardDisplayCount>;
-  readonly estimate: string | null;
   readonly shares: ReadonlyArray<Readonly<{ label: string; text: string }>>;
 }
 
@@ -62,10 +59,7 @@ export interface DashboardChart {
 }
 
 const weeklySeriesColors: Readonly<Record<DashboardSeriesId, string>> = {
-  trial: "#6193c7",
-  first: "#77b56e",
-  recurring: "#f4a44b",
-  cancellations: "#ee7778",
+  payers: "#6193c7",
   new: "#6193c7",
   returning: "#77b56e",
   "web-engaged": "#6193c7",
@@ -75,45 +69,30 @@ const weeklySeriesColors: Readonly<Record<DashboardSeriesId, string>> = {
 
 const webEngagementRuleChangeDay = "2026-10-19";
 
-function formatDisplayCount(
-  locale: AppLocale,
-  count: PublishedDashboardCount,
-): string {
-  const [rounded, provisional, withheld, unavailable] = getDashboardsPageCopy(locale).status;
-  if (count.value === null) {
-    return count.status === "withheld" ? withheld : unavailable;
-  }
-  const estimate = `${dashboardStatusMarks.rounded}${formatActivityNumber(locale, count.value)} · ${rounded}`;
-  return count.status === "provisional" ? `${estimate} · ${provisional}` : estimate;
-}
-
 function formatFunnelShare(
   count: PublishedDashboardCount,
   base: PublishedDashboardCount,
   label: string,
   percent: Intl.NumberFormat,
-  provisional: string,
 ): Readonly<{ label: string; text: string }> | null {
   if (count.value === null || base.value === null || base.value === 0 || count.value > base.value) {
     return null;
   }
-  const estimate = `${dashboardStatusMarks.rounded}${percent.format(count.value / base.value)}`;
-  const maturity = count.status === "provisional" || base.status === "provisional" ? ` · ${provisional}` : "";
-  return { label, text: `${label}: ${estimate}${maturity}` };
+  return { label, text: `${label}: ${percent.format(count.value / base.value)}` };
 }
 
 export function getDashboardDisplay(locale: AppLocale, snapshot: LevelOneDashboardSnapshot): DashboardDisplay {
   const copy = getDashboardsPageCopy(locale);
-  const [roundedLabel, provisional, withheld, unavailable] = copy.status;
+  const [provisional, unavailable] = copy.status;
   const [funnelTitle, funnelNote, shareOfFirst, ...stepLabels] = copy.firstLaunch;
-  const [paymentTitle, paymentNote, trial, first, recurring, cancellations] = copy.whoPaidUs;
+  const [paymentTitle, paymentNote, payers] = copy.whoPaidUs;
   const [studyTitle, studyNote] = copy.whoStudied;
   const [openTitle, openNote] = copy.whoOpenedTheApp;
   const [visitTitle, visitNote, webEngaged] = copy.whoSawUs;
   const activityCopy = getUiCopy(locale).home.activity;
   const { new: newUser, returning } = activityCopy.reviewUserCohortLabels;
   const labels: Readonly<Record<DashboardSeriesId, string>> = {
-    trial, first, recurring, cancellations,
+    payers,
     new: newUser,
     returning,
     "web-engaged": webEngaged,
@@ -133,27 +112,29 @@ export function getDashboardDisplay(locale: AppLocale, snapshot: LevelOneDashboa
   const percent = new Intl.NumberFormat(getIntlLocale(locale), { style: "percent", maximumFractionDigits: 0 });
   const firstLaunchCount = snapshot.firstLaunch.steps[0].count;
 
+  function formatCount(count: PublishedDashboardCount): string {
+    return count.value === null ? unavailable : formatActivityNumber(locale, count.value);
+  }
+
   const funnel: DashboardChart = {
     id: "firstLaunch",
     title: funnelTitle,
     note: snapshot.firstLaunch.isProvisional ? `${funnelNote} ${copy.firstLaunchMaturityNote}` : funnelNote,
-    range: snapshot.firstLaunch.isProvisional ? `${funnelRange} · ${provisional}` : funnelRange,
+    range: funnelRange,
     emptyReasons: [],
     legend: [],
     columns: snapshot.firstLaunch.steps.map(({ id, count }, index) => {
       const label = stepLabels[index];
-      const text = formatDisplayCount(locale, count);
       const previousStep = snapshot.firstLaunch.steps[index - 1];
       const shares = [
-        index > 0 ? formatFunnelShare(count, firstLaunchCount, shareOfFirst, percent, provisional) : null,
+        index > 0 ? formatFunnelShare(count, firstLaunchCount, shareOfFirst, percent) : null,
         index > 1 && previousStep !== undefined
-          ? formatFunnelShare(count, previousStep.count, copy.firstLaunchPreviousShare, percent, provisional)
+          ? formatFunnelShare(count, previousStep.count, copy.firstLaunchPreviousShare, percent)
           : null,
       ].filter((share) => share !== null);
       return {
         key: id, label, tick: label, shares,
-        estimate: count.value === null ? null : `${dashboardStatusMarks.rounded}${formatActivityNumber(locale, count.value)}`,
-        counts: [{ label: roundedLabel, text, value: count.value, status: count.status, color: "var(--accent)" }],
+        counts: [{ label, text: formatCount(count), value: count.value, status: count.status, color: "var(--accent)" }],
       };
     }),
   };
@@ -173,19 +154,17 @@ export function getDashboardDisplay(locale: AppLocale, snapshot: LevelOneDashboa
       key: bucket.from,
       label: formatActivityDateRange(locale, bucket.from, bucket.to),
       tick: dateTick.format(new Date(`${bucket.from}T00:00:00Z`)),
-      estimate: null,
       shares: [],
       counts: series.map((key) => {
         const count = bucket.counts[key];
         if (count === undefined) {
           throw new Error(`Level 1 dashboard chart ${id} is missing series ${key} for ${bucket.from}.`);
         }
-        const value = key === "cancellations" && count.value !== null && count.value > 0
-          ? -count.value
-          : count.value;
+        const text = formatCount(count);
         return {
-          label: labels[key], value,
-          text: formatDisplayCount(locale, count),
+          label: labels[key],
+          value: count.value,
+          text: count.status === "provisional" ? `${text} · ${provisional}` : text,
           status: count.status,
           color: weeklySeriesColors[key],
         };
@@ -207,9 +186,7 @@ export function getDashboardDisplay(locale: AppLocale, snapshot: LevelOneDashboa
     dateRange,
     generatedAt: formatActivityTimestamp(locale, snapshot.generatedAtUtc),
     statusLegend: [
-      { mark: dashboardStatusMarks.rounded, label: roundedLabel },
       { mark: dashboardStatusMarks.provisional, label: provisional },
-      { mark: dashboardStatusMarks.withheld, label: withheld },
       { mark: dashboardStatusMarks.unavailable, label: unavailable },
     ],
     charts: [

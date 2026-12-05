@@ -10,7 +10,7 @@ export const firstLaunchStepIds = [
 ] as const;
 
 export const weeklyDashboardSeries = {
-  whoPaidUs: ["trial", "first", "recurring", "cancellations"],
+  whoPaidUs: ["payers"],
   whoStudied: ["new", "returning"],
   whoOpenedTheApp: ["new", "returning"],
   whoSawUs: ["web-engaged", "app-store", "google-play"],
@@ -22,7 +22,7 @@ export type DashboardSeriesId = (typeof weeklyDashboardSeries)[WeeklyDashboardCh
 
 export type PublishedDashboardCount =
   | Readonly<{ status: "final" | "provisional"; value: number }>
-  | Readonly<{ status: "unavailable" | "withheld"; value: null }>;
+  | Readonly<{ status: "unavailable"; value: null }>;
 
 interface DashboardDateRange {
   readonly from: string;
@@ -34,7 +34,7 @@ export interface WeeklyDashboardBucket<SeriesId extends DashboardSeriesId> exten
 }
 
 export interface LevelOneDashboardSnapshot extends DashboardDateRange {
-  readonly schemaVersion: 1;
+  readonly schemaVersion: 2;
   readonly generatedAtUtc: string;
   readonly period: "week";
   readonly firstLaunch: DashboardDateRange & Readonly<{
@@ -81,17 +81,22 @@ function readDateRange(record: Readonly<Record<string, unknown>>, field: string)
 const millisecondsPerDay = 86_400_000;
 const windowDays = 130;
 
-function getWeeklyRanges(range: DashboardDateRange): ReadonlyArray<DashboardDateRange> {
+function getWeeklyRanges(range: DashboardDateRange, generatedDay: string): ReadonlyArray<DashboardDateRange> {
   const firstDay = Date.parse(range.from);
   const lastDay = Date.parse(range.to);
   if (lastDay - firstDay !== (windowDays - 1) * millisecondsPerDay) {
     invalid("root", `${windowDays} inclusive UTC calendar dates`);
   }
+  const generated = new Date(generatedDay);
+  const daysSinceSunday = generated.getUTCDay() || 7;
+  if (lastDay !== generated.getTime() - daysSinceSunday * millisecondsPerDay) {
+    invalid("root.to", "the last completed UTC Sunday as of generatedAtUtc");
+  }
 
   const weeks: Array<DashboardDateRange> = [];
   for (let start = firstDay; start <= lastDay;) {
     const weekday = (new Date(start).getUTCDay() + 6) % 7;
-    const end = Math.min(start + (6 - weekday) * millisecondsPerDay, lastDay);
+    const end = start + (6 - weekday) * millisecondsPerDay;
     weeks.push({
       from: new Date(start).toISOString().slice(0, 10),
       to: new Date(end).toISOString().slice(0, 10),
@@ -111,13 +116,13 @@ function readPublishedCount(value: unknown, field: string): PublishedDashboardCo
     }
     return { status, value: count };
   }
-  if (status === "unavailable" || status === "withheld") {
+  if (status === "unavailable") {
     if (count !== null) {
-      invalid(`${field}.value`, "null for an unavailable or withheld count");
+      invalid(`${field}.value`, "null for an unavailable count");
     }
     return { status, value: null };
   }
-  return invalid(`${field}.status`, "final, provisional, unavailable, or withheld");
+  return invalid(`${field}.status`, "final, provisional, or unavailable");
 }
 
 function readWeeklyChart<SeriesId extends DashboardSeriesId>(
@@ -151,8 +156,8 @@ function readWeeklyChart<SeriesId extends DashboardSeriesId>(
 // Project each nested object before it can reach generated files or any renderer.
 export function parseLevelOneDashboardSnapshot(value: unknown): LevelOneDashboardSnapshot {
   const record = readObject(value, "root");
-  if (record.schemaVersion !== 1) {
-    invalid("schemaVersion", "version 1");
+  if (record.schemaVersion !== 2) {
+    invalid("schemaVersion", "version 2");
   }
   if (record.period !== "week") {
     invalid("period", '"week"');
@@ -165,9 +170,9 @@ export function parseLevelOneDashboardSnapshot(value: unknown): LevelOneDashboar
   ) {
     invalid("generatedAtUtc", "an ISO 8601 UTC timestamp");
   }
-  readDate(generatedAtUtc.slice(0, 10), "generatedAtUtc");
+  const generatedDay = readDate(generatedAtUtc.slice(0, 10), "generatedAtUtc");
   const range = readDateRange(record, "root");
-  const weeks = getWeeklyRanges(range);
+  const weeks = getWeeklyRanges(range, generatedDay);
   const firstLaunch = readObject(record.firstLaunch, "firstLaunch");
   if (firstLaunch.from !== range.from || firstLaunch.to !== range.to) {
     invalid("firstLaunch", "the published root date range");
@@ -181,7 +186,7 @@ export function parseLevelOneDashboardSnapshot(value: unknown): LevelOneDashboar
   }
 
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     generatedAtUtc,
     ...range,
     period: "week",
