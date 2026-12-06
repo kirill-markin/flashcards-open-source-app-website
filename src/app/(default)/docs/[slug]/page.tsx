@@ -8,6 +8,8 @@ import { getUiCopy } from "@/lib/uiCopy";
 const locale = "en" as const;
 const uiCopy = getUiCopy(locale);
 
+export const dynamicParams = false;
+
 export const generateStaticParams = (): Array<{ slug: string }> =>
   DOC_SLUGS.map((slug) => ({ slug }));
 
