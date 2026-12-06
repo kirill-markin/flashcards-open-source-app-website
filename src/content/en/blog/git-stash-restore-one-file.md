@@ -208,7 +208,7 @@ The checks confirm that the stash ID stays the same, the index still matches `HE
 ?? recovered-scratch.txt
 ```
 
-If a `git stash pop` has already conflicted in your repository, inspect everything it applied before making further changes. [Git stash pop conflict walkthrough](/blog/git-stash-pop-conflict/)
+If a `git stash pop` has already conflicted in your repository, the [Git stash pop conflict walkthrough](/blog/git-stash-pop-conflict/) shows how to inspect everything it applied before making further changes. To practice spotting changes that applied cleanly to other files, try the [Git stash pop conflict flashcards](/catalog/packages/git-stash-pop-conflict-flashcards/).
 
 Try answering the two practice questions again in a few days before checking the table. Recalling the commands at intervals can help you remember when to use each one. The 98-card English deck covers stash, applying changes, untracked files, and staging. [Git commands flashcards](/catalog/packages/git-commands-flashcards/)
 

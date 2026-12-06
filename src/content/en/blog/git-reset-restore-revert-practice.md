@@ -157,6 +157,8 @@ Every command in this table starts with `git`. `scratch.txt` remained unchanged 
 
 The [restore manual](https://git-scm.com/docs/git-restore) documents those source defaults: the index for working-tree-only restoration, and HEAD when `--staged` is present. Choosing `--source` doesn't itself select a destination.
 
+After marking a stash conflict as resolved, you can use `git restore --staged` to unstage the resolution and keep the resolved file on disk. Practice both steps with the [Git stash pop conflict flashcards](/catalog/packages/git-stash-pop-conflict-flashcards/).
+
 ### Reset: distinguish a commit from a path
 
 **Case 5:** Soft reset moves `main` to A and preserves both local versions. HEAD now contains `one`, the index still contains `three`, and the working file still contains `four`. A subsequent `git commit` without paths or `-a` would use `three`.
