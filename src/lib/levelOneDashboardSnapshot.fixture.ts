@@ -1,9 +1,5 @@
 import type { GlobalActivitySnapshot } from "./globalActivitySnapshot";
-import {
-  firstLaunchStepIds,
-  type LevelOneDashboardSnapshot,
-  type PublishedDashboardCount,
-} from "./levelOneDashboardSnapshot";
+import { firstLaunchStepIds, type LevelOneDashboardSnapshot } from "./levelOneDashboardSnapshot";
 
 const from = "2026-07-23";
 const to = "2026-11-29";
@@ -16,25 +12,23 @@ const weeks = [
   })),
 ];
 
-const unavailable: PublishedDashboardCount = { status: "unavailable", value: null };
-const final = (value: number): PublishedDashboardCount => ({ status: "final", value });
-const provisional = (value: number): PublishedDashboardCount => ({ status: "provisional", value });
-const funnelCounts = [final(43), ...[23, 11, 7, 5, 3, 1, 0].map(provisional)];
-const payerCounts: Readonly<Partial<Record<string, PublishedDashboardCount>>> = {
-  [from]: final(0),
-  "2026-07-27": unavailable,
-  "2026-11-23": provisional(3),
-};
-const appStoreCounts: Readonly<Partial<Record<string, PublishedDashboardCount>>> = {
-  [from]: final(0),
-  "2026-07-27": unavailable,
-  "2026-10-19": final(17),
-  "2026-11-09": provisional(13),
-  "2026-11-23": provisional(29),
-};
+const funnelCounts = [467, 318, 223, 144, 139, null, 79, 0];
+const subscriptionWeeks = [
+  { trial: 9, first: 5, recurring: 3, cancellations: null },
+  { trial: 16, first: 8, recurring: null, cancellations: null },
+  { trial: 23, first: 11, recurring: 7, cancellations: 0 },
+  { trial: 15, first: 6, recurring: 12, cancellations: 10 },
+];
+const appStoreCounts = new Map([
+  [from, 0],
+  ["2026-07-27", null],
+  ["2026-10-19", 17],
+  ["2026-11-09", 13],
+  ["2026-11-23", 29],
+]);
 
 export const dashboardSnapshotFixture: LevelOneDashboardSnapshot = {
-  schemaVersion: 2,
+  schemaVersion: 3,
   generatedAtUtc,
   from,
   to,
@@ -42,19 +36,28 @@ export const dashboardSnapshotFixture: LevelOneDashboardSnapshot = {
   firstLaunch: {
     from,
     to,
-    isProvisional: true,
     steps: firstLaunchStepIds.map((id, index) => ({
       id,
       count: funnelCounts[index],
     })),
   },
-  whoPaidUs: weeks.map((week) => ({ ...week, counts: { payers: payerCounts[week.from] ?? final(7) } })),
-  whoStudied: weeks.map((week) => ({ ...week, counts: { new: final(27), returning: final(9) } })),
-  whoOpenedTheApp: weeks.map((week) => ({ ...week, counts: { new: final(47), returning: final(19) } })),
-  whoSawUs: weeks.map((week) => ({
+  whoPaidUs: weeks.map((week, index) => ({
     ...week,
-    counts: { "web-engaged": final(37), "app-store": appStoreCounts[week.from] ?? final(11), "google-play": final(19) },
+    counts: subscriptionWeeks[index] ?? { trial: 12, first: 4, recurring: 9, cancellations: 5 },
   })),
+  whoStudied: weeks.map((week) => ({ ...week, counts: { new: 27, returning: 9 } })),
+  whoOpenedTheApp: weeks.map((week) => ({ ...week, counts: { new: 47, returning: 19 } })),
+  whoSawUs: weeks.map((week) => {
+    const appStoreCount = appStoreCounts.get(week.from);
+    return {
+      ...week,
+      counts: {
+        "web-engaged": 37,
+        "app-store": appStoreCount === undefined ? 11 : appStoreCount,
+        "google-play": 19,
+      },
+    };
+  }),
 };
 
 const reviewEvents = { total: 17, byPlatform: { web: 11, android: 0, ios: 6, agent: 0, unattributed: 0 } };

@@ -1,23 +1,53 @@
 import type { CSSProperties } from "react";
 import { ChartTooltipLayer, type ChartTooltipTarget } from "@/components/ChartTooltipLayer";
 import { formatActivityNumber } from "@/lib/activityFormatting";
-import { dashboardStatusMarks, type DashboardChart } from "@/lib/dashboardsPage";
+import type { DashboardChart } from "@/lib/dashboardsPage";
 import type { AppLocale } from "@/lib/localeConfig";
 import styles from "@/app/dashboards/page.module.css";
 
 const plotHeight = 176;
-const statusHeight = 16;
 const slotWidth = 100;
 
-function getChartScale(chart: DashboardChart) {
-  const maximum = Math.max(1, ...chart.columns.map(({ counts }) =>
-    counts.reduce((total, { value }) => total + (value ?? 0), 0)));
-  const targetStep = maximum / 4;
+interface PlotBar {
+  readonly label: string;
+  readonly color: string;
+  readonly lower: number;
+  readonly upper: number;
+}
+
+function stackBars(counts: DashboardChart["columns"][number]["counts"]): ReadonlyArray<PlotBar> {
+  const bars: PlotBar[] = [];
+  let positive = 0;
+  let negative = 0;
+  for (const { label, color, plotValue } of counts) {
+    if (plotValue === null || plotValue === 0) {
+      continue;
+    }
+    if (plotValue < 0) {
+      const upper = negative;
+      negative += plotValue;
+      bars.push({ label, color, lower: negative, upper });
+    } else {
+      const lower = positive;
+      positive += plotValue;
+      bars.push({ label, color, lower, upper: positive });
+    }
+  }
+  return bars;
+}
+
+function getChartScale(bars: ReadonlyArray<PlotBar>) {
+  const minimum = Math.min(0, ...bars.map(({ lower }) => lower));
+  const maximum = Math.max(0, ...bars.map(({ upper }) => upper));
+  const targetStep = Math.max(1, maximum - minimum) / 4;
   const magnitude = 10 ** Math.floor(Math.log10(targetStep));
-  const step = Math.max(1, ([1, 2, 5, 10].find((factor) => factor * magnitude >= targetStep) ?? 10) * magnitude);
-  const top = Math.ceil(maximum / step) * step;
-  const ticks = Array.from({ length: Math.round(top / step) + 1 }, (_, index) => top - index * step);
-  const y = (value: number): number => 8 + (top - value) / top * (plotHeight - 16);
+  const step = Math.max(1, ([1, 2, 5].find((factor) => factor * magnitude >= targetStep) ?? 10) * magnitude);
+  const topStep = Math.ceil(maximum / step);
+  const bottomStep = Math.floor(minimum / step);
+  const steps = Math.max(1, topStep - bottomStep);
+  const top = (bottomStep + steps) * step;
+  const ticks = Array.from({ length: steps + 1 }, (_, index) => top - index * step);
+  const y = (value: number): number => 8 + (top - value) / (steps * step) * (plotHeight - 16);
   return { ticks, y };
 }
 
@@ -26,28 +56,37 @@ function DashboardChartCard({ chart, locale }: Readonly<{
   locale: AppLocale;
 }>): React.JSX.Element {
   const isFunnel = chart.id === "firstLaunch";
-  const { ticks, y } = getChartScale(chart);
-  const scaleTicks = chart.emptyReasons.length === 0 ? ticks : [];
+  const plottedColumns = chart.columns.map((column) => ({ key: column.key, bars: stackBars(column.counts) }));
+  const { ticks, y } = getChartScale(plottedColumns.flatMap(({ bars }) => bars));
   const columns = chart.columns.length;
   const plotWidth = columns * slotWidth;
   const tooltipTargets: ReadonlyArray<ChartTooltipTarget> = chart.columns.map((column, index) => ({
     key: column.key,
     lines: [
       column.label,
-      ...column.counts.map(({ label, text }) => isFunnel ? text : `${label}: ${text}`),
-      ...column.shares.map(({ text }) => text),
+      ...column.counts.filter(({ text }) => text !== "").map(({ label, text }) =>
+        isFunnel ? text : `${label}: ${text}`),
+      ...column.shares,
     ],
     leftRatio: index / columns,
     widthRatio: 1 / columns,
     topPx: 0,
-    heightPx: isFunnel ? plotHeight : plotHeight + statusHeight,
+    heightPx: plotHeight,
   }));
 
   return (
     <section className={isFunnel ? `${styles.chartCard} ${styles.funnelCard}` : styles.chartCard} aria-labelledby={chart.id}>
-      <h2 className={styles.chartTitle} id={chart.id}>{chart.title}</h2>
-      <p className={styles.chartNote}>{chart.note}</p>
-      {isFunnel ? <p className={styles.chartNote}>{chart.range}</p> : (
+      <div className={styles.chartIntro}>
+        <h2 className={styles.chartTitle} id={chart.id}>{chart.title}</h2>
+        <p className={styles.chartNote}>{chart.note}</p>
+        <details className={styles.chartDetails}>
+          <summary className={styles.infoButton} aria-label={`${chart.detailsLabel} · ${chart.title}`}>
+            <span aria-hidden="true">ⓘ</span>
+          </summary>
+          {chart.details.map((detail) => <p key={detail} className={styles.chartNote}>{detail}</p>)}
+        </details>
+      </div>
+      {isFunnel ? <p className={styles.chartNote}><bdi>{chart.range}</bdi></p> : (
         <ul className={styles.chartLegend}>
           {chart.legend.map(({ label, color }) => (
             <li key={label}>
@@ -59,7 +98,7 @@ function DashboardChartCard({ chart, locale }: Readonly<{
       )}
       <div className={styles.chart} dir="ltr">
         <div className={styles.yAxis} aria-hidden="true">
-          {scaleTicks.map((tick) => (
+          {ticks.map((tick) => (
             <span key={tick} style={{ insetBlockStart: y(tick) }}>{formatActivityNumber(locale, tick)}</span>
           ))}
         </div>
@@ -79,54 +118,33 @@ function DashboardChartCard({ chart, locale }: Readonly<{
                 preserveAspectRatio="none"
                 aria-hidden="true"
               >
-                {scaleTicks.map((tick) => (
+                {ticks.map((tick) => (
                   <line key={tick} className={tick === 0 ? styles.zeroLine : styles.gridLine} x1={0} x2={plotWidth} y1={y(tick)} y2={y(tick)} />
                 ))}
-                {chart.columns.map(({ key, counts }, index) => {
-                  let stack = 0;
-                  return (
-                    <g key={key}>
-                      {counts.map(({ label, value, status, color }) => {
-                        if (value === null || value === 0) {
-                          return null;
-                        }
-                        const bottom = stack;
-                        stack += value;
-                        return (
-                          <rect
-                            key={label}
-                            x={index * slotWidth + 18}
-                            width={64}
-                            y={y(stack)}
-                            height={y(bottom) - y(stack)}
-                            rx={3}
-                            fill={color}
-                            opacity={!isFunnel && status === "provisional" ? 0.45 : 1}
-                          />
-                        );
-                      })}
-                    </g>
-                  );
-                })}
+                {plottedColumns.map(({ key, bars }, index) => (
+                  <g key={key}>
+                    {bars.map(({ label, color, lower, upper }) => (
+                      <rect
+                        key={label}
+                        x={index * slotWidth + 18}
+                        width={64}
+                        y={y(upper)}
+                        height={y(lower) - y(upper)}
+                        rx={3}
+                        fill={color}
+                      />
+                    ))}
+                  </g>
+                ))}
               </svg>
-              {!isFunnel && (
-                <div className={styles.statusTicks} style={{ blockSize: statusHeight }} aria-hidden="true">
-                  {chart.columns.map(({ key, counts }) => (
-                    <span key={key}>
-                      {counts.some(({ status }) => status === "provisional") ? dashboardStatusMarks.provisional : null}
-                      {counts.some(({ status }) => status === "unavailable") ? dashboardStatusMarks.unavailable : null}
-                    </span>
-                  ))}
-                </div>
-              )}
               <ChartTooltipLayer keyboardAccessible targets={tooltipTargets} />
             </div>
             <div className={isFunnel ? styles.funnelTicks : styles.weeklyTicks} aria-hidden="true">
               {chart.columns.map(({ key, tick, counts, shares }, index) => isFunnel ? (
                 <div key={key} className={styles.funnelTick} dir="auto">
                   <span>{tick}</span>
-                  <strong>{counts[0].text}</strong>
-                  {shares.map(({ label, text }) => <span key={label}>{text}</span>)}
+                  {counts[0].text !== "" && <strong><bdi>{counts[0].text}</bdi></strong>}
+                  {shares.map((share) => <span key={share}>{share}</span>)}
                 </div>
               ) : index % 4 === 0 && (
                 <span key={key} style={{ gridColumn: index + 1 }} dir="auto">{tick}</span>
@@ -134,11 +152,6 @@ function DashboardChartCard({ chart, locale }: Readonly<{
             </div>
           </div>
         </div>
-        {chart.emptyReasons.length > 0 ? (
-          <div className={styles.emptyReasons} dir="auto" style={{ insetBlockStart: plotHeight / 2 }}>
-            {chart.emptyReasons.map((reason) => <p key={reason}>{reason}</p>)}
-          </div>
-        ) : null}
       </div>
     </section>
   );

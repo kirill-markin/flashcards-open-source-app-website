@@ -462,21 +462,19 @@ function renderDashboardsMarkdown(
     `- [${uiCopy.home.activity.sourceLabel}](${levelOneDashboardSnapshotUrl})`,
     `- ${dashboard.dateRange}`,
     `- ${uiCopy.home.activity.lastUpdatedLabel}: ${dashboard.generatedAt}`,
-    "",
-    ...dashboard.statusLegend.map(({ mark, label }) => `- ${mark} ${label}`),
   ];
 
   for (const chart of dashboard.charts) {
     lines.push("", `## ${chart.title}`, "", chart.note, "");
-    if (chart.emptyReasons.length > 0) {
-      lines.push(chart.emptyReasons.join("\n\n"), "");
-    }
+    lines.push("<details>", `<summary>${chart.detailsLabel}</summary>`, "",
+      chart.details.join("\n\n"), "", "</details>", "");
     if (chart.id === "firstLaunch") {
       lines.push(chart.range, "");
       for (const column of chart.columns) {
         const [count] = column.counts;
-        const values = [count.text, ...column.shares.map(({ text }) => text)];
-        lines.push(`- **${column.label}** — ${values.join(" · ")}`);
+        const values = [count.text, ...column.shares].filter((text) => text !== "");
+        const annotation = values.length === 0 ? "" : ` — ${values.join(" · ")}`;
+        lines.push(`- **${column.label}**${annotation}`);
       }
     } else {
       const header = ["UTC", ...chart.legend.map(({ label }) => label)];
