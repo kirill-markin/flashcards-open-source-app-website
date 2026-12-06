@@ -1,12 +1,13 @@
 import { readFileSync } from "fs";
 import { join } from "path";
 import {
+  levelOneDashboardSchemaVersion,
   parseLevelOneDashboardSnapshot,
   type LevelOneDashboardSnapshot,
 } from "./levelOneDashboardSnapshot";
 import { PRODUCT_API_ORIGIN } from "./site";
 
-export const levelOneDashboardSnapshotUrl = `${PRODUCT_API_ORIGIN}/v1/global/level-1-dashboard?schemaVersion=2`;
+export const levelOneDashboardSnapshotUrl = `${PRODUCT_API_ORIGIN}/v1/global/level-1-dashboard?schemaVersion=${levelOneDashboardSchemaVersion}`;
 const fetchAttempts = 3;
 
 function parseSnapshotJson(body: string, source: string): LevelOneDashboardSnapshot {

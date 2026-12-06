@@ -20,16 +20,10 @@ export function getDashboardsPageDescription(locale: AppLocale): string {
   return getDashboardsPageCopy(locale).description;
 }
 
-export const dashboardStatusMarks = {
-  provisional: "◐",
-  unavailable: "–",
-} as const;
-
-export interface DashboardDisplayCount {
+interface DashboardDisplayCount {
   readonly label: string;
   readonly text: string;
-  readonly value: number | null;
-  readonly status: PublishedDashboardCount["status"];
+  readonly plotValue: number | null;
   readonly color: string;
 }
 
@@ -38,13 +32,12 @@ interface DashboardChartColumn {
   readonly label: string;
   readonly tick: string;
   readonly counts: ReadonlyArray<DashboardDisplayCount>;
-  readonly shares: ReadonlyArray<Readonly<{ label: string; text: string }>>;
+  readonly shares: ReadonlyArray<string>;
 }
 
 interface DashboardDisplay {
   readonly dateRange: string;
   readonly generatedAt: string;
-  readonly statusLegend: ReadonlyArray<Readonly<{ mark: string; label: string }>>;
   readonly charts: ReadonlyArray<DashboardChart>;
 }
 
@@ -53,13 +46,17 @@ export interface DashboardChart {
   readonly title: string;
   readonly note: string;
   readonly range: string;
-  readonly emptyReasons: ReadonlyArray<string>;
+  readonly detailsLabel: string;
+  readonly details: ReadonlyArray<string>;
   readonly legend: ReadonlyArray<Readonly<{ label: string; color: string }>>;
   readonly columns: ReadonlyArray<DashboardChartColumn>;
 }
 
 const weeklySeriesColors: Readonly<Record<DashboardSeriesId, string>> = {
-  payers: "#6193c7",
+  trial: "#6193c7",
+  first: "#77b56e",
+  recurring: "#f4a44b",
+  cancellations: "#d56f79",
   new: "#6193c7",
   returning: "#77b56e",
   "web-engaged": "#6193c7",
@@ -72,27 +69,29 @@ const webEngagementRuleChangeDay = "2026-10-19";
 function formatFunnelShare(
   count: PublishedDashboardCount,
   base: PublishedDashboardCount,
-  label: string,
+  template: string,
   percent: Intl.NumberFormat,
-): Readonly<{ label: string; text: string }> | null {
-  if (count.value === null || base.value === null || base.value === 0 || count.value > base.value) {
+): string | null {
+  if (count === null || base === null || base === 0 || count > base) {
     return null;
   }
-  return { label, text: `${label}: ${percent.format(count.value / base.value)}` };
+  return template.replace("{percent}", percent.format(count / base));
 }
 
 export function getDashboardDisplay(locale: AppLocale, snapshot: LevelOneDashboardSnapshot): DashboardDisplay {
   const copy = getDashboardsPageCopy(locale);
-  const [provisional, unavailable] = copy.status;
   const [funnelTitle, funnelNote, shareOfFirst, ...stepLabels] = copy.firstLaunch;
-  const [paymentTitle, paymentNote, payers] = copy.whoPaidUs;
+  const [paymentTitle, paymentNote, trial, first, recurring, cancellations] = copy.whoPaidUs;
   const [studyTitle, studyNote] = copy.whoStudied;
   const [openTitle, openNote] = copy.whoOpenedTheApp;
   const [visitTitle, visitNote, webEngaged] = copy.whoSawUs;
   const activityCopy = getUiCopy(locale).home.activity;
   const { new: newUser, returning } = activityCopy.reviewUserCohortLabels;
   const labels: Readonly<Record<DashboardSeriesId, string>> = {
-    payers,
+    trial,
+    first,
+    recurring,
+    cancellations,
     new: newUser,
     returning,
     "web-engaged": webEngaged,
@@ -102,47 +101,48 @@ export function getDashboardDisplay(locale: AppLocale, snapshot: LevelOneDashboa
   const dateRange = formatActivityDateRange(locale, snapshot.from, snapshot.to);
   const funnelRange = formatActivityDateRange(locale, snapshot.firstLaunch.from, snapshot.firstLaunch.to);
   const includesEngagementRuleChange = snapshot.from <= webEngagementRuleChangeDay && snapshot.to >= webEngagementRuleChangeDay;
-  const webNote = includesEngagementRuleChange
-    ? `${visitNote} ${copy.webEngagementChangeNote.replace(
+  const visitDetails = [copy.details.whoSawUs];
+  if (includesEngagementRuleChange) {
+    visitDetails.push(copy.webEngagementChangeNote.replace(
       "{date}",
       formatActivityDateRange(locale, webEngagementRuleChangeDay, webEngagementRuleChangeDay),
-    )}`
-    : visitNote;
+    ));
+  }
   const dateTick = new Intl.DateTimeFormat(getIntlLocale(locale), { timeZone: "UTC", month: "short", day: "numeric" });
   const percent = new Intl.NumberFormat(getIntlLocale(locale), { style: "percent", maximumFractionDigits: 0 });
   const firstLaunchCount = snapshot.firstLaunch.steps[0].count;
 
   function formatCount(count: PublishedDashboardCount): string {
-    return count.value === null ? unavailable : formatActivityNumber(locale, count.value);
+    return count === null ? "" : formatActivityNumber(locale, count);
   }
 
   const funnel: DashboardChart = {
     id: "firstLaunch",
     title: funnelTitle,
-    note: snapshot.firstLaunch.isProvisional ? `${funnelNote} ${copy.firstLaunchMaturityNote}` : funnelNote,
+    note: funnelNote,
     range: funnelRange,
-    emptyReasons: [],
+    detailsLabel: copy.detailsLabel,
+    details: [copy.details.firstLaunch],
     legend: [],
     columns: snapshot.firstLaunch.steps.map(({ id, count }, index) => {
       const label = stepLabels[index];
       const previousStep = snapshot.firstLaunch.steps[index - 1];
       const shares = [
         index > 0 ? formatFunnelShare(count, firstLaunchCount, shareOfFirst, percent) : null,
-        index > 1 && previousStep !== undefined
-          ? formatFunnelShare(count, previousStep.count, copy.firstLaunchPreviousShare, percent)
-          : null,
+        index > 1 ? formatFunnelShare(count, previousStep.count, copy.firstLaunchPreviousShare, percent) : null,
       ].filter((share) => share !== null);
       return {
         key: id, label, tick: label, shares,
-        counts: [{ label, text: formatCount(count), value: count.value, status: count.status, color: "var(--accent)" }],
+        counts: [{ label, text: formatCount(count), plotValue: count, color: "var(--accent)" }],
       };
     }),
   };
 
-  function weekly<Id extends WeeklyDashboardChartId>(
-    id: Id,
+  function weekly(
+    id: WeeklyDashboardChartId,
     title: string,
     note: string,
+    details: ReadonlyArray<string>,
   ): DashboardChart {
     const series: ReadonlyArray<DashboardSeriesId> = weeklyDashboardSeries[id];
     const buckets: ReadonlyArray<Readonly<{
@@ -160,23 +160,18 @@ export function getDashboardDisplay(locale: AppLocale, snapshot: LevelOneDashboa
         if (count === undefined) {
           throw new Error(`Level 1 dashboard chart ${id} is missing series ${key} for ${bucket.from}.`);
         }
-        const text = formatCount(count);
         return {
           label: labels[key],
-          value: count.value,
-          text: count.status === "provisional" ? `${text} · ${provisional}` : text,
-          status: count.status,
+          text: formatCount(count),
+          plotValue: key === "cancellations" && count !== null ? -count : count,
           color: weeklySeriesColors[key],
         };
       }),
     }));
-    const counts = columns.flatMap((column) => column.counts);
-    const emptyReasons = counts.some(({ value }) => value !== null)
-      ? []
-      : [...new Set(counts.map(({ text }) => text))];
     return {
       id, title, note, range: dateRange,
-      emptyReasons,
+      detailsLabel: copy.detailsLabel,
+      details,
       legend: series.map((key) => ({ label: labels[key], color: weeklySeriesColors[key] })),
       columns,
     };
@@ -185,16 +180,12 @@ export function getDashboardDisplay(locale: AppLocale, snapshot: LevelOneDashboa
   return {
     dateRange,
     generatedAt: formatActivityTimestamp(locale, snapshot.generatedAtUtc),
-    statusLegend: [
-      { mark: dashboardStatusMarks.provisional, label: provisional },
-      { mark: dashboardStatusMarks.unavailable, label: unavailable },
-    ],
     charts: [
       funnel,
-      weekly("whoPaidUs", paymentTitle, paymentNote),
-      weekly("whoStudied", studyTitle, studyNote),
-      weekly("whoOpenedTheApp", openTitle, openNote),
-      weekly("whoSawUs", visitTitle, webNote),
+      weekly("whoPaidUs", paymentTitle, paymentNote, [copy.details.whoPaidUs]),
+      weekly("whoStudied", studyTitle, studyNote, [copy.details.whoStudied]),
+      weekly("whoOpenedTheApp", openTitle, openNote, [copy.details.whoOpenedTheApp]),
+      weekly("whoSawUs", visitTitle, visitNote, visitDetails),
     ],
   };
 }

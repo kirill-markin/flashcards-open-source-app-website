@@ -67,17 +67,11 @@
   }
 }
 
-.snapshotInfo,
 .chartNote {
   margin: 0;
   color: var(--text-secondary);
   font-size: 14px;
   line-height: 1.5;
-}
-
-.snapshotInfo p {
-  margin: 0;
-  margin-block-end: 4px;
 }
 
 .chartGrid {
@@ -105,6 +99,58 @@
   margin: 0;
   font-size: 20px;
   font-weight: 650;
+}
+
+.chartIntro {
+  position: relative;
+}
+
+.chartIntro > .chartNote {
+  margin-block-start: 8px;
+}
+
+.chartIntro .chartTitle {
+  padding-inline-end: 32px;
+}
+
+.infoButton {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  display: grid;
+  place-items: center;
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: var(--radius-pill);
+  color: var(--text-secondary);
+  font-size: 18px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.infoButton::-webkit-details-marker {
+  display: none;
+}
+
+.infoButton:hover,
+.infoButton:focus-visible,
+.chartDetails[open] .infoButton {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text);
+}
+
+.infoButton:focus-visible {
+  outline: 2px solid currentColor;
+}
+
+.chartDetails[open] {
+  margin-block-start: 8px;
+  padding-inline-start: 10px;
+  border-inline-start: 2px solid var(--border-strong);
+}
+
+.chartDetails p + p {
+  margin-block-start: 4px;
 }
 
 .chartLegend {
@@ -139,22 +185,6 @@
   margin-block-start: 4px;
   color: var(--text-secondary);
   font-size: 12px;
-}
-
-.emptyReasons {
-  position: absolute;
-  inset-inline: 8px;
-  display: grid;
-  gap: 4px;
-  translate: 0 -50%;
-  color: var(--text-secondary);
-  font-size: 14px;
-  text-align: center;
-  pointer-events: none;
-}
-
-.emptyReasons p {
-  margin: 0;
 }
 
 .yAxis {
@@ -204,16 +234,11 @@
   stroke: var(--border-strong);
 }
 
-.statusTicks,
 .funnelTicks,
 .weeklyTicks {
   display: grid;
   grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
   line-height: 1.2;
-}
-
-.statusTicks {
-  text-align: center;
 }
 
 .funnelTicks {

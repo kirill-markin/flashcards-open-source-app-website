@@ -46,19 +46,12 @@ export function DashboardsPageView({
           />
         </header>
 
-        <div className={styles.snapshotInfo}>
-          <p>
-            <bdi>{dashboard.dateRange}</bdi>
-            {" · "}
-            {activityCopy.lastUpdatedLabel}{" "}
-            <time dateTime={snapshot.generatedAtUtc}>{dashboard.generatedAt}</time>
-          </p>
-          <ul className={styles.chartLegend}>
-            {dashboard.statusLegend.map(({ mark, label }) => (
-              <li key={mark}><bdi>{mark}</bdi> {label}</li>
-            ))}
-          </ul>
-        </div>
+        <p className={styles.chartNote}>
+          <bdi>{dashboard.dateRange}</bdi>
+          {" · "}
+          {activityCopy.lastUpdatedLabel}{" "}
+          <time dateTime={snapshot.generatedAtUtc}>{dashboard.generatedAt}</time>
+        </p>
 
         <LevelOneDashboardCharts charts={dashboard.charts} locale={locale} />
 

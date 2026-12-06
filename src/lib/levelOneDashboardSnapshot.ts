@@ -10,7 +10,7 @@ export const firstLaunchStepIds = [
 ] as const;
 
 export const weeklyDashboardSeries = {
-  whoPaidUs: ["payers"],
+  whoPaidUs: ["trial", "first", "recurring", "cancellations"],
   whoStudied: ["new", "returning"],
   whoOpenedTheApp: ["new", "returning"],
   whoSawUs: ["web-engaged", "app-store", "google-play"],
@@ -20,9 +20,9 @@ export type FirstLaunchStepId = (typeof firstLaunchStepIds)[number];
 export type WeeklyDashboardChartId = keyof typeof weeklyDashboardSeries;
 export type DashboardSeriesId = (typeof weeklyDashboardSeries)[WeeklyDashboardChartId][number];
 
-export type PublishedDashboardCount =
-  | Readonly<{ status: "final" | "provisional"; value: number }>
-  | Readonly<{ status: "unavailable"; value: null }>;
+export type PublishedDashboardCount = number | null;
+
+export const levelOneDashboardSchemaVersion = 3;
 
 interface DashboardDateRange {
   readonly from: string;
@@ -34,11 +34,10 @@ export interface WeeklyDashboardBucket<SeriesId extends DashboardSeriesId> exten
 }
 
 export interface LevelOneDashboardSnapshot extends DashboardDateRange {
-  readonly schemaVersion: 2;
+  readonly schemaVersion: typeof levelOneDashboardSchemaVersion;
   readonly generatedAtUtc: string;
   readonly period: "week";
   readonly firstLaunch: DashboardDateRange & Readonly<{
-    isProvisional: boolean;
     steps: ReadonlyArray<Readonly<{ id: FirstLaunchStepId; count: PublishedDashboardCount }>>;
   }>;
   readonly whoPaidUs: ReadonlyArray<WeeklyDashboardBucket<(typeof weeklyDashboardSeries.whoPaidUs)[number]>>;
@@ -107,22 +106,10 @@ function getWeeklyRanges(range: DashboardDateRange, generatedDay: string): Reado
 }
 
 function readPublishedCount(value: unknown, field: string): PublishedDashboardCount {
-  const record = readObject(value, field);
-  const { status, value: count } = record;
-
-  if (status === "final" || status === "provisional") {
-    if (typeof count !== "number" || !Number.isSafeInteger(count) || count < 0) {
-      invalid(`${field}.value`, "a nonnegative safe integer for a published count");
-    }
-    return { status, value: count };
+  if (value === null || (typeof value === "number" && Number.isSafeInteger(value) && value >= 0)) {
+    return value;
   }
-  if (status === "unavailable") {
-    if (count !== null) {
-      invalid(`${field}.value`, "null for an unavailable count");
-    }
-    return { status, value: null };
-  }
-  return invalid(`${field}.status`, "final, provisional, or unavailable");
+  return invalid(field, "a nonnegative safe integer or null");
 }
 
 function readWeeklyChart<SeriesId extends DashboardSeriesId>(
@@ -156,8 +143,8 @@ function readWeeklyChart<SeriesId extends DashboardSeriesId>(
 // Project each nested object before it can reach generated files or any renderer.
 export function parseLevelOneDashboardSnapshot(value: unknown): LevelOneDashboardSnapshot {
   const record = readObject(value, "root");
-  if (record.schemaVersion !== 2) {
-    invalid("schemaVersion", "version 2");
+  if (record.schemaVersion !== levelOneDashboardSchemaVersion) {
+    invalid("schemaVersion", `version ${levelOneDashboardSchemaVersion}`);
   }
   if (record.period !== "week") {
     invalid("period", '"week"');
@@ -177,22 +164,18 @@ export function parseLevelOneDashboardSnapshot(value: unknown): LevelOneDashboar
   if (firstLaunch.from !== range.from || firstLaunch.to !== range.to) {
     invalid("firstLaunch", "the published root date range");
   }
-  const { isProvisional, steps } = firstLaunch;
-  if (typeof isProvisional !== "boolean") {
-    invalid("firstLaunch.isProvisional", "a boolean");
-  }
+  const { steps } = firstLaunch;
   if (!Array.isArray(steps) || steps.length !== firstLaunchStepIds.length) {
     invalid("firstLaunch.steps", "the eight ordered first-launch steps");
   }
 
   return {
-    schemaVersion: 2,
+    schemaVersion: levelOneDashboardSchemaVersion,
     generatedAtUtc,
     ...range,
     period: "week",
     firstLaunch: {
       ...range,
-      isProvisional,
       steps: firstLaunchStepIds.map((id, index) => {
         const path = `firstLaunch.steps[${index}]`;
         const step = readObject(steps[index], path);
