@@ -359,6 +359,8 @@ Before repeating the lab, predict these results without looking at the terminal:
 | Does the retained stash contain the later journal edit? | No. That edit was created after the stash. |
 | After the top stash is dropped, which entry is `stash@{0}`? | The older parked work. |
 
+For more practice reading the status after a conflicted pop and verifying which stash Git kept, use the [Git stash pop conflict flashcards](/catalog/packages/git-stash-pop-conflict-flashcards/).
+
 Try again after a gap and explain each status column before running the next command. The [English Git Commands Flashcards deck](/catalog/packages/git-commands-flashcards/) offers broader practice with everyday Git commands, including stash and staging operations. Regular recall and spaced review help long-term retention by giving you repeated opportunities to retrieve the commands. Keep checking the actual repository state before choosing a recovery command.
 
 *Production note: AI tools performed substantial research, drafting, and editing for this article. An AI agent executed the disposable Git fixture and the complete shell example. The accompanying illustration is AI-generated. This work doesn't establish personal testing or human review by Kirill.*
