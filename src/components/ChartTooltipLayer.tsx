@@ -24,6 +24,7 @@ export type ChartTooltipTarget = Readonly<{
 type ChartTooltipLayerProps = Readonly<{
   targets: ReadonlyArray<ChartTooltipTarget>;
   keyboardAccessible?: boolean;
+  startAtLatest?: boolean;
 }>;
 
 type TooltipAnchorRect = Readonly<{
@@ -88,6 +89,7 @@ function isTooltipHitVisible(hit: HTMLElement): boolean {
 export function ChartTooltipLayer({
   targets,
   keyboardAccessible,
+  startAtLatest,
 }: ChartTooltipLayerProps): React.JSX.Element {
   const cardRef = useRef<HTMLDivElement>(null);
   const activeHitRef = useRef<HTMLElement | null>(null);
@@ -97,6 +99,24 @@ export function ChartTooltipLayer({
   const [focusIndex, setFocusIndex] = useState(0);
   const [activeTooltip, setActiveTooltip] = useState<ActiveTooltip | null>(null);
   const [cardPosition, setCardPosition] = useState<TooltipCardPosition | null>(null);
+
+  useLayoutEffect(() => {
+    if (!startAtLatest) {
+      return;
+    }
+
+    const hits = hitsRef.current;
+    const scroller = hits[0]?.closest<HTMLElement>('[role="region"]');
+    if (scroller === null || scroller === undefined) {
+      throw new Error("A chart that starts at the latest column needs keyboard targets inside a scroll region.");
+    }
+
+    const scrollWidth = scroller.scrollWidth;
+    if (scrollWidth > scroller.clientWidth) {
+      scroller.scrollLeft = scrollWidth;
+      setFocusIndex(hits.length - 1);
+    }
+  }, [startAtLatest]);
 
   const hideTooltip = useCallback((): void => {
     activeHitRef.current = null;
