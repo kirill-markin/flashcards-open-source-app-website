@@ -2120,6 +2120,21 @@
     "bytes": 2304322
   },
   {
+    "publicPath": "/blog/ege-chemistry-task-1-electron-configuration.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/13e48a56648f7ac27ada14ad88fe2f4e3ffc35b8397c9780bf90719fdfdf5169.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "13e48a56648f7ac27ada14ad88fe2f4e3ffc35b8397c9780bf90719fdfdf5169",
+    "bytes": 185300,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f29de78cd8b11d40ad0bdbb39bac349965c1b0c0bc4c56a989f98793a54bdaae.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f29de78cd8b11d40ad0bdbb39bac349965c1b0c0bc4c56a989f98793a54bdaae",
+      "bytes": 2463056
+    }
+  },
+  {
     "publicPath": "/blog/ege-history-chronology-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5dd509cea4a745b35b893649ff444d12154b2e7bf7617e2ee82d4b4247ebd94c.webp",
     "width": 1672,
