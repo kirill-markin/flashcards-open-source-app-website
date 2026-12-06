@@ -137,7 +137,7 @@ function DashboardChartCard({ chart, locale }: Readonly<{
                   </g>
                 ))}
               </svg>
-              <ChartTooltipLayer keyboardAccessible targets={tooltipTargets} />
+              <ChartTooltipLayer keyboardAccessible startAtLatest={!isFunnel} targets={tooltipTargets} />
             </div>
             <div className={isFunnel ? styles.funnelTicks : styles.weeklyTicks} aria-hidden="true">
               {chart.columns.map(({ key, tick, counts, shares }, index) => isFunnel ? (
