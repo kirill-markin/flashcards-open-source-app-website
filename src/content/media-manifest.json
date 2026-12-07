@@ -1045,6 +1045,21 @@
     "bytes": 3085720
   },
   {
+    "publicPath": "/blog/ap-statistics-random-digit-simulation-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/29dd223719002f8b53db8336d3def49dda4fb6e1a8f959ac2f81a1b4f8bd0c37.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "29dd223719002f8b53db8336d3def49dda4fb6e1a8f959ac2f81a1b4f8bd0c37",
+    "bytes": 266342,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/46541c67e10a8a3231638ffa73edb63fa15d938b32a3b6ffe512b187e8be3674.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "46541c67e10a8a3231638ffa73edb63fa15d938b32a3b6ffe512b187e8be3674",
+      "bytes": 2858425
+    }
+  },
+  {
     "publicPath": "/blog/area-unit-conversion-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/bab8e516250eb2432b853ef5364080b75e4e77ff50b8f62b231b70bb34feefc0.webp",
     "width": 1672,
