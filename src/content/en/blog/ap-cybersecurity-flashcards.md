@@ -106,6 +106,8 @@ Ask what a proposed change would do and who it would affect.
 
 You can use the same format for firewall rules, account permissions, network segmentation, or an automated blocking control. State the effect precisely. “Makes it safer” is too loose to study.
 
+In the Linux version of this example, `chmod g-w` removes write permission for users whose access is governed by the file’s group bits. Those users keep read permission, and the file owner still uses the owner bits. Use the [Linux file permissions flashcards](/catalog/packages/linux-file-permissions-flashcards/) to practice reading mode bits and predicting who can read or write after a `chmod` change.
+
 ### 5. Miss-to-rule cards
 
 After practice, save the transferable reason for a miss instead of copying the whole question.
