@@ -137,6 +137,8 @@ find . -type f \( -perm -020 -o -perm -002 \) -print
 
 To work out whether a particular user can write a file, check which permission class applies and whether that user can traverse the parent directories. [Linux file permissions practice](/blog/linux-file-permissions-practice/).
 
+For short exercises on those access checks, try the [Linux file permissions flashcards](/catalog/packages/linux-file-permissions-flashcards/).
+
 ## Recall it without the table
 
 | Front | Back |
