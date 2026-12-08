@@ -264,6 +264,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "lower-limb-bones-czech-latin-practice": { cs: "lower-limb-bones-czech-latin-flashcards" },
   "planes-of-movement": { en: "anatomical-planes-movements-flashcards" },
   "amino-acid-side-chain-chart": { en: "amino-acid-side-chain-properties-flashcards" },
+  "skoldkortelhormon-t3-t4-fysiologi-ovningar": { sv: "skoldkortel-t3-t4-fysiologi-flashcards" },
   "cytoskeleton-structure-and-function": { en: "cytoskeleton-flashcards" },
   "chromosome-chromatid-counting": { en: "chromosome-chromatid-counting-flashcards" },
   "coding-vs-template-strand": { en: "coding-template-strand-transcription-flashcards" },

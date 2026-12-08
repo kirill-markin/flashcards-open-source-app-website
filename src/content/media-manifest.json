@@ -7170,6 +7170,21 @@
     }
   },
   {
+    "publicPath": "/blog/skoldkortelhormon-t3-t4-fysiologi-ovningar.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9bcd2c4f42c98ceaf670b9f13ed002eb4785d9a38888277bfe1fa834e4c41ace.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "9bcd2c4f42c98ceaf670b9f13ed002eb4785d9a38888277bfe1fa834e4c41ace",
+    "bytes": 203086,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/45e0f8660412d0cf6a7f6c622adeb618dc7f4bfebcc8eea9f0d7f315410c42d4.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "45e0f8660412d0cf6a7f6c622adeb618dc7f4bfebcc8eea9f0d7f315410c42d4",
+      "bytes": 2427692
+    }
+  },
+  {
     "publicPath": "/blog/sliding-window-negative-numbers.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0cbe8cc07553da1d032a21bdffc46188364b948f2fcb815ae1cce89d53ceb429.png",
     "width": 1672,
