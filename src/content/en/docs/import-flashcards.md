@@ -38,13 +38,15 @@ For an older Excel `.xls` file, save it as `.xlsx` or `.csv` before importing, o
 3. Select **Start import**. Nibomo opens a new AI chat and sends the import request with your files or pasted text. This requires an internet connection. Each AI import file can be up to **30 MiB**. If yours is larger, try exporting smaller decks or sets separately.
 4. Check the result in **Library**. AI chat can save cards in batches as it goes. If it stops partway through, check which cards are already in Nibomo and ask it to continue with the rest before you retry the whole export.
 
+In desktop Anki, leave **Include scheduling information** on when exporting an `.apkg` if you want to keep your study progress. In Nibomo, choose **Import from Anki**, attach the file, and select **Start import**. If the chat finds study progress, it asks whether to keep it or start fresh. Choose to keep progress and Nibomo will use the available study data to set the cards' initial schedules and carry over compatible next review dates. Your past reviews stay in Anki.
+
 In Gizmo, open the three-dot menu for your deck and choose **Print**. Then choose **Save as PDF** in your browser. In the Nibomo web app, go to **Library > Import > Import from Gizmo**, choose the PDF, and select **Start import**. Compare the cards saved in **Library** with the PDF. Check the card count and make sure each front is paired with the right back.
 
 ### Check a small import first
 
 Keep the original export and start with one small deck or set. Compare the card count and check a few fronts and backs, tags, and any images or special formatting you rely on. If you want AI chat to show you a sample before saving, ask it to preview a small batch without saving. You can do this by attaching the export in a new AI chat and writing your own request instead of using **Start import**.
 
-Cards imported by AI start as new cards in Nibomo. Previous review history and due dates don't carry over. How much of the original organization, formatting, and media comes through depends on what the export contains and what AI chat can read from it. Check the result before relying on it or deleting anything in the source app.
+AI imports start cards as new unless you choose to keep Anki study progress. How much of the original organization, formatting, and media comes through depends on what the export contains and what AI chat can read from it. Check the result before relying on it or deleting anything in the source app.
 
 ## Paste from a spreadsheet
 

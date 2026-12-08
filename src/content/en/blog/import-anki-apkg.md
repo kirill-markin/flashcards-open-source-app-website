@@ -15,7 +15,7 @@ keywords:
 
 A small Spanish deck from Anki went into Nibomo's AI chat as one `.apkg` file: 13 cards, a subdeck, two cloze notes and three pictures. The AI worked for 1 minute 15 seconds. After that the workspace had 13 new cards, two decks named after the Anki ones, every picture on the right card, and fill-in-the-blank cards with the same `[...]` gap Anki shows. The review history stayed behind.
 
-In the [Nibomo web app](https://app.nibomo.com), go to **Library → Import → Import from Anki**, choose your `.apkg`, and select **Start import**. This opens AI chat and sends the request. Check the saved cards afterward. If your app version doesn't show the Anki option, use the AI chat attachment steps from the test below.
+In the [Nibomo web app](https://app.nibomo.com), go to **Library → Import → Import from Anki**, choose your `.apkg`, and select **Start import**. If the chat finds Anki study progress, it asks whether to keep it or start fresh. Choose to keep progress to carry over compatible next review dates. Check the saved cards afterward. If your app version doesn't show the Anki option, use the AI chat attachment steps from the test below.
 
 ![A woman packs a framed pear painting into a moving box, leaving its pale outline and hanging hook on the old wall](https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4582484682bb3b61ab695a4130ef89e83e980cb7dc8f80a183a3c3cb960564ea.webp)
 
@@ -37,7 +37,7 @@ The sample deck was small on purpose but covered the awkward cases: plain notes,
 
 Cloze notes stay cloze. A Nibomo card has a front and a back, so each deletion becomes its own card: the front hides the answer behind `[...]`, and the back shows the whole sentence, the way Anki shows it after you flip. One note became "[...] is the capital of Peru." and "Lima is the capital of [...].", with "Lima is the capital of Peru." on the back.
 
-Your Anki learning state stays in Anki: review history, intervals, due dates and FSRS state. The AI said so about the history itself, both in its plan and in its final reply. Keep the Anki collection for its note types, templates, CSS, JavaScript, and add-ons. The deck had no sound files, so this test says nothing about audio.
+Keep the Anki collection for its note types, templates, CSS, JavaScript, and add-ons. The deck had no sound files, so this test says nothing about audio.
 
 ## Export the deck from Anki
 
@@ -46,12 +46,14 @@ For a first transfer, export one deck from desktop Anki. **Import from Anki** ac
 1. Open **File > Export**.
 2. Choose **Anki Deck Package (.apkg)** and pick the deck. According to [Anki's export manual](https://docs.ankiweb.net/manual/exporting), a deck package includes the deck's child decks too.
 3. Leave **Include media** on if your cards have pictures.
-4. Turn **Include scheduling information** off.
+4. Leave **Include scheduling information** on if you want to keep your study progress.
 5. Save the file somewhere your phone or browser can reach.
+
+When you choose to keep progress in Nibomo, it uses the available study data to set the cards' initial schedules. Your past reviews stay in Anki.
 
 You can leave **Support older Anki versions** off. The manual says that option writes a legacy file for old Anki clients; without it, Anki writes a newer format that's faster and compresses the media. The test file used that newer format, and all three pictures came through. Nibomo's backend reads the legacy format as well, so a file you exported earlier with the option on should work too, though this test didn't use one.
 
-Scheduling information is worth turning off because none of it reaches Nibomo anyway. The manual also says that, without it, Anki strips the `marked` and `leech` tags for a clean copy. Leave it on and those tags stay on your notes, and since the AI keeps your tags as it finds them, they can turn up in Nibomo as ordinary tags.
+Turning off **Include scheduling information** strips the scheduling data and the `marked` and `leech` tags from the export. With scheduling information included, those tags can turn up in Nibomo as ordinary tags.
 
 While you're in the export dialog, make a full backup too. A collection package (`.colpkg`) with media is Anki's way to back up the whole collection, and it's your way back if you change your mind. Nibomo only reads the file you attach and never touches your Anki collection, but a backup costs nothing before you switch apps.
 
@@ -77,9 +79,9 @@ Two of its scripts failed along the way, and the AI recovered from both without 
 
 ![Nibomo AI chat after sending spanish-basics.apkg, showing "Worked for 1m 15s" and a reply saying all 13 cards were imported with 3 images, reversed cards and fill-in-the-blank prompts, the original tags kept, the cards found under Spanish Basics and Spanish Basics::Home, and no Anki review history imported](https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/238a6d79246b7fc1b68a8605ab8d242f0addca0071296af96be2e0a3c8550f51.webp)
 
-The whole import took one AI chat message. The reply names the decks it created, says the cards start as new, and offers to study them right away.
+In the test, the AI saved the cards after one chat message, without a confirmation step. Its reply names the decks it created, says the cards start as new, and offers to study them right away.
 
-There was no confirmation step. Nibomo's AI acts on a clear request, so "turn it into cards" means the cards get saved. If you'd rather see a few cards before anything is written, ask for that in your first message. This test didn't try that.
+To see a few cards before the AI saves them, ask for a preview in your first message. This test didn't try that.
 
 ## Check the cards, decks and pictures
 
@@ -123,9 +125,9 @@ The test didn't cover a large deck, audio, note types other than Basic, reversed
 
 ## When to keep studying in Anki
 
-The `.apkg` route moves card content: text, pictures, tags and decks. It doesn't move your learning state or Anki's card machinery. Stay in Anki, at least for that collection, if you depend on:
+Stay in Anki, at least for that collection, if you depend on any of these features.
 
-- review history and current intervals you don't want to reset;
+- a record of past reviews;
 - custom note types, templates, CSS or JavaScript;
 - add-ons that are part of how you study;
 - decks where audio or Image Occlusion carries most of the meaning, which this test didn't cover.
@@ -136,4 +138,4 @@ The [Anki vs Nibomo comparison](/blog/anki-vs-flashcards-open-source-app/) goes 
 
 The older way in is a **Notes in Plain Text** export from Anki, attached to the chat as a `.txt` file. It still works, and it's handy when you want to clean up fields in a text editor first or move only some of a deck's fields. A text file can't carry the pictures, though. The [TXT export guide](/blog/migrate-from-anki-txt-export-open-source-flashcards/) walks through it.
 
-For most decks, the `.apkg` is the simpler start: one file, one message, and in the test the cloze cards, decks and pictures came along with the text.
+For most decks, the `.apkg` is the simpler start. In the test, one file brought in the cloze cards, decks and pictures along with the text.
