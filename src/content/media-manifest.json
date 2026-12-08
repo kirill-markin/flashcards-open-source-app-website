@@ -7163,6 +7163,21 @@
     "bytes": 2902568
   },
   {
+    "publicPath": "/blog/solos-e-subleito-pavimentacao-exercicios.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8d159070d4f6f06bfb15a725b48baee109f0bae084406d553a4e8a0ebd6c190e.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "8d159070d4f6f06bfb15a725b48baee109f0bae084406d553a4e8a0ebd6c190e",
+    "bytes": 432350,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4784d0eb5601cf4deb2fb9ede2cd0aa7ecb8955b0a5e7971eefe460a9f58ec6f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4784d0eb5601cf4deb2fb9ede2cd0aa7ecb8955b0a5e7971eefe460a9f58ec6f",
+      "bytes": 3426081
+    }
+  },
+  {
     "publicPath": "/blog/spaced-repetition-vs-cramming.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/de3702648ab47df33b8cadc44f864b7e1d7d3f5592abf469479c7ae51fc5385b.png",
     "width": 1672,
