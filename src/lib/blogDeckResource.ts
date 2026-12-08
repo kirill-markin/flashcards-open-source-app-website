@@ -26,6 +26,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "ege-word-stress-task-4-practice": { ru: "ege-2026-russian-orthoepy-flashcards" },
   "ege-word-stress-letter-yo": { ru: "ege-2026-russian-orthoepy-flashcards" },
   "meiji-diet-chronology-practice": { ja: "common-test-japanese-history-chronology-flashcards" },
+  "us-industrial-regions-japanese-geography-practice": { ja: "us-industrial-regions-geography-japanese" },
   "us-agricultural-regions-japanese-geography-practice": { ja: "us-agricultural-regions-geography-japanese" },
   "recombination-frequency-practice": { en: "ap-biology-flashcards-complete-course-review" },
   "chargaff-rule-practice": { en: "ap-biology-flashcards-complete-course-review" },
@@ -48,6 +49,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "japanese-small-tsu": { en: "basic-hiragana-romaji" },
   "hiragana-and-katakana-practice": { en: "basic-hiragana-romaji" },
   "japanese-masu-dictionary-te-form": { en: "japanese-masu-dictionary-te-form" },
+  "japanese-countries-nationalities-russian-practice": {
+    ru: "japanese-countries-nationalities-russian-speakers",
+  },
   "japanese-everyday-polite-phrases-russian-practice": {
     ru: "japanese-everyday-polite-phrases-russian-speakers",
   },
@@ -64,6 +68,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "lebanese-arabic-adjective-agreement-practice": {
     en: "lebanese-arabic-adjective-agreement-flashcards",
   },
+  "spanische-reflexive-verben-tagesablauf-uebungen": { de: "spanish-reflexive-daily-routines-german-speakers" },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
   "spanish-market-cafe-french-practice": { fr: "spanish-market-cafe-vocabulary-french-speakers" },
   "rioplatense-spanish-voseo-household": {
@@ -88,6 +93,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "english-vocabulary-polish-speakers": { pl: "english-everyday-vocabulary-polish-speakers" },
   "turkish-greetings-polish-practice": { pl: "turkish-greetings-polish-speakers" },
+  "phrasal-verbs-contexto-ejercicios-espanol": {
+    es: "english-phrasal-verbs-context-spanish-speakers",
+  },
   "english-word-meaning-in-context-practice": {
     "zh-hant": "english-context-vocabulary-traditional-chinese",
   },
@@ -101,6 +109,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "russian-clothing-wear-put-on-practice": { en: "russian-clothes-wear-put-on-flashcards" },
   "german-noun-gender-plurals": { ru: "german-noun-gender-plurals-russian-speakers" },
   "swedish-everyday-vocabulary-flashcards": { en: "swedish-everyday-vocabulary" },
+  "german-phrases-planning-decisions-practice": { en: "german-planning-discussion-phrases-english-speakers" },
   "german-everyday-expressions": { it: "german-everyday-expressions-italian-speakers" },
   "german-verb-constructions-spanish-speakers": {
     es: "german-expressions-verb-constructions-spanish-speakers",
@@ -251,9 +260,11 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     zh: "anatomical-directional-terms-zh",
     zu: "anatomical-directional-terms-zu",
   },
+  "gefaessmedizin-fachbegriffe-thrombose-embolie-uebung": { de: "german-vascular-medical-terminology-flashcards" },
   "lower-limb-bones-czech-latin-practice": { cs: "lower-limb-bones-czech-latin-flashcards" },
   "planes-of-movement": { en: "anatomical-planes-movements-flashcards" },
   "amino-acid-side-chain-chart": { en: "amino-acid-side-chain-properties-flashcards" },
+  "skoldkortelhormon-t3-t4-fysiologi-ovningar": { sv: "skoldkortel-t3-t4-fysiologi-flashcards" },
   "cytoskeleton-structure-and-function": { en: "cytoskeleton-flashcards" },
   "chromosome-chromatid-counting": { en: "chromosome-chromatid-counting-flashcards" },
   "coding-vs-template-strand": { en: "coding-template-strand-transcription-flashcards" },
@@ -411,8 +422,10 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "faa-part-107-flashcards": { en: "faa-part-107-flashcards" },
   "ham-radio-technician-flashcards": { en: "ham-radio-technician-2026-2030-flashcards" },
   "how-to-use-flashcards-for-the-fe-exam": { en: "fe-exam-engineering-equations-units-flashcards" },
+  "solos-e-subleito-pavimentacao-exercicios": { pt: "solos-e-subleito-pavimentacao-flashcards" },
   "engineering-materials-flashcards": { en: "engineering-materials-properties-processing" },
   "toefl-flashcards": { en: "toefl-ibt-task-strategy-flashcards" },
+  "eu-lkw-lenkzeiten-wochenruhe-uebungen": { de: "eu-lkw-lenkzeiten-wochenruhe-karteikarten" },
   "eu-ai-act-2026-flashcards": { en: "eu-ai-act-2026-essentials-flashcards" },
 };
 
