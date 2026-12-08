@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-08",
+  "action": "retire",
+  "baseline": {
+    "website_sha": "644769e02d567b8d7047a83c6d429c2958e624e2",
+    "app_sha": "c4fb4abb6106f2147d967d8ed9a4ffcc054b3cea",
+    "deployed_admin_sha": "5e1417ca7f8c13fdb05579de5bec8955f73b0146",
+    "deployed_admin_query_files_identical": true
+  },
+  "policy": {
+    "minimum_age_days": 90,
+    "keep_search_clicks": 3,
+    "keep_engaged_visitor_days": 2,
+    "impressions": "diagnostic"
+  },
+  "age_basis": "Later of declared publication and first appearance in followed Git history.",
+  "search_window": {
+    "from": "2026-10-07",
+    "through": "2026-12-05",
+    "days_per_property": 60,
+    "properties": [
+      "sc-domain:flashcards-open-source-app.com",
+      "sc-domain:nibomo.com"
+    ],
+    "gaps": {
+      "former": [],
+      "current": []
+    },
+    "export_confirmed_empty_days": {
+      "former": [],
+      "current": []
+    },
+    "definition": "Page-level Web Search clicks and impressions, including anonymized rows and verified old-domain and slug aliases.",
+    "unmapped_positive_clicks": 0
+  },
+  "engagement_window": {
+    "from": "2026-10-09",
+    "through": "2026-12-08",
+    "complete_through": "2026-12-07",
+    "complete_days": 60,
+    "queried_at_utc": "2026-12-08T07:39:24.192968+00:00",
+    "attribution_baseline": "2026-09-24",
+    "page_read_signal_from_utc": "2026-10-19T21:06:34Z",
+    "first_observed_page_read_utc": "2026-10-19 21:07:01.571+00",
+    "current_day_partial": true,
+    "gaps": [],
+    "unattributed_blog_views": 0,
+    "exclusions_refresh_verified_at_utc": "2026-12-08T06:50:36.626Z",
+    "definition": "Whole-site qualification uses a page view and at least two accepted facts. Article counts deduplicate each cohort, visitor and UTC date across verified aliases.",
+    "limitations": "Earlier single-page reads cannot be reconstructed before the October 19 visible-time and interaction signal. The final UTC day is partial."
+  },
+  "material_use": {
+    "catalog_snapshot_generated_at": "2026-12-08T03:23:50.807Z",
+    "catalog_description_links": 0,
+    "published_sources_reconciled_with_sitemap": 1812,
+    "scope": "Reviewed the four localized articles, project records, indexed public backlinks, public catalog descriptions, recent publication and deck-link pull requests, and current localized link destinations.",
+    "surviving_authored_links_repaired": 0,
+    "surviving_links_to_retired_routes": 0,
+    "scope_refresh": "Website PRs #1132 and #1133 added an unrelated Ukrainian article and English deck links. Neither introduced use of an approved route."
+  },
+  "approval": {
+    "approved_urls": 4,
+    "retire": 4,
+    "withdraw": 0,
+    "blocked": 0,
+    "already_retired": 1013
+  },
+  "records": {
+    "src/content/ar/blog/free-quizlet-alternative.md": {
+      "route": "/ar/blog/free-quizlet-alternative/",
+      "family": "free-quizlet-alternative",
+      "published": "2026-06-20",
+      "first_source": "2026-06-20",
+      "first_commit": "321ffb9a0967b9eac250040f37f487df651d7f3c",
+      "age_days": 171,
+      "clicks": 1,
+      "impressions": 112,
+      "engaged_visitor_days": 1,
+      "engaged_views": 1,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/de/blog/studysmarter-alternative.md": {
+      "route": "/de/blog/studysmarter-alternative/",
+      "family": "studysmarter-alternative",
+      "published": "2026-08-03",
+      "first_source": "2026-08-03",
+      "first_commit": "7a33b1866ac64b0b80c7352e43f6ce237e432324",
+      "age_days": 127,
+      "clicks": 1,
+      "impressions": 117,
+      "engaged_visitor_days": 1,
+      "engaged_views": 2,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/ru/blog/flashcard-lab-review.md": {
+      "route": "/ru/blog/flashcard-lab-review/",
+      "family": "flashcard-lab-review",
+      "published": "2026-08-12",
+      "first_source": "2026-08-12",
+      "first_commit": "abd75b11fd94209424249068f216180a444529a5",
+      "age_days": 118,
+      "clicks": 0,
+      "impressions": 15,
+      "engaged_visitor_days": 1,
+      "engaged_views": 1,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/ru/blog/is-quizlet-open-source.md": {
+      "route": "/ru/blog/is-quizlet-open-source/",
+      "family": "is-quizlet-open-source",
+      "published": "2026-08-29",
+      "first_source": "2026-08-29",
+      "first_commit": "3919545de2e33f61b6c0869983a352448ca66d8c",
+      "age_days": 101,
+      "clicks": 1,
+      "impressions": 72,
+      "engaged_visitor_days": 1,
+      "engaged_views": 1,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    }
+  }
+}

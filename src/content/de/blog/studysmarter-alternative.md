@@ -14,6 +14,10 @@ keywords:
   - "fsrs"
   - "open source karteikarten app"
   - "self hosting karteikarten"
+status: retired
+retiredAt: "2026-12-08"
+retirementReason: low-attention
+retirementEvidence: "docs/content-retirement/2026-12-08.json#/records/src~1content~1de~1blog~1studysmarter-alternative.md"
 ---
 
 StudySmarter bündelt fast alles, was rund um einen Kurs anfällt: Notizen, hochgeladene Unterlagen, geteilte Inhalte, Quiz, Probeprüfungen und Lernplanung. Nibomo setzt bewusst enger an. Die Lernapp verwaltet Karteikarten mit Vorder- und Rückseite und plant deren Wiederholungen. Wer nach einer **StudySmarter Alternative** sucht, sollte deshalb zuerst klären, ob wirklich die ganze Lernplattform ersetzt werden soll – oder nur die Karteikarten-App darin.
