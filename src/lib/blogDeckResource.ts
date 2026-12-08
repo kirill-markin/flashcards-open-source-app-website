@@ -48,6 +48,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "japanese-small-tsu": { en: "basic-hiragana-romaji" },
   "hiragana-and-katakana-practice": { en: "basic-hiragana-romaji" },
   "japanese-masu-dictionary-te-form": { en: "japanese-masu-dictionary-te-form" },
+  "japanese-countries-nationalities-russian-practice": {
+    ru: "japanese-countries-nationalities-russian-speakers",
+  },
   "japanese-everyday-polite-phrases-russian-practice": {
     ru: "japanese-everyday-polite-phrases-russian-speakers",
   },
