@@ -316,6 +316,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     ur: "periodic-table-elements-ur",
     vi: "periodic-table-elements-vi",
     zh: "periodic-table-elements-zh",
+    "zh-hant": "periodic-table-elements-zh-hant",
     zu: "periodic-table-elements-zu",
   },
   "metric-prefixes-flashcards": { en: "metric-prefix-flashcards" },
