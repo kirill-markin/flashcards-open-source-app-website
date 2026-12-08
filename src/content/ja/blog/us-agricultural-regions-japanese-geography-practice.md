@@ -66,6 +66,8 @@ keywords:
 
 作物や気候の手がかりから地域名を思い出し、その地域で作物が育つ理由を復習するためのカードもあります。[アメリカの農業地域を覚える地理カード（日本語）](/ja/catalog/packages/us-agricultural-regions-geography-japanese/)
 
+原料の運び方や集まる産業を手がかりに工業地域を見分ける練習には、[アメリカの工業地域を覚える地理カード（日本語）](/ja/catalog/packages/us-industrial-regions-geography-japanese/)も使えます。
+
 英語の資料で IA や KS などの州の略号が出てきたら、[アメリカ50州の略号一覧](/ja/blog/us-state-abbreviations/)で確認できます。
 
 *練習問題と解説の作成に生成AIを使用しました。解説の地理情報は、文中に挙げた米国の公的機関や大学の資料で確認しました。*

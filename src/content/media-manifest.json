@@ -7875,6 +7875,21 @@
     "bytes": 2822927
   },
   {
+    "publicPath": "/blog/us-industrial-regions-japanese-geography-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/2545f9f45c30323fd20115f26463c08fda6a8afd15dd3b55647a4d2e29122e66.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "2545f9f45c30323fd20115f26463c08fda6a8afd15dd3b55647a4d2e29122e66",
+    "bytes": 291814,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b065ab9c82ac4c66d00ed66190a4f8d09bf7f753625b2345acebbb2f78f65929.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "b065ab9c82ac4c66d00ed66190a4f8d09bf7f753625b2345acebbb2f78f65929",
+      "bytes": 2996282
+    }
+  },
+  {
     "publicPath": "/blog/us-state-abbreviations.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d37cba17dd2d6971dda4c03b5f71cd53a35a5ddf0e94af4447c82c6dc16a1a2f.png",
     "width": 1672,
