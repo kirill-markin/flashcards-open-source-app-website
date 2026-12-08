@@ -30,6 +30,8 @@ The *target population* is the group you want to learn about. The *sampling fram
 
 A *simple random sample* of a fixed size gives every possible group of that size the same chance of selection. Equal chances for individual people alone aren't the full definition. Other probability sampling designs exist, including stratified and cluster sampling. [Penn State's sampling course](https://online.stat.psu.edu/stat506/Lesson01) gives the formal definition and distinguishes sampling designs.
 
+The [Sampling Methods Flashcards](/catalog/packages/sampling-methods-flashcards/) give you practice telling those random sampling methods apart and spotting when a plan relies on volunteers.
+
 Random assignment prevents researchers or participants from choosing treatment groups based on characteristics that could affect the outcome. Across possible assignments, those characteristics balance on average. A particular assignment can still leave one group with more prior knowledge or motivation. Random sampling has a similar limitation: it provides a basis for population inference, but no particular sample is guaranteed to mirror its population exactly.
 
 That is why a randomized study still needs appropriate analysis: an observed difference might reflect chance variation. [Penn State's research-design lesson](https://online.stat.psu.edu/stat200/Lesson01) explains randomization and confounding; [Duke's sampling and assignment lesson](https://www2.stat.duke.edu/courses/Fall12/sta101.001/resources/lecturettes/random_sample_assignment.pdf) separates population generalization from causal inference.

@@ -81,7 +81,7 @@ Choose the purpose before examining results. [Topic 1.1.B of the Course and Exam
 
 ## Let the design constrain the wording
 
-Imagine the library survey instead goes only to students already visiting the library after school. Adding “all enrolled students” to the sentence doesn't make that recruitment plan cover them. You need to change the collection plan or narrow the intended scope.
+Imagine the library survey instead goes only to students already visiting the library after school. Adding “all enrolled students” to the sentence doesn't make that recruitment plan cover them. You need to change the collection plan or narrow the intended scope. Use the [Sampling Methods Flashcards](/catalog/packages/sampling-methods-flashcards/) to practice choosing a sampling plan for the population you want to study.
 
 Likewise, a survey of study habits and grades doesn't justify asking whether one habit *causes* higher grades. A well-conducted randomized experiment can investigate a causal comparison, with its population scope checked separately. [Penn State's collecting-data lesson](https://online.stat.psu.edu/stat200/Lesson01) covers sampling, experiments, and confounding. The [random sampling vs. random assignment guide](/blog/random-sampling-vs-random-assignment/) has full worked examples of those scope decisions.
 

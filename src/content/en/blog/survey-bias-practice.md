@@ -30,6 +30,8 @@ The school wants to estimate support among **all currently enrolled students**. 
 
 A missing name is a gap in the roster. When explaining **undercoverage bias**, look for a part of the population the sampling method leaves out or makes less likely to be picked, and say why their answers might differ. For example, evening students who arrive after 5 p.m. might see less benefit in the extra hour. In an open poll, students volunteer their way into the sample. When the school picks the students first, missing replies from those it picked are nonresponse. [College Board’s AP Statistics framework, Topic 1.12](https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description.pdf#page=55)
 
+The [Sampling Methods Flashcards](/catalog/packages/sampling-methods-flashcards/) give you more practice telling a random draw from a roster, an open invitation, and a convenience sample apart.
+
 Confusing wording can make answers inaccurate. To explain potential **response bias**, point to a reason answers might skew in one direction. For example, students who think the librarian wants the extension may feel pressure to say yes if the librarian can see their answers. If that happens, the reported yes share could run high. [Penn State’s lesson on nonresponse and response bias](https://online.stat.psu.edu/stat200/Lesson01#other-sources-of-bias)
 
 Try stating the study question about school-wide support, then write the yes-or-no item you’d give one student. The [statistical investigative questions flashcards](/catalog/packages/statistical-investigative-questions-flashcards/) give you more practice separating those two jobs.

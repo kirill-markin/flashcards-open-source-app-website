@@ -78,6 +78,8 @@ To practice recognizing a sample in a study that also allocates treatments, try 
 
 Picture a warehouse checking items for damage. Sketch one plan that draws item IDs from every crate and another that draws crate IDs and checks everything in the chosen crates. Name each method and its sampling unit from memory.
 
-For another round, use the sampling prompts in the [250-card English AP Statistics deck](/catalog/packages/ap-statistics-flashcards/). Before turning over a card, say what goes into the draw and name the method. Try the same prompt again a few days later. Practicing recall with time between attempts can help you remember the answer longer, a result found in [Karpicke and Bauernschmidt’s study of spaced retrieval](https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf).
+For another round, use the [Sampling Methods Flashcards](/catalog/packages/sampling-methods-flashcards/). Before turning over a card, say what goes into the draw and name the method. Try the same prompt again a few days later. Practicing recall with time between attempts can help you remember the answer longer, a result found in [Karpicke and Bauernschmidt’s study of spaced retrieval](https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf).
+
+For wider course review, use the [250-card English AP Statistics deck](/catalog/packages/ap-statistics-flashcards/).
 
 *AI was used to draft and edit this worksheet and create its illustration. The shuttle data are fictional, and the possible samples under both plans were checked by enumeration.*
