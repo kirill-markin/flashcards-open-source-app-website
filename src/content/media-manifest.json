@@ -1457,6 +1457,21 @@
     "bytes": 2145548
   },
   {
+    "publicPath": "/blog/capacitor-capacitance-conversion-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/eaf74b2391fad8d0a792ef9fc4a2e5b2871332dca5275367bf958fec0793c51d.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "eaf74b2391fad8d0a792ef9fc4a2e5b2871332dca5275367bf958fec0793c51d",
+    "bytes": 100446,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ae5287d2009a07c9476a7d71772e2ccc96c496c8f3fb62d05ee2b912dc07530b.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ae5287d2009a07c9476a7d71772e2ccc96c496c8f3fb62d05ee2b912dc07530b",
+      "bytes": 2132597
+    }
+  },
+  {
     "publicPath": "/blog/ccsp-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b62975e3d2243e43d8c00ecea0b5ac1db7b453fd2b7bf53a37cfdb094dbb71ad.png",
     "width": 1672,
