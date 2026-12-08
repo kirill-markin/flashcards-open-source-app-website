@@ -12,6 +12,10 @@ keywords:
   - "Quizlet API"
   - "экспорт Quizlet"
   - "альтернатива Quizlet с открытым исходным кодом"
+status: retired
+retiredAt: "2026-12-08"
+retirementReason: low-attention
+retirementEvidence: "docs/content-retirement/2026-12-08.json#/records/src~1content~1ru~1blog~1is-quizlet-open-source.md"
 ---
 
 Открыт ли исходный код Quizlet? **Нет — по крайней мере, не у основного веб- и мобильного продукта целиком.** По состоянию на 29 августа 2026 года Quizlet не публикует его полную собираемую версию под лицензией открытого ПО.

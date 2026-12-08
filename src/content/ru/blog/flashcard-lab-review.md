@@ -10,6 +10,10 @@ keywords:
   - "карточки в Google Таблицах"
   - "цены Flashcard Lab"
   - "Flashcard Lab или Anki"
+status: retired
+retiredAt: "2026-12-08"
+retirementReason: low-attention
+retirementEvidence: "docs/content-retirement/2026-12-08.json#/records/src~1content~1ru~1blog~1flashcard-lab-review.md"
 ---
 
 В Flashcard Lab всё начинается со знакомой таблицы: вопросы — в первом столбце, ответы — во втором, заголовки — в первой строке. Эту таблицу не нужно импортировать в отдельный редактор колод: достаточно выбрать нужную Google Таблицу и учить материал через Flashcard Lab. Для тех, кто уже составляет в таблицах уроки или списки слов, это существенное отличие.

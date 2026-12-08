@@ -15,6 +15,10 @@ keywords:
   - "خطة RemNote المجانية"
   - "خطة Mochi المجانية"
   - "بديل Quizlet مفتوح المصدر"
+status: retired
+retiredAt: "2026-12-08"
+retirementReason: low-attention
+retirementEvidence: "docs/content-retirement/2026-12-08.json#/records/src~1content~1ar~1blog~1free-quizlet-alternative.md"
 ---
 
 ما زال حساب Quizlet المجاني يتيح لك دراسة البطاقات التعليمية، والتدرّب على الأسئلة، واستخدام الرسوم التفاعلية والأنشطة. لكن القيود تظهر لاحقًا: يحصل غير المشتركين على عدد محدود من الجولات في وضع Learn لكل مجموعة، واختبار تدريبي مجاني واحد في وضع Test لكل مجموعة، بينما تندرج الدراسة دون اتصال ضمن ميزات Quizlet المدفوعة.
