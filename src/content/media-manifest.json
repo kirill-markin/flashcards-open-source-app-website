@@ -2415,6 +2415,21 @@
     "bytes": 2117201
   },
   {
+    "publicPath": "/blog/eu-lkw-lenkzeiten-wochenruhe-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/fdd167f1dce21f18719b60516e9870557197ba00f826fe80fc2820d6a6f4da07.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "fdd167f1dce21f18719b60516e9870557197ba00f826fe80fc2820d6a6f4da07",
+    "bytes": 200820,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/90fea3cf19d30bcdfb31b1d3e49a079ebe1400a080a0afe8ef05db86df21f80a.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "90fea3cf19d30bcdfb31b1d3e49a079ebe1400a080a0afe8ef05db86df21f80a",
+      "bytes": 2557498
+    }
+  },
+  {
     "publicPath": "/blog/everyday-english-vocabulary-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ed01615ce056187f25186dec3c6287cb3671ebe644b5cdac385b9a5f7b758be4.webp",
     "width": 1672,
