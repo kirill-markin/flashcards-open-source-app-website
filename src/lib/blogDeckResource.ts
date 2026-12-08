@@ -64,6 +64,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "lebanese-arabic-adjective-agreement-practice": {
     en: "lebanese-arabic-adjective-agreement-flashcards",
   },
+  "spanische-reflexive-verben-tagesablauf-uebungen": { de: "spanish-reflexive-daily-routines-german-speakers" },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
   "spanish-market-cafe-french-practice": { fr: "spanish-market-cafe-vocabulary-french-speakers" },
   "rioplatense-spanish-voseo-household": {
