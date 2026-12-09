@@ -5230,6 +5230,21 @@
     }
   },
   {
+    "publicPath": "/blog/masa-atomica-numero-masico-neutrones.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/57524dcb851bea31430f510cac471ec1ab800a73b4539cbe93a85c687c9ae276.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "57524dcb851bea31430f510cac471ec1ab800a73b4539cbe93a85c687c9ae276",
+    "bytes": 242268,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/27d49f5e18b866680a19de5889893d91ea6cc6b2a73911a83c63c742a31c78cc.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "27d49f5e18b866680a19de5889893d91ea6cc6b2a73911a83c63c742a31c78cc",
+      "bytes": 2692845
+    }
+  },
+  {
     "publicPath": "/blog/matched-pairs-design-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9489b698bde7ebb3e3a3ea3284e9ced9c32acbf5d54d0ae1930b8c02b844f267.webp",
     "width": 1672,
