@@ -126,6 +126,8 @@ Examples of prompts worth keeping:
 
 One heroic card called `energy and momentum formulas` will be hard to answer and harder to grade. Smaller cards expose exactly which distinction is still slow.
 
+If you hesitate on the force-time prompt, answer a few [flashcards on signed area and impulse](/catalog/packages/force-time-graph-impulse-flashcards/) from memory before returning to a full problem.
+
 The [force–displacement graph flashcards](/catalog/packages/force-displacement-graph-flashcards/) give you short prompts on reading signed work from a graph and using net work to find the change in kinetic energy.
 
 ## Rotation, oscillations, and fluids need comparison cards

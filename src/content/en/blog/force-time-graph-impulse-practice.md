@@ -85,6 +85,8 @@ Try answering each prompt from memory a day or two after you finish the workshee
 | What tells you whether a cart reverses at a stop? | Its momentum has opposite signs just before and just after the stop. |
 | How do you find average net force from the graph? | Divide the net impulse by the time interval. |
 
+The [36 force–time graph flashcards](/catalog/packages/force-time-graph-impulse-flashcards/) give you more practice adding positive and negative areas and finding the resulting change in momentum.
+
 For more review, the [English AP Physics 1 deck](/catalog/packages/ap-physics-1-flashcards/) has 400 cards, including prompts on impulse and momentum. To practice choosing a system when two carts interact, try [momentum and collisions practice](/blog/momentum-collisions-practice/).
 
 *AI assisted with drafting and editing, and the cover is AI-generated. The force–time graph was plotted from the data in the table. The worksheet calculations were checked separately.*
