@@ -26,6 +26,8 @@ For motion toward increasing `x`, area above zero gives positive work; area belo
 
 OpenStax's [work chapter](https://openstax.org/books/university-physics-volume-1/pages/7-1-work) explains this signed-area relationship. Check the axes before using it: a force–time graph gives impulse instead.
 
+To practice keeping joules and newton-seconds straight, pair this worksheet with the [force–time graph flashcards](/catalog/packages/force-time-graph-impulse-flashcards/).
+
 To turn work into speed, use the [work–energy theorem](https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem):
 
 `K_final = K_initial + W_net`

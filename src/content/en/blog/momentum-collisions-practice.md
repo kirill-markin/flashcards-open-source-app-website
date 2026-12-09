@@ -164,6 +164,8 @@ Try these on paper before reading the answers. Questions 1–6 use the original 
 
 For question 8, check the horizontal axis before calculating area. Area on a force–time graph gives impulse. On a [force–displacement graph](/blog/force-displacement-graph-practice/), it gives work. Try the [flashcards on signed work](/catalog/packages/force-displacement-graph-flashcards/) to practice the work calculation on new graphs.
 
+To practice going from a force–time graph to an object's final momentum, try the [flashcards on impulse and momentum](/catalog/packages/force-time-graph-impulse-flashcards/).
+
 ## Review the decision you missed
 
 After solving a full problem, turn a repeated mistake into a short retrieval prompt:
