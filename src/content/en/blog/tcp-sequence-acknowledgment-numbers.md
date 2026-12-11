@@ -84,6 +84,8 @@ After event 4, A's next position for new data is still **186**. Retransmitting 1
 
 An ACK confirms TCP receipt, not that the receiving application has read or processed the data. This distinction is explained in the [TCP design discussion in RFC 793](https://www.rfc-editor.org/rfc/rfc793.html#section-2.6), which RFC 9293 retains as background.
 
+If A advertised SACK support, B could also report the bytes it buffered while its ACK stayed at 121. The [TCP SACK flashcards](/catalog/packages/tcp-sack-flashcards/) let you practice working out those reports from the buffered byte ranges.
+
 ## Relative numbers aren't the raw header values
 
 [Wireshark displays relative sequence and acknowledgment numbers by default](https://wiki.wireshark.org/TCP_Relative_Sequence_Numbers), using the first observed traffic to establish its reference. This changes the display, not the numbers transmitted in the headers. A real capture may start midway through a connection, so don't assume every displayed 0 represents a captured SYN.

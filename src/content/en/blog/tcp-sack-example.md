@@ -62,4 +62,6 @@ If you're still getting used to cumulative ACKs, the [TCP Seq and Ack flashcards
 
 For a flashcard, put “What’s the last byte in a SACK block of `[2048,2112)`?” on the front. Put “`2111`, because the right edge is exclusive” on the back.
 
+The [TCP SACK flashcards](/catalog/packages/tcp-sack-flashcards/) give you more traces to work through, from reading block edges to predicting the receiver’s ACK and SACK blocks after an arrival.
+
 *AI tools assisted with drafting and editing and generated the cover. The examples are original paper exercises. A small script checked the byte-range arithmetic.*
