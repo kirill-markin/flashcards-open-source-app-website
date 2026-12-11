@@ -42,6 +42,8 @@ For the full charts and examples in several typefaces, see [the Japan Foundation
 
 Use the Japan Foundation's worksheets to check the stroke order, then copy each pair side by side. Circle the part that tells you which character you wrote. [Hiragana worksheets](https://classroomresources.sydney.jpf.go.jp/resources/hiragana-memory-hint-worksheets/) · [Katakana worksheets](https://classroomresources.sydney.jpf.go.jp/resources/katakana-memory-hint-worksheets/)
 
+If you mix up シ with ツ or ソ with ン, try the [katakana look-alikes flashcards](/catalog/packages/katakana-look-alikes-flashcards/) to practice reading real words and fixing one-character spelling mistakes.
+
 ## Read and write from memory
 
 Scroll past the chart and lookalike pairs. Cover the two reading prompts while you do the writing first. Put a dot beside any guess so you know what to review later.
