@@ -360,6 +360,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "odds-vs-probability-practice": { en: "odds-vs-probability-flashcards" },
   "relative-risk-vs-odds-ratio-practice": { en: "relative-risk-odds-ratio-flashcards" },
   "random-sampling-vs-random-assignment": { en: "random-sampling-vs-random-assignment-flashcards" },
+  "stratified-sampling-vs-randomized-block-design": {
+    en: "random-sampling-vs-random-assignment-flashcards",
+  },
   "experimental-unit-practice": { en: "random-sampling-vs-random-assignment-flashcards" },
   "survey-bias-practice": { en: "random-sampling-vs-random-assignment-flashcards" },
   "negative-reinforcement-vs-punishment": { en: "operant-conditioning-flashcards" },
