@@ -57,6 +57,8 @@ For more practice working out which bytes an ACK covers, try the [TCP Seq and Ac
 
 With more data in flight, three duplicate ACKs can trigger **fast retransmit** before the timer expires. A receiver can report the byte ranges that arrived out of order using selective acknowledgments (SACK) if the sender advertised SACK support. [RFC 5681, fast retransmit](https://datatracker.ietf.org/doc/html/rfc5681#section-3.2), [Worked TCP SACK example](/blog/tcp-sack-example/)
 
+To practice reading those ranges alongside the cumulative ACK, try the [TCP SACK flashcards](/catalog/packages/tcp-sack-flashcards/).
+
 ## Try three more calculations
 
 Use the same 10 ms clock granularity and one-second floor.
