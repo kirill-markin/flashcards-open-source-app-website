@@ -125,6 +125,8 @@ After solving full problems, use a short card for a repeated mistake. Keep the a
 | Does negative acceleration mean slowing down? | Check velocity too. With negative velocity, negative acceleration increases speed. |
 | Does a velocity–time graph give absolute position? | It gives displacement through signed area. Add the initial position to find a coordinate. |
 
+The [velocity–time graph flashcards](/catalog/packages/velocity-time-graph-flashcards/) give you fresh graphs for short problems on acceleration, turning points, and the difference between displacement and distance. Each problem has a worked answer.
+
 Redo a missed problem with different numbers after reviewing its card. The [physics flashcard guide](/blog/how-to-use-flashcards-for-algebra-based-physics-1/) explains how to pair these prompts with full graph problems.
 
 *Created with AI assistance for drafting, calculations, and editing. The cart traces are original illustrative examples, not experimental measurements. The plotted graph uses the stated data; the hero photograph is AI-generated.*

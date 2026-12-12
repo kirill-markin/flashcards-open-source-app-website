@@ -124,6 +124,8 @@ The particle has 12 J at both ends, so its speed is `√12 ≈ 3.46 m/s` at each
 
 If you've been doing [velocity–time graph practice](/blog/velocity-time-graph-practice/), check the axis labels before transferring a method. Area on a velocity–time graph gives displacement; area on this force–position graph gives work.
 
+Try the [velocity–time graph flashcards](/catalog/packages/velocity-time-graph-flashcards/) to practice the same signed-area arithmetic with velocity in m/s and time in seconds. Name the units of the area before you calculate it.
+
 ## Eight force–displacement graph practice questions
 
 Use a blank page and keep only the force graph and starting conditions visible. Questions 1–4 use the original 2 kg particle with initial velocity +2 m/s. Questions 5–8 change an assumption or ask what the graph can establish.

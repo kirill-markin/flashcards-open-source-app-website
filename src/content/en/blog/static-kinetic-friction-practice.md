@@ -100,6 +100,8 @@ Reaching zero velocity doesn't by itself mean the block stays stopped. Check the
 
 Substituting `t = 3 s` into the earlier velocity equation gives `−1 m/s`. That result is invalid: the equation's constant acceleration ended at the stop. Friction after stopping must be determined from the new state.
 
+On a velocity–time graph, this motion would show a downward slope to zero, then a flat line at zero. Try the [velocity–time graph flashcards](/catalog/packages/velocity-time-graph-flashcards/) to practice reading time at rest and finding distance from the plotted areas.
+
 ## Eight practice problems
 
 Use `m = 4 kg`, `μ_s = 0.50`, `μ_k = 0.30`, and `g = 10 m/s²`, with the assumptions above. Each question starts independently. State the friction force, its type, and the acceleration where requested.

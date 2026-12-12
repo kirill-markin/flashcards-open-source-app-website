@@ -77,6 +77,8 @@ If your course goes on to special relativity, try the [reference-frame worksheet
 
 Graph cards deserve their own prompts too. Show one graph or describe one feature, then ask for one interpretation. Keep graph-to-words, graph-to-equation, and graph-to-graph translation separate until each direction is reliable.
 
+With the [velocity–time graph flashcards](/catalog/packages/velocity-time-graph-flashcards/), you can read acceleration from slope and displacement from signed area. Then use the signs of velocity and acceleration to tell whether the object is speeding up or slowing down.
+
 If your cards are already broad or vague, [How to Make Better Flashcards in 2026](/blog/how-to-make-better-flashcards/) is a useful cleanup pass before you add more.
 
 ## Force cards should capture the system choice
