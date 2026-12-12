@@ -106,6 +106,8 @@ x − x₀ = (v₀ + at/2)t = v₀t + at²/2
 
 The factor `1/2` follows from the motion. This reasoning agrees with [OpenStax's constant-acceleration derivation](https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration). The factor 3 fails that physical check even though its units fit.
 
+You can get the same displacement from the signed area between the velocity line and the time axis. The [velocity–time graph flashcards](/catalog/packages/velocity-time-graph-flashcards/) let you practice that calculation with rectangles, triangles, and trapezoids.
+
 Matching dimensions also can't verify a sign, an initial condition, or whether the assumed motion applies. After a dimensional pass, check the model and direction conventions. After a failure, locate the incompatible term before changing the formula.
 
 ## Nine dimensional analysis practice problems

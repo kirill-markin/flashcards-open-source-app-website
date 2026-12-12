@@ -93,6 +93,8 @@ As a check, the signed segment changes add to `+8 + 0 − 10 + 5 = +3 m`.
 
 When reading this graph, add the sizes of its vertical position changes. Don't measure the slanted lines with a ruler: their apparent lengths depend on the scales chosen for the two axes. A rising segment means motion in the positive direction; a falling segment means motion in the negative direction. Crossing x = 0 isn't a reversal. The cart passes through zero while continuing toward −4 m; it reverses at −4 m, where the graph changes from falling to rising.
 
+When the vertical axis shows velocity, use areas to find distance and displacement. The [velocity–time graph flashcards](/catalog/packages/velocity-time-graph-flashcards/) let you practice splitting the area where velocity crosses zero and deciding which pieces cancel.
+
 ### What if the table contains only measurements?
 
 Remove the statement about straight segments, and the same table leaves something unknown. The cart might have moved away and come back between readings. Even matching positions at 2 s and 5 s wouldn't prove it stayed still.
