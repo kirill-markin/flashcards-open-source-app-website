@@ -6505,6 +6505,21 @@
     "bytes": 1166674
   },
   {
+    "publicPath": "/blog/quizlet-export-menu.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4893fc179d846d5e0adfa32082811efbfc0cfe2909fd68fc0c415a190a821db5.webp",
+    "width": 841,
+    "height": 366,
+    "sha256": "4893fc179d846d5e0adfa32082811efbfc0cfe2909fd68fc0c415a190a821db5",
+    "bytes": 19928,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ab1597aafcf807a84faa8443260f0aeec3def77e4d2e9a499abe0f965a31da27.png",
+      "width": 841,
+      "height": 366,
+      "sha256": "ab1597aafcf807a84faa8443260f0aeec3def77e4d2e9a499abe0f965a31da27",
+      "bytes": 164112
+    }
+  },
+  {
     "publicPath": "/blog/quizlet-folders-tags.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/328defb9c723046b8cd5a554a68058ca44052ff4a3f83187448dac2c4d3a6f6e.png",
     "width": 1672,

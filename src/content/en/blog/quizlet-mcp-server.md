@@ -1,9 +1,9 @@
 ---
-title: "Does Quizlet Have an MCP Server in 2026? What Claude and Codex Can Use"
-description: "Quizlet does not document an MCP server in 2026. Compare its ChatGPT app, creator-only export, and a safe route for recurring Claude or Codex access."
+title: "Quizlet MCP: How to Connect Quizlet to Claude"
+description: "Connect the official Quizlet MCP connector in Claude, turn notes into a new flashcard set, and review it in Claude or open it in Quizlet."
 image: "/blog/quizlet-mcp-server.png"
 date: "2026-09-12"
-updated: "2026-10-03"
+updated: "2026-12-12"
 keywords:
   - "Quizlet MCP"
   - "Quizlet MCP server"
@@ -14,44 +14,36 @@ keywords:
   - "Quizlet API alternative"
 ---
 
-As of September 12, 2026, Quizlet's public documentation does not document an MCP server or a self-service public developer API. If you searched for a Quizlet MCP URL to paste into Claude, Codex, or another MCP client, there is no public setup in Quizlet's documentation today.
+Quizlet has an official MCP connector for Claude. Give Claude a short note, and the connector can turn it into a new Quizlet flashcard set you can flip through in the same chat.
 
-Quizlet does have an official app in ChatGPT. It can turn a ChatGPT conversation into a new Quizlet set, but that named workflow is not a reusable Quizlet MCP server. If you need recurring agent access to existing cards, the practical route is to export text from a set you created, keep a raw copy, review the transfer, and use a flashcard system that explicitly supports agent reads and writes.
-
-**Facts checked:** September 12, 2026.
+**Facts checked:** December 12, 2026.
 
 > **Disclosure:** I am Kirill Markin, and I build Nibomo, whose MCP server and Agent API appear as alternatives below. Nibomo cannot connect to a Quizlet account or import a Quizlet URL.
 
+## Connect Quizlet in Claude
+
+1. In Claude, go to **Settings → Connectors → Quizlet**, choose **Connect**, and follow the sign-in prompts. If your sidebar uses **Customize**, open **Customize → Connectors**, select **+**, and choose **Quizlet**. You can also choose **Add to Claude** from the marketplace listing. [Claude connector settings](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) · [Quizlet in Claude Marketplace](https://claude.com/marketplace/connectors/quizlet)
+2. Ask Claude to use Quizlet to make a small set. Try the prompt below, or substitute a note you have permission to share.
+
+   > Use Quizlet to create a new set of three flashcards from this note. Evaporation turns liquid water into water vapor. Condensation turns water vapor into liquid water. Freezing turns liquid water into ice.
+
+3. Flip through the cards in Claude and check them against the note. Open the set in Quizlet if you want to edit the cards or use more study modes. [Quizlet's guide to creating sets in Claude](https://help.quizlet.com/hc/en-us/articles/49258738112525-Create-flashcard-sets-directly-in-Claude)
+
+Anthropic lists `https://api.quizlet.com/v4/partner/v1/claude/mcp` as the Claude partner endpoint. The listed tools generate flashcards and check generation status. Reading your existing library, editing cards from Claude, syncing changes, using the connector in Codex, and getting self-service Quizlet developer access fall outside the documented workflow. [Quizlet in Claude Marketplace](https://claude.com/marketplace/connectors/quizlet)
+
 ![A gardener carries one young plant from a closed greenhouse into a garden bed with branching drip irrigation](/blog/quizlet-mcp-server.png)
-
-## ChatGPT app, export, and MCP solve different jobs
-
-[Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro) is an open standard for connecting AI applications to external systems. An MCP server normally gives compatible clients a known endpoint and a defined set of tools they can call.
-
-Quizlet's [official ChatGPT announcement](https://quizlet.com/blog/quizlet-comes-to-chat-gpt) describes a different shape. You install the Quizlet app in ChatGPT, begin a prompt with `@Quizlet`, preview the generated flashcards inside ChatGPT, and then open the set in Quizlet to personalize and study it.
-
-That is useful when the job is “turn this ChatGPT conversation into a Quizlet set.” The announcement does not publish a general Quizlet MCP endpoint, give Claude or Codex access to your Quizlet library, or offer reusable developer credentials.
-
-This says nothing about Quizlet's private or internal infrastructure. It only describes the interface Quizlet makes available in its public documentation. The broader developer-access boundary is covered in [Does Quizlet Have a Public API in 2026?](/blog/quizlet-api/).
-
-Here is the clean distinction:
-
-| What you actually want | Best supported route today | What to expect |
-| --- | --- | --- |
-| Create a new Quizlet set from a ChatGPT conversation | Quizlet's official ChatGPT app | A named `@Quizlet` flow inside ChatGPT, followed by Quizlet for editing and study |
-| Move terms and definitions from a set you created | Quizlet's website export | A one-time text copy that you preserve and check |
-| Let Claude, Codex, or another agent repeatedly read or edit flashcards | A flashcard system with a documented MCP server or agent API | Authenticated access to the destination workspace, not to Quizlet |
-| Build software against Quizlet account data | Wait for official developer documentation or an authorized partner route | No public, self-service Quizlet API or MCP contract is documented today |
-
-The Quizlet ChatGPT app handles one creation flow. Export handles a finite transfer. MCP handles repeatable access to a system that deliberately exposes tools. They are not interchangeable.
 
 ## Choose the shortest supported path
 
-If the official ChatGPT app already fits the task, use it. There is no reason to add a second system just to create one Quizlet set from one conversation.
+| What you want to do | Supported route | What to expect |
+| --- | --- | --- |
+| Create a new Quizlet set from notes in Claude | Quizlet's official Claude connector | Review the new set in Claude or open it in Quizlet |
+| Create a new Quizlet set from a ChatGPT conversation | Quizlet's official ChatGPT app | Use `@Quizlet` to create and preview the set, then open it in Quizlet |
+| Move terms and definitions from a set you created | Quizlet's website export | A one-time text copy you can save and check |
+| Let Claude, Codex, or another agent repeatedly read or edit flashcards | A flashcard system with a documented MCP server or agent API | Authenticated reads and writes in the destination workspace |
+| Build software that works with Quizlet account data | Look for official developer documentation or an authorized partner route | Confirm credentials and supported operations for your use case |
 
-If you only need a backup or one-time move, use Quizlet's export. If you need an agent to return tomorrow, find a deck, add cards, and correct them, you need a documented read/write interface on the destination side. Until Quizlet publishes one, that recurring workflow cannot be a supported direct connection to your Quizlet account.
-
-For custom software built specifically around Quizlet data, stop at the same boundary. A browser request, an old wrapper, or an integration someone reverse-engineered is not a replacement for current developer documentation.
+See the [Quizlet guide for ChatGPT](https://help.quizlet.com/hc/en-us/articles/44716146144909-Create-flashcard-sets-directly-in-ChatGPT) for setup or the [Quizlet API overview](/blog/quizlet-api/) for developer access.
 
 ## Make a creator-owned export reversible
 
@@ -107,4 +99,4 @@ Do not connect private study material until you have checked the AI client’s r
 
 A request visible in browser developer tools is not a public Quizlet API. Private endpoints can depend on session cookies, internal formats, and behavior that changes without notice. Any automated use also has to comply with [Quizlet's Terms of Service](https://quizlet.com/tos) and with the permissions you have for the material.
 
-This article does not provide scraping instructions or reverse-engineered endpoints. If the official ChatGPT app fits the job, use it. If you created the set and need a one-time move, export it. If you need recurring agent reads and writes, move reviewed content into a system that publishes that interface, then keep the Quizlet side manual unless Quizlet documents something new.
+Use the official Quizlet connector when you want to make and review a new set in Claude. For a one-time move, export a set you created. If you need an agent to keep reading and editing those cards, transfer a checked copy to a workspace that documents those operations.
