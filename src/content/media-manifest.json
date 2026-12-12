@@ -920,6 +920,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-sync-review-count-mismatch.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/2856a3071f33791ccca386e2da3769b9bfeb5fa580ae4609d60328c17cebeae5.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "2856a3071f33791ccca386e2da3769b9bfeb5fa580ae4609d60328c17cebeae5",
+    "bytes": 217732,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/06066aba69293ed17fd9add8dc4c21a81b65c9dbc261c3009890eac5291a7b6b.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "06066aba69293ed17fd9add8dc4c21a81b65c9dbc261c3009890eac5291a7b6b",
+      "bytes": 2535160
+    }
+  },
+  {
     "publicPath": "/blog/anki-sync-upload-or-download.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/cbe2d63a4f1e76fe49ee0e0ca97238617092153b9fb8263110d025ca6b4fb10c.png",
     "width": 1672,
