@@ -13,9 +13,9 @@ keywords:
   - "Claude Learning Mode"
 ---
 
-If you're learning how to use Claude for studying, begin with a small batch of your course notes. Check what those notes support, and answer one question at a time before seeing help. Verify the corrections, then save the weak spots you need to practice again. I recommend the [Nibomo plugin for Claude](https://claude.ai/customize/plugins/id/d8c1028d-4318-4da5-8514-1ed3e0b9a09e%40anthropic-plugin-directory) for that last part: it gives Claude workflows to create flashcards, review due cards, and improve cards that confuse you.
+If you're learning how to use Claude for studying, begin with a small batch of your course notes and the [quick quiz prompt](#the-short-claude-study-workflow). Answer one question at a time from memory, check the corrections against your notes, and save the weak spots you need to practice again.
 
-The useful loop is **source check → answer from memory → verify → save → review when due**. Ordinary tutor prompts work in a normal Claude chat; the plugin connects that session to saved cards and a review schedule.
+The useful loop is **source check → answer from memory → verify → save → review when due**. Start in a regular Claude chat. When you're ready to save and review cards, [set up the Nibomo plugin](#set-up-nibomo-in-claude).
 
 > **Disclosure:** I am Kirill Markin, and I build [Nibomo](/features/). This article was researched and edited with AI assistance.
 
@@ -24,6 +24,16 @@ The useful loop is **source check → answer from memory → verify → save →
 ![Study evidence desk linking source notes to one question and two verified weak-spot cards, with an ambiguous note set aside](/blog/how-to-use-claude-for-studying-v2.png)
 
 ## The short Claude study workflow
+
+If your [course rules](#check-the-course-rules-before-the-first-upload) allow AI tutoring and sharing the material, attach one set of notes or slides in a regular Claude chat and paste this prompt.
+
+```text
+Quiz me using only the attached course files. Ask one question at a time and
+wait for my answer before giving feedback. For each correction, cite the file
+and the page, slide, or heading. For notes without those markers, quote a short
+supporting excerpt from the file. Flag and skip anything unclear or unsupported.
+After five questions, list my three biggest weak spots, or fewer if appropriate.
+```
 
 Use this loop for one lecture section, reading, or practice set:
 
@@ -37,16 +47,6 @@ Use this loop for one lecture section, reading, or practice set:
 8. Review saved cards when they are due, in Claude or the Nibomo app.
 
 The order matters. Quizzing from an ambiguous source only makes the ambiguity harder to notice.
-
-## Set up Nibomo in Claude
-
-Open the [Nibomo plugin](https://claude.ai/customize/plugins/id/d8c1028d-4318-4da5-8514-1ed3e0b9a09e%40anthropic-plugin-directory), or select **Plugins** in the sidebar, find Nibomo, and click **Add**. If it is already installed, make sure it is enabled.
-
-Connect the Nibomo connector included with the plugin. Follow the sign-in flow, sign in to your Nibomo account or create one, and authorize Claude's access. Choose the intended workspace when asked. This route does not require copying an API token or entering a server URL.
-
-The plugin supplies the create, review, and improve workflows. Its MCP connector is the connection that lets Claude read and update your Nibomo account. You can also find the [connector in Claude's directory](https://claude.ai/directory/nibomo). Our [Claude connection guide](/blog/how-to-connect-flashcards-to-claude-with-mcp/) and [MCP connector reference](/docs/mcp-connector/) explain that connection in more detail.
-
-Anthropic currently makes [plugins available on all paid plans (Pro, Max, Ultra, Team, and Enterprise)](https://support.claude.com/en/articles/13837440-use-plugins-in-claude), in Claude on the web, Claude Desktop's Chat tab, and Cowork. If your account does not have plugins, you can still use the tutor prompts below and copy selected cards into your review app manually.
 
 ## Check the course rules before the first upload
 
@@ -229,6 +229,18 @@ gaps in a separate list with a suitable exercise. Do not save anything yet.
 ```
 
 Discard the rest. A Claude study session can be useful even when it creates no cards.
+
+## Set up Nibomo in Claude
+
+Open the [Nibomo plugin](https://claude.ai/customize/plugins/id/d8c1028d-4318-4da5-8514-1ed3e0b9a09e%40anthropic-plugin-directory), or go to **Customize** in Claude's sidebar, open **Plugins**, and find Nibomo under **Discover**. Select it and click **Add**. If it is already installed, make sure it is enabled.
+
+Connect the Nibomo connector included with the plugin. Follow the sign-in flow, sign in to your Nibomo account or create one, and authorize Claude's access. Choose the intended workspace when asked. This route does not require copying an API token or entering a server URL.
+
+The plugin supplies the create, review, and improve workflows. Its MCP connector is the connection that lets Claude read and update your Nibomo account. You can also find the [connector in Claude's directory](https://claude.ai/directory/nibomo). Our [Claude connection guide](/blog/how-to-connect-flashcards-to-claude-with-mcp/) and [MCP connector reference](/docs/mcp-connector/) explain that connection in more detail.
+
+You can use plugins on any plan in Claude on the web, in the Chat tab in Claude Desktop, and in Cowork. See [Anthropic's plugin guide](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
+
+If you can't add the plugin, you can still use the [quiz prompt](#the-short-claude-study-workflow) and copy selected cards into your review app manually.
 
 ## Save verified weak spots to Nibomo
 
