@@ -1,8 +1,8 @@
 ---
 title: "Gizmo Flashcards Review (2026): Free Limits, Magic Import, and Alternatives"
-description: "Source-checked Gizmo flashcards review covering Magic Import's free-plan wait, AI Tutor, card types, export, offline evidence, and a practical alternative."
+description: "Gizmo flashcards review covering conflicting Magic Import limits on the free plan, AI Tutor, card types, export, offline evidence, and a practical alternative."
 date: "2026-08-03"
-updated: "2026-11-12"
+updated: "2026-12-12"
 image: "/blog/gizmo-alternative-v2.png"
 keywords:
   - "Gizmo flashcards"
@@ -14,13 +14,13 @@ keywords:
   - "Gizmo export"
 ---
 
-If you want to batch-import a week of notes into Gizmo for free, the number to remember is **20 minutes**. The current Gizmo Magic Import limit is a 20-minute wait between imports, not a fixed daily quota. Gizmo Unlimited removes that wait.
+If you want to batch-import a week of notes into Gizmo for free, space out your Magic Imports. Gizmo's help pages agree on a wait between imports and give different answers about how many decks you can create in a day.
 
 This Gizmo flashcards review uses official help pages. The hands-on check was limited to printing one public deck.
 
 > **Disclosure:** I am Kirill Markin, and I build [Nibomo](https://nibomo.com/), the alternative compared below. Gizmo offers a broader documented workflow: more source formats, seven card types, AI Tutor lessons, varied quizzes, and game-like progression. Nibomo is deliberately narrower.
 
-**Facts checked:** September 1, 2026. Gizmo card types and PDF export rechecked November 12, 2026.
+**Facts checked:** September 1, 2026. Gizmo card types and PDF export rechecked November 12, 2026. Magic Import documentation rechecked December 12, 2026.
 
 ![Gizmo flashcards review showing Magic Import, card types, and an alternative study workflow](/blog/gizmo-alternative-v2.png)
 
@@ -28,12 +28,12 @@ This Gizmo flashcards review uses official help pages. The hands-on check was li
 
 Yes. Gizmo has a free plan. The current limits most likely to interrupt a study session are:
 
-- [Magic Import](https://help.gizmo.ai/en/articles/15647624-what-is-magic-import) requires free users to wait 20 minutes between imports. Unlimited removes the wait.
+- Gizmo's plan comparison lists a 20-minute wait between Magic Imports on the free plan and no wait on Unlimited. [Plan comparison](https://help.gizmo.ai/en/articles/15647627-what-do-i-get-with-gizmo-unlimited) · [Magic Import guide](https://help.gizmo.ai/en/articles/15647624-what-is-magic-import)
 - [AI Tutor](https://help.gizmo.ai/en/articles/15869958-how-many-ai-tutor-sessions-can-i-have-for-free) allows five free sessions per calendar day. The count resets each day, and Unlimited removes the daily session cap.
 - [Hearts](https://help.gizmo.ai/en/articles/15623061-what-are-hearts) are used in Memorise: you start with 15, lose one after a wrong answer, and must wait 10 minutes to quiz again if they run out. Gizmo says its Flashcards-only question style does not use Hearts.
 - [Hints](https://help.gizmo.ai/en/articles/15504721-what-are-hints) reveal the first letter of an answer or remove a wrong multiple-choice option. Free users buy them with Coins earned from quizzing; Unlimited includes unlimited Hints and Hearts.
 
-So, how many Magic Imports do you get with Gizmo free? The official answer is a timer, not a number. The documentation promises a 20-minute cooldown; it does not promise a particular number of successful imports per day.
+So, how many decks can you create with Magic Import on Gizmo's free plan? Gizmo's pricing FAQ lists two decks per day and a 20-minute wait between imports. The mobile app FAQ describes unlimited Magic Import decks with the same wait. Whether the free web plan lets you create a third deck on the same day is unverified. [Pricing FAQ](https://help.gizmo.ai/en/articles/13011439-is-it-free) · [Mobile app FAQ](https://help.gizmo.ai/en/articles/13011457-do-you-have-an-app)
 
 ## What Gizmo flashcards actually do
 
