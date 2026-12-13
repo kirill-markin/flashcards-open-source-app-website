@@ -80,4 +80,6 @@ AとCの共通点は、水運で大量の貨物を運べることです。Aで�
 
 [アメリカの工業地域を覚える地理カード（日本語）](/ja/catalog/packages/us-industrial-regions-geography-japanese/)でも、地名から産業や施設の役割を思い出したり、輸送や地形の手がかりから地域を答えたりできます。気候や水の条件から場所を考える[アメリカの農業地域の練習問題](/ja/blog/us-agricultural-regions-japanese-geography-practice/)も、資料を読む練習に使えます。
 
+港と工業のつながりを別の地域でも考えるなら、[インドの地理の練習問題（問3）](/ja/blog/india-monsoon-cities-japanese-geography-practice/)で、アラビア海に面する港と綿工業を手がかりに都市を見分けてみましょう。
+
 *練習問題と解説の作成に生成AIを使用しました。解説の地理情報は、文中の公的機関や博物館などの資料で確認しました。*

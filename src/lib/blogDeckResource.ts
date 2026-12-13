@@ -28,6 +28,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "meiji-diet-chronology-practice": { ja: "common-test-japanese-history-chronology-flashcards" },
   "us-industrial-regions-japanese-geography-practice": { ja: "us-industrial-regions-geography-japanese" },
   "us-agricultural-regions-japanese-geography-practice": { ja: "us-agricultural-regions-geography-japanese" },
+  "india-monsoon-cities-japanese-geography-practice": { ja: "india-monsoon-urban-geography-japanese" },
   "recombination-frequency-practice": { en: "ap-biology-flashcards-complete-course-review" },
   "chargaff-rule-practice": { en: "ap-biology-flashcards-complete-course-review" },
   "dna-reverse-complement-practice": { en: "dna-reverse-complement-flashcards" },

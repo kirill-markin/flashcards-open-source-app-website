@@ -70,4 +70,6 @@ keywords:
 
 英語の資料で IA や KS などの州の略号が出てきたら、[アメリカ50州の略号一覧](/ja/blog/us-state-abbreviations/)で確認できます。
 
+雨の降り方を地形や風向から考えるなら、[インドの地理の練習問題（問1と問2）](/ja/blog/india-monsoon-cities-japanese-geography-practice/)で、山の両側や海岸で雨が多くなる条件を比べてみましょう。
+
 *練習問題と解説の作成に生成AIを使用しました。解説の地理情報は、文中に挙げた米国の公的機関や大学の資料で確認しました。*
