@@ -58,6 +58,8 @@ Dùng *borrow* hoặc *lend* ở dạng phù hợp. Tự viết trọn câu trư
 2. **I can lend you a pen.**
 3. **Bình borrowed a bike from Hà yesterday.**
 
+Để luyện chọn động từ theo ngữ cảnh với chủ đề khác, thử [bài tập điền cụm từ IELTS Writing Task 2 về giáo dục môi trường](/vi/blog/ielts-writing-task-2-moi-truong-giao-duc-luyen-cum-tu/). Hai câu trong bài giúp bạn phân biệt khi nào dùng *measure food waste* và khi nào dùng *reduce food waste*.
+
 ## Làm một thẻ từ câu bạn dùng sai
 
 Giả sử bạn viết nhầm **Could you borrow me your charger?** khi hỏi mượn sạc của Mai. Chủ ngữ *you* là Mai, người sẽ cho mượn. Hãy lưu một thẻ giữ nguyên vai của hai người để hôm sau bạn tự chọn lại động từ.

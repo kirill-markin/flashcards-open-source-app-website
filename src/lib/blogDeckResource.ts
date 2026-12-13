@@ -28,6 +28,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "meiji-diet-chronology-practice": { ja: "common-test-japanese-history-chronology-flashcards" },
   "us-industrial-regions-japanese-geography-practice": { ja: "us-industrial-regions-geography-japanese" },
   "us-agricultural-regions-japanese-geography-practice": { ja: "us-agricultural-regions-geography-japanese" },
+  "india-monsoon-cities-japanese-geography-practice": { ja: "india-monsoon-urban-geography-japanese" },
   "recombination-frequency-practice": { en: "ap-biology-flashcards-complete-course-review" },
   "chargaff-rule-practice": { en: "ap-biology-flashcards-complete-course-review" },
   "dna-reverse-complement-practice": { en: "dna-reverse-complement-flashcards" },
@@ -49,6 +50,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "japanese-small-tsu": { en: "basic-hiragana-romaji" },
   "hiragana-and-katakana-practice": { en: "basic-hiragana-romaji" },
   "japanese-masu-dictionary-te-form": { en: "japanese-masu-dictionary-te-form" },
+  "japanese-destination-and-transport-phrases-practice": {
+    en: "japanese-transport-and-destination-english-speakers",
+  },
   "japanese-countries-nationalities-russian-practice": {
     ru: "japanese-countries-nationalities-russian-speakers",
   },
@@ -70,6 +74,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "spanische-reflexive-verben-tagesablauf-uebungen": { de: "spanish-reflexive-daily-routines-german-speakers" },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
+  "spanisch-wegbeschreibung-ortsangaben-uebungen": { de: "spanish-street-directions-german-speakers" },
   "spanish-market-cafe-french-practice": { fr: "spanish-market-cafe-vocabulary-french-speakers" },
   "rioplatense-spanish-voseo-household": {
     ru: "rioplatense-spanish-voseo-household-russian-speakers",
@@ -85,8 +90,10 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "gmdss-goc-hf-distress-channels": { en: "gmdss-goc-hf-distress-channels" },
   "english-sentence-rewrite-practice": { ru: "english-sentence-rewrites-russian-speakers" },
   "maritime-english-wheel-orders-practice": { ru: "maritime-english-wheel-orders-russian-speakers" },
+  "vertical-datum-benchmark-angliyskaya-geodeziya": { ru: "english-surveying-datum-benchmark-russian-speakers" },
   "english-oral-concession-french-practice": { fr: "english-oral-concession-french-speakers" },
   "english-client-discovery-call-practice": { vi: "english-client-discovery-calls-vietnamese-speakers" },
+  "ielts-writing-task-2-moi-truong-giao-duc-luyen-cum-tu": { vi: "ielts-environment-education-collocations-vietnamese" },
   "special-relativity-reference-frame-practice": { en: "special-relativity-reference-frames-flashcards" },
   "everyday-english-vocabulary-practice": {
     ru: "everyday-english-vocabulary-russian-speakers",
@@ -426,7 +433,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "ham-radio-technician-flashcards": { en: "ham-radio-technician-2026-2030-flashcards" },
   "how-to-use-flashcards-for-the-fe-exam": { en: "fe-exam-engineering-equations-units-flashcards" },
   "solos-e-subleito-pavimentacao-exercicios": { pt: "solos-e-subleito-pavimentacao-flashcards" },
+  "massa-especifica-teor-de-umidade-solos-exercicios": { pt: "massa-especifica-umidade-solos-flashcards" },
   "engineering-materials-flashcards": { en: "engineering-materials-properties-processing" },
+  "curva-granulometrica-solos-porcentagem-passante-exercicios": { pt: "granulometria-solos-porcentagem-passante-flashcards" },
   "toefl-flashcards": { en: "toefl-ibt-task-strategy-flashcards" },
   "eu-lkw-lenkzeiten-wochenruhe-uebungen": { de: "eu-lkw-lenkzeiten-wochenruhe-karteikarten" },
   "eu-ai-act-2026-flashcards": { en: "eu-ai-act-2026-essentials-flashcards" },

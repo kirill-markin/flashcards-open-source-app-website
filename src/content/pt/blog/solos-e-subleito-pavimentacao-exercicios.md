@@ -70,10 +70,14 @@ Nas duas últimas questões, o desenho muda. Observe o que acontece com o papel 
 8. **O terreno é o subleito.** A seção mostra somente revestimento e base acima dele. Mesmo sem sub-base, o terreno exerce a função de fundação.
 9. **A parte superior do aterro é o subleito nesse trecho.** O caminhão explica como o material chegou à obra. Para saber se ele veio de um depósito aluvionar, você precisaria de evidências de que uma corrente d’água o transportou e depositou antes da obra.
 
+Na questão 4, “areia fina” dá uma pista sobre o tamanho dos grãos. Mesmo com a distribuição de tamanhos, ainda seria preciso saber como o material chegou ao sopé. Para praticar a leitura dessa distribuição, resolva os [exercícios de curva granulométrica e porcentagem passante](/pt/blog/curva-granulometrica-solos-porcentagem-passante-exercicios/).
+
 ## Como revisar depois da lista
 
 Escolha uma resposta em que você hesitou. Amanhã, tente lembrar o termo e a pista que o justifica antes de conferir o gabarito. Repita em outro dia. Buscar a resposta na memória em sessões espaçadas ajuda a reter o conteúdo por mais tempo. [Estudo de Karpicke e Bauernschmidt sobre prática de recuperação espaçada](https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf)
 
 Para praticar mais, use os [flashcards de solos e subleito na pavimentação rodoviária em português](/pt/catalog/packages/solos-e-subleito-pavimentacao-flashcards/). Se quiser transformar dúvidas das suas anotações em novas perguntas, siga a seção de [recuperação ativa do guia de estudo do Nibomo](/pt/blog/how-to-use-claude-for-studying/#fa%C3%A7a-uma-pergunta-e-espere).
+
+Para passar da classificação do solo aos cálculos com uma amostra, resolva os [exercícios de massa específica e teor de umidade](/pt/blog/massa-especifica-teor-de-umidade-solos-exercicios/).
 
 *Este artigo foi redigido com apoio de inteligência artificial. Os exemplos e exercícios são fictícios e foram criados para fins didáticos.*

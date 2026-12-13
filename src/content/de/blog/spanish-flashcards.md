@@ -190,6 +190,8 @@ Sag den Satz bei der nächsten Wiederholung aus dem Gedächtnis. Probier ihn dan
 
 Mit den 60 [Spanisch-Karteikarten für den Alltag](/de/catalog/packages/everyday-spanish-german-speakers/) übst du ähnliche Situationen auf A1–A2-Niveau. Die Fragen und Erklärungen sind auf Deutsch, die Antworten auf Spanisch. Die Karten helfen dir etwa beim Nachfragen, Bestellen und Verabreden.
 
+In den [Übungen zur Wegbeschreibung auf Spanisch](/de/blog/spanisch-wegbeschreibung-ortsangaben-uebungen/) beschreibst du den Weg zu einem Museum und entscheidest, wie du auf dem Rückweg an derselben Ampel abbiegst.
+
 ## Prüfe den Akzent, wenn der Akzent das Lernziel ist
 
 Wenn du Spanisch auch schreibst, muss auf der Vorderseite stehen, wann die exakte Schreibweise zählt. Dann ist der Akzent ein bewertbarer Teil der Antwort und kein Detail, das du nach jeder Wiederholung großzügig übersiehst.

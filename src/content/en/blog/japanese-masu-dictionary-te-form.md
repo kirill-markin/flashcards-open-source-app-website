@@ -87,4 +87,6 @@ Use each sentence to work out what the bold verb means. Write both forms in kana
 
 When you miss an item, check whether you chose the wrong verb, used the wrong group, or slipped on the ending. Try it again tomorrow. Pulling the answer from memory after a gap helps you remember it longer. For more spaced practice, the companion deck has 54 cards, each asking for one form and giving an English cue and the Japanese reading. [Japanese verb form flashcards with English cues](/catalog/packages/japanese-masu-dictionary-te-form/)
 
+To use motion verbs such as 行きます and 乗ります in full sentences, try the [Japanese transport phrases worksheet](/blog/japanese-destination-and-transport-phrases-practice/).
+
 *AI tools helped research and write this article, develop the practice questions, and generate the illustration.*
