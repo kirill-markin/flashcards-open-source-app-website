@@ -110,4 +110,6 @@ Each row has expected counts of **17.5, 13, and 9.5**. The expected-count condit
 
 Nibomo’s 250-card English AP Statistics deck asks “When is a chi-square test for independence appropriate?” and “When is a chi-square test for homogeneity appropriate?” For each card, name a sampling or assignment design and say what population or treatment claim it lets you test. Check your answer, then revisit the prompts at spaced intervals. [AP Statistics flashcard deck](/catalog/packages/ap-statistics-flashcards/)
 
+Once you can pick the test for Study A, use the [chi-square test of independence flashcards](/catalog/packages/chi-square-test-of-independence-flashcards/) to practice calculating expected counts and interpreting the p-value.
+
 *AI tools helped research, draft, and edit this article and develop the fictional scenarios. Python verified the expected counts, chi-square statistics, and p-values for both tables.*

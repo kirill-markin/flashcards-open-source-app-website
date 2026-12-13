@@ -238,6 +238,8 @@ Each row's contributions are **[1/5, 9/5, 2/5]**. Consequently, **χ² = 2 × (1
 
 After a miss, identify whether it involved the model, the arithmetic, or the conclusion. Make a short recall prompt for the step you missed: “Which counts must reach 5 in this worksheet?” or “Does fail to reject prove independence?”
 
+The [chi-square test of independence flashcards](/catalog/packages/chi-square-test-of-independence-flashcards/) give you more short prompts on hypotheses, expected counts, and cell contributions.
+
 Retrieve the answer before checking it, then revisit the prompt after a gap. Research on [retrieval practice](https://pubmed.ncbi.nlm.nih.gov/26151629/) and [distributed practice](https://pubmed.ncbi.nlm.nih.gov/16719566/) supports these approaches to retention. Apply the recalled ideas to a fresh table too: write the hypotheses, design conditions, expected counts, statistic, and contextual conclusion without following the worked example line by line.
 
 *Production note: AI tools assisted substantially with research, writing, and editorial revision and constructed these original fictional exercises. Python 3.14.7 on macOS 26.6.1 checked all six numerical datasets using exact `Fraction` arithmetic for margins, expected counts, and Pearson contributions. The reported p-values were calculated with `math.exp` using the df = 2 chi-square upper-tail formula; no SciPy test was run. These checks establish arithmetic consistency, not classroom effectiveness or human statistician review. The illustration is AI-generated.*
