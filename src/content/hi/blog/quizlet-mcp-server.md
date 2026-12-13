@@ -4,6 +4,10 @@ description: "2026 में Quizlet किसी MCP server का दस्त
 image: "/blog/quizlet-mcp-server.png"
 date: "2026-09-12"
 updated: "2026-10-03"
+status: retired
+retiredAt: "2026-12-13"
+retirementReason: "Below localized search and engagement thresholds."
+retirementEvidence: "docs/content-retirement/2026-12-13.json#/records/src~1content~1hi~1blog~1quizlet-mcp-server.md"
 keywords:
   - "Quizlet MCP"
   - "Quizlet MCP server"

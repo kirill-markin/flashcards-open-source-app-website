@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-13",
+  "action": "retire",
+  "baseline": {
+    "website_sha": "2885a200d66cdff579765ce9592af93fec7f872a",
+    "app_sha": "29dc0e7c32f051da550edbc9bb9df233b2a669e6",
+    "deployed_admin_sha": "1cd800a8b124ffa88e9684ac18c08953d19dd342",
+    "deployed_admin_query_files_identical": true
+  },
+  "policy": {
+    "minimum_age_days": 90,
+    "keep_search_clicks": 3,
+    "keep_engaged_visitor_days": 2,
+    "impressions": "diagnostic"
+  },
+  "age_basis": "Later of declared publication and first appearance in followed Git history.",
+  "search_window": {
+    "from": "2026-10-13",
+    "through": "2026-12-11",
+    "complete_days_per_property": 60,
+    "properties": [
+      "sc-domain:flashcards-open-source-app.com",
+      "sc-domain:nibomo.com"
+    ],
+    "gaps": [],
+    "empty_days": [],
+    "definition": "Page-level Web Search clicks and impressions, including anonymized queries and both properties."
+  },
+  "engagement_window": {
+    "from": "2026-10-14",
+    "through": "2026-12-13",
+    "complete_through": "2026-12-12",
+    "complete_days": 60,
+    "queried_at_utc": "2026-12-13T18:56:46.615058+00:00",
+    "attribution_baseline": "2026-09-24",
+    "current_day_partial": true,
+    "gaps": [],
+    "unattributed_blog_views": 0,
+    "exclusions_refresh_verified_at_utc": "2026-12-13T18:50:37.378000+00:00",
+    "page_read_signal_from_utc": "2026-10-19T21:06:34Z",
+    "definition": "Qualify visitor-days over the whole site. Count each canonical route by cohort, visitor and UTC date.",
+    "limitations": "The current day is partial. Some earlier single-page reads cannot be reconstructed before the October 19 page-read signal."
+  },
+  "material_use": {
+    "scope": "Reviewed the three localized articles, project records, exact-URL indexed backlinks, live catalog descriptions, recent pull requests and active publication work.",
+    "catalog_snapshot_generated_at": "2026-12-13T18:51:47.089Z",
+    "catalog_packages_checked": 415,
+    "catalog_description_links": 0,
+    "surviving_authored_links_repaired": 0,
+    "surviving_links_to_retired_routes": 0,
+    "published_sources_reconciled_with_sitemap": 1824,
+    "scope_refresh": "PR #1151 added an unrelated Hindi physics worksheet with no links to the approved URLs.",
+    "current_guide": "https://nibomo.com/blog/quizlet-mcp-server/",
+    "official_connector": "https://claude.com/marketplace/connectors/quizlet"
+  },
+  "approval": {
+    "approved_urls": 3,
+    "retire": 3,
+    "withdraw": 0,
+    "blocked": 0,
+    "already_retired": 1017
+  },
+  "families": {
+    "quizlet-mcp-server": {
+      "retired_here": [
+        "/ar/blog/quizlet-mcp-server/",
+        "/es/blog/quizlet-mcp-server/",
+        "/hi/blog/quizlet-mcp-server/"
+      ],
+      "live_siblings": [
+        "/bg/blog/quizlet-mcp-server/",
+        "/blog/quizlet-mcp-server/",
+        "/bn/blog/quizlet-mcp-server/",
+        "/ca/blog/quizlet-mcp-server/",
+        "/cs/blog/quizlet-mcp-server/",
+        "/da/blog/quizlet-mcp-server/",
+        "/de/blog/quizlet-mcp-server/",
+        "/el/blog/quizlet-mcp-server/",
+        "/et/blog/quizlet-mcp-server/",
+        "/fa/blog/quizlet-mcp-server/",
+        "/fi/blog/quizlet-mcp-server/",
+        "/fr/blog/quizlet-mcp-server/",
+        "/gu/blog/quizlet-mcp-server/",
+        "/he/blog/quizlet-mcp-server/",
+        "/hr/blog/quizlet-mcp-server/",
+        "/hu/blog/quizlet-mcp-server/",
+        "/id/blog/quizlet-mcp-server/",
+        "/is/blog/quizlet-mcp-server/",
+        "/it/blog/quizlet-mcp-server/",
+        "/ja/blog/quizlet-mcp-server/",
+        "/kn/blog/quizlet-mcp-server/",
+        "/ko/blog/quizlet-mcp-server/",
+        "/lt/blog/quizlet-mcp-server/",
+        "/lv/blog/quizlet-mcp-server/",
+        "/ml/blog/quizlet-mcp-server/",
+        "/mr/blog/quizlet-mcp-server/",
+        "/nb/blog/quizlet-mcp-server/",
+        "/nl/blog/quizlet-mcp-server/",
+        "/pa/blog/quizlet-mcp-server/",
+        "/pl/blog/quizlet-mcp-server/",
+        "/pt/blog/quizlet-mcp-server/",
+        "/ro/blog/quizlet-mcp-server/",
+        "/ru/blog/quizlet-mcp-server/",
+        "/sk/blog/quizlet-mcp-server/",
+        "/sl/blog/quizlet-mcp-server/",
+        "/sv/blog/quizlet-mcp-server/",
+        "/sw/blog/quizlet-mcp-server/",
+        "/ta/blog/quizlet-mcp-server/",
+        "/te/blog/quizlet-mcp-server/",
+        "/th/blog/quizlet-mcp-server/",
+        "/tr/blog/quizlet-mcp-server/",
+        "/uk/blog/quizlet-mcp-server/",
+        "/ur/blog/quizlet-mcp-server/",
+        "/vi/blog/quizlet-mcp-server/",
+        "/zh/blog/quizlet-mcp-server/",
+        "/zu/blog/quizlet-mcp-server/"
+      ]
+    }
+  },
+  "records": {
+    "src/content/ar/blog/quizlet-mcp-server.md": {
+      "route": "/ar/blog/quizlet-mcp-server/",
+      "family": "quizlet-mcp-server",
+      "published": "2026-09-12",
+      "first_source": "2026-09-12",
+      "first_commit": "493c6508f454ae1b1ad197465a7ed55496a276ae",
+      "age_days": 92,
+      "clicks": 0,
+      "impressions": 0,
+      "engaged_visitor_days": 0,
+      "engaged_views": 0,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/es/blog/quizlet-mcp-server.md": {
+      "route": "/es/blog/quizlet-mcp-server/",
+      "family": "quizlet-mcp-server",
+      "published": "2026-09-12",
+      "first_source": "2026-09-12",
+      "first_commit": "493c6508f454ae1b1ad197465a7ed55496a276ae",
+      "age_days": 92,
+      "clicks": 0,
+      "impressions": 4,
+      "engaged_visitor_days": 1,
+      "engaged_views": 1,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/hi/blog/quizlet-mcp-server.md": {
+      "route": "/hi/blog/quizlet-mcp-server/",
+      "family": "quizlet-mcp-server",
+      "published": "2026-09-12",
+      "first_source": "2026-09-12",
+      "first_commit": "493c6508f454ae1b1ad197465a7ed55496a276ae",
+      "age_days": 92,
+      "clicks": 0,
+      "impressions": 3,
+      "engaged_visitor_days": 0,
+      "engaged_views": 0,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    }
+  }
+}
