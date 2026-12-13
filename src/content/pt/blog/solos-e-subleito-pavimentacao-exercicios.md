@@ -76,4 +76,6 @@ Escolha uma resposta em que você hesitou. Amanhã, tente lembrar o termo e a pi
 
 Para praticar mais, use os [flashcards de solos e subleito na pavimentação rodoviária em português](/pt/catalog/packages/solos-e-subleito-pavimentacao-flashcards/). Se quiser transformar dúvidas das suas anotações em novas perguntas, siga a seção de [recuperação ativa do guia de estudo do Nibomo](/pt/blog/how-to-use-claude-for-studying/#fa%C3%A7a-uma-pergunta-e-espere).
 
+Para passar da classificação do solo aos cálculos com uma amostra, resolva os [exercícios de massa específica e teor de umidade](/pt/blog/massa-especifica-teor-de-umidade-solos-exercicios/).
+
 *Este artigo foi redigido com apoio de inteligência artificial. Os exemplos e exercícios são fictícios e foram criados para fins didáticos.*
