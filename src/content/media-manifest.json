@@ -1634,6 +1634,21 @@
     }
   },
   {
+    "publicPath": "/blog/claude-english-vocabulary-in-context.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ca577dd5b6344528befd87f79f8ee3950edc661a2e94f6d8822b5a45df4f6d65.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ca577dd5b6344528befd87f79f8ee3950edc661a2e94f6d8822b5a45df4f6d65",
+    "bytes": 244570,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9583e6e11913b83b89a99f01616587a9f878204b16e4e2da50196789ace3603b.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9583e6e11913b83b89a99f01616587a9f878204b16e4e2da50196789ace3603b",
+      "bytes": 2779306
+    }
+  },
+  {
     "publicPath": "/blog/claude-mcp-flashcards-connector-settings.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ea29e19fa023fd20d5764a0cefdc24d2f5a641061aa3807a2ca2579aef7999d6.jpg",
     "width": 1281,
