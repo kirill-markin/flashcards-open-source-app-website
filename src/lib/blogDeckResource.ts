@@ -93,6 +93,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "vertical-datum-benchmark-angliyskaya-geodeziya": { ru: "english-surveying-datum-benchmark-russian-speakers" },
   "english-oral-concession-french-practice": { fr: "english-oral-concession-french-speakers" },
   "english-client-discovery-call-practice": { vi: "english-client-discovery-calls-vietnamese-speakers" },
+  "ielts-writing-task-2-moi-truong-giao-duc-luyen-cum-tu": { vi: "ielts-environment-education-collocations-vietnamese" },
   "special-relativity-reference-frame-practice": { en: "special-relativity-reference-frames-flashcards" },
   "everyday-english-vocabulary-practice": {
     ru: "everyday-english-vocabulary-russian-speakers",
