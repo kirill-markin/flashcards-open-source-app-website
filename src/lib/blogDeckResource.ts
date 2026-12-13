@@ -433,6 +433,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "solos-e-subleito-pavimentacao-exercicios": { pt: "solos-e-subleito-pavimentacao-flashcards" },
   "massa-especifica-teor-de-umidade-solos-exercicios": { pt: "massa-especifica-umidade-solos-flashcards" },
   "engineering-materials-flashcards": { en: "engineering-materials-properties-processing" },
+  "curva-granulometrica-solos-porcentagem-passante-exercicios": { pt: "granulometria-solos-porcentagem-passante-flashcards" },
   "toefl-flashcards": { en: "toefl-ibt-task-strategy-flashcards" },
   "eu-lkw-lenkzeiten-wochenruhe-uebungen": { de: "eu-lkw-lenkzeiten-wochenruhe-karteikarten" },
   "eu-ai-act-2026-flashcards": { en: "eu-ai-act-2026-essentials-flashcards" },
