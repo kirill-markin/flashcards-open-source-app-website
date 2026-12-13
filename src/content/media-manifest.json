@@ -8138,6 +8138,21 @@
     }
   },
   {
+    "publicPath": "/blog/vertical-datum-benchmark-angliyskaya-geodeziya.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/7cf481dfdd5ae0c806cf2ce39b1e3bb7347c3cf73660d26719077f00da26f1e7.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "7cf481dfdd5ae0c806cf2ce39b1e3bb7347c3cf73660d26719077f00da26f1e7",
+    "bytes": 344038,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5bb86cafaa579a8c628e23d9680cc30ef6a0c3ff7a2ae24fd7d917dc455f6254.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5bb86cafaa579a8c628e23d9680cc30ef6a0c3ff7a2ae24fd7d917dc455f6254",
+      "bytes": 3211969
+    }
+  },
+  {
     "publicPath": "/blog/vlsm-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ef4aa1c852293079c750cda8946212043395fc3a1c47d41da2d3b1a33a1fc4e0.png",
     "width": 1672,
