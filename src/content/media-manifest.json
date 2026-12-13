@@ -7321,6 +7321,21 @@
     "bytes": 2395735
   },
   {
+    "publicPath": "/blog/spanisch-wegbeschreibung-ortsangaben-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/29128033b2b4c9046e1ccaeb6a52deb8e84f43583a272a270858cd360ade4e8e.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "29128033b2b4c9046e1ccaeb6a52deb8e84f43583a272a270858cd360ade4e8e",
+    "bytes": 308346,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0c0fa13d16802d7a9306c6c2cd293e94a05ef03a2f4f18f9c5cf1c67f585b65f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0c0fa13d16802d7a9306c6c2cd293e94a05ef03a2f4f18f9c5cf1c67f585b65f",
+      "bytes": 2946713
+    }
+  },
+  {
     "publicPath": "/blog/spanische-reflexive-verben-tagesablauf-uebungen.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/6e000d09fc888a5e704eef2fc1c423232caa5f8a865108b0f233a2a376f65571.webp",
     "width": 1672,
