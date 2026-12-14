@@ -6679,6 +6679,21 @@
     }
   },
   {
+    "publicPath": "/blog/radio-atomico-radio-ionico.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d700d98cd9631d00c611f494bbc2145c095464d66b7c02da58f7c8496aba90b6.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "d700d98cd9631d00c611f494bbc2145c095464d66b7c02da58f7c8496aba90b6",
+    "bytes": 184090,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/56a26b131849d02f7bd425c5bc00254ea8f2d3ab68773d6adc9ad24e7227246a.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "56a26b131849d02f7bd425c5bc00254ea8f2d3ab68773d6adc9ad24e7227246a",
+      "bytes": 2384522
+    }
+  },
+  {
     "publicPath": "/blog/random-sampling-vs-random-assignment.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/cc3b1402b7aaf091d6aa8582f6489b9a559b3c5db47f65776f91ee70b4f119a2.png",
     "width": 1672,
