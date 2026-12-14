@@ -99,6 +99,8 @@ A card saying only “interested or interesting?” has no clear answer. Keep th
 
 Use paper or your chosen card app. Choose a sentence blank or a direct repair question that tests the mistake you made; the [language-learning flashcard guide](/blog/how-to-use-flashcards-for-language-learning/) covers a broader routine.
 
+For another round with new sentences, try the [-ed and -ing adjectives flashcards](/catalog/packages/ed-ing-adjectives-flashcards/).
+
 When you review, say the completed sentence and name the role. Count an answer as correct only if you can explain who feels something or what causes it. For a question you missed, write a second sentence that describes the other role: “Jo is interested in birds. Her stories about birds are interesting.” Give the second sentence its own context, such as listeners wanting to hear more. Changing the ending changes the meaning, so the new sentence needs to make sense too.
 
 *Drafted with AI assistance using the linked grammar references. The scenes, exercises, and card prompts are original teaching examples.*
