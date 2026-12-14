@@ -17,6 +17,8 @@ French conversational fillers are easier to learn when you ask what the speaker 
 
 The examples below focus on conversational French as encountered in France, with English explanations. They aren't a register guide for every French-speaking region. The aim is to understand more of what you hear and choose a few expressions appropriately, without adding one to every sentence.
 
+If you're still getting comfortable with basic exchanges, start with the [beginner French phrases deck](/catalog/packages/french-beginner-everyday-phrases/) before practicing fillers.
+
 ## Some “fillers” carry the connection
 
 An *euh…* may give someone time to find an answer. A *donc* can connect a decision to its reason. A *bref* can compress several details into a summary. Treating all three as disposable noise loses useful information.
