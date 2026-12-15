@@ -62,6 +62,8 @@ Write your own sentences before reading the answer key. Use the same library sce
 
 Recall which interval captures the fictional population value of 58% and crosses the 50% threshold for a majority. Explain what each comparison tells you. Then write the confidence-level sentence from memory. Check both answers and try again in a few days. Spacing out attempts to recall the answers helps them stick. [Karpicke and Bauernschmidt’s spaced retrieval study](https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf).
 
+For fresh practice, use [Confidence Interval Interpretation Flashcards](/catalog/packages/confidence-interval-interpretation-flashcards/) to interpret one-proportion intervals and decide which claims their endpoints support.
+
 Practice confidence levels and one-proportion intervals alongside the rest of the course. [Browse the English AP Statistics flashcard deck](/catalog/packages/ap-statistics-flashcards/).
 
 *AI assisted with research, drafting, and editing and generated the illustration. The exercises are unofficial.*

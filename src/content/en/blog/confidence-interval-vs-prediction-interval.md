@@ -106,6 +106,8 @@ For the single-observation PI, repeat the **whole experiment**: draw a fresh his
 
 A particular PI doesn't guarantee that 95% of all future spacers fall inside it. A PI for a group mean also doesn't promise that every group member will fit.
 
+Use [Confidence Interval Interpretation Flashcards](/catalog/packages/confidence-interval-interpretation-flashcards/) to apply the repeated-sampling idea to one-proportion intervals. Explain what 95% confidence means for how often those intervals capture the true population proportion.
+
 ## More history helps, but individual variation remains
 
 Compare two hypothetical histories with the same x̄ = 50 mm and s = 2 mm. Use the supplied rounded 95% multipliers:

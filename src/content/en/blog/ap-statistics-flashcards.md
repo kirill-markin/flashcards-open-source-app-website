@@ -150,6 +150,8 @@ Store the parts a complete interpretation needs, then write the full sentence in
 
 Use separate cards for a standard deviation, residual, probability, confidence interval, and p-value. One combined answer makes retrieval muddy. For focused probability review, the [conditional probability two-way table flashcards](/catalog/packages/conditional-probability-two-way-table-flashcards/) practice given-group and denominator choices before you return to fresh problems.
 
+For focused practice with one-proportion intervals, use [Confidence Interval Interpretation Flashcards](/catalog/packages/confidence-interval-interpretation-flashcards/) to turn a pair of endpoints into a full interpretation sentence.
+
 ### 5. Claim-and-evidence cards
 
 These fit the revised emphasis on statistical reasoning.
