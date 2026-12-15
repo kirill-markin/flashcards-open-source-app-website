@@ -79,6 +79,8 @@ For the estimation version, you don't invent interval endpoints before collectin
 
 Choose the purpose before examining results. [Topic 1.1.B of the Course and Exam Description](https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf#page=36), printed page 31, requires keeping that purpose fixed through the analysis. If a majority test comes back unconvincing, quietly relabeling it as a two-sided investigation changes the question you planned to answer.
 
+Once you have an interval estimate for a population proportion, use [Confidence Interval Interpretation Flashcards](/catalog/packages/confidence-interval-interpretation-flashcards/) to practice explaining what the given endpoints mean in context.
+
 ## Let the design constrain the wording
 
 Imagine the library survey instead goes only to students already visiting the library after school. Adding “all enrolled students” to the sentence doesn't make that recruitment plan cover them. You need to change the collection plan or narrow the intended scope. Use the [Sampling Methods Flashcards](/catalog/packages/sampling-methods-flashcards/) to practice choosing a sampling plan for the population you want to study.
