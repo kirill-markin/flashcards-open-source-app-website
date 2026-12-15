@@ -1052,6 +1052,21 @@
     "bytes": 2019069
   },
   {
+    "publicPath": "/blog/ap-statistics-confidence-interval-interpretation.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9a383eb947a5a23c7e967cdb20badb8f74dccc532c165070a67a0ad32817c149.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "9a383eb947a5a23c7e967cdb20badb8f74dccc532c165070a67a0ad32817c149",
+    "bytes": 227738,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/bf8a22d20e343b335b4b94d1c6d0b48df8f6421741bd762aa3669b01a89749b2.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "bf8a22d20e343b335b4b94d1c6d0b48df8f6421741bd762aa3669b01a89749b2",
+      "bytes": 2697586
+    }
+  },
+  {
     "publicPath": "/blog/ap-statistics-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ef81ca69e7aed4cb679e4b9a1dab9778e9dc01d700210128cd508cfc4132ab89.png",
     "width": 1672,
