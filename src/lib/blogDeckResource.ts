@@ -282,6 +282,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "kak-nayti-chislo-neytronov": { ru: "atomic-number-mass-number-flashcards-russian" },
   "periodic-table-atomic-number-order": { ar: "periodic-table-elements-ar" },
   "blank-periodic-table-practice": { fa: "periodic-table-groups-periods-flashcards-persian" },
+  "group-period-from-electron-configuration": { fa: "periodic-table-groups-periods-flashcards-persian" },
   "blank-periodic-table-first-20": { th: "periodic-table-elements-th" },
   "natural-vs-synthetic-elements": { fa: "periodic-table-elements-fa" },
   "periodic-table-groups-and-periods-practice": { th: "periodic-table-elements-th" },
