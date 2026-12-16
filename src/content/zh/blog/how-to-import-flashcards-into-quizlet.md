@@ -9,6 +9,10 @@ keywords:
   - "从 Excel 导入 Quizlet"
   - "Google 表格导入 Quizlet"
   - "Quizlet 制表符分隔导入"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1zh~1blog~1how-to-import-flashcards-into-quizlet.md"
 ---
 
 “Red, green, blue”看起来只是一个普通的抽认卡答案。但如果用逗号分隔术语和释义，答案里的逗号就会让两者的边界变得不明确。几个标点，就可能让整理好的词表还得返工。

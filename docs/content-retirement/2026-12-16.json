@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-16",
+  "action": "retire",
+  "baseline": {
+    "website_sha": "c6b83a2176c23d2da9e9a03a2501a708b731424f",
+    "app_sha": "9bc12b405b14dcbd50f871ffabba40fc919b84c1",
+    "deployed_admin_sha": "92c54d3f7298a2c324456c931c68e377be78eac6",
+    "deployed_admin_query_files_identical": true
+  },
+  "policy": {
+    "minimum_age_days": 90,
+    "keep_search_clicks": 3,
+    "keep_engaged_visitor_days": 2,
+    "impressions": "diagnostic"
+  },
+  "age_basis": "Later of declared publication and first appearance in followed Git history.",
+  "search_window": {
+    "from": "2026-10-16",
+    "through": "2026-12-14",
+    "complete_days_per_property": 60,
+    "gaps": [],
+    "empty_days": [],
+    "properties": [
+      "sc-domain:flashcards-open-source-app.com",
+      "sc-domain:nibomo.com"
+    ],
+    "definition": "Page-level Web Search clicks and impressions, including anonymized queries and both properties."
+  },
+  "engagement_window": {
+    "from": "2026-10-17",
+    "through": "2026-12-16",
+    "complete_through": "2026-12-15",
+    "complete_days": 60,
+    "queried_at_utc": "2026-12-16T19:20:33.719199+00:00",
+    "attribution_baseline": "2026-09-24",
+    "current_day_partial": true,
+    "gaps": [],
+    "unattributed_blog_views": 0,
+    "exclusions_refresh_verified_at_utc": "2026-12-16T18:50:38.010Z",
+    "page_read_signal_from_utc": "2026-10-19T21:06:34Z",
+    "definition": "Qualify visitor-days over the whole site and count distinct cohort, visitor and UTC date per canonical URL.",
+    "limitations": "The current day is partial. Before the October 19 page-read signal, some single-page reading without a second qualifying fact is unmeasured."
+  },
+  "material_use": {
+    "scope": "Reviewed the nine localized articles, project records, exact-URL indexed backlinks, live catalog metadata, recent pull requests and active publication work.",
+    "catalog_snapshot_generated_at": "2026-12-16T12:47:07.777Z",
+    "catalog_packages_checked": 420,
+    "catalog_description_links": 0,
+    "surviving_authored_links_repaired": 0,
+    "surviving_links_to_retired_routes": 0,
+    "published_sources_reconciled_with_sitemap": 1833,
+    "scope_refresh": "PR #1163 added a French Venn diagram worksheet. PR #1164 added an English statistics worksheet which was awaiting production during the sitemap check. Neither commit references the approved URLs."
+  },
+  "approval": {
+    "approved_urls": 9,
+    "retire": 9,
+    "withdraw": 0,
+    "blocked": 0,
+    "already_retired": 1020
+  },
+  "families": {
+    "how-to-import-flashcards-into-quizlet": {
+      "retired_here": [
+        "/ar/blog/how-to-import-flashcards-into-quizlet/",
+        "/es/blog/how-to-import-flashcards-into-quizlet/",
+        "/hi/blog/how-to-import-flashcards-into-quizlet/",
+        "/zh/blog/how-to-import-flashcards-into-quizlet/"
+      ],
+      "live_siblings": [
+        "/bg/blog/how-to-import-flashcards-into-quizlet/",
+        "/blog/how-to-import-flashcards-into-quizlet/",
+        "/bn/blog/how-to-import-flashcards-into-quizlet/",
+        "/ca/blog/how-to-import-flashcards-into-quizlet/",
+        "/cs/blog/how-to-import-flashcards-into-quizlet/",
+        "/da/blog/how-to-import-flashcards-into-quizlet/",
+        "/de/blog/how-to-import-flashcards-into-quizlet/",
+        "/el/blog/how-to-import-flashcards-into-quizlet/",
+        "/et/blog/how-to-import-flashcards-into-quizlet/",
+        "/fa/blog/how-to-import-flashcards-into-quizlet/",
+        "/fi/blog/how-to-import-flashcards-into-quizlet/",
+        "/fr/blog/how-to-import-flashcards-into-quizlet/",
+        "/gu/blog/how-to-import-flashcards-into-quizlet/",
+        "/he/blog/how-to-import-flashcards-into-quizlet/",
+        "/hr/blog/how-to-import-flashcards-into-quizlet/",
+        "/hu/blog/how-to-import-flashcards-into-quizlet/",
+        "/id/blog/how-to-import-flashcards-into-quizlet/",
+        "/is/blog/how-to-import-flashcards-into-quizlet/",
+        "/it/blog/how-to-import-flashcards-into-quizlet/",
+        "/ja/blog/how-to-import-flashcards-into-quizlet/",
+        "/kn/blog/how-to-import-flashcards-into-quizlet/",
+        "/ko/blog/how-to-import-flashcards-into-quizlet/",
+        "/lt/blog/how-to-import-flashcards-into-quizlet/",
+        "/lv/blog/how-to-import-flashcards-into-quizlet/",
+        "/ml/blog/how-to-import-flashcards-into-quizlet/",
+        "/mr/blog/how-to-import-flashcards-into-quizlet/",
+        "/nb/blog/how-to-import-flashcards-into-quizlet/",
+        "/nl/blog/how-to-import-flashcards-into-quizlet/",
+        "/pa/blog/how-to-import-flashcards-into-quizlet/",
+        "/pl/blog/how-to-import-flashcards-into-quizlet/",
+        "/pt/blog/how-to-import-flashcards-into-quizlet/",
+        "/ro/blog/how-to-import-flashcards-into-quizlet/",
+        "/ru/blog/how-to-import-flashcards-into-quizlet/",
+        "/sk/blog/how-to-import-flashcards-into-quizlet/",
+        "/sl/blog/how-to-import-flashcards-into-quizlet/",
+        "/sv/blog/how-to-import-flashcards-into-quizlet/",
+        "/sw/blog/how-to-import-flashcards-into-quizlet/",
+        "/ta/blog/how-to-import-flashcards-into-quizlet/",
+        "/te/blog/how-to-import-flashcards-into-quizlet/",
+        "/th/blog/how-to-import-flashcards-into-quizlet/",
+        "/tr/blog/how-to-import-flashcards-into-quizlet/",
+        "/uk/blog/how-to-import-flashcards-into-quizlet/",
+        "/ur/blog/how-to-import-flashcards-into-quizlet/",
+        "/vi/blog/how-to-import-flashcards-into-quizlet/",
+        "/zu/blog/how-to-import-flashcards-into-quizlet/"
+      ]
+    },
+    "truth-values-conjunction-disjunction": {
+      "retired_here": [
+        "/de/blog/truth-values-conjunction-disjunction/",
+        "/es/blog/truth-values-conjunction-disjunction/",
+        "/hi/blog/truth-values-conjunction-disjunction/",
+        "/zh/blog/truth-values-conjunction-disjunction/"
+      ],
+      "live_siblings": [
+        "/ar/blog/truth-values-conjunction-disjunction/",
+        "/blog/truth-values-conjunction-disjunction/",
+        "/ja/blog/truth-values-conjunction-disjunction/",
+        "/ru/blog/truth-values-conjunction-disjunction/"
+      ]
+    },
+    "how-to-use-chatgpt-voice-for-language-learning": {
+      "retired_here": [
+        "/zh/blog/how-to-use-chatgpt-voice-for-language-learning/"
+      ],
+      "live_siblings": [
+        "/blog/how-to-use-chatgpt-voice-for-language-learning/"
+      ]
+    }
+  },
+  "records": {
+    "src/content/ar/blog/how-to-import-flashcards-into-quizlet.md": {
+      "route": "/ar/blog/how-to-import-flashcards-into-quizlet/",
+      "family": "how-to-import-flashcards-into-quizlet",
+      "published": "2026-09-15",
+      "first_source": "2026-09-15",
+      "first_commit": "bf684f5d2e2e3c558c0377c81d9bdb7376c8ae04",
+      "age_days": 92,
+      "clicks": 0,
+      "impressions": 0,
+      "engaged_visitor_days": 0,
+      "engaged_views": 0,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/de/blog/truth-values-conjunction-disjunction.md": {
+      "route": "/de/blog/truth-values-conjunction-disjunction/",
+      "family": "truth-values-conjunction-disjunction",
+      "published": "2026-09-17",
+      "first_source": "2026-09-17",
+      "first_commit": "c3449177d7067886357b0bb5b6aa8991f97fc7bb",
+      "age_days": 90,
+      "clicks": 0,
+      "impressions": 18,
+      "engaged_visitor_days": 0,
+      "engaged_views": 0,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/es/blog/how-to-import-flashcards-into-quizlet.md": {
+      "route": "/es/blog/how-to-import-flashcards-into-quizlet/",
+      "family": "how-to-import-flashcards-into-quizlet",
+      "published": "2026-09-15",
+      "first_source": "2026-09-15",
+      "first_commit": "bf684f5d2e2e3c558c0377c81d9bdb7376c8ae04",
+      "age_days": 92,
+      "clicks": 1,
+      "impressions": 193,
+      "engaged_visitor_days": 1,
+      "engaged_views": 1,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/es/blog/truth-values-conjunction-disjunction.md": {
+      "route": "/es/blog/truth-values-conjunction-disjunction/",
+      "family": "truth-values-conjunction-disjunction",
+      "published": "2026-09-17",
+      "first_source": "2026-09-17",
+      "first_commit": "c3449177d7067886357b0bb5b6aa8991f97fc7bb",
+      "age_days": 90,
+      "clicks": 1,
+      "impressions": 1100,
+      "engaged_visitor_days": 0,
+      "engaged_views": 0,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/hi/blog/how-to-import-flashcards-into-quizlet.md": {
+      "route": "/hi/blog/how-to-import-flashcards-into-quizlet/",
+      "family": "how-to-import-flashcards-into-quizlet",
+      "published": "2026-09-15",
+      "first_source": "2026-09-15",
+      "first_commit": "bf684f5d2e2e3c558c0377c81d9bdb7376c8ae04",
+      "age_days": 92,
+      "clicks": 0,
+      "impressions": 1,
+      "engaged_visitor_days": 0,
+      "engaged_views": 0,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/hi/blog/truth-values-conjunction-disjunction.md": {
+      "route": "/hi/blog/truth-values-conjunction-disjunction/",
+      "family": "truth-values-conjunction-disjunction",
+      "published": "2026-09-17",
+      "first_source": "2026-09-17",
+      "first_commit": "c3449177d7067886357b0bb5b6aa8991f97fc7bb",
+      "age_days": 90,
+      "clicks": 0,
+      "impressions": 6,
+      "engaged_visitor_days": 0,
+      "engaged_views": 0,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/zh/blog/how-to-import-flashcards-into-quizlet.md": {
+      "route": "/zh/blog/how-to-import-flashcards-into-quizlet/",
+      "family": "how-to-import-flashcards-into-quizlet",
+      "published": "2026-09-15",
+      "first_source": "2026-09-15",
+      "first_commit": "bf684f5d2e2e3c558c0377c81d9bdb7376c8ae04",
+      "age_days": 92,
+      "clicks": 0,
+      "impressions": 30,
+      "engaged_visitor_days": 1,
+      "engaged_views": 1,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/zh/blog/how-to-use-chatgpt-voice-for-language-learning.md": {
+      "route": "/zh/blog/how-to-use-chatgpt-voice-for-language-learning/",
+      "family": "how-to-use-chatgpt-voice-for-language-learning",
+      "published": "2026-04-06",
+      "first_source": "2026-04-12",
+      "first_commit": "ea092275cacd2f975838f0226dc41fb0a78af331",
+      "age_days": 248,
+      "clicks": 0,
+      "impressions": 43,
+      "engaged_visitor_days": 1,
+      "engaged_views": 1,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    },
+    "src/content/zh/blog/truth-values-conjunction-disjunction.md": {
+      "route": "/zh/blog/truth-values-conjunction-disjunction/",
+      "family": "truth-values-conjunction-disjunction",
+      "published": "2026-09-17",
+      "first_source": "2026-09-17",
+      "first_commit": "c3449177d7067886357b0bb5b6aa8991f97fc7bb",
+      "age_days": 90,
+      "clicks": 0,
+      "impressions": 246,
+      "engaged_visitor_days": 1,
+      "engaged_views": 1,
+      "aliases": [],
+      "decision": "retire",
+      "material_use_vetoes": []
+    }
+  }
+}

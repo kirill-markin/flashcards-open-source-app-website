@@ -9,6 +9,10 @@ keywords:
   - "Excel से Quizlet में इंपोर्ट"
   - "Google Sheets से Quizlet"
   - "Quizlet में टैब से अलग किए गए डेटा का इंपोर्ट"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1hi~1blog~1how-to-import-flashcards-into-quizlet.md"
 ---
 
 “Red, green, blue” किसी फ़्लैशकार्ड का सामान्य जवाब लगता है। लेकिन अगर आप शब्द और उसके अर्थ को अलग करने के लिए कॉमा इस्तेमाल करते हैं, तो जवाब में मौजूद यही कॉमा उलझन पैदा करते हैं। यह स्पष्ट नहीं रहता कि शब्द कहाँ खत्म होता है और जवाब कहाँ शुरू होता है। कुछ विराम चिह्नों की वजह से तैयार शब्द-सूची को फिर से ठीक करने की नौबत आ सकती है।

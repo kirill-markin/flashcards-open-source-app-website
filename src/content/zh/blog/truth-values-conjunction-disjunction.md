@@ -9,6 +9,10 @@ keywords:
   - "真值表"
   - "命题的否定"
   - "逻辑中的合取与析取"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1zh~1blog~1truth-values-conjunction-disjunction.md"
 ---
 
 “4 是偶数且大于 10”是一个假命题，尽管前半句为真。**合取命题只有在组成它的两个命题都为真时才为真。** 把同一个例子中的“且”换成“或”，命题就变成了真命题，因为这里的“或”表示相容析取，至少一个命题为真，整体就为真。数字没有变，连接词却改变了结果。

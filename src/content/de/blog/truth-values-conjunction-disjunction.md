@@ -9,6 +9,10 @@ keywords:
   - "Wahrheitstabelle"
   - "Negation einer Aussage"
   - "Konjunktion und Disjunktion in der Logik"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1de~1blog~1truth-values-conjunction-disjunction.md"
 ---
 
 „Die Zahl 4 ist gerade und größer als 10“ ist eine falsche Aussage, obwohl ihr erster Teil wahr ist. **Eine Konjunktion ist nur dann wahr, wenn beide Teilaussagen wahr sind.** Ersetze im selben Beispiel „und“ durch „oder“, und die Aussage wird wahr: Beim einschließenden Oder reicht mindestens eine wahre Teilaussage. Die Zahlen bleiben gleich, aber die Verknüpfung ändert das Ergebnis.

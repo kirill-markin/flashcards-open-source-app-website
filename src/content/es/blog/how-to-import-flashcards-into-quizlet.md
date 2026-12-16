@@ -9,6 +9,10 @@ keywords:
   - "importar a Quizlet desde Excel"
   - "de Google Sheets a Quizlet"
   - "importar a Quizlet con tabulaciones"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1es~1blog~1how-to-import-flashcards-into-quizlet.md"
 ---
 
 «Red, green, blue» parece una respuesta cualquiera en una tarjeta. Pero si usas comas para separar un término de su definición, ya no queda claro dónde termina cada campo. Unos pocos signos de puntuación pueden obligarte a corregir una lista que ya tenías preparada.
