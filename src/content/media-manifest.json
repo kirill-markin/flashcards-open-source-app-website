@@ -920,6 +920,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-sync-only-one-deck.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/6bd3c3b0761b262551b83cde0502406bc2e8155da1f43e65ed156b2de72b9d88.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "6bd3c3b0761b262551b83cde0502406bc2e8155da1f43e65ed156b2de72b9d88",
+    "bytes": 366770,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/fbf8a3dfe9cf00f13334f8e81fef4b980cdde33fc9caf6d53ee6ab504f499cd2.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "fbf8a3dfe9cf00f13334f8e81fef4b980cdde33fc9caf6d53ee6ab504f499cd2",
+      "bytes": 3285490
+    }
+  },
+  {
     "publicPath": "/blog/anki-sync-review-count-mismatch.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/2856a3071f33791ccca386e2da3769b9bfeb5fa580ae4609d60328c17cebeae5.webp",
     "width": 1536,
