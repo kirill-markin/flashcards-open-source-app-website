@@ -125,4 +125,6 @@ Choose a sentence blank when the missing form is the target, or a direct explana
 
 After correcting a card, try a new receiver: change *the bell* to *the brakes*, for example. “The brakes are being tested by Sam now” makes you choose agreement again while keeping the action in progress. That's the useful check: you can rebuild the sentence when one part changes.
 
+Try the [Passive Voice Tense Flashcards](/catalog/packages/passive-voice-tense-flashcards/) for more active-to-passive rewrites across the seven forms in the table. You'll also practice matching the verb to the new subject, keeping *not* in the right place, and fixing mix-ups with *being* and *been*.
+
 *Drafted with AI assistance using the linked British Council and Cambridge grammar references. The workshop records, exercises, and audit are original teaching examples.*
