@@ -50,6 +50,8 @@ To practice tracing pronouns to earlier nouns and spotting references with more 
 3. Read the previous sentence. Which subject lets you continue what it was saying? If you’re answering a question, see who or what the question asks about.
 4. Check that the verb agrees with the new subject and keeps the original tense. Keep the time expression. If you use *to* or *by*, check that *to* introduces the recipient and *by* introduces the doer. For more work on the verb phrase, try [passive voice tense practice](/blog/passive-voice-tense-practice/).
 
+If you hesitate over *was lent* or *were lent*, the [Passive Voice Tense Flashcards](/catalog/packages/passive-voice-tense-flashcards/) give you more chances to match the verb to the new subject as you turn sentences with one object into passives.
+
 ### With *explain*, start with what was explained
 
 In “The instructor explained the rules to me,” *the rules* is the direct object. The listener appears in the phrase *to me*. For this pattern, make the rules the subject and keep the listener after *to*. The passive is “The rules were explained to me by the instructor.” See [Cambridge’s grammar guide to *explain*](https://dictionary.cambridge.org/grammar/british-grammar/explain).
