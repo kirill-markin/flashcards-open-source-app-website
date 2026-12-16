@@ -6071,6 +6071,21 @@
     }
   },
   {
+    "publicPath": "/blog/parameter-vs-statistic-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9407d009c2cea3854a6225b95deefbbaffaada2b4af8eac5a8af3d723ded3d6f.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "9407d009c2cea3854a6225b95deefbbaffaada2b4af8eac5a8af3d723ded3d6f",
+    "bytes": 179206,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4c790945531041137941970223159df9a823255f2cecd03369b05392ba9c0856.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4c790945531041137941970223159df9a823255f2cecd03369b05392ba9c0856",
+      "bytes": 2341897
+    }
+  },
+  {
     "publicPath": "/blog/passive-voice-tense-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ac72e2b44b1619fe5203b4299b9f8e0b4721e247dc8e8c25f91e165ed03e86c5.png",
     "width": 1672,
