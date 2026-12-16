@@ -9,6 +9,10 @@ keywords:
   - "सत्य सारणी"
   - "कथन का निषेध"
   - "तर्क में संयोजन और वियोजन"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1hi~1blog~1truth-values-conjunction-disjunction.md"
 ---
 
 “संख्या 4 सम है और 10 से बड़ी है” एक असत्य कथन है, हालाँकि इसका पहला भाग सत्य है। **संयोजन तभी सत्य होता है जब उसके दोनों कथन सत्य हों।** इसी उदाहरण में “और” की जगह “या” रख दें, तो कथन सत्य हो जाता है। समावेशी वियोजन के लिए कम से कम एक कथन का सत्य होना पर्याप्त है। संख्याएँ नहीं बदलीं, लेकिन संयोजक बदलने से परिणाम बदल गया।

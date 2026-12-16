@@ -11,6 +11,10 @@ keywords:
   - "语言学习 flashcards"
   - "AI 口语练习 flashcards"
   - "FSRS 语言学习"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1zh~1blog~1how-to-use-chatgpt-voice-for-language-learning.md"
 ---
 
 昨天我一边做午饭，一边对着手机说了十分钟糟糕的西班牙语。ChatGPT 很有耐心，纠正了我两次，还给了我一个我确实想学会的更自然表达。到了晚上，我还记得谈话主题，却几乎不记得那些真正让这次练习有价值的措辞了。

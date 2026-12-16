@@ -9,6 +9,10 @@ keywords:
   - "tabla de verdad"
   - "negación de una proposición"
   - "conjunción y disyunción en lógica"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1es~1blog~1truth-values-conjunction-disjunction.md"
 ---
 
 «El número 4 es par y mayor que 10» es una proposición falsa, aunque su primera parte sea verdadera. **Una conjunción solo es verdadera cuando las dos proposiciones que la componen son verdaderas.** Sustituye «y» por «o» en el mismo ejemplo y la proposición pasa a ser verdadera: en la disyunción inclusiva basta con que al menos una de las dos partes sea verdadera. Los números no han cambiado, pero el conector sí ha cambiado el resultado.

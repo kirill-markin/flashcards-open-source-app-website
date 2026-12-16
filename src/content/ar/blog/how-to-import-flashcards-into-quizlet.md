@@ -9,6 +9,10 @@ keywords:
   - "الاستيراد إلى Quizlet من Excel"
   - "من Google Sheets إلى Quizlet"
   - "استيراد نص مفصول بعلامات الجدولة إلى Quizlet"
+status: retired
+retiredAt: "2026-12-16"
+retirementReason: "Below localized search and engagement thresholds after 90 days, with no material use found."
+retirementEvidence: "docs/content-retirement/2026-12-16.json#/records/src~1content~1ar~1blog~1how-to-import-flashcards-into-quizlet.md"
 ---
 
 تبدو عبارة «red, green, blue» إجابة عادية لبطاقة تعليمية. لكن إذا اخترت الفاصلة للفصل بين المصطلح وتعريفه، فلن يعود واضحًا أين ينتهي أحدهما ويبدأ الآخر. هكذا قد تضطرك بضع علامات ترقيم إلى إعادة ترتيب قائمة كلمات كانت جاهزة للاستيراد.
