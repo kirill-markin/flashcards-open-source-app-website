@@ -136,6 +136,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "ksp-molar-solubility-practice": { en: "ksp-molar-solubility-flashcards" },
   "qsp-vs-ksp-precipitation-practice": { en: "ap-chemistry-flashcards" },
   "buffer-calculations-practice": { en: "ap-chemistry-flashcards" },
+  "energy-bar-charts-friction-practice": { en: "ap-physics-1-flashcards" },
   "force-displacement-graph-practice": { en: "force-displacement-graph-flashcards" },
   "spring-constant-from-graph": { en: "ap-physics-1-flashcards" },
   "force-time-graph-impulse-practice": { en: "ap-physics-1-flashcards" },

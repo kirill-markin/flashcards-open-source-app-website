@@ -2392,6 +2392,21 @@
     "bytes": 2312258
   },
   {
+    "publicPath": "/blog/energy-bar-charts-friction-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ad496287789eae5575ef0ce9a570480270879bc225e4780f8ffa7199528ec5ff.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "ad496287789eae5575ef0ce9a570480270879bc225e4780f8ffa7199528ec5ff",
+    "bytes": 203114,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d86eb07074b6fadfe4fbf475f6e419f963f76e92cab69e85a793a997f1ecb155.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d86eb07074b6fadfe4fbf475f6e419f963f76e92cab69e85a793a997f1ecb155",
+      "bytes": 2501400
+    }
+  },
+  {
     "publicPath": "/blog/engineering-materials-flashcards.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/46c4446ea2840ffa8d8623a24ec556a26bf95499efba81cfbb301ac4266fc3b5.webp",
     "width": 1672,
