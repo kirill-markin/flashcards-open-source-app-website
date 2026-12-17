@@ -150,6 +150,8 @@ Use a blank page and keep only the force graph and starting conditions visible. 
 7. **Impulse +8 N·s; final velocity +6 m/s.** Force multiplied by time gives a momentum change: `Δp = 4 × 2 = 8 kg·m/s`. Initial momentum is `2 × 2 = 4 kg·m/s`; final momentum is 12 kg·m/s. Divide by 2 kg. This area is not 8 J. OpenStax's [impulse chapter](https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions) explains the force–time relationship.
 8. **Neither exact result is established.** Different force curves can pass through the same four samples and enclose different signed areas. They can also cross zero at different positions. The straight-line condition makes the work and turning point exact in this example. Joining sensor readings with lines would be an interpolation assumption, so the resulting work and turning point would be estimates unless that force behavior was established separately.
 
+For an energy bar chart version of question 5, picture a block sliding on a fixed track. Assume the thermal energy from sliding stays in the block and track. With both inside the system, draw +8 J as an inward work arrow and show a 2 J thermal gain in the final bars. For more practice placing work arrows and checking the final bars, try the [energy bar chart flashcards with friction](/catalog/packages/energy-bar-charts-friction-flashcards/).
+
 ## Keep a short prompt for the mistake you made
 
 After a full problem, save the decision you missed rather than copying every line of arithmetic:

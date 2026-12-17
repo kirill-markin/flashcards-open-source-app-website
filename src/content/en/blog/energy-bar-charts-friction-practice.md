@@ -72,6 +72,10 @@ If a problem gives you a force–displacement graph, find the signed area before
 
 ## Redraw one chart tomorrow
 
-Cover the key tomorrow and redraw problem 3 from memory. Say which object is outside the boundary, give the direction of the work arrow, and check the final bars. Try it again a few days later. Spacing out these attempts helps you remember the steps. The English AP Physics 1 deck has 400 cards, including prompts on work, kinetic energy, and choosing a system. [AP Physics 1 flashcards](/catalog/packages/ap-physics-1-flashcards/).
+Cover the key tomorrow and redraw problem 3 from memory. Say which object is outside the boundary, give the direction of the work arrow, and check the final bars. Try it again a few days later. Spacing out these attempts helps you remember the steps.
+
+For fresh problems, use the [energy bar chart flashcards with friction](/catalog/packages/energy-bar-charts-friction-flashcards/). Fill in the kinetic and thermal bars and check whether work transfers energy into or out of the system.
+
+The English AP Physics 1 deck has 400 cards, including prompts on work, kinetic energy, and choosing a system. [AP Physics 1 flashcards](/catalog/packages/ap-physics-1-flashcards/).
 
 *AI assisted with research, drafting, and editing and generated the illustration. The exercises are unofficial.*

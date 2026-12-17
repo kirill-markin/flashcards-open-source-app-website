@@ -32,6 +32,8 @@ On the first surface, the puck reaches the top with `10 − 6 − 3 = 1 J` of ki
 
 On the rougher surface, sliding the full length would convert `2.5 × 2.0 = 5 J` to internal energy. That and the 6 J gravitational gain would require 11 J. With only 10 J at the foot, the puck runs out of kinetic energy before the top.
 
+To practise the same friction bookkeeping on level surfaces, use the [energy bar chart flashcards with friction](/catalog/packages/energy-bar-charts-friction-flashcards/). Include the sliding object and the surface it slides on, then show their thermal energy gain in the final bars.
+
 ## What does a flat heating graph tell you?
 
 ![Two ice cubes melt in a mesh strainer, dripping into a glass with water already collected at the bottom](https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/43dd30c71f74dc630ab55186e554a27a662647c1fa5b53c532a8860bf4a644a3.webp)
