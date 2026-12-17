@@ -753,6 +753,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-restore-after-wrong-sync.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/addc815eb6e4572802af722aadfa7e80405ecb313c81cde39fc3b222e61267a3.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "addc815eb6e4572802af722aadfa7e80405ecb313c81cde39fc3b222e61267a3",
+    "bytes": 292016,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/921e9d513a8f05a62bb2818d4a9be318d307bf35cef18ec9a08bfdf57d76391e.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "921e9d513a8f05a62bb2818d4a9be318d307bf35cef18ec9a08bfdf57d76391e",
+      "bytes": 2867435
+    }
+  },
+  {
     "publicPath": "/blog/anki-restore-overwritten-note.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/2684efef10af63d474dd2b9ed622623fb7dd84e1da220daba597515283d1b9de.webp",
     "width": 1672,
