@@ -1219,6 +1219,21 @@
     }
   },
   {
+    "publicPath": "/blog/az-900-azure-regionen-hosting-speicher-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/307b1a65e090d85216c2336d7ce42b6cb9863558fa142871291a710810d5c2a6.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "307b1a65e090d85216c2336d7ce42b6cb9863558fa142871291a710810d5c2a6",
+    "bytes": 156790,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/975c0d002be4d9258d8ddb1f5f68fcbd98f28fa6ced128661a5ec6b8576700be.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "975c0d002be4d9258d8ddb1f5f68fcbd98f28fa6ced128661a5ec6b8576700be",
+      "bytes": 2281485
+    }
+  },
+  {
     "publicPath": "/blog/balancing-redox-reactions-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/184618fb75aed7a87f390284c209f42638765e229e6af89336697fa9d531d206.png",
     "width": 1672,

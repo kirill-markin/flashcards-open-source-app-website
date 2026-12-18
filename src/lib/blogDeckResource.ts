@@ -436,6 +436,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "comptia-network-plus-flashcards": { en: "comptia-network-plus-n10-009-flashcards" },
   "how-to-use-flashcards-for-security-plus": { en: "comptia-security-plus-sy0-701-flashcards" },
   "how-to-use-flashcards-for-aws-solutions-architect-associate": { en: "aws-solutions-architect-associate-saa-c03-flashcards" },
+  "az-900-azure-regionen-hosting-speicher-uebungen": { de: "az-900-azure-architektur-hosting-speicher-deutsch" },
   "ccsp-flashcards": {
     en: "ccsp-2026-exam-flashcards",
     ja: "ccsp-2026-japanese-flashcards",
