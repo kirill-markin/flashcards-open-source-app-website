@@ -3026,6 +3026,21 @@
     }
   },
   {
+    "publicPath": "/blog/french-noun-gender-un-une-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/69f6cf34be1d9b474961de513deffbd28abc2a893f02cff39f71167727605138.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "69f6cf34be1d9b474961de513deffbd28abc2a893f02cff39f71167727605138",
+    "bytes": 262718,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ef806bc8e95f2653cecb0094c674a4211b578be235f5fde747075fd97861bff5.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ef806bc8e95f2653cecb0094c674a4211b578be235f5fde747075fd97861bff5",
+      "bytes": 2863231
+    }
+  },
+  {
     "publicPath": "/blog/fsrs-settings-v2.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0f13f4f72039285bcd797120e287150fb82a4fa6c161e9df180d667b0a6ee273.png",
     "width": 1717,

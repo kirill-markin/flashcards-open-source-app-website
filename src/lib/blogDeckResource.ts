@@ -63,6 +63,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "latin-prepositions-conjunctions": { de: "latin-prepositions-conjunctions-german-speakers" },
   "latin-core-nouns-verbs-practice": { de: "latin-core-nouns-verbs-german-speakers" },
   "french-conversational-fillers": { en: "french-conversational-fillers" },
+  "french-noun-gender-un-une-practice": { en: "french-noun-gender-articles-flashcards" },
   "persian-vocabulary-flashcards": { en: "persian-everyday-vocabulary" },
   "thai-alphabet-flashcards": { it: "thai-alphabet-italian-speakers" },
   "levantine-arabic-verb-forms-practice": { en: "levantine-arabic-everyday-verb-forms" },
