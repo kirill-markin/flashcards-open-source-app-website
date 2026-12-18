@@ -7326,6 +7326,21 @@
     "bytes": 2389508
   },
   {
+    "publicPath": "/blog/result-in-result-from-prichina-sledstvie.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0a2a945374572f30b29a399b4b5b6478881df4fdf34fdef9a52542902219235e.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "0a2a945374572f30b29a399b4b5b6478881df4fdf34fdef9a52542902219235e",
+    "bytes": 130182,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/20b7d5353fe8f95494bf437aa2b67bce26d55adea13b7cbccf6c6831161c2e3d.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "20b7d5353fe8f95494bf437aa2b67bce26d55adea13b7cbccf6c6831161c2e3d",
+      "bytes": 2097407
+    }
+  },
+  {
     "publicPath": "/blog/reverse-probability-tree.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8bb1aa1dd186b2aedeb62d7999f26523d0d78194ad9a3a60f2098697401c2f33.webp",
     "width": 1672,

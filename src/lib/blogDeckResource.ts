@@ -96,6 +96,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "gmdss-goc-flashcards": { en: "gmdss-goc-radio-concepts" },
   "gmdss-goc-hf-distress-channels": { en: "gmdss-goc-hf-distress-channels" },
   "english-sentence-rewrite-practice": { ru: "english-sentence-rewrites-russian-speakers" },
+  "result-in-result-from-prichina-sledstvie": { ru: "english-cause-effect-verbs-russian-speakers" },
   "maritime-english-wheel-orders-practice": { ru: "maritime-english-wheel-orders-russian-speakers" },
   "vertical-datum-benchmark-angliyskaya-geodeziya": { ru: "english-surveying-datum-benchmark-russian-speakers" },
   "english-oral-concession-french-practice": { fr: "english-oral-concession-french-speakers" },
