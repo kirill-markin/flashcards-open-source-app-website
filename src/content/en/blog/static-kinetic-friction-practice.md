@@ -137,6 +137,8 @@ Use `m = 4 kg`, `μ_s = 0.50`, `μ_k = 0.30`, and `g = 10 m/s²`, with the assum
 
 After solving, turn a missed distinction into a short recall prompt: “A push is below the static limit, but the block is already sliding. Which friction law applies?” Answer: kinetic friction, because the surfaces are slipping. Keep the full calculation on paper and revisit it with a changed force or motion direction.
 
+Use the [static and kinetic friction flashcards](/catalog/packages/static-kinetic-friction-flashcards/) to practice checking for slip, finding the normal force, and deciding whether the static limit is exceeded.
+
 For broader English course review, Nibomo's [400-card AP Physics 1 deck](/catalog/packages/ap-physics-1-flashcards/) includes friction, normal-force, and relative-slip questions across its eight-unit scope. It's a general course deck rather than a dedicated friction worksheet. Nibomo is our product. Regular recall and spaced review support long-term retention; full problems still give you practice choosing and applying the model. The [algebra-based physics study guide](/blog/how-to-use-flashcards-for-algebra-based-physics-1/) explains how to combine those activities.
 
 *AI tools substantially assisted research, drafting, editing, construction of these original exercises, and the hero illustration. Exact-rational Python calculations checked the arithmetic within the stated model; this was not a laboratory test or an independent human physics review.*
