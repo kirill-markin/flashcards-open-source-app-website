@@ -19,7 +19,7 @@ export type PublicRegionalOffer = {
   readonly countrySource: "explicit" | "ip";
   readonly offer: {
     readonly pricingBand: "full" | "discounted";
-    // Missing styles means the API does not offer them. A null product failed validation.
+    // Missing styles means the API does not offer them. A null product can be retried.
     readonly premium: RegionalProduct | null;
     readonly styles?: RegionalProduct | null;
   };
@@ -67,14 +67,18 @@ function parseRegionalOffer(data: unknown): PublicRegionalOffer {
     || !isObject(offer) || (offer.pricingBand !== "full" && offer.pricingBand !== "discounted")) {
     throw new TypeError("Regional offer has invalid country or pricing band fields.");
   }
-  const premium = isObject(offer.basePrice) && offer.basePrice.interval === "month"
-    && offer.trialDays === 7 && offer.trialEligibility === "eligible_new_subscribers"
+  const hasValidTrial = offer.trialDays === 7 && offer.trialEligibility === "eligible_new_subscribers";
+  const premium = hasValidTrial && isObject(offer.basePrice) && offer.basePrice.interval === "month"
     ? parseProduct(offer, offer.basePrice) : null;
   const styles = offer.styles === undefined ? undefined : parseStyles(offer.styles);
-  if (premium === null || styles === null) {
-    console.error("Invalid regional price or sales terms", {
-      selectedCountry: data.selectedCountry, invalidPremium: premium === null, invalidStyles: styles === null,
-    });
+  const premiumPriceUnavailable = hasValidTrial && offer.basePrice === null && offer.salesAvailable === false
+    && offer.salesUnavailableReason === "price_unavailable";
+  const stylesPriceUnavailable = isObject(offer.styles) && offer.styles.price === null && offer.styles.salesAvailable === false
+    && (offer.styles.salesUnavailableReason === "price_unavailable" || offer.styles.salesUnavailableReason === "purchases_disabled");
+  const invalidPremium = premium === null && !premiumPriceUnavailable;
+  const invalidStyles = styles === null && !stylesPriceUnavailable;
+  if (invalidPremium || invalidStyles) {
+    console.error("Invalid regional price or sales terms", { selectedCountry: data.selectedCountry, invalidPremium, invalidStyles });
   }
   return {
     state: data.state, supportedCountryCodes: codes, selectedCountry: data.selectedCountry, countrySource: data.countrySource,
@@ -85,6 +89,7 @@ function parseRegionalOffer(data: unknown): PublicRegionalOffer {
 export async function fetchRegionalOffer(country: string | null, signal: AbortSignal): Promise<PublicRegionalOffer> {
   const url = new URL("/v1/billing/regional-offer", PRODUCT_API_ORIGIN);
   if (country !== null) url.searchParams.set("country", country);
+  url.searchParams.set("allowPartial", "true");
   const response = await fetch(url, { credentials: "omit", cache: "no-store", signal });
   if (!response.ok) {
     throw new Error(`Regional offer request failed: country=${country ?? "IP"}, status=${response.status}, requestId=${response.headers.get("x-request-id")}, body=${await response.text()}`);

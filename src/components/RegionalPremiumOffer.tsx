@@ -56,6 +56,7 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
     }).catch((cause: unknown) => {
       if (controller.signal.aborted) return;
       console.error("Regional pricing request failed", { selectedCountry: selected, cause });
+      setResult(null);
       setStatus("error");
     });
   }, []);
