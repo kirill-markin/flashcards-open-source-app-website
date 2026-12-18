@@ -4,7 +4,7 @@ description: Zásady ochrany osobných údajov pre Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Prevádzkovateľ a rozsah
 
@@ -52,9 +52,9 @@ Tieto záznamy používame na overenie nákupov, poskytovanie a obnovenie platen
 
 ## Nákupy cez Stripe a fakturačné e-maily
 
-Platby za webové predplatné spracúva Stripe. Na svojich hosťovaných platobných a fakturačných stránkach Stripe zhromažďuje e-mailovú adresu, meno, fakturačnú adresu alebo polohu a platobné údaje, ktoré uvediete. So Stripe si vymieňame nepriehľadný identifikátor účtu Nibomo a identifikátory platobných relácií, zákazníkov a predplatných. Prijímame záznamy o fakturácii a oznámenia, ktoré môžu obsahovať kontaktné a fakturačné údaje, sumy, meny, daňové informácie, stav skúšobného obdobia a predplatného, informácie o platbách, vrátení peňazí a sporoch a príslušné dátumy. Neuchovávame celé čísla kariet ani ich bezpečnostné kódy.
+Stripe spracúva platby za predplatné a jednorazové nákupy štýlov na webe. Na svojich hosťovaných platobných a fakturačných stránkach Stripe zhromažďuje e-mailovú adresu, meno, fakturačnú adresu alebo polohu a platobné údaje, ktoré uvediete. So Stripe si vymieňame odkaz na účet Nibomo, ktorý vás priamo neidentifikuje, a identifikátory platobnej relácie, zákazníka a prípadného predplatného. Pri jednorazovom nákupe používame identifikátory produktu, ceny, platby (PaymentIntent) a strhnutia platby (Charge) v Stripe na overenie platby a sledovanie vrátenia peňazí. Prijímame záznamy o fakturácii a oznámenia, ktoré môžu obsahovať kontaktné a fakturačné údaje, sumy, meny, daňové informácie, stav skúšobného obdobia a predplatného, informácie o platbách, vrátení peňazí a sporoch a príslušné dátumy. Neuchovávame celé čísla kariet ani ich bezpečnostné kódy.
 
-Tieto údaje používame na plnenie zmluvy o predplatnom, overovanie a poskytovanie plateného prístupu, správu fakturácie a odosielanie servisných e-mailov; záznamy uchovávame aj na účely účtovníctva a zosúlaďovania a z dôvodu zákonných povinností alebo právnych nárokov. Záznamy o fakturácii a udalosti fakturácie zaznamenané na serveri nezávisia od nastavenia produktovej analytiky. Spracúvanie údajov zo strany Stripe opisujú jeho [Zásady ochrany osobných údajov](https://stripe.com/privacy).
+Tieto údaje používame na plnenie zmluvy s vami, overovanie nákupov, poskytovanie a obnovovanie plateného prístupu, správu fakturácie a odosielanie servisných e-mailov; záznamy uchovávame aj na účely účtovníctva a zosúlaďovania a z dôvodu zákonných povinností alebo právnych nárokov. Záznamy o fakturácii a udalosti fakturácie zaznamenané na serveri nezávisia od nastavenia produktovej analytiky. Spracúvanie údajov zo strany Stripe opisujú jeho [Zásady ochrany osobných údajov](https://stripe.com/privacy).
 
 Pri nových nákupoch Stripe Managed Payments posiela Stripe/Link povinné potvrdenia o platbách, faktúry, oznámenia o vrátení peňazí a niektoré oznámenia o predplatnom vrátane potvrdenia začiatku skúšobného obdobia. Spracúvanie údajov opisujú zásady ochrany súkromia služby [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Keď Nibomo pripojíte k externému AI klientovi cez vzdialenú službu MCP aleb
 Pre hosťovanú službu využívame tieto kategórie poskytovateľov služieb:
 
 - Amazon Web Services (AWS) na hosťovanie, autentifikáciu Cognito, Postgres, ukladanie súborov, zálohy a prevádzkové logy;
-- Apple na platby v App Store, overovanie nákupov a oznámenia o predplatnom;
-- Google na platby v Google Play, overovanie nákupov a oznámenia o predplatnom;
-- Stripe/Link na platby za webové predplatné, správu fakturácie, výpočet daní a oznámenia o platbách;
+- Apple na platby v App Store, overovanie nákupov a oznámenia o jednorazových nákupoch a predplatnom;
+- Google na platby v Google Play, overovanie nákupov a oznámenia o jednorazových nákupoch a predplatnom;
+- Stripe/Link na platby za predplatné a jednorazové nákupy na webe, správu fakturácie, výpočet daní a oznámenia o platbách;
 - Resend na transakčné autentifikačné a fakturačné e-maily;
 - OpenAI na voliteľné hosťované požiadavky AI;
 - Sentry na hlásenie očistených chýb a diagnostiky, ak je zapnuté v príslušnej hosťovanej službe alebo zostavení aplikácie;

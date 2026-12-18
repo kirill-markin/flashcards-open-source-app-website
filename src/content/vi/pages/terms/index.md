@@ -4,7 +4,7 @@ description: Điều khoản dịch vụ của Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: tháng 11 năm 2026
+    lastUpdated: tháng 12 năm 2026
 ---
 ## Dịch vụ và nhà cung cấp
 
@@ -38,9 +38,17 @@ Tính năng AI trên dịch vụ lưu trữ sẵn là tùy chọn và dùng Open
 
 Khi bạn cho phép một client AI bên ngoài sử dụng dịch vụ MCP hoặc Agent API, client đó và nhà cung cấp mô hình của nó xử lý dữ liệu bạn yêu cầu theo điều khoản riêng của họ. Chúng tôi không chịu trách nhiệm về hoạt động hoặc kết quả của client bên ngoài.
 
+## Kiểu giao diện và Nibomo Premium
+
+Bạn chỉ cần thanh toán một lần để sử dụng vĩnh viễn các tùy chỉnh giao diện mà không cần gia hạn. Giao dịch này chỉ cho phép bạn thay đổi chủ đề, màu sắc, hiệu ứng chuyển động, gợi ý và biểu tượng ứng dụng nếu thiết bị hỗ trợ. Hạn mức tin nhắn trò chuyện AI không thay đổi. Trong thời gian gói Nibomo Premium còn hiệu lực, bạn được sử dụng các kiểu giao diện này và có hạn mức tin nhắn trò chuyện AI cao hơn.
+
+Việc mua riêng các kiểu giao diện không thay thế hay hủy gói đăng ký hiện có và không ảnh hưởng đến quyền truy cập bạn được tặng. Khi gói đăng ký hết hạn, bạn vẫn giữ các kiểu giao diện đã mua riêng. Nếu được hoàn lại toàn bộ số tiền của giao dịch mua một lần, bạn chỉ mất quyền truy cập có được từ giao dịch đó.
+
+Để khôi phục giao dịch mua trên App Store hoặc Google Play, hãy đăng nhập vào cửa hàng bằng tài khoản đã dùng để mua rồi chọn chức năng khôi phục giao dịch mua trong ứng dụng Nibomo. Nếu bạn đã thanh toán trên web qua Stripe, hãy đăng nhập vào tài khoản Nibomo đã dùng để mua.
+
 ## Gói đăng ký qua Stripe
 
-Khi thanh toán qua Stripe khả dụng, Nibomo Premium được cung cấp với giá cơ bản USD 6.99 mỗi tháng, đã bao gồm các loại thuế hiện hành. Giá có thể khác nhau theo quốc gia hoặc cửa hàng. Stripe Adaptive Pricing có thể hiển thị giá bằng nội tệ; Stripe hiển thị số tiền cuối cùng và đơn vị tiền tệ thanh toán trước khi bạn xác nhận. Để mua, bạn cần đăng nhập vào một tài khoản có địa chỉ email; người dùng khách phải liên kết email trước.
+Khi có thể thanh toán qua Stripe, cả giá hằng tháng của Nibomo Premium và giá mua giao diện một lần đều đã bao gồm các loại thuế hiện hành. Giá có thể khác nhau theo quốc gia hoặc cửa hàng. Stripe Adaptive Pricing có thể hiển thị giá bằng nội tệ; Stripe hiển thị số tiền cuối cùng và đơn vị tiền tệ thanh toán trước khi bạn xác nhận. Để mua, bạn cần đăng nhập vào một tài khoản có địa chỉ email; người dùng khách phải liên kết email trước.
 
 Khách hàng Stripe đủ điều kiện được dùng thử miễn phí bảy ngày và phải cung cấp phương thức thanh toán. Mỗi khách hàng Stripe chỉ được dùng thử một lần; các lần dùng thử trước đây qua Apple hoặc Google không ảnh hưởng đến điều kiện được dùng thử. Nếu bạn không hủy trước khi thời gian dùng thử kết thúc, phí gói đăng ký hằng tháng sẽ được tính vào phương thức thanh toán của bạn. Sau đó, gói đăng ký tự động gia hạn mỗi tháng cho đến khi bị hủy. Thông báo nhắc về thời gian dùng thử nêu giá hằng tháng; Stripe hiển thị khoản phí cuối cùng bằng đơn vị tiền tệ thanh toán.
 

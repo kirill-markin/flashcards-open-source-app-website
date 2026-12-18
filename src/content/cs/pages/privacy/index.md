@@ -4,7 +4,7 @@ description: Zásady ochrany osobních údajů pro Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: listopad 2026
+    lastUpdated: prosinec 2026
 ---
 ## Provozovatel a rozsah
 
@@ -52,9 +52,9 @@ Tyto záznamy používáme k ověřování nákupů, poskytování a obnovení p
 
 ## Nákupy přes Stripe a fakturační e-maily
 
-Platby za webová předplatná zpracovává Stripe. Na svých hostovaných platebních a fakturačních stránkách Stripe shromažďuje e-mailovou adresu, jméno, fakturační adresu nebo polohu a platební údaje, které uvedete. Se Stripe si vyměňujeme neprůhledný identifikátor účtu Nibomo a identifikátory platebních relací, zákazníků a předplatných. Dostáváme záznamy o fakturaci a oznámení, které mohou obsahovat kontaktní a fakturační údaje, částky, měny, daňové informace, stav zkušební verze a předplatného, informace o platbách, vrácení peněz a sporech a příslušná kalendářní data. Neukládáme celá čísla karet ani jejich bezpečnostní kódy.
+Stripe zpracovává platby za předplatné a jednorázové nákupy stylů na webu. Na svých hostovaných platebních a fakturačních stránkách Stripe shromažďuje e-mailovou adresu, jméno, fakturační adresu nebo polohu a platební údaje, které uvedete. Se Stripe si vyměňujeme údaj odkazující na účet Nibomo, který vás přímo neidentifikuje, a identifikátory platební relace, zákazníka a případného předplatného. U jednorázového nákupu používáme identifikátory produktu, ceny, platby (PaymentIntent) a stržení platby (Charge) ve Stripe k ověření platby a sledování vrácených peněz. Dostáváme záznamy o fakturaci a oznámení, které mohou obsahovat kontaktní a fakturační údaje, částky, měny, daňové informace, stav zkušební verze a předplatného, informace o platbách, vrácení peněz a sporech a příslušná kalendářní data. Neukládáme celá čísla karet ani jejich bezpečnostní kódy.
 
-Tyto údaje používáme k plnění smlouvy o předplatném, k ověřování a poskytování placeného přístupu, ke správě fakturace a k odesílání servisních e-mailů; záznamy také uchováváme pro účely účetnictví a párování transakcí a kvůli právním povinnostem nebo právním nárokům. Záznamy o fakturaci a události fakturace zaznamenané na serveru nezávisí na nastavení produktové analytiky. Vlastní zpracování údajů ze strany Stripe popisují jeho [Zásady ochrany osobních údajů](https://stripe.com/privacy).
+Tyto údaje používáme k plnění smlouvy s vámi, k ověřování nákupů, poskytování a obnovování placeného přístupu, ke správě fakturace a k odesílání servisních e-mailů; záznamy také uchováváme pro účely účetnictví a párování transakcí a kvůli právním povinnostem nebo právním nárokům. Záznamy o fakturaci a události fakturace zaznamenané na serveru nezávisí na nastavení produktové analytiky. Vlastní zpracování údajů ze strany Stripe popisují jeho [Zásady ochrany osobních údajů](https://stripe.com/privacy).
 
 U nových nákupů přes Stripe Managed Payments posílá Stripe/Link povinná potvrzení o platbách, faktury, oznámení o vrácení peněz a některá oznámení k předplatnému včetně potvrzení o začátku zkušebního období. Zpracování údajů popisují zásady ochrany soukromí služby [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Když Nibomo propojíte s externím AI klientem přes vzdálenou službu MCP neb
 Pro hostovanou službu využíváme tyto kategorie poskytovatelů služeb:
 
 - Amazon Web Services (AWS) pro hosting, autentizaci Cognito, Postgres, ukládání souborů, zálohy a provozní logy;
-- Apple pro platby v App Storu, ověřování nákupů a oznámení o předplatném;
-- Google pro platby v Google Play, ověřování nákupů a oznámení o předplatném;
-- Stripe/Link pro platby webových předplatných, správu fakturace, výpočet daní a oznámení o platbách;
+- Apple pro platby v App Storu, ověřování nákupů a oznámení o jednorázových nákupech a předplatném;
+- Google pro platby v Google Play, ověřování nákupů a oznámení o jednorázových nákupech a předplatném;
+- Stripe/Link pro platby za předplatné a jednorázové nákupy na webu, správu fakturace, výpočet daní a oznámení o platbách;
 - Resend pro transakční autentizační a fakturační e-maily;
 - OpenAI pro volitelné hostované požadavky AI;
 - Sentry pro očištěná hlášení chyb a diagnostiky, pokud je to zapnuté v příslušné hostované službě nebo buildu aplikace;

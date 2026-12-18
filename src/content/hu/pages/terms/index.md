@@ -4,7 +4,7 @@ description: A Nibomo általános szerződési feltételei.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: 2026. november
+    lastUpdated: 2026. december
 ---
 ## A szolgáltatás és a szolgáltató
 
@@ -38,9 +38,17 @@ A hosztolt AI-funkciók opcionálisak, és az OpenAI dolgozza fel a kérés adat
 
 Ha egy külső AI-kliensnek engedélyezed az MCP-szolgáltatás vagy az Agent API használatát, az a kliens és a modellszolgáltatója a saját feltételei szerint dolgozza fel az általad kért adatokat. Nem vállalunk felelősséget egy külső kliens működéséért vagy kimenetéért.
 
+## Stílusok és Nibomo Premium
+
+Egyszeri fizetéssel kizárólag a megjelenés beállításaihoz kapsz időkorlát nélküli hozzáférést. Módosíthatod a témát, a színt, az animációkat, a tippeket és a támogatott eszközökön az alkalmazás ikonját. A vásárlás nem újul meg, és az AI-csevegés üzenetkerete nem változik. Az aktív Nibomo Premium-előfizetés ezeket a stílusokat és nagyobb AI-üzenetkeretet biztosít.
+
+A stílusok külön megvásárlása nem váltja fel és nem mondja le a meglévő előfizetésedet, és az ajándékba kapott hozzáférésedet sem érinti. Az előfizetés lejárta után is megtartod a külön megvásárolt stílusokat. Az egyszeri vételár teljes visszatérítésekor csak az adott vásárlással szerzett hozzáférés szűnik meg.
+
+Az App Store vagy a Google Play áruházban végzett vásárlás visszaállításához jelentkezz be az áruházba a vásárláskor használt fiókkal, majd válaszd a vásárlások visszaállítását a Nibomo alkalmazásban. Ha a weben a Stripe-on keresztül fizettél, jelentkezz be a vásárláskor használt Nibomo-fiókodba.
+
 ## Stripe-előfizetések
 
-Ha elérhető a Stripe-os fizetés, a Nibomo Premiumot havi 6,99 USD alapáron kínáljuk, amely az alkalmazandó adókat is tartalmazza. Az árak országonként vagy áruházanként eltérhetnek. A Stripe Adaptive Pricing helyi pénznemben is megjelenítheti az árat; a végső összeget és a számlázási pénznemet a Stripe a megerősítés előtt megmutatja. A vásárláshoz be kell jelentkezned egy e-mail-címmel rendelkező fiókba; a vendégeknek előbb e-mail-címet kell csatolniuk.
+Ha elérhető a Stripe-os fizetés, a Nibomo Premium havidíja és a stílusok egyszeri vételára is tartalmazza az alkalmazandó adókat. Az árak országonként vagy áruházanként eltérhetnek. A Stripe Adaptive Pricing helyi pénznemben is megjelenítheti az árat; a végső összeget és a számlázási pénznemet a Stripe a megerősítés előtt megmutatja. A vásárláshoz be kell jelentkezned egy e-mail-címmel rendelkező fiókba; a vendégeknek előbb e-mail-címet kell csatolniuk.
 
 A jogosult Stripe-ügyfelek hétnapos ingyenes próbaidőszakot kapnak, amelyhez fizetési mód megadása szükséges. A próbaidőszak Stripe-ügyfelenként egyszer vehető igénybe; a korábbi Apple- vagy Google-próbaidőszakok nem befolyásolják a jogosultságot. Ha a próbaidőszak vége előtt nem mondod le az előfizetést, a fizetési módodat megterheljük a havi előfizetés díjával. Ezt követően az előfizetés havonta automatikusan megújul, amíg le nem mondod. A próbaidőszakról szóló emlékeztetők a havi árat tüntetik fel; a végső terhelést a Stripe a számlázási pénznemben mutatja meg.
 

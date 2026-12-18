@@ -4,7 +4,7 @@ description: Imigomo yesevisi ye-Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: Novemba 2026
+    lastUpdated: Disemba 2026
 ---
 ## Isevisi nomhlinzeki
 
@@ -38,9 +38,17 @@ Izici ze-AI ezisingathiwe ziyakhethwa futhi zisebenzisa i-OpenAI ukucubungula id
 
 Uma ugunyaza iklayenti le-AI langaphandle ukuthi lisebenzise isevisi ye-MCP noma i-Agent API, lelo klayenti nomhlinzeki walo wemodeli bacubungula idatha oyicelayo ngaphansi kwemigomo yabo. Asinasibopho ngokusebenza noma ngokukhishwa yiklayenti langaphandle.
 
+## Izitayela ne-Nibomo Premium
+
+Uma ukhokha kanye, uthola ukufinyelela unomphela kuzilungiselelo zokubukeka kuphela, ngaphandle kokuvuselela. Ungashintsha itimu, umbala, ukugqwayiza, amacebiso nesithonjana sohlelo lokusebenza uma idivayisi yakho ikuvumela. Umkhawulo wemilayezo yengxoxo ye-AI awushintshi. Uma ukubhalisela kwakho i-Nibomo Premium kusasebenza, uthola lezi zitayela nomkhawulo ophakeme wemilayezo yengxoxo ye-AI.
+
+Ukuthenga izitayela ngokwehlukana akuthathi indawo yokubhalisela kwakho okukhona, akukukhanseli futhi akuthinti ukufinyelela okuthole njengesipho. Lapho ukubhalisela kwakho kuphela, uyaqhubeka usebenzisa izitayela ozithenge ngokwehlukana. Uma ubuyiselwa yonke imali oyikhokhe kanye, ulahlekelwa kuphela ukufinyelela okuthole ngalokho kuthenga.
+
+Ukuze ubuyisele okuthenge ku-App Store noma ku-Google Play, ngena esitolo nge-akhawunti oyisebenzise lapho uthenga, bese ukhetha ukubuyisela okuthengiwe ohlelweni lokusebenza lwe-Nibomo. Uma ukhokhe kuwebhu nge-Stripe, ngena ku-akhawunti ye-Nibomo oyisebenzise lapho uthenga.
+
 ## Ukubhalisela nge-Stripe
 
-Lapho ukukhokha nge-Stripe kutholakala, i-Nibomo Premium inikezwa ngentengo eyisisekelo ye-USD 6.99 ngenyanga, kuhlanganise nentela esebenzayo. Amanani angahluka ngezwe noma ngesitolo. I-Stripe Adaptive Pricing ingabonisa intengo ngohlobo lwemali lwasendaweni; i-Stripe ibonisa inani lokugcina nohlobo lwemali yokukhokha ngaphambi kokuthi uqinisekise. Ukuze uthenge, kufanele ungene ku-akhawunti enekheli le-imeyili; izivakashi kufanele ziqale zixhumanise i-imeyili.
+Uma ukukhokha nge-Stripe kutholakala, intela esebenzayo ifakiwe kokubili enanini lanyanga zonke le-Nibomo Premium nasenanini olikhokha kanye ukuze uthenge izitayela. Amanani angahluka ngezwe noma ngesitolo. I-Stripe Adaptive Pricing ingabonisa intengo ngohlobo lwemali lwasendaweni; i-Stripe ibonisa inani lokugcina nohlobo lwemali yokukhokha ngaphambi kokuthi uqinisekise. Ukuze uthenge, kufanele ungene ku-akhawunti enekheli le-imeyili; izivakashi kufanele ziqale zixhumanise i-imeyili.
 
 Amakhasimende e-Stripe afanelekayo athola isikhathi sokuzama samahhala sezinsuku eziyisikhombisa, esidinga ukuthi ufake indlela yokukhokha. Isikhathi sokuzama sitholakala kanye kuphela ekhasimendeni ngalinye le-Stripe; izikhathi zokuzama zangaphambilini ze-Apple noma ze-Google azithinti ukufaneleka. Uma ungakhanseli ngaphambi kokuba isikhathi sokuzama siphele, indlela yakho yokukhokha izokhokhiswa imali yokubhalisela kwanyanga zonke. Ngemva kwalokho ukubhalisela kuzivuselela ngokuzenzakalela inyanga ngayinye kuze kukhanselwe. Izikhumbuzo zesikhathi sokuzama zisho intengo yanyanga zonke; i-Stripe ibonisa inkokhelo yokugcina ngohlobo lwemali yokukhokha.
 

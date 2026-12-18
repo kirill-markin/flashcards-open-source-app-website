@@ -4,7 +4,7 @@ description: Gebruiksvoorwaarden van Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Dienst en aanbieder
 
@@ -38,9 +38,17 @@ Gehoste AI-functies zijn optioneel en gebruiken OpenAI om verzoekgegevens te ver
 
 Wanneer je een externe AI-client toestemming geeft om de MCP-dienst of de Agent API te gebruiken, verwerken die client en zijn modelprovider de gegevens die je opvraagt onder hun eigen voorwaarden. We zijn niet verantwoordelijk voor de werking of de uitvoer van een externe client.
 
+## Stijlen en Nibomo Premium
+
+Met een eenmalige betaling krijg je blijvend toegang tot alleen de instellingen voor de vormgeving. Je kunt het thema, de kleur, animaties, tips en, als je apparaat dit ondersteunt, het appicoon aanpassen. Er is geen verlenging. Je limiet voor AI-chatberichten blijft gelijk. Zolang je abonnement op Nibomo Premium actief is, heb je toegang tot deze stijlen en een hogere limiet voor AI-chatberichten.
+
+Als je de stijlen apart koopt, wordt een bestaand abonnement niet vervangen of opgezegd. Toegang die je cadeau hebt gekregen, blijft ongewijzigd. Als je abonnement afloopt, behoud je de apart gekochte stijlen. Bij volledige terugbetaling van de eenmalige aankoop vervalt alleen de toegang die je via die aankoop hebt gekregen.
+
+Om een aankoop uit de App Store of Google Play te herstellen, log je bij de winkel in met het account waarmee je de aankoop hebt gedaan en kies je in de Nibomo-app de optie om aankopen te herstellen. Heb je op het web via Stripe betaald, log dan in op het Nibomo-account waarmee je de aankoop hebt gedaan.
+
 ## Stripe-abonnementen
 
-Wanneer afrekenen via Stripe beschikbaar is, wordt Nibomo Premium aangeboden voor een basisprijs van USD 6,99 per maand, inclusief toepasselijke belastingen. Prijzen kunnen per land of winkel verschillen. Stripe Adaptive Pricing kan een prijs in lokale valuta tonen; Stripe toont het definitieve bedrag en de factureringsvaluta voordat je bevestigt. Voor een aankoop heb je een account nodig waarop je bent ingelogd en dat een e-mailadres heeft; gasten moeten eerst een e-mailadres koppelen.
+Als je via Stripe kunt afrekenen, zijn de toepasselijke belastingen inbegrepen in zowel de maandprijs van Nibomo Premium als de eenmalige prijs van de stijlen. Prijzen kunnen per land of winkel verschillen. Stripe Adaptive Pricing kan een prijs in lokale valuta tonen; Stripe toont het definitieve bedrag en de factureringsvaluta voordat je bevestigt. Voor een aankoop heb je een account nodig waarop je bent ingelogd en dat een e-mailadres heeft; gasten moeten eerst een e-mailadres koppelen.
 
 In aanmerking komende Stripe-klanten krijgen een gratis proefperiode van zeven dagen, waarvoor een betaalmethode vereist is. De proefperiode is één keer per Stripe-klant beschikbaar; eerdere proefperiodes via Apple of Google hebben geen invloed op de vraag of je ervoor in aanmerking komt. Tenzij je opzegt voordat de proefperiode afloopt, wordt het maandabonnement via je betaalmethode in rekening gebracht. Daarna wordt het abonnement elke maand automatisch verlengd totdat het wordt opgezegd. Herinneringen over de proefperiode vermelden de maandelijkse prijs; Stripe toont het definitieve bedrag van de afschrijving in de factureringsvaluta.
 

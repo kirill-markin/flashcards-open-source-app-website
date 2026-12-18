@@ -4,7 +4,7 @@ description: Podmienky služby pre Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Služba a poskytovateľ
 
@@ -38,9 +38,17 @@ Hosťované funkcie AI sú voliteľné a využívajú OpenAI na spracúvanie úd
 
 Keď autorizujete externého AI klienta na používanie služby MCP alebo Agent API, tento klient a poskytovateľ jeho modelu spracúvajú údaje, ktoré si vyžiadate, podľa vlastných podmienok. Za fungovanie ani výstup externého klienta nezodpovedáme.
 
+## Štýly a Nibomo Premium
+
+Jednorazovou platbou získate trvalý prístup iba k nastaveniam vzhľadu. Môžete meniť motív, farbu, animácie, tipy a na podporovaných zariadeniach aj ikonu aplikácie. Nákup sa neobnovuje a váš limit správ v AI chate sa nemení. Počas platnosti predplatného Nibomo Premium máte k dispozícii rovnaké štýly a vyšší limit správ v AI chate.
+
+Samostatný nákup štýlov nenahrádza ani neruší existujúce predplatné a neovplyvňuje prístup, ktorý ste dostali ako darček. Po skončení predplatného vám samostatne zakúpené štýly zostanú. Pri vrátení celej sumy za jednorazový nákup zanikne iba prístup získaný týmto nákupom.
+
+Ak chcete obnoviť nákup z App Store alebo Google Play, prihláste sa do obchodu pomocou účtu, ktorý ste použili pri nákupe, a v aplikácii Nibomo vyberte možnosť obnovenia nákupov. Ak ste na webe zaplatili cez Stripe, prihláste sa do účtu Nibomo, ktorý ste použili pri nákupe.
+
 ## Predplatné cez Stripe
 
-Keď je dostupná platba cez Stripe, Nibomo Premium sa ponúka za základnú cenu 6,99 USD mesačne vrátane príslušných daní. Ceny sa môžu líšiť podľa krajiny alebo obchodu. Stripe Adaptive Pricing môže zobraziť cenu v miestnej mene; Stripe vám pred potvrdením zobrazí konečnú sumu a menu fakturácie. Na nákup musíte byť prihlásení do účtu s e-mailovou adresou; hostia musia najprv prepojiť e-mail.
+Ak je dostupná platba cez Stripe, mesačná cena Nibomo Premium aj jednorazová cena za štýly zahŕňajú príslušné dane. Ceny sa môžu líšiť podľa krajiny alebo obchodu. Stripe Adaptive Pricing môže zobraziť cenu v miestnej mene; Stripe vám pred potvrdením zobrazí konečnú sumu a menu fakturácie. Na nákup musíte byť prihlásení do účtu s e-mailovou adresou; hostia musia najprv prepojiť e-mail.
 
 Oprávnení zákazníci Stripe dostanú sedemdňové bezplatné skúšobné obdobie, na ktoré je potrebné zadať spôsob platby. Skúšobné obdobie je dostupné raz na zákazníka Stripe; predchádzajúce skúšobné obdobia cez Apple alebo Google nemajú na nárok vplyv. Ak predplatné nezrušíte pred koncom skúšobného obdobia, z vášho spôsobu platby sa strhne platba za mesačné predplatné. Potom sa predplatné automaticky obnovuje každý mesiac, kým ho nezrušíte. Pripomienky skúšobného obdobia uvádzajú mesačnú cenu; konečnú účtovanú sumu v mene fakturácie zobrazuje Stripe.
 

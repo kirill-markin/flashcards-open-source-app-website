@@ -4,7 +4,7 @@ description: Nutzungsbedingungen für Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: November 2026
+    lastUpdated: Dezember 2026
 ---
 ## Dienst und Anbieter
 
@@ -38,9 +38,17 @@ Gehostete KI-Funktionen sind optional und verarbeiten Anfragedaten mit OpenAI wi
 
 Wenn Sie einen externen KI-Client zur Nutzung des MCP-Dienstes oder der Agent API autorisieren, verarbeiten dieser Client und sein Modellanbieter die abgerufenen Daten nach ihren eigenen Bedingungen. Wir sind für deren Betrieb oder Ergebnisse nicht verantwortlich.
 
+## Designs und Nibomo Premium
+
+Mit einer einmaligen Zahlung schalten Sie ausschließlich die Einstellungen für das Erscheinungsbild dauerhaft frei. Sie können das Design, die Farbe, Animationen, Hinweise und, sofern unterstützt, das App-Symbol ändern. Es gibt keine Verlängerung. Ihr Limit für KI-Chatnachrichten bleibt unverändert. Ein aktives Nibomo Premium-Abonnement umfasst diese Einstellungen und ein höheres Limit für KI-Chatnachrichten.
+
+Der separate Kauf der Designs ersetzt oder kündigt kein bestehendes Abonnement und hat keinen Einfluss auf einen geschenkten Zugang. Wenn Ihr Abonnement endet, behalten Sie die separat gekauften Designs. Bei vollständiger Erstattung des einmaligen Kaufpreises entfällt nur das mit diesem Kauf erworbene Zugangsrecht.
+
+Um einen Kauf im App Store oder bei Google Play wiederherzustellen, melden Sie sich im jeweiligen Store mit dem beim Kauf verwendeten Konto an und wählen Sie in der Nibomo-App die Option zum Wiederherstellen von Käufen. Haben Sie im Web über Stripe bezahlt, melden Sie sich bei dem Nibomo-Konto an, mit dem Sie den Kauf getätigt haben.
+
 ## Stripe-Abonnements
 
-Wenn der Stripe-Checkout verfügbar ist, wird Nibomo Premium zu einem Basispreis von 6,99 USD pro Monat einschließlich anwendbarer Steuern angeboten. Die Preise können je nach Land oder Store variieren. Stripe Adaptive Pricing kann einen Preis in lokaler Währung anzeigen; Stripe zeigt den endgültigen Betrag und die Abrechnungswährung vor Ihrer Bestätigung. Für den Kauf benötigen Sie ein angemeldetes Konto mit E-Mail-Adresse; Gäste müssen zuerst eine E-Mail-Adresse verknüpfen.
+Wenn der Stripe-Checkout verfügbar ist, enthalten sowohl der monatliche Preis für Nibomo Premium als auch der einmalige Kaufpreis für die Designs die anfallenden Steuern. Die Preise können je nach Land oder Store variieren. Stripe Adaptive Pricing kann einen Preis in lokaler Währung anzeigen; Stripe zeigt den endgültigen Betrag und die Abrechnungswährung vor Ihrer Bestätigung. Für den Kauf benötigen Sie ein angemeldetes Konto mit E-Mail-Adresse; Gäste müssen zuerst eine E-Mail-Adresse verknüpfen.
 
 Berechtigte Stripe-Kunden erhalten eine siebentägige kostenlose Testphase, für die eine Zahlungsmethode erforderlich ist. Die Testphase ist einmal pro Stripe-Kunde verfügbar; frühere Apple- oder Google-Testphasen beeinflussen die Berechtigung nicht. Wenn Sie nicht vor Ablauf der Testphase kündigen, wird Ihre Zahlungsmethode mit dem monatlichen Abonnementpreis belastet. Das Abonnement verlängert sich danach jeden Monat automatisch bis zur Kündigung. Erinnerungen an das Testende nennen den monatlichen Preis; Stripe zeigt den endgültigen Zahlbetrag in der Abrechnungswährung.
 

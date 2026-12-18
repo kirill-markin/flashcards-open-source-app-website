@@ -4,7 +4,7 @@ description: Persónuverndarstefna Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: nóvember 2026
+    lastUpdated: desember 2026
 ---
 ## Rekstraraðili og gildissvið
 
@@ -52,9 +52,9 @@ Við notum þessar færslur til að staðfesta kaup, veita og endurheimta greidd
 
 ## Kaup í gegnum Stripe og tölvupóstar um greiðslur
 
-Stripe sér um greiðslur fyrir vefáskriftir. Á hýstum greiðslu- og reikningssíðum sínum safnar Stripe netfangi, nafni, heimilisfangi eða staðsetningu greiðanda og greiðsluupplýsingum sem þú gefur upp. Við skiptumst á við Stripe huldri tilvísun í Nibomo-aðganginn og auðkennum greiðslulotu, viðskiptavinar og áskriftar. Við tökum við greiðslufærslum og tilkynningum sem geta innihaldið tengiliða- og greiðsluupplýsingar, upphæðir, gjaldmiðla, skattupplýsingar, stöðu prufutímabils og áskriftar, upplýsingar um greiðslur, endurgreiðslur og ágreiningsmál og viðeigandi dagsetningar. Við geymum hvorki full kortanúmer né öryggiskóða korta.
+Stripe sér um greiðslur á vefnum fyrir áskriftir og eingreiðslur fyrir útlitsstillingar. Á hýstum greiðslu- og reikningssíðum sínum safnar Stripe netfangi, nafni, heimilisfangi eða staðsetningu greiðanda og greiðsluupplýsingum sem þú gefur upp. Við skiptumst á við Stripe huldri tilvísun í Nibomo-aðganginn og auðkennum greiðslulotu, viðskiptavinar og áskriftar ef við á. Við eingreiðslu notum við auðkenni Stripe fyrir vöru, verð, greiðslu (PaymentIntent) og skuldfærslu til að staðfesta greiðsluna og fylgjast með endurgreiðslum. Við tökum við greiðslufærslum og tilkynningum sem geta innihaldið tengiliða- og greiðsluupplýsingar, upphæðir, gjaldmiðla, skattupplýsingar, stöðu prufutímabils og áskriftar, upplýsingar um greiðslur, endurgreiðslur og ágreiningsmál og viðeigandi dagsetningar. Við geymum hvorki full kortanúmer né öryggiskóða korta.
 
-Við notum þessi gögn til að efna áskriftarsamning okkar, staðfesta og veita greiddan aðgang, stjórna innheimtu og senda þjónustutölvupósta; við varðveitum einnig færslur vegna bókhalds, afstemmingar og lagaskyldu eða réttarkrafna. Greiðslufærslur og greiðsluatburðir sem skráðir eru á þjóninum eru óháðir stillingunni fyrir notkunargreiningu. Eigin vinnslu Stripe er lýst í [persónuverndarstefnu](https://stripe.com/privacy) fyrirtækisins.
+Við notum þessi gögn til að efna samning okkar við þig, staðfesta kaup, veita og endurheimta greiddan aðgang, stjórna innheimtu og senda þjónustutölvupósta; við varðveitum einnig færslur vegna bókhalds, afstemmingar og lagaskyldu eða réttarkrafna. Greiðslufærslur og greiðsluatburðir sem skráðir eru á þjóninum eru óháðir stillingunni fyrir notkunargreiningu. Eigin vinnslu Stripe er lýst í [persónuverndarstefnu](https://stripe.com/privacy) fyrirtækisins.
 
 Við ný Stripe Managed Payments-kaup sendir Stripe/Link skyldubundnar greiðslukvittanir, reikninga, endurgreiðslutilkynningar og tilteknar áskriftartilkynningar, þar á meðal staðfestingu á upphafi prufutímabils. Vinnslunni er lýst í persónuverndarstefnu [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Stjórnendur okkar geta lesið efni úr hýsta gervigreindarspjallinu sem geymt 
 Við notum eftirfarandi flokka þjónustuveitenda fyrir hýstu þjónustuna:
 
 - Amazon Web Services (AWS) fyrir hýsingu, Cognito-auðkenningu, Postgres, skráageymslu, afrit og rekstrarskrár;
-- Apple fyrir greiðslur í App Store, staðfestingu kaupa og tilkynningar um áskriftir;
-- Google fyrir greiðslur í Google Play, staðfestingu kaupa og tilkynningar um áskriftir;
-- Stripe/Link fyrir greiðslur vefáskrifta, umsýslu innheimtu, útreikning skatta og tilkynningar um greiðslur;
+- Apple fyrir greiðslur í App Store, staðfestingu kaupa og tilkynningar um eingreiðslur og áskriftir;
+- Google fyrir greiðslur í Google Play, staðfestingu kaupa og tilkynningar um eingreiðslur og áskriftir;
+- Stripe/Link fyrir greiðslur á vefnum vegna áskrifta og stakra kaupa, umsýslu innheimtu, útreikning skatta og tilkynningar um greiðslur;
 - Resend fyrir tölvupósta sem tengjast auðkenningu og greiðslum;
 - OpenAI fyrir valfrjálsar hýstar gervigreindarbeiðnir;
 - Sentry fyrir skýrslur um hreinsaðar villur og villugreiningar þegar það er virkjað í viðkomandi hýstu þjónustu eða smíð forritsins;

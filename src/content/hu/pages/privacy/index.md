@@ -4,7 +4,7 @@ description: A Nibomo adatvédelmi tájékoztatója.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: 2026. november
+    lastUpdated: 2026. december
 ---
 ## Üzemeltető és hatály
 
@@ -52,9 +52,9 @@ Ezeket a nyilvántartásokat a vásárlások ellenőrzésére, a fizetős hozzá
 
 ## Stripe-vásárlások és számlázási e-mailek
 
-A webes előfizetések fizetését a Stripe kezeli. A Stripe által üzemeltetett fizetési és számlázási oldalakon a Stripe gyűjti az általad megadott e-mail-címet, nevet, számlázási címet vagy helyadatot és fizetési adatokat. A Stripe-pal egy közvetlenül nem értelmezhető Nibomo-fiókazonosítót, valamint fizetési munkamenet-, ügyfél- és előfizetés-azonosítókat cserélünk. Olyan számlázási nyilvántartásokat és értesítéseket kapunk, amelyek tartalmazhatnak kapcsolattartási és számlázási adatokat, összegeket, pénznemeket, adóinformációkat, a próbaidőszak és az előfizetés állapotát, fizetési, visszatérítési és vitatott terhelésekre vonatkozó információkat, valamint a vonatkozó dátumokat. Nem tároljuk sem a teljes kártyaszámokat, sem a kártyák biztonsági kódját.
+A webes előfizetések és az egyszeri stílusvásárlások kifizetéseit a Stripe kezeli. A Stripe által üzemeltetett fizetési és számlázási oldalakon a Stripe gyűjti az általad megadott e-mail-címet, nevet, számlázási címet vagy helyadatot és fizetési adatokat. A Stripe-pal egy közvetlenül nem értelmezhető Nibomo-fiókazonosítót, valamint a fizetési munkamenet, az ügyfél és az esetleges előfizetés azonosítóját cseréljük ki. Egyszeri vásárlásnál a termék, az ár, a fizetés (PaymentIntent) és a terhelés Stripe-azonosítóival ellenőrizzük a fizetést és követjük nyomon a visszatérítéseket. Olyan számlázási nyilvántartásokat és értesítéseket kapunk, amelyek tartalmazhatnak kapcsolattartási és számlázási adatokat, összegeket, pénznemeket, adóinformációkat, a próbaidőszak és az előfizetés állapotát, fizetési, visszatérítési és vitatott terhelésekre vonatkozó információkat, valamint a vonatkozó dátumokat. Nem tároljuk sem a teljes kártyaszámokat, sem a kártyák biztonsági kódját.
 
-Ezeket az adatokat az előfizetési szerződés teljesítésére, a fizetős hozzáférés ellenőrzésére és biztosítására, a számlázás kezelésére és szolgáltatási e-mailek küldésére használjuk; a nyilvántartásokat a számvitel, az egyeztetés, valamint jogi kötelezettségek teljesítése vagy jogi igények céljából is megőrizzük. A számlázási nyilvántartások és a szerveren rögzített számlázási események függetlenek a termékanalitika beállításától. A Stripe saját adatkezelését a Stripe [adatvédelmi szabályzata](https://stripe.com/privacy) ismerteti.
+Ezeket az adatokat a veled kötött szerződés teljesítésére, a vásárlások ellenőrzésére, a fizetős hozzáférés biztosítására és visszaállítására, a számlázás kezelésére és szolgáltatási e-mailek küldésére használjuk; a nyilvántartásokat a számvitel, az egyeztetés, valamint jogi kötelezettségek teljesítése vagy jogi igények céljából is megőrizzük. A számlázási nyilvántartások és a szerveren rögzített számlázási események függetlenek a termékanalitika beállításától. A Stripe saját adatkezelését a Stripe [adatvédelmi szabályzata](https://stripe.com/privacy) ismerteti.
 
 Új Stripe Managed Payments-vásárlásoknál a Stripe/Link küldi a kötelező fizetési nyugtákat, számlákat, visszatérítési értesítéseket és bizonyos előfizetési értesítéseket, köztük a próbaidőszak kezdetének visszaigazolását. Az adatkezelést a [Link](https://link.com/privacy) adatvédelmi szabályzata ismerteti.
 
@@ -117,9 +117,9 @@ Ha a Nibomót a távoli MCP-szolgáltatáson vagy az Agent API-n keresztül egy 
 A felhős szolgáltatáshoz a következő szolgáltatókategóriákat vesszük igénybe:
 
 - Amazon Web Services (AWS) a tárhelyszolgáltatáshoz, a Cognito-hitelesítéshez, a Postgreshez, a fájltároláshoz, a biztonsági mentésekhez és az üzemeltetési naplókhoz;
-- Apple az App Store-os fizetésekhez, a vásárlások ellenőrzéséhez és az előfizetési értesítésekhez;
-- Google a Google Playen történő fizetésekhez, a vásárlások ellenőrzéséhez és az előfizetési értesítésekhez;
-- Stripe/Link a webes előfizetések fizetéséhez, a számlázás kezeléséhez, az adószámításhoz és a fizetési értesítésekhez;
+- Apple az App Store-os fizetésekhez, a vásárlások ellenőrzéséhez és az egyszeri vásárlásokról és az előfizetésekről szóló értesítésekhez;
+- Google a Google Playen történő fizetésekhez, a vásárlások ellenőrzéséhez és az egyszeri vásárlásokról és az előfizetésekről szóló értesítésekhez;
+- Stripe/Link az előfizetések és az egyszeri vásárlások webes kifizetéséhez, a számlázás kezeléséhez, az adószámításhoz és a fizetési értesítésekhez;
 - Resend a hitelesítéssel és a számlázással kapcsolatos tranzakciós e-mailekhez;
 - OpenAI az opcionális felhős AI-kérésekhez;
 - Sentry a megtisztított hiba- és diagnosztikai jelentésekhez, ha az adott felhős szolgáltatásban vagy alkalmazásbuildben engedélyezve van;

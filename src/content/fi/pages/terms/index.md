@@ -4,7 +4,7 @@ description: Nibomon käyttöehdot.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: marraskuu 2026
+    lastUpdated: joulukuu 2026
 ---
 ## Palvelu ja palveluntarjoaja
 
@@ -38,9 +38,17 @@ Isännöidyt tekoälytoiminnot ovat valinnaisia ja käyttävät OpenAI:ta pyynt�
 
 Kun valtuutat ulkoisen tekoälyasiakkaan käyttämään MCP-palvelua tai Agent API:a, kyseinen asiakas ja sen mallintarjoaja käsittelevät pyytämääsi dataa omien ehtojensa mukaisesti. Emme vastaa ulkoisen asiakkaan toiminnasta tai tuotoksesta.
 
+## Tyylit ja Nibomo Premium
+
+Kertamaksulla saat pysyvän käyttöoikeuden vain ulkoasuasetuksiin. Voit muuttaa teemaa, väriä, animaatioita, vinkkejä ja tuetuissa laitteissa sovelluksen kuvaketta. Ostos ei uusiudu, eikä tekoälyviestien enimmäismäärä muutu. Voimassa oleva Nibomo Premium ‑tilaus sisältää samat tyylit ja suuremman määrän tekoälyviestejä.
+
+Tyylien ostaminen erikseen ei korvaa tai peruuta nykyistä tilaustasi eikä vaikuta lahjaksi saamaasi käyttöoikeuteen. Erikseen ostamasi tyylit jäävät käyttöösi tilauksen päätyttyä. Jos kertaostoksen hinta hyvitetään kokonaan, vain kyseisellä ostoksella saatu käyttöoikeus päättyy.
+
+Jos haluat palauttaa App Storesta tai Google Playsta tekemäsi ostokset, kirjaudu kauppaan ostoon käyttämälläsi tilillä ja valitse Nibomo-sovelluksessa ostosten palautustoiminto. Jos maksoit verkossa Stripen kautta, kirjaudu ostoon käyttämällesi Nibomo-tilille.
+
 ## Stripe-tilaukset
 
-Kun Stripe-maksu on saatavilla, Nibomo Premiumia tarjotaan perushintaan 6,99 USD kuukaudessa sovellettavine veroineen. Hinnat voivat vaihdella maan tai kaupan mukaan. Stripe Adaptive Pricing voi näyttää hinnan paikallisessa valuutassa; Stripe näyttää lopullisen summan ja laskutusvaluutan ennen kuin vahvistat ostoksen. Ostaminen edellyttää kirjautumista tiliin, johon on liitetty sähköpostiosoite; vieraskäyttäjien on ensin liitettävä sähköpostiosoite.
+Kun Stripen kautta voi maksaa, sekä Nibomo Premiumin kuukausihinta että tyylien kertamaksu sisältävät sovellettavat verot. Hinnat voivat vaihdella maan tai kaupan mukaan. Stripe Adaptive Pricing voi näyttää hinnan paikallisessa valuutassa; Stripe näyttää lopullisen summan ja laskutusvaluutan ennen kuin vahvistat ostoksen. Ostaminen edellyttää kirjautumista tiliin, johon on liitetty sähköpostiosoite; vieraskäyttäjien on ensin liitettävä sähköpostiosoite.
 
 Ehdot täyttävät Stripe-asiakkaat saavat seitsemän päivän ilmaisen kokeilujakson, johon tarvitaan maksutapa. Kokeilujakso on saatavilla kerran Stripe-asiakasta kohden; aiemmat Applen tai Googlen kokeilujaksot eivät vaikuta oikeuteen saada se. Ellet peruuta ennen kokeilujakson päättymistä, maksutapaasi veloitetaan kuukausitilauksesta. Sen jälkeen tilaus uusiutuu automaattisesti joka kuukausi, kunnes se peruutetaan. Kokeilujakson muistutuksissa ilmoitetaan kuukausittainen hinta; Stripe näyttää lopullisen veloituksen laskutusvaluutassa.
 

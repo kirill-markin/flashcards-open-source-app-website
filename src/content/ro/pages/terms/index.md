@@ -4,7 +4,7 @@ description: Termenii și condițiile de utilizare ale Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: noiembrie 2026
+    lastUpdated: decembrie 2026
 ---
 ## Serviciul și furnizorul
 
@@ -38,9 +38,17 @@ Funcțiile AI găzduite sunt opționale și folosesc OpenAI pentru prelucrarea d
 
 Când autorizezi un client AI extern să folosească serviciul MCP sau Agent API, acel client și furnizorul modelului său prelucrează datele pe care le soliciți, conform propriilor termeni. Nu suntem responsabili pentru funcționarea sau rezultatele unui client extern.
 
+## Stiluri și Nibomo Premium
+
+Printr-o plată unică obții acces permanent, fără reînnoire, doar la setările de aspect. Poți schimba tema, culoarea, animațiile, sugestiile și, dacă dispozitivul permite, pictograma aplicației. Limita de mesaje din chatul AI rămâne neschimbată. Cât timp este activ, abonamentul Nibomo Premium include aceste stiluri și o limită mai mare de mesaje în chatul AI.
+
+Achiziția separată a stilurilor nu înlocuiește și nu anulează un abonament existent și nu afectează accesul primit cadou. La încheierea abonamentului, păstrezi stilurile cumpărate separat. Dacă ți se rambursează integral suma plătită pentru achiziția unică, pierzi doar accesul acordat prin acea achiziție.
+
+Pentru a restabili o achiziție din App Store sau Google Play, conectează-te la magazin cu contul folosit la cumpărare și alege opțiunea de restabilire a achizițiilor din aplicația Nibomo. Dacă ai plătit pe web prin Stripe, conectează-te la contul Nibomo folosit la cumpărare.
+
 ## Abonamente Stripe
 
-Când plata prin Stripe este disponibilă, Nibomo Premium este oferit la un preț de bază de 6,99 USD pe lună, cu taxele aplicabile incluse. Prețurile pot varia în funcție de țară sau magazin. Stripe Adaptive Pricing poate afișa un preț în moneda locală; Stripe îți arată suma finală și moneda de facturare înainte să confirmi. Pentru a cumpăra, trebuie să fii autentificat într-un cont cu adresă de e-mail; vizitatorii trebuie mai întâi să asocieze o adresă de e-mail.
+Când plata prin Stripe este disponibilă, atât prețul lunar al abonamentului Nibomo Premium, cât și prețul de achiziție a stilurilor printr-o plată unică includ taxele aplicabile. Prețurile pot varia în funcție de țară sau magazin. Stripe Adaptive Pricing poate afișa un preț în moneda locală; Stripe îți arată suma finală și moneda de facturare înainte să confirmi. Pentru a cumpăra, trebuie să fii autentificat într-un cont cu adresă de e-mail; vizitatorii trebuie mai întâi să asocieze o adresă de e-mail.
 
 Clienții Stripe eligibili beneficiază de o perioadă de probă gratuită de șapte zile, pentru care este necesară o metodă de plată. Perioada de probă este disponibilă o singură dată pentru fiecare client Stripe; perioadele de probă anterioare prin Apple sau Google nu afectează eligibilitatea. Dacă nu anulezi înainte de încheierea perioadei de probă, metoda ta de plată va fi debitată cu prețul abonamentului lunar. Abonamentul se reînnoiește apoi automat în fiecare lună până la anulare. Mementourile privind perioada de probă indică prețul lunar; Stripe afișează suma finală debitată în moneda de facturare.
 

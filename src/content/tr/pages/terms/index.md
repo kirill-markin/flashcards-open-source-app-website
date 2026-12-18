@@ -4,7 +4,7 @@ description: Nibomo kullanım koşulları.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: Kasım 2026
+    lastUpdated: Aralık 2026
 ---
 ## Hizmet ve Sağlayıcı
 
@@ -38,9 +38,17 @@ Barındırılan AI özellikleri isteğe bağlıdır ve [Gizlilik Politikamızda]
 
 Harici bir AI istemcisine MCP hizmetini veya Agent API'yi kullanma yetkisi verdiğinizde, o istemci ve model sağlayıcısı talep ettiğiniz verileri kendi koşulları kapsamında işler. Harici bir istemcinin işleyişinden veya çıktısından sorumlu değiliz.
 
+## Stiller ve Nibomo Premium
+
+Tek seferlik ödemeyle yalnızca görünüm ayarlarına süresiz erişim kazanırsınız. Temayı, rengi, animasyonları, ipuçlarını ve cihazınız destekliyorsa uygulama simgesini değiştirebilirsiniz. Satın alma işlemi yenilenmez ve yapay zekâ sohbetindeki mesaj sınırınız değişmez. Nibomo Premium aboneliğiniz etkin olduğu sürece bu stillerden ve daha yüksek bir yapay zekâ mesaj sınırından yararlanırsınız.
+
+Stilleri ayrıca satın almanız mevcut aboneliğinizin yerini almaz, aboneliğinizi iptal etmez ve size hediye edilen erişimi etkilemez. Aboneliğiniz sona erdiğinde ayrıca satın aldığınız stilleri kullanmaya devam edersiniz. Tek seferlik ödemenin tamamı iade edilirse yalnızca o satın alma işlemiyle kazandığınız erişim sona erer.
+
+App Store veya Google Play üzerinden yaptığınız bir satın alma işlemini geri yüklemek için satın alırken kullandığınız hesapla mağazada oturum açın ve Nibomo uygulamasında satın alma işlemlerini geri yükleme seçeneğini kullanın. Web'de Stripe üzerinden ödeme yaptıysanız satın alma işleminde kullandığınız Nibomo hesabında oturum açın.
+
 ## Stripe Abonelikleri
 
-Stripe ile ödeme yapılabildiğinde Nibomo Premium, geçerli vergiler dahil aylık 6,99 USD taban fiyatla sunulur. Fiyatlar ülkeye veya mağazaya göre değişebilir. Stripe Adaptive Pricing yerel para biriminde bir fiyat gösterebilir; Stripe, siz onaylamadan önce nihai tutarı ve faturalandırma para birimini gösterir. Satın alma yapabilmek için e-posta adresi olan bir hesapta oturum açmış olmanız gerekir; misafir kullanıcıların önce bir e-posta adresi bağlaması gerekir.
+Stripe ile ödeme yapılabildiğinde hem Nibomo Premium'un aylık ücretine hem de stillerin tek seferlik satın alma fiyatına geçerli vergiler dahildir. Fiyatlar ülkeye veya mağazaya göre değişebilir. Stripe Adaptive Pricing yerel para biriminde bir fiyat gösterebilir; Stripe, siz onaylamadan önce nihai tutarı ve faturalandırma para birimini gösterir. Satın alma yapabilmek için e-posta adresi olan bir hesapta oturum açmış olmanız gerekir; misafir kullanıcıların önce bir e-posta adresi bağlaması gerekir.
 
 Uygun Stripe müşterileri, ödeme yöntemi eklenmesini gerektiren yedi günlük ücretsiz deneme süresinden yararlanır. Deneme her Stripe müşterisi için bir kez kullanılabilir; önceki Apple veya Google denemeleri uygunluğu etkilemez. Deneme sona ermeden önce iptal etmezseniz ödeme yönteminizden aylık abonelik ücreti tahsil edilir. Ardından abonelik, iptal edilene kadar her ay otomatik olarak yenilenir. Deneme hatırlatmaları aylık fiyatı belirtir; Stripe nihai tahsilat tutarını faturalandırma para biriminde gösterir.
 

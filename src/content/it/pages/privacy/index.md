@@ -4,7 +4,7 @@ description: Informativa sulla privacy di Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: novembre 2026
+    lastUpdated: dicembre 2026
 ---
 ## Gestore e ambito di applicazione
 
@@ -52,9 +52,9 @@ Usiamo questi registri per verificare gli acquisti, fornire e ripristinare l'acc
 
 ## Acquisti Stripe ed email di fatturazione
 
-Stripe elabora i pagamenti per gli abbonamenti web. Nelle sue pagine ospitate di checkout e di fatturazione, Stripe raccoglie l'indirizzo email, il nome, l'indirizzo o la località di fatturazione e i dati di pagamento che fornisci. Scambiamo con Stripe un riferimento opaco all'account Nibomo e gli identificativi del checkout, del cliente e dell'abbonamento. Riceviamo registri di fatturazione e notifiche che possono includere dati di contatto e di fatturazione, importi, valute, informazioni fiscali, lo stato dell'abbonamento e della prova gratuita, informazioni su pagamenti, rimborsi e contestazioni e le date pertinenti. Non conserviamo i numeri completi delle carte né i relativi codici di sicurezza.
+Stripe elabora i pagamenti sul web per gli abbonamenti e gli acquisti una tantum degli stili. Nelle sue pagine ospitate di checkout e di fatturazione, Stripe raccoglie l'indirizzo email, il nome, l'indirizzo o la località di fatturazione e i dati di pagamento che fornisci. Scambiamo con Stripe un riferimento opaco all’account Nibomo e gli identificativi della sessione di pagamento, del cliente e dell’eventuale abbonamento. Per gli acquisti una tantum usiamo gli identificativi Stripe del prodotto, del prezzo, del pagamento (PaymentIntent) e dell’addebito per verificare il pagamento e tenere traccia dei rimborsi. Riceviamo registri di fatturazione e notifiche che possono includere dati di contatto e di fatturazione, importi, valute, informazioni fiscali, lo stato dell'abbonamento e della prova gratuita, informazioni su pagamenti, rimborsi e contestazioni e le date pertinenti. Non conserviamo i numeri completi delle carte né i relativi codici di sicurezza.
 
-Usiamo questi dati per dare esecuzione al nostro contratto di abbonamento, verificare e fornire l'accesso a pagamento, gestire la fatturazione e inviare email di servizio; conserviamo inoltre i registri per finalità contabili e di riconciliazione e per adempiere a obblighi di legge o tutelare diritti in sede giudiziaria. I registri di fatturazione e gli eventi di fatturazione registrati sul server restano indipendenti dall'impostazione dell'analisi del prodotto. Il trattamento effettuato da Stripe per proprio conto è descritto nella sua [Informativa sulla privacy](https://stripe.com/privacy).
+Usiamo questi dati per dare esecuzione al contratto con te, verificare gli acquisti, concedere e ripristinare l’accesso a pagamento, gestire la fatturazione e inviare email di servizio; conserviamo inoltre i registri per finalità contabili e di riconciliazione e per adempiere a obblighi di legge o tutelare diritti in sede giudiziaria. I registri di fatturazione e gli eventi di fatturazione registrati sul server restano indipendenti dall'impostazione dell'analisi del prodotto. Il trattamento effettuato da Stripe per proprio conto è descritto nella sua [Informativa sulla privacy](https://stripe.com/privacy).
 
 Per i nuovi acquisti Stripe Managed Payments, Stripe/Link invia le ricevute di pagamento, le fatture e gli avvisi di rimborso obbligatori, oltre a determinati avvisi di abbonamento, inclusa la conferma di inizio della prova. Il trattamento dei dati è descritto nell'informativa sulla privacy di [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Quando colleghi Nibomo a un client AI esterno tramite il servizio MCP remoto o l
 Per il servizio ospitato ci avvaliamo delle seguenti categorie di fornitori di servizi:
 
 - Amazon Web Services (AWS) per l'hosting, l'autenticazione Cognito, Postgres, l'archiviazione dei file, i backup e i log operativi;
-- Apple per i pagamenti sull'App Store, la verifica degli acquisti e le notifiche sugli abbonamenti;
-- Google per i pagamenti su Google Play, la verifica degli acquisti e le notifiche sugli abbonamenti;
-- Stripe/Link per i pagamenti degli abbonamenti web, la gestione della fatturazione, il calcolo delle imposte e le notifiche di pagamento;
+- Apple per i pagamenti sull'App Store, la verifica degli acquisti e le notifiche sugli acquisti una tantum e sugli abbonamenti;
+- Google per i pagamenti su Google Play, la verifica degli acquisti e le notifiche sugli acquisti una tantum e sugli abbonamenti;
+- Stripe/Link per i pagamenti sul web per abbonamenti e acquisti una tantum, la gestione della fatturazione, il calcolo delle imposte e le notifiche di pagamento;
 - Resend per le email transazionali di autenticazione e di fatturazione;
 - OpenAI per le richieste facoltative di AI ospitata;
 - Sentry per la segnalazione di errori e dati diagnostici depurati dai dati sensibili, quando è abilitata nel servizio ospitato o nella build dell'app pertinenti;

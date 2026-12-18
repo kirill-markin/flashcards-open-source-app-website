@@ -4,7 +4,7 @@ description: Nibomon tietosuojaseloste.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: marraskuu 2026
+    lastUpdated: joulukuu 2026
 ---
 ## Ylläpitäjä ja soveltamisala
 
@@ -52,9 +52,9 @@ Käytämme näitä tietueita ostojen tarkistamiseen, maksullisen käyttöoikeude
 
 ## Stripe-ostot ja laskutusviestit
 
-Stripe käsittelee verkkotilausten maksut. Isännöidyillä maksu- ja laskutussivuillaan Stripe kerää antamasi sähköpostiosoitteen, nimen, laskutusosoitteen tai -sijainnin ja maksutiedot. Vaihdamme Stripen kanssa peitetyn Nibomo-tiliviitteen sekä maksuistunto-, asiakas- ja tilaustunnisteet. Vastaanotamme laskutustietueita ja ilmoituksia, jotka voivat sisältää yhteys- ja laskutustiedot, summat, valuutat, verotiedot, kokeilujakson ja tilauksen tilan, maksu-, hyvitys- ja kiistatiedot sekä niihin liittyvät päivämäärät. Emme tallenna täydellisiä korttinumeroita emmekä korttien turvakoodeja.
+Stripe käsittelee verkossa tehtyjen tilausten ja tyylien kertaostosten maksut. Isännöidyillä maksu- ja laskutussivuillaan Stripe kerää antamasi sähköpostiosoitteen, nimen, laskutusosoitteen tai -sijainnin ja maksutiedot. Vaihdamme Stripen kanssa peitetyn viitteen Nibomo-tiliin sekä maksuistunnon, asiakkaan ja mahdollisen tilauksen tunnisteet. Kertaostoksissa käytämme Stripen tuote-, hinta-, maksu- (PaymentIntent) ja veloitustunnisteita maksun tarkistamiseen ja hyvitysten seurantaan. Vastaanotamme laskutustietueita ja ilmoituksia, jotka voivat sisältää yhteys- ja laskutustiedot, summat, valuutat, verotiedot, kokeilujakson ja tilauksen tilan, maksu-, hyvitys- ja kiistatiedot sekä niihin liittyvät päivämäärät. Emme tallenna täydellisiä korttinumeroita emmekä korttien turvakoodeja.
 
-Käytämme näitä tietoja tilaussopimuksemme täyttämiseen, maksullisen käyttöoikeuden tarkistamiseen ja tarjoamiseen, laskutuksen hallintaan ja palveluviestien lähettämiseen; säilytämme tietueita myös kirjanpitoa, täsmäytystä sekä lakisääteisiä velvoitteita tai oikeusvaateita varten. Laskutustietueet ja palvelimelle kirjatut laskutustapahtumat eivät riipu tuoteanalytiikan asetuksesta. Stripen omasta tietojenkäsittelystä kerrotaan sen [tietosuojaselosteessa](https://stripe.com/privacy).
+Käytämme näitä tietoja kanssasi tehdyn sopimuksen täyttämiseen, ostosten tarkistamiseen, maksullisen käyttöoikeuden myöntämiseen ja palauttamiseen, laskutuksen hallintaan ja palveluviestien lähettämiseen; säilytämme tietueita myös kirjanpitoa, täsmäytystä sekä lakisääteisiä velvoitteita tai oikeusvaateita varten. Laskutustietueet ja palvelimelle kirjatut laskutustapahtumat eivät riipu tuoteanalytiikan asetuksesta. Stripen omasta tietojenkäsittelystä kerrotaan sen [tietosuojaselosteessa](https://stripe.com/privacy).
 
 Uusissa Stripe Managed Payments -ostoissa Stripe/Link lähettää pakolliset maksukuitit, laskut, hyvitysilmoitukset ja tietyt tilausilmoitukset, myös kokeilujakson aloitusvahvistuksen. Käsittely kuvataan palvelun [Link](https://link.com/privacy) tietosuojakäytännössä.
 
@@ -117,9 +117,9 @@ Kun yhdistät Nibomon ulkoiseen tekoälyasiakkaaseen etä-MCP-palvelun tai Agent
 Käytämme isännöidyssä palvelussa seuraavia palveluntarjoajaluokkia:
 
 - Amazon Web Services (AWS) isännöintiin, Cognito-tunnistautumiseen, Postgresiin, tiedostojen tallennukseen, varmuuskopioihin ja toimintalokeihin;
-- Apple App Storen maksuihin, ostojen tarkistamiseen ja tilausilmoituksiin;
-- Google Google Playn maksuihin, ostojen tarkistamiseen ja tilausilmoituksiin;
-- Stripe/Link verkkotilausten maksuihin, laskutuksen hallintaan, verojen laskemiseen ja maksuilmoituksiin;
+- Apple App Storen maksuihin, ostojen tarkistamiseen ja kertaostoksia ja tilauksia koskeviin ilmoituksiin;
+- Google Google Playn maksuihin, ostojen tarkistamiseen ja kertaostoksia ja tilauksia koskeviin ilmoituksiin;
+- Stripe/Link verkossa tehtyjen tilausten ja kertaostosten maksuihin, laskutuksen hallintaan, verojen laskemiseen ja maksuilmoituksiin;
 - Resend tunnistautumiseen ja laskutukseen liittyvien palveluviestien lähettämiseen;
 - OpenAI valinnaisiin isännöityihin tekoälypyyntöihin;
 - Sentry puhdistettuun virhe- ja diagnostiikkaraportointiin, kun se on käytössä kyseisessä isännöidyssä palvelussa tai sovelluksen käännöksessä;

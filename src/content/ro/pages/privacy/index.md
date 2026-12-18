@@ -4,7 +4,7 @@ description: Politica de confidențialitate a Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: noiembrie 2026
+    lastUpdated: decembrie 2026
 ---
 ## Operatorul și domeniul de aplicare
 
@@ -52,9 +52,9 @@ Folosim aceste înregistrări pentru a verifica achizițiile, pentru a oferi și
 
 ## Achiziții prin Stripe și e-mailuri de facturare
 
-Stripe procesează plățile pentru abonamentele web. Pe paginile de plată și de facturare găzduite de Stripe, acesta colectează adresa de e-mail, numele, adresa de facturare sau locația și detaliile de plată pe care le furnizezi. Schimbăm cu Stripe un identificator opac al contului Nibomo, precum și identificatori ai sesiunilor de plată, ai clienților și ai abonamentelor. Primim înregistrări de facturare și notificări care pot include date de contact și de facturare, sume, monede, informații fiscale, starea perioadei de probă și a abonamentului, informații despre plăți, rambursări și dispute, precum și datele calendaristice relevante. Nu stocăm numerele complete ale cardurilor și nici codurile lor de securitate.
+Stripe procesează plățile online pentru abonamente și achizițiile de stiluri cu plată unică. Pe paginile de plată și de facturare găzduite de Stripe, acesta colectează adresa de e-mail, numele, adresa de facturare sau locația și detaliile de plată pe care le furnizezi. Schimbăm cu Stripe un identificator opac al contului Nibomo, precum și identificatorii sesiunii de plată, ai clientului și, dacă este cazul, ai abonamentului. Pentru achizițiile cu plată unică, folosim identificatorii Stripe pentru produs, preț, plată (PaymentIntent) și debitare ca să verificăm plata și să urmărim rambursările. Primim înregistrări de facturare și notificări care pot include date de contact și de facturare, sume, monede, informații fiscale, starea perioadei de probă și a abonamentului, informații despre plăți, rambursări și dispute, precum și datele calendaristice relevante. Nu stocăm numerele complete ale cardurilor și nici codurile lor de securitate.
 
-Folosim aceste date pentru a executa contractul de abonament, pentru a verifica și a oferi accesul plătit, pentru a gestiona facturarea și pentru a trimite e-mailuri legate de serviciu; de asemenea, păstrăm înregistrări în scopuri contabile și de reconciliere, precum și pentru îndeplinirea obligațiilor legale sau în legătură cu pretenții juridice. Înregistrările de facturare și evenimentele de facturare înregistrate pe server sunt independente de setarea de analiză a produsului. Prelucrarea efectuată de Stripe însuși este descrisă în [Politica de confidențialitate](https://stripe.com/privacy) a acestuia.
+Folosim aceste date pentru a executa contractul încheiat cu tine, pentru a verifica achizițiile, pentru a acorda și a restabili accesul plătit, pentru a gestiona facturarea și pentru a trimite e-mailuri legate de serviciu; de asemenea, păstrăm înregistrări în scopuri contabile și de reconciliere, precum și pentru îndeplinirea obligațiilor legale sau în legătură cu pretenții juridice. Înregistrările de facturare și evenimentele de facturare înregistrate pe server sunt independente de setarea de analiză a produsului. Prelucrarea efectuată de Stripe însuși este descrisă în [Politica de confidențialitate](https://stripe.com/privacy) a acestuia.
 
 Pentru achizițiile noi Stripe Managed Payments, Stripe/Link trimite chitanțele de plată, facturile și notificările de rambursare obligatorii, precum și anumite notificări de abonament, inclusiv confirmarea începerii perioadei de probă. Prelucrarea datelor este descrisă în politica de confidențialitate [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Când conectezi Nibomo la un client AI extern prin serviciul MCP la distanță s
 Folosim următoarele categorii de furnizori de servicii pentru serviciul găzduit:
 
 - Amazon Web Services (AWS) pentru găzduire, autentificarea Cognito, Postgres, stocarea fișierelor, copii de rezervă și jurnale operaționale;
-- Apple pentru plățile din App Store, verificarea achizițiilor și notificările privind abonamentele;
-- Google pentru plățile din Google Play, verificarea achizițiilor și notificările privind abonamentele;
-- Stripe/Link pentru plățile abonamentelor web, gestionarea facturării, calculul taxelor și notificările privind plățile;
+- Apple pentru plățile din App Store, verificarea achizițiilor și notificările privind achizițiile cu plată unică și abonamentele;
+- Google pentru plățile din Google Play, verificarea achizițiilor și notificările privind achizițiile cu plată unică și abonamentele;
+- Stripe/Link pentru plățile online pentru abonamente și achiziții cu plată unică, gestionarea facturării, calculul taxelor și notificările privind plățile;
 - Resend pentru e-mailurile tranzacționale de autentificare și facturare;
 - OpenAI pentru cererile AI găzduite opționale;
 - Sentry pentru raportarea erorilor și a diagnosticelor curățate de date sensibile, atunci când este activat în serviciul găzduit sau în versiunea aplicației respective;

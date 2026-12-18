@@ -4,7 +4,7 @@ description: Dasar privasi Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: November 2026
+    lastUpdated: Disember 2026
 ---
 ## Pengendali dan Skop
 
@@ -52,9 +52,9 @@ Kami menggunakan rekod ini untuk mengesahkan pembelian, memberikan dan memulihka
 
 ## Pembelian Stripe dan E-mel Pengebilan
 
-Stripe memproses pembayaran bagi langganan web. Pada halaman pembayaran dan pengebilan yang dihoskannya, Stripe mengumpulkan alamat e-mel, nama, alamat atau lokasi pengebilan, serta butiran pembayaran yang anda berikan. Kami bertukar rujukan legap kepada akaun Nibomo serta pengecam sesi pembayaran, pelanggan dan langganan dengan Stripe. Kami menerima rekod dan pemberitahuan pengebilan yang boleh merangkumi butiran hubungan dan pengebilan, amaun, mata wang, maklumat cukai, status percubaan dan langganan, maklumat pembayaran, bayaran balik dan pertikaian, serta tarikh yang berkaitan. Kami tidak menyimpan nombor kad penuh atau kod keselamatan kad.
+Stripe memproses bayaran di web untuk langganan dan pembelian gaya secara sekali bayar. Pada halaman pembayaran dan pengebilan yang dihoskannya, Stripe mengumpulkan alamat e-mel, nama, alamat atau lokasi pengebilan, serta butiran pembayaran yang anda berikan. Kami bertukar rujukan akaun Nibomo yang tidak mendedahkan identiti anda secara langsung serta pengecam sesi pembayaran, pelanggan dan langganan, jika ada, dengan Stripe. Untuk pembelian sekali sahaja, kami menggunakan pengecam produk, harga, bayaran (PaymentIntent) dan caj Stripe untuk mengesahkan bayaran dan menjejaki bayaran balik. Kami menerima rekod dan pemberitahuan pengebilan yang boleh merangkumi butiran hubungan dan pengebilan, amaun, mata wang, maklumat cukai, status percubaan dan langganan, maklumat pembayaran, bayaran balik dan pertikaian, serta tarikh yang berkaitan. Kami tidak menyimpan nombor kad penuh atau kod keselamatan kad.
 
-Kami menggunakan data ini untuk melaksanakan kontrak langganan kami, mengesahkan dan memberikan akses berbayar, mengurus pengebilan dan menghantar e-mel perkhidmatan. Kami juga menyimpan rekod untuk perakaunan, rekonsiliasi, serta kewajipan atau tuntutan undang-undang. Rekod pengebilan dan peristiwa pengebilan yang direkodkan oleh pelayan tidak bergantung pada suis analitik produk. Pemprosesan oleh Stripe sendiri dihuraikan dalam [Dasar Privasinya](https://stripe.com/privacy).
+Kami menggunakan data ini untuk memenuhi kontrak kami dengan anda, mengesahkan pembelian, memberikan dan memulihkan akses berbayar, mengurus pengebilan dan menghantar e-mel perkhidmatan. Kami juga menyimpan rekod untuk perakaunan, rekonsiliasi, serta kewajipan atau tuntutan undang-undang. Rekod pengebilan dan peristiwa pengebilan yang direkodkan oleh pelayan tidak bergantung pada suis analitik produk. Pemprosesan oleh Stripe sendiri dihuraikan dalam [Dasar Privasinya](https://stripe.com/privacy).
 
 Bagi pembelian baharu melalui Stripe Managed Payments, Stripe/Link menghantar resit pembayaran, invois, notis bayaran balik dan notis langganan tertentu yang diperlukan, termasuk pengesahan bahawa tempoh percubaan telah bermula. Pemprosesan tersebut dihuraikan dalam dasar privasi [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Apabila anda menyambungkan Nibomo kepada klien AI luaran melalui perkhidmatan MC
 Kami menggunakan penyedia berikut untuk perkhidmatan yang dihoskan.
 
 - Amazon Web Services (AWS) untuk pengehosan, pengesahan Cognito, Postgres, penyimpanan fail, sandaran dan log operasi.
-- Apple untuk pembayaran App Store, pengesahan pembelian dan pemberitahuan langganan.
-- Google untuk pembayaran Google Play, pengesahan pembelian dan pemberitahuan langganan.
-- Stripe/Link untuk pembayaran langganan web, pengurusan pengebilan, pengiraan cukai dan pemberitahuan pembayaran.
+- Apple untuk pembayaran App Store, pengesahan pembelian dan pemberitahuan tentang pembelian sekali sahaja dan langganan.
+- Google untuk pembayaran Google Play, pengesahan pembelian dan pemberitahuan tentang pembelian sekali sahaja dan langganan.
+- Stripe/Link untuk pembayaran di web untuk langganan dan pembelian sekali sahaja, pengurusan pengebilan, pengiraan cukai dan pemberitahuan pembayaran.
 - Resend untuk e-mel transaksi berkaitan pengesahan dan pengebilan.
 - OpenAI untuk permintaan AI pilihan yang dihoskan.
 - Sentry untuk laporan ralat dan diagnostik yang telah dibersihkan, apabila pelaporan itu didayakan dalam perkhidmatan yang dihoskan atau binaan aplikasi yang berkaitan.

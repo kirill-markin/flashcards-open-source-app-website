@@ -4,7 +4,7 @@ description: Terms of service for Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: November 2026
+    lastUpdated: December 2026
 ---
 ## Service and Provider
 
@@ -38,9 +38,17 @@ Hosted AI features are optional and use OpenAI to process request data as descri
 
 When you authorize an external AI client to use the MCP service or Agent API, that client and its model provider process the data you request under their own terms. We are not responsible for an external client's operation or output.
 
+## Styles and Nibomo Premium
+
+You can pay once for permanent access to appearance settings only. These let you change the theme, colors, animations, hints and, on supported devices, the app icon. The purchase does not renew or increase your AI chat message limit. An active Nibomo Premium subscription includes these styles and a higher AI chat message limit.
+
+Buying styles separately does not replace or cancel an existing subscription. Any access you received as a gift stays unchanged. When your subscription ends, you keep the styles you bought separately. If the one-time purchase is refunded in full, you lose only the access granted by that purchase.
+
+To restore an App Store or Google Play purchase, sign in to the store with the same account you used for the purchase. Then choose the option to restore purchases in the Nibomo app. For a web purchase through Stripe, sign in to the Nibomo account you used for the purchase.
+
 ## Stripe Subscriptions
 
-When Stripe checkout is available, Nibomo Premium is offered at a base price of USD 6.99 per month, including applicable taxes. Prices may vary by country or store. Stripe Adaptive Pricing may present a local currency price; Stripe shows the final amount and billing currency before you confirm. Purchasing requires a signed-in account with an email address; guests must link an email first.
+Where Stripe checkout is available, both the monthly price of Nibomo Premium and the one-time price for styles include applicable taxes. Prices may vary by country or store. Stripe Adaptive Pricing may present a local currency price; Stripe shows the final amount and billing currency before you confirm. Purchasing requires a signed-in account with an email address; guests must link an email first.
 
 Eligible Stripe customers receive a seven-day free trial with a payment method required. The trial is available once per Stripe customer; previous Apple or Google trials do not affect eligibility. Unless you cancel before the trial ends, your payment method is charged for the monthly subscription. It then renews automatically each month until canceled. Trial reminders state the monthly price; Stripe shows the final charge in the billing currency.
 

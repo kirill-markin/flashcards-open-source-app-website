@@ -4,7 +4,7 @@ description: Chính sách bảo mật của Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: tháng 11 năm 2026
+    lastUpdated: tháng 12 năm 2026
 ---
 ## Đơn vị vận hành và phạm vi
 
@@ -52,9 +52,9 @@ Chúng tôi sử dụng các hồ sơ này để xác minh giao dịch mua, cung
 
 ## Giao dịch mua qua Stripe và email thanh toán
 
-Stripe xử lý thanh toán cho các gói đăng ký trên web. Trên các trang thanh toán và quản lý thanh toán do Stripe lưu trữ, Stripe thu thập địa chỉ email, tên, địa chỉ/vị trí thanh toán và thông tin thanh toán mà bạn cung cấp. Chúng tôi trao đổi với Stripe một mã tham chiếu tài khoản Nibomo được che giấu cùng các mã định danh phiên thanh toán, khách hàng và gói đăng ký. Chúng tôi nhận hồ sơ thanh toán và thông báo có thể bao gồm thông tin liên hệ và thanh toán, số tiền, đơn vị tiền tệ, thông tin thuế, trạng thái dùng thử và gói đăng ký, thông tin về thanh toán, hoàn tiền và tranh chấp, cùng các ngày liên quan. Chúng tôi không lưu trữ số thẻ đầy đủ hoặc mã bảo mật của thẻ.
+Stripe xử lý các khoản thanh toán trên web cho gói đăng ký và giao dịch mua giao diện một lần. Trên các trang thanh toán và quản lý thanh toán do Stripe lưu trữ, Stripe thu thập địa chỉ email, tên, địa chỉ/vị trí thanh toán và thông tin thanh toán mà bạn cung cấp. Chúng tôi trao đổi với Stripe mã tham chiếu tài khoản Nibomo không trực tiếp tiết lộ danh tính của bạn cùng các mã định danh của phiên thanh toán, khách hàng và gói đăng ký nếu có. Đối với giao dịch mua một lần, chúng tôi dùng mã định danh của Stripe cho sản phẩm, giá, khoản thanh toán (PaymentIntent) và khoản thu để xác minh thanh toán và theo dõi việc hoàn tiền. Chúng tôi nhận hồ sơ thanh toán và thông báo có thể bao gồm thông tin liên hệ và thanh toán, số tiền, đơn vị tiền tệ, thông tin thuế, trạng thái dùng thử và gói đăng ký, thông tin về thanh toán, hoàn tiền và tranh chấp, cùng các ngày liên quan. Chúng tôi không lưu trữ số thẻ đầy đủ hoặc mã bảo mật của thẻ.
 
-Chúng tôi sử dụng dữ liệu này để thực hiện hợp đồng gói đăng ký với bạn, xác minh và cung cấp quyền truy cập trả phí, quản lý thanh toán và gửi email về dịch vụ; chúng tôi cũng lưu giữ hồ sơ để phục vụ kế toán, đối soát và các nghĩa vụ hoặc yêu cầu pháp lý. Hồ sơ thanh toán và các sự kiện thanh toán được ghi nhận trên máy chủ không phụ thuộc vào thiết lập phân tích sản phẩm. Việc xử lý của chính Stripe được mô tả trong [Chính sách bảo mật](https://stripe.com/privacy) của Stripe.
+Chúng tôi sử dụng dữ liệu này để thực hiện hợp đồng với bạn, xác minh giao dịch mua, cấp và khôi phục quyền truy cập trả phí, quản lý thanh toán và gửi email về dịch vụ; chúng tôi cũng lưu giữ hồ sơ để phục vụ kế toán, đối soát và các nghĩa vụ hoặc yêu cầu pháp lý. Hồ sơ thanh toán và các sự kiện thanh toán được ghi nhận trên máy chủ không phụ thuộc vào thiết lập phân tích sản phẩm. Việc xử lý của chính Stripe được mô tả trong [Chính sách bảo mật](https://stripe.com/privacy) của Stripe.
 
 Với giao dịch mua mới qua Stripe Managed Payments, Stripe/Link gửi các biên lai thanh toán, hóa đơn, thông báo hoàn tiền bắt buộc và một số thông báo về gói đăng ký, bao gồm xác nhận bắt đầu dùng thử. Việc xử lý dữ liệu được mô tả trong chính sách quyền riêng tư của [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Khi bạn kết nối Nibomo với một client AI bên ngoài qua dịch vụ M
 Chúng tôi sử dụng các nhóm nhà cung cấp dịch vụ sau cho dịch vụ lưu trữ sẵn:
 
 - Amazon Web Services (AWS) cho lưu trữ máy chủ, xác thực Cognito, Postgres, lưu trữ tệp, sao lưu và nhật ký vận hành;
-- Apple cho thanh toán trên App Store, xác minh giao dịch mua và thông báo về gói đăng ký;
-- Google cho thanh toán trên Google Play, xác minh giao dịch mua và thông báo về gói đăng ký;
-- Stripe/Link cho thanh toán gói đăng ký trên web, quản lý thanh toán, tính thuế và thông báo thanh toán;
+- Apple cho thanh toán trên App Store, xác minh giao dịch mua và thông báo về giao dịch mua một lần và gói đăng ký;
+- Google cho thanh toán trên Google Play, xác minh giao dịch mua và thông báo về giao dịch mua một lần và gói đăng ký;
+- Stripe/Link cho thanh toán trên web cho gói đăng ký và giao dịch mua một lần, quản lý thanh toán, tính thuế và thông báo thanh toán;
 - Resend cho email xác thực và email thanh toán mang tính giao dịch;
 - OpenAI cho các yêu cầu AI tùy chọn trên dịch vụ lưu trữ sẵn;
 - Sentry cho báo cáo lỗi và chẩn đoán đã được làm sạch khi được bật trong dịch vụ lưu trữ sẵn hoặc bản build ứng dụng tương ứng;

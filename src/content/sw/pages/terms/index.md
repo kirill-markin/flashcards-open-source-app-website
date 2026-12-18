@@ -4,7 +4,7 @@ description: Masharti ya huduma ya Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: Novemba 2026
+    lastUpdated: Desemba 2026
 ---
 ## Huduma na mtoa huduma
 
@@ -38,9 +38,17 @@ Vipengele vya AI vilivyopangishwa ni vya hiari na hutumia OpenAI kuchakata data 
 
 Unapoidhinisha kiteja cha nje cha AI kutumia huduma ya MCP au Agent API, kiteja hicho na mtoa huduma wake wa modeli huchakata data unayoiomba chini ya masharti yao wenyewe. Hatuwajibiki kwa uendeshaji au matokeo ya kiteja cha nje.
 
+## Mitindo na Nibomo Premium
+
+Ukilipa mara moja, unapata ufikiaji wa kudumu wa mipangilio ya mwonekano pekee bila kuhitaji kulipia upya. Unaweza kubadilisha mandhari, rangi, uhuishaji, vidokezo na aikoni ya programu ikiwa kifaa chako kinaruhusu. Kikomo cha ujumbe wako wa gumzo la AI hakibadiliki. Usajili wa Nibomo Premium ukiwa hai, unapata mitindo hii na kikomo cha juu zaidi cha ujumbe wa gumzo la AI.
+
+Kununua mitindo kando hakuchukui nafasi ya usajili uliopo wala kuughairi, na hakuathiri haki ya ufikiaji uliyopewa kama zawadi. Usajili wako ukiisha, utaendelea kutumia mitindo uliyonunua kando. Ukirejeshewa fedha zote za ununuzi wa mara moja, utapoteza tu haki ya ufikiaji uliyopata kupitia ununuzi huo.
+
+Ili kurejesha ununuzi wa App Store au Google Play, ingia katika duka husika kwa akaunti uliyotumia kununua, kisha uchague chaguo la kurejesha ununuzi katika programu ya Nibomo. Ikiwa ulilipa kwenye wavuti kupitia Stripe, ingia katika akaunti ya Nibomo uliyotumia kununua.
+
 ## Usajili wa Stripe
 
-Malipo kupitia Stripe yanapopatikana, Nibomo Premium hutolewa kwa bei ya msingi ya USD 6.99 kwa mwezi, ikijumuisha kodi zinazotumika. Bei zinaweza kutofautiana kulingana na nchi au duka. Stripe Adaptive Pricing inaweza kuonyesha bei kwa sarafu ya ndani; Stripe huonyesha kiasi cha mwisho na sarafu ya malipo kabla hujathibitisha. Ili kununua, lazima uwe umeingia kwenye akaunti yenye anwani ya barua pepe; watumiaji wageni lazima kwanza waunganishe barua pepe.
+Malipo kupitia Stripe yanapopatikana, bei ya kila mwezi ya Nibomo Premium na bei ya kununua mitindo kwa malipo ya mara moja zinajumuisha kodi zinazotumika. Bei zinaweza kutofautiana kulingana na nchi au duka. Stripe Adaptive Pricing inaweza kuonyesha bei kwa sarafu ya ndani; Stripe huonyesha kiasi cha mwisho na sarafu ya malipo kabla hujathibitisha. Ili kununua, lazima uwe umeingia kwenye akaunti yenye anwani ya barua pepe; watumiaji wageni lazima kwanza waunganishe barua pepe.
 
 Wateja wa Stripe wanaostahiki hupata kipindi cha majaribio bila malipo cha siku saba, ambacho kinahitaji uweke njia ya malipo. Kipindi cha majaribio kinapatikana mara moja kwa kila mteja wa Stripe; vipindi vya majaribio vya awali vya Apple au Google haviathiri ustahiki. Usipoghairi kabla ya kipindi cha majaribio kuisha, njia yako ya malipo itatozwa kwa usajili wa kila mwezi. Baada ya hapo usajili husasishwa kiotomatiki kila mwezi hadi utakapoghairiwa. Vikumbusho vya kipindi cha majaribio hutaja bei ya kila mwezi; Stripe huonyesha kiasi cha mwisho cha kutozwa kwa sarafu ya malipo.
 

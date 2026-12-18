@@ -4,7 +4,7 @@ description: Polityka prywatności Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: listopad 2026
+    lastUpdated: grudzień 2026
 ---
 ## Operator i zakres
 
@@ -52,9 +52,9 @@ Wykorzystujemy te zapisy do weryfikacji zakupów, zapewniania i przywracania pł
 
 ## Zakupy przez Stripe i e-maile rozliczeniowe
 
-Płatności za subskrypcje internetowe przetwarza Stripe. Na hostowanych przez siebie stronach płatności i rozliczeń Stripe zbiera podane przez Ciebie adres e-mail, imię i nazwisko, adres rozliczeniowy lub lokalizację oraz dane płatnicze. Wymieniamy ze Stripe niejawny identyfikator konta Nibomo oraz identyfikatory sesji płatności, klientów i subskrypcji. Otrzymujemy zapisy rozliczeniowe i powiadomienia, które mogą zawierać dane kontaktowe i rozliczeniowe, kwoty, waluty, informacje podatkowe, status okresu próbnego i subskrypcji, informacje o płatnościach, zwrotach i sporach oraz odpowiednie daty. Nie przechowujemy pełnych numerów kart ani ich kodów zabezpieczających.
+Stripe przetwarza płatności internetowe za subskrypcje i jednorazowe zakupy stylów. Na hostowanych przez siebie stronach płatności i rozliczeń Stripe zbiera podane przez Ciebie adres e-mail, imię i nazwisko, adres rozliczeniowy lub lokalizację oraz dane płatnicze. Wymieniamy ze Stripe niejawny identyfikator konta Nibomo oraz identyfikatory sesji płatności, klienta i ewentualnej subskrypcji. Przy jednorazowym zakupie korzystamy z identyfikatorów produktu, ceny, płatności (PaymentIntent) i obciążenia w Stripe, aby zweryfikować płatność i śledzić zwroty. Otrzymujemy zapisy rozliczeniowe i powiadomienia, które mogą zawierać dane kontaktowe i rozliczeniowe, kwoty, waluty, informacje podatkowe, status okresu próbnego i subskrypcji, informacje o płatnościach, zwrotach i sporach oraz odpowiednie daty. Nie przechowujemy pełnych numerów kart ani ich kodów zabezpieczających.
 
-Wykorzystujemy te dane do wykonania umowy subskrypcji, weryfikacji i zapewniania płatnego dostępu, zarządzania rozliczeniami i wysyłania e-maili serwisowych; przechowujemy też zapisy na potrzeby księgowości i uzgadniania transakcji oraz w związku z obowiązkami prawnymi lub roszczeniami. Zapisy rozliczeniowe i zdarzenia rozliczeniowe rejestrowane na serwerze nie zależą od ustawienia analityki produktowej. Sposób, w jaki Stripe sam przetwarza dane, opisuje jego [Polityka prywatności](https://stripe.com/privacy).
+Wykorzystujemy te dane do wykonania zawartej z Tobą umowy, weryfikacji zakupów, przyznawania i przywracania płatnego dostępu, zarządzania rozliczeniami i wysyłania e-maili serwisowych; przechowujemy też zapisy na potrzeby księgowości i uzgadniania transakcji oraz w związku z obowiązkami prawnymi lub roszczeniami. Zapisy rozliczeniowe i zdarzenia rozliczeniowe rejestrowane na serwerze nie zależą od ustawienia analityki produktowej. Sposób, w jaki Stripe sam przetwarza dane, opisuje jego [Polityka prywatności](https://stripe.com/privacy).
 
 Przy nowych zakupach Stripe Managed Payments Stripe/Link wysyła obowiązkowe potwierdzenia płatności, faktury, powiadomienia o zwrotach i określone powiadomienia o subskrypcji, w tym potwierdzenie rozpoczęcia okresu próbnego. Przetwarzanie danych opisuje polityka prywatności [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Gdy łączysz Nibomo z zewnętrznym klientem AI przez zdalną usługę MCP lub A
 W usłudze hostowanej korzystamy z następujących kategorii usługodawców:
 
 - Amazon Web Services (AWS) do hostingu, uwierzytelniania Cognito, Postgres, przechowywania plików, kopii zapasowych i logów operacyjnych;
-- Apple do płatności w App Store, weryfikacji zakupów i powiadomień o subskrypcjach;
-- Google do płatności w Google Play, weryfikacji zakupów i powiadomień o subskrypcjach;
-- Stripe/Link do płatności za subskrypcje internetowe, zarządzania rozliczeniami, obliczania podatków i powiadomień o płatnościach;
+- Apple do płatności w App Store, weryfikacji zakupów i powiadomień o jednorazowych zakupach i subskrypcjach;
+- Google do płatności w Google Play, weryfikacji zakupów i powiadomień o jednorazowych zakupach i subskrypcjach;
+- Stripe/Link do płatności internetowych za subskrypcje i jednorazowe zakupy, zarządzania rozliczeniami, obliczania podatków i powiadomień o płatnościach;
 - Resend do transakcyjnych e-maili uwierzytelniających i rozliczeniowych;
 - OpenAI do opcjonalnych hostowanych żądań AI;
 - Sentry do oczyszczonych raportów o błędach i diagnostyki, gdy jest włączony w danej usłudze hostowanej lub kompilacji aplikacji;

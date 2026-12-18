@@ -4,7 +4,7 @@ description: Nibomo privaatsuspoliitika.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: detsember 2026
 ---
 ## Haldaja ja kohaldamisala
 
@@ -52,9 +52,9 @@ Kasutame neid kirjeid ostude kontrollimiseks, tasulise juurdepääsu andmiseks j
 
 ## Stripe'i ostud ja arveldusega seotud e-kirjad
 
-Stripe töötleb veebitellimuste makseid. Oma majutatud makse- ja arvelduslehtedel kogub Stripe sinu esitatud e-posti aadressi, nime, arveldusaadressi või asukohta ja makseandmeid. Vahetame Stripe'iga läbipaistmatut Nibomo konto viidet ning makseseansi, kliendi ja tellimuse identifikaatoreid. Saame arvelduskirjeid ja teavitusi, mis võivad sisaldada kontakt- ja arveldusandmeid, summasid, vääringuid, maksuteavet, prooviperioodi ja tellimuse olekut, maksete, tagasimaksete ja vaidlustuste teavet ning asjakohaseid kuupäevi. Me ei salvesta täielikke kaardinumbreid ega kaartide turvakoode.
+Stripe töötleb veebis tehtud tellimuste ja ühekordsete stiiliostude makseid. Oma majutatud makse- ja arvelduslehtedel kogub Stripe sinu esitatud e-posti aadressi, nime, arveldusaadressi või asukohta ja makseandmeid. Vahetame Stripe'iga Nibomo konto viidet, mis ei tuvasta sind otseselt, ning makseseansi, kliendi ja vajaduse korral tellimuse tunnuseid. Ühekordse ostu puhul kasutame Stripe'i toote, hinna, makse (PaymentIntent) ja debiteerimise tunnuseid makse kontrollimiseks ning tagasimaksete jälgimiseks. Saame arvelduskirjeid ja teavitusi, mis võivad sisaldada kontakt- ja arveldusandmeid, summasid, vääringuid, maksuteavet, prooviperioodi ja tellimuse olekut, maksete, tagasimaksete ja vaidlustuste teavet ning asjakohaseid kuupäevi. Me ei salvesta täielikke kaardinumbreid ega kaartide turvakoode.
 
-Kasutame neid andmeid tellimuslepingu täitmiseks, tasulise juurdepääsu kontrollimiseks ja andmiseks, arvelduse haldamiseks ja teenusega seotud e-kirjade saatmiseks; samuti säilitame kirjeid raamatupidamise, tehingute vastavusse viimise ning juriidiliste kohustuste või õigusnõuete jaoks. Arvelduskirjed ja serveris salvestatud arveldussündmused ei sõltu sellest, kas tooteanalüütika on sisse või välja lülitatud. Stripe'i enda andmetöötlust kirjeldatakse Stripe'i [privaatsuspoliitikas](https://stripe.com/privacy).
+Kasutame neid andmeid sinuga sõlmitud lepingu täitmiseks, ostude kontrollimiseks, tasulise juurdepääsu andmiseks ja taastamiseks, arvelduse haldamiseks ja teenusega seotud e-kirjade saatmiseks; samuti säilitame kirjeid raamatupidamise, tehingute vastavusse viimise ning juriidiliste kohustuste või õigusnõuete jaoks. Arvelduskirjed ja serveris salvestatud arveldussündmused ei sõltu sellest, kas tooteanalüütika on sisse või välja lülitatud. Stripe'i enda andmetöötlust kirjeldatakse Stripe'i [privaatsuspoliitikas](https://stripe.com/privacy).
 
 Uute Stripe Managed Paymentsi ostude korral saadab Stripe/Link kohustuslikud maksekviitungid, arved, tagasimakseteated ja teatud tellimusteated, sealhulgas prooviperioodi alguse kinnituse. Andmetöötlust kirjeldab [Link](https://link.com/privacy)i privaatsuspoliitika.
 
@@ -117,9 +117,9 @@ Kui ühendad Nibomo välise AI-kliendiga kaug-MCP-teenuse või Agent API kaudu, 
 Kasutame majutatud teenuse jaoks järgmisi teenusepakkujate kategooriaid:
 
 - Amazon Web Services (AWS) majutuseks, Cognito autentimiseks, Postgresiks, failide salvestamiseks, varukoopiateks ja tegevuslogideks;
-- Apple App Store'i maksete, ostude kontrollimise ja tellimuste teavituste jaoks;
-- Google Google Play maksete, ostude kontrollimise ja tellimuste teavituste jaoks;
-- Stripe/Link veebitellimuste maksete, arvelduse haldamise, maksude arvutamise ja makseteavituste jaoks;
+- Apple App Store'i maksete, ostude kontrollimise ja ühekordsete ostude ja tellimustega seotud teavituste jaoks;
+- Google Google Play maksete, ostude kontrollimise ja ühekordsete ostude ja tellimustega seotud teavituste jaoks;
+- Stripe/Link veebis tehtud tellimuste ja ühekordsete ostude maksete, arvelduse haldamise, maksude arvutamise ja makseteavituste jaoks;
 - Resend autentimise ja arveldusega seotud teenuskirjade saatmiseks;
 - OpenAI valikuliste majutatud AI päringute jaoks;
 - Sentry puhastatud vea- ja diagnostikaaruannete jaoks, kui see on asjakohases majutatud teenuses või rakenduse järgus lubatud;

@@ -4,7 +4,7 @@ description: Privacybeleid van Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Exploitant en reikwijdte
 
@@ -52,9 +52,9 @@ We gebruiken deze gegevens om aankopen te verifiëren, betaalde toegang te biede
 
 ## Aankopen via Stripe en factureringsmails
 
-Stripe verwerkt de betalingen voor webabonnementen. Op zijn gehoste afreken- en factureringspagina's verzamelt Stripe het e-mailadres, de naam, het factuuradres of de factuurlocatie en de betaalgegevens die je opgeeft. We wisselen met Stripe een ondoorzichtige verwijzing naar het Nibomo-account uit, evenals identificaties van de afrekensessie, de klant en het abonnement. We ontvangen factureringsgegevens en meldingen die contact- en factureringsgegevens, bedragen, valuta's, belastinginformatie, de status van proefperiodes en abonnementen, informatie over betalingen, terugbetalingen en geschillen, en relevante datums kunnen bevatten. We slaan geen volledige kaartnummers of beveiligingscodes van kaarten op.
+Stripe verwerkt online betalingen voor abonnementen en eenmalige aankopen van stijlen. Op zijn gehoste afreken- en factureringspagina's verzamelt Stripe het e-mailadres, de naam, het factuuradres of de factuurlocatie en de betaalgegevens die je opgeeft. We wisselen met Stripe een niet direct herleidbare verwijzing naar het Nibomo-account uit, samen met de identificatiecodes van de afrekensessie, de klant en het eventuele abonnement. Bij een eenmalige aankoop gebruiken we de Stripe-identificatiecodes van het product, de prijs, de betaling (PaymentIntent) en de afschrijving om de betaling te controleren en terugbetalingen te volgen. We ontvangen factureringsgegevens en meldingen die contact- en factureringsgegevens, bedragen, valuta's, belastinginformatie, de status van proefperiodes en abonnementen, informatie over betalingen, terugbetalingen en geschillen, en relevante datums kunnen bevatten. We slaan geen volledige kaartnummers of beveiligingscodes van kaarten op.
 
-We gebruiken deze gegevens om onze abonnementsovereenkomst uit te voeren, betaalde toegang te verifiëren en te bieden, de facturering te beheren en service-e-mails te versturen; we bewaren ook gegevens voor de boekhouding, afstemming en wettelijke verplichtingen of rechtsvorderingen. Factureringsgegevens en factureringsgebeurtenissen die op de server worden vastgelegd, staan los van de instelling voor productanalyse. De eigen verwerking door Stripe staat beschreven in het [privacybeleid](https://stripe.com/privacy) van Stripe.
+We gebruiken deze gegevens om onze overeenkomst met je uit te voeren, aankopen te controleren, betaalde toegang te verlenen en te herstellen, de facturering te beheren en service-e-mails te versturen; we bewaren ook gegevens voor de boekhouding, afstemming en wettelijke verplichtingen of rechtsvorderingen. Factureringsgegevens en factureringsgebeurtenissen die op de server worden vastgelegd, staan los van de instelling voor productanalyse. De eigen verwerking door Stripe staat beschreven in het [privacybeleid](https://stripe.com/privacy) van Stripe.
 
 Bij nieuwe Stripe Managed Payments-aankopen verstuurt Stripe/Link verplichte betalingsbewijzen, facturen, terugbetalingsmeldingen en bepaalde abonnementsmeldingen, waaronder de bevestiging van de start van de proefperiode. De verwerking wordt beschreven in het privacybeleid van [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Wanneer je Nibomo via de externe MCP-dienst of de Agent API verbindt met een ext
 We gebruiken de volgende categorieën dienstverleners voor de gehoste dienst:
 
 - Amazon Web Services (AWS) voor hosting, authenticatie via Cognito, Postgres, bestandsopslag, back-ups en operationele logs;
-- Apple voor betalingen in de App Store, verificatie van aankopen en meldingen over abonnementen;
-- Google voor betalingen in Google Play, verificatie van aankopen en meldingen over abonnementen;
-- Stripe/Link voor betalingen van webabonnementen, factureringsbeheer, belastingberekening en meldingen over betalingen;
+- Apple voor betalingen in de App Store, verificatie van aankopen en meldingen over eenmalige aankopen en abonnementen;
+- Google voor betalingen in Google Play, verificatie van aankopen en meldingen over eenmalige aankopen en abonnementen;
+- Stripe/Link voor online betalingen voor abonnementen en eenmalige aankopen, factureringsbeheer, belastingberekening en meldingen over betalingen;
 - Resend voor transactionele authenticatie- en factureringsmails;
 - OpenAI voor optionele gehoste AI-verzoeken;
 - Sentry voor opgeschoonde fout- en diagnostische rapportage wanneer dat is ingeschakeld in de betreffende gehoste dienst of app-build;
