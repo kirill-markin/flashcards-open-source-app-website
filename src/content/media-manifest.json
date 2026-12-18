@@ -4893,6 +4893,21 @@
     "bytes": 2435181
   },
   {
+    "publicPath": "/blog/ion-proton-neutron-electron-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c4de7c5361b8177d35d21f1eeba4fbf9975b0642213ebb1ac6316bd8a3f453de.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c4de7c5361b8177d35d21f1eeba4fbf9975b0642213ebb1ac6316bd8a3f453de",
+    "bytes": 137484,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/68029507a5c8cc81113aebdb1a353c279e59dd6f910a76119174798ca348f3e2.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "68029507a5c8cc81113aebdb1a353c279e59dd6f910a76119174798ca348f3e2",
+      "bytes": 2126304
+    }
+  },
+  {
     "publicPath": "/blog/ipv4-subnetting-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c9138e91475e925e3e75247c7ab7d919fa92f1b6db323cfe61fa3ebb31b052e2.png",
     "width": 1672,
