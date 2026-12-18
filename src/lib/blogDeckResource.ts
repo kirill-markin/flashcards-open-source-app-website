@@ -441,6 +441,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "how-to-use-flashcards-for-the-fe-exam": { en: "fe-exam-engineering-equations-units-flashcards" },
   "solos-e-subleito-pavimentacao-exercicios": { pt: "solos-e-subleito-pavimentacao-flashcards" },
   "massa-especifica-teor-de-umidade-solos-exercicios": { pt: "massa-especifica-umidade-solos-flashcards" },
+  "indice-vazios-porosidade-saturacao-solo-exercicios": { pt: "indice-vazios-porosidade-saturacao-solo-flashcards" },
   "engineering-materials-flashcards": { en: "engineering-materials-properties-processing" },
   "curva-granulometrica-solos-porcentagem-passante-exercicios": { pt: "granulometria-solos-porcentagem-passante-flashcards" },
   "toefl-flashcards": { en: "toefl-ibt-task-strategy-flashcards" },
