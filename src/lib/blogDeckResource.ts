@@ -88,6 +88,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     ru: "dutch-home-work-family-vocabulary-ru",
   },
   "dutch-everyday-object-words-practice": { en: "dutch-everyday-objects-english-speakers" },
+  "dutch-separable-verbs-household-russian-practice": { ru: "dutch-separable-household-verbs-russian-speakers" },
   "gmdss-goc-flashcards": { en: "gmdss-goc-radio-concepts" },
   "gmdss-goc-hf-distress-channels": { en: "gmdss-goc-hf-distress-channels" },
   "english-sentence-rewrite-practice": { ru: "english-sentence-rewrites-russian-speakers" },
