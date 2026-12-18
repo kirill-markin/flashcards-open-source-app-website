@@ -8136,6 +8136,21 @@
     }
   },
   {
+    "publicPath": "/blog/turkish-numbers-polish-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/89f8225ae74684053c37a798c0ec7c02152daea625c2d297dfe65b7db3065683.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "89f8225ae74684053c37a798c0ec7c02152daea625c2d297dfe65b7db3065683",
+    "bytes": 156848,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/e7e5c6f72000c4f14aaa4d95d0f28a9b9aaa09d071e6493f1c68133c5b57d598.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e7e5c6f72000c4f14aaa4d95d0f28a9b9aaa09d071e6493f1c68133c5b57d598",
+      "bytes": 2317525
+    }
+  },
+  {
     "publicPath": "/blog/type-i-vs-type-ii-errors.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ad94908b941e658dee47323d3dac13a7312e0785c4f93304a9c743a421495bb7.png",
     "width": 1672,

@@ -100,6 +100,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "english-vocabulary-polish-speakers": { pl: "english-everyday-vocabulary-polish-speakers" },
   "turkish-greetings-polish-practice": { pl: "turkish-greetings-polish-speakers" },
+  "turkish-numbers-polish-practice": { pl: "turkish-numbers-1-100-polish-speakers" },
   "phrasal-verbs-contexto-ejercicios-espanol": {
     es: "english-phrasal-verbs-context-spanish-speakers",
   },
