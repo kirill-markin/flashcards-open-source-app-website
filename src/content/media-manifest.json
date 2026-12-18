@@ -7539,6 +7539,21 @@
     }
   },
   {
+    "publicPath": "/blog/spanish-restaurant-requests-german-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d19a19e917fcdd1b7bf6633ae4473e23f40822821ad1c73c9a30697166a50529.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "d19a19e917fcdd1b7bf6633ae4473e23f40822821ad1c73c9a30697166a50529",
+    "bytes": 140144,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4b3e105879a20debb6ee9fb249ad654bef4d035271202e33ce4a22573407e479.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4b3e105879a20debb6ee9fb249ad654bef4d035271202e33ce4a22573407e479",
+      "bytes": 2229661
+    }
+  },
+  {
     "publicPath": "/blog/spanish-verb-forms-french-speakers.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/43c16c82350e7704a521256dc3090619e5ce480a3df2e52864c94dac2c992ef9.webp",
     "width": 1536,
