@@ -5061,6 +5061,21 @@
     }
   },
   {
+    "publicPath": "/blog/japanese-question-words-russian-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/726d1d485caf51fe535bdbeeb3215b177dfd457472dea0a1d7368e9bf6374806.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "726d1d485caf51fe535bdbeeb3215b177dfd457472dea0a1d7368e9bf6374806",
+    "bytes": 153928,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/57a4f2474892bf208afd207afcb9077d6ed194f76de4adbc1bf7e24a31386ab6.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "57a4f2474892bf208afd207afcb9077d6ed194f76de4adbc1bf7e24a31386ab6",
+      "bytes": 2358429
+    }
+  },
+  {
     "publicPath": "/blog/japanese-small-tsu.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/472313ea9f506771725a396c460575aab9c4afccaa09c1add17e65c6a45bd562.webp",
     "width": 1672,
