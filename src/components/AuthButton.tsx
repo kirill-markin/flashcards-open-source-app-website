@@ -9,20 +9,24 @@ import {
 import type { AppLocale } from "@/lib/i18n";
 import styles from "./AuthButton.module.css";
 
-interface AuthButtonProps {
+type AuthButtonProps = {
   readonly locale: AppLocale;
-  readonly placement: AppEntryPlacement;
   readonly label: string;
-  readonly pricingCountry?: string;
-}
+  readonly describedBy?: string;
+} & (
+  | { readonly placement: "pricing_styles"; readonly offer: "styles"; readonly pricingCountry: string }
+  | { readonly placement: Exclude<AppEntryPlacement, "pricing_styles">; readonly offer?: never; readonly pricingCountry?: string }
+);
 
 export const AuthButton: React.FC<AuthButtonProps> = ({
   locale,
   placement,
   label,
+  describedBy,
+  offer,
   pricingCountry,
 }) => {
-  const href = getAppUrl("/", locale, pricingCountry);
+  const href = getAppUrl(offer === "styles" ? "/settings/subscription?offer=styles" : "/", locale, pricingCountry);
   const handleOpenAppClick = (): void => {
     trackAppEntryClick("open_app", locale, placement, href);
   };
@@ -30,6 +34,7 @@ export const AuthButton: React.FC<AuthButtonProps> = ({
   return (
     <a
       href={href}
+      aria-describedby={describedBy}
       className={styles.appButton}
       {...getSiteAppEntryImpressionAttributes("web_app", placement)}
       onClick={handleOpenAppClick}

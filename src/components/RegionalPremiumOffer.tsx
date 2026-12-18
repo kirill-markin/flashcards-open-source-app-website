@@ -3,14 +3,14 @@
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { AuthButton } from "./AuthButton";
 import type { AppLocale } from "@/lib/i18n";
+import { getIntlLocale } from "@/lib/localeConfig";
 import type { PricingExperienceCopy } from "@/lib/pricingExperienceCopy";
-import { fetchRegionalOffer, readPricingCountry, rememberPricingCountry, type PublicRegionalOffer } from "@/lib/regionalPricing";
+import { fetchRegionalOffer, readPricingCountry, rememberPricingCountry, type PublicRegionalOffer, type RegionalProduct } from "@/lib/regionalPricing";
 import styles from "./PricingCards.module.css";
 
-export function RegionalPremiumOffer({ locale, copy, standardPrice, actionLabel, closeLabel, children }: {
+export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, children }: {
   readonly locale: AppLocale;
   readonly copy: PricingExperienceCopy;
-  readonly standardPrice: string;
   readonly actionLabel: string;
   readonly closeLabel: string;
   readonly children: ReactNode;
@@ -25,6 +25,8 @@ export function RegionalPremiumOffer({ locale, copy, standardPrice, actionLabel,
   const countryDialog = useRef<HTMLDialogElement>(null);
   const countryTrigger = useRef<HTMLButtonElement>(null);
   const countryDialogId = useId();
+  const premiumDetailsId = useId();
+  const stylesDetailsId = useId();
 
   const load = useCallback((selected: string | null): void => {
     request.current?.abort();
@@ -65,7 +67,7 @@ export function RegionalPremiumOffer({ locale, copy, standardPrice, actionLabel,
 
   const startLoad = (selected: string | null): void => {
     setStatus("loading");
-    setResult(null);
+    if (selected !== country) setResult(null);
     void load(selected);
   };
   const selectCountry = (selected: string): void => {
@@ -83,27 +85,47 @@ export function RegionalPremiumOffer({ locale, copy, standardPrice, actionLabel,
   const names = new Intl.DisplayNames([locale], { type: "region" });
   const countries = codes.map(code => ({ code, name: names.of(code) ?? code })).sort((a, b) => a.name.localeCompare(b.name, locale));
   const countryName = country === null ? "" : names.of(country) ?? country;
-  const offer = result?.state === "offer" ? result.offer : null;
-  const amount = offer === null ? null : new Intl.NumberFormat(locale, { style: "currency", currency: offer.basePrice.currency }).format(offer.basePrice.unitAmount / 100);
+  const premium = result?.offer?.premium;
+  const stylesOffer = result?.offer?.styles;
+  const stylesCopy = copy.styles;
+  const formatPrice = ({ price }: RegionalProduct): string =>
+    new Intl.NumberFormat(getIntlLocale(locale), { style: "currency", currency: price.currency }).format(price.unitAmount / 100);
+  const renderPriceStatus = (product: RegionalProduct | null | undefined, retryId: string): ReactNode => {
+    if (product === null || product === undefined) {
+      if (status === "loading") return <p role="status">{loading}</p>;
+      if (result?.state === "needs_country") return <p>{chooseCountry}</p>;
+      return <p role="alert">{error} <button type="button" className={styles.retry} onClick={() => startLoad(country)} data-testid={retryId}>{retry}</button></p>;
+    }
+    if (product.salesAvailable) return null;
+    return <p>{product.salesUnavailableReason === "country_unavailable" ? countryUnavailable : purchasesDisabled}</p>;
+  };
 
   return <>
     <div className={styles.regionalPrice} data-regional-pricing-state={status}>
-      <p className={styles.standardPrice}>{standardPrice}</p>
-      <div aria-live="polite" aria-atomic="true">
-        {status === "loading" && <p role="status">{loading}</p>}
-        {status === "error" && <p role="alert">{error} <button type="button" onClick={() => startLoad(country)} data-testid="regional-price-retry">{retry}</button></p>}
-        {status === "ready" && offer === null && <p>{chooseCountry}</p>}
-        {offer !== null && <>
-          <p className={styles.price}><strong><bdi>{amount}</bdi></strong><span>{copy.period}</span></p>
-          {!offer.salesAvailable && <p>{offer.salesUnavailableReason === "country_unavailable" ? countryUnavailable : purchasesDisabled}</p>}
-          <p>{checkoutNote}</p>
-        </>}
+      <div id={premiumDetailsId} aria-live="polite" aria-atomic="true">
+        {premium && <p className={styles.price}><strong><bdi>{formatPrice(premium)}</bdi></strong><span>{copy.period}</span></p>}
+        {renderPriceStatus(premium, "regional-price-retry")}
+        {premium?.salesAvailable && <p>{checkoutNote}</p>}
       </div>
       {storageError && <p role="status">{storageUnavailable}</p>}
     </div>
     {children}
     <div className={styles.action}>
-      <AuthButton locale={locale} placement="pricing" label={actionLabel} pricingCountry={country ?? undefined} />
+      {premium?.salesAvailable && country !== null
+        ? <AuthButton locale={locale} placement="pricing_premium" label={actionLabel} pricingCountry={country} describedBy={premiumDetailsId} />
+        : <button type="button" className={styles.disabledAction} disabled>{actionLabel}</button>}
+      {stylesOffer !== undefined && stylesCopy?.actionLabel?.trim() && stylesCopy.description?.trim() && (
+        <div className={styles.stylesOffer} aria-live="polite" aria-atomic="true" data-testid="regional-styles-offer">
+          {stylesOffer?.salesAvailable && country !== null
+            ? <AuthButton locale={locale} placement="pricing_styles" offer="styles" pricingCountry={country} label={stylesCopy.actionLabel} describedBy={stylesDetailsId} />
+            : <strong>{stylesCopy.actionLabel}</strong>}
+          <p id={stylesDetailsId}>
+            {stylesOffer && <><bdi>{formatPrice(stylesOffer)}</bdi>{" · "}</>}
+            {stylesCopy.description}
+          </p>
+          {renderPriceStatus(stylesOffer, "regional-styles-retry")}
+        </div>
+      )}
       <p className={styles.countryCorrection}>
         {country !== null && <><span>{pricesFor.replace("{country}", countryName)}</span><span aria-hidden="true"> · </span></>}
         <button ref={countryTrigger} className={styles.countryChange} type="button" aria-haspopup="dialog" aria-controls={countryDialogId} disabled={codes.length === 0} onClick={() => countryDialog.current?.showModal()} data-testid="regional-price-change-country">

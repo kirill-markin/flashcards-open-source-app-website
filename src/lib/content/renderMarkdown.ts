@@ -224,7 +224,8 @@ function renderPricingTiersSection(
   const copy = getPricingExperienceCopy(locale);
   lines.push(`## ${copy.heading.map(formatHeadingText).join(" ")}`, "");
   getPricingCards(section, locale).forEach(card => {
-    lines.push(`### ${formatHeadingText(card.tier.name)} — ${card.amount}${card.period === null ? "" : ` ${card.period}`}`, "");
+    const price = card.amount === null ? "" : ` — ${card.amount}`;
+    lines.push(`### ${formatHeadingText(card.tier.name)}${price}`, "");
     lines.push(card.description, "");
     card.features.forEach(feature => lines.push(`- ${feature}`));
     const href = card.tier.type === "auth_tier"

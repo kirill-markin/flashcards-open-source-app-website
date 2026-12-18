@@ -18,14 +18,14 @@ function PlanCard({ card, locale }: { readonly card: PricingCard; readonly local
         <h2>{formatHeadingText(card.tier.name)}</h2>
         <span className={premium ? styles.badge : styles.smallLabel}>{card.label}</span>
       </div>
-      {premium ? <RegionalPremiumOffer locale={locale} copy={getPricingExperienceCopy(locale)} standardPrice={card.tier.price} actionLabel={card.actionLabel} closeLabel={getUiCopy(locale).analyticsConsentWithdrawal.close}>
-        <p className={styles.planDescription}>{getPricingExperienceCopy(locale).descriptions[1]}</p>
-      </RegionalPremiumOffer> : <>
-        <p className={styles.price}><strong><bdi>{card.amount}</bdi></strong>{card.period !== null && <span>{card.period}</span>}</p>
+      {premium ? <RegionalPremiumOffer locale={locale} copy={getPricingExperienceCopy(locale)} actionLabel={card.actionLabel} closeLabel={getUiCopy(locale).analyticsConsentWithdrawal.close}>
         <p className={styles.planDescription}>{card.description}</p>
-        <div className={`${styles.action} ${premium ? "" : styles.subtleAction}`}>
+      </RegionalPremiumOffer> : <>
+        <p className={styles.price}><strong><bdi>{card.amount}</bdi></strong></p>
+        <p className={styles.planDescription}>{card.description}</p>
+        <div className={`${styles.action} ${styles.subtleAction}`}>
           {card.tier.type === "auth_tier" ? (
-            <AuthButton locale={locale} placement="pricing" label={card.actionLabel} />
+            <AuthButton locale={locale} placement="pricing_free" label={card.actionLabel} />
           ) : (
             <TrackedSelfHostCtaLink locale={locale} className={styles.repositoryButton} href={card.tier.cta.href} label={card.actionLabel} />
           )}

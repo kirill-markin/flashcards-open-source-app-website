@@ -63,34 +63,6 @@ export interface FreeOfferStructuredData {
   readonly url: string;
 }
 
-export interface MonthlyPriceSpecificationStructuredData {
-  readonly "@type": "UnitPriceSpecification";
-  readonly billingDuration: "P1M";
-  readonly price: "6.99";
-  readonly priceCurrency: "USD";
-  readonly valueAddedTaxIncluded: true;
-}
-
-export interface PremiumOfferStructuredData {
-  readonly "@type": "Offer";
-  readonly name: "Premium — standard web price";
-  readonly description: string;
-  readonly price: "6.99";
-  readonly priceCurrency: "USD";
-  readonly priceSpecification: MonthlyPriceSpecificationStructuredData;
-  readonly url: string;
-}
-
-export type ProductOfferStructuredData =
-  | FreeOfferStructuredData
-  | PremiumOfferStructuredData;
-
-/**
- * Every offer must match prices visible on the page that carries it: only the
- * pricing page shows the Premium price.
- */
-export type ProductOfferNames = readonly ["Free"] | readonly ["Free", "Premium"];
-
 export interface WebSiteStructuredData {
   readonly "@id": typeof STRUCTURED_DATA_ENTITY_IDS.website;
   readonly "@type": "WebSite";
@@ -119,7 +91,7 @@ export interface SoftwareApplicationStructuredData {
   readonly isAccessibleForFree: true;
   readonly license: "https://opensource.org/licenses/MIT";
   readonly name: typeof SITE_NAME;
-  readonly offers: readonly ProductOfferStructuredData[];
+  readonly offers: readonly [FreeOfferStructuredData];
   readonly operatingSystem: "Web, iOS, Android";
   readonly publisher: StructuredDataEntityReference;
   readonly sameAs: readonly [
@@ -165,7 +137,6 @@ export interface ProductJsonLdGraph {
 export interface CreateProductJsonLdGraphParams {
   readonly description: string;
   readonly locale: AppLocale;
-  readonly offerNames: ProductOfferNames;
 }
 
 export const CREATOR_REFERENCE: StructuredDataEntityReference = {
@@ -217,38 +188,6 @@ function createWebsiteStructuredData(
   };
 }
 
-function createOfferStructuredData(
-  name: ProductOfferNames[number],
-  pricingPageUrl: string
-): ProductOfferStructuredData {
-  switch (name) {
-    case "Free":
-      return {
-        "@type": "Offer",
-        name: "Free",
-        price: "0",
-        priceCurrency: "USD",
-        url: pricingPageUrl,
-      };
-    case "Premium":
-      return {
-        "@type": "Offer",
-        name: "Premium — standard web price",
-        description: "Standard web price of USD 6.99 per month, including taxes. Regional and store offers may differ; the final price is shown before purchase.",
-        price: "6.99",
-        priceCurrency: "USD",
-        priceSpecification: {
-          "@type": "UnitPriceSpecification",
-          price: "6.99",
-          priceCurrency: "USD",
-          billingDuration: "P1M",
-          valueAddedTaxIncluded: true,
-        },
-        url: pricingPageUrl,
-      };
-  }
-}
-
 function createSoftwareApplicationStructuredData(
   params: CreateProductJsonLdGraphParams
 ): SoftwareApplicationStructuredData {
@@ -263,7 +202,13 @@ function createSoftwareApplicationStructuredData(
     operatingSystem: "Web, iOS, Android",
     license: "https://opensource.org/licenses/MIT",
     isAccessibleForFree: true,
-    offers: params.offerNames.map((name) => createOfferStructuredData(name, pricingPageUrl)),
+    offers: [{
+      "@type": "Offer",
+      name: "Free",
+      price: "0",
+      priceCurrency: "USD",
+      url: pricingPageUrl,
+    }],
     image: FLASHCARDS_LOGO_URL,
     creator: CREATOR_REFERENCE,
     publisher: PUBLISHER_REFERENCE,

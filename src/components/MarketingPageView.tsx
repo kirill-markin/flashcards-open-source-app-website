@@ -20,10 +20,7 @@ import {
   type StoreQrCodes,
 } from "@/lib/storeQrCodes";
 import { getLocalizedPathname, type AppLocale } from "@/lib/i18n";
-import {
-  createProductJsonLdGraph,
-  type ProductOfferNames,
-} from "@/lib/seo/structuredData";
+import { createProductJsonLdGraph } from "@/lib/seo/structuredData";
 import { getUiCopy } from "@/lib/uiCopy";
 import homeStyles from "./HomeLanding.module.css";
 import legalStyles from "@/app/privacy/page.module.css";
@@ -63,16 +60,12 @@ function renderMarketingBreadcrumbStructuredData(
   );
 }
 
-function renderProductStructuredData(
-  locale: AppLocale,
-  offerNames: ProductOfferNames
-): React.JSX.Element {
+function renderProductStructuredData(locale: AppLocale): React.JSX.Element {
   return (
     <StructuredDataScript
       value={createProductJsonLdGraph({
         description: readPageContent("home", locale).description,
         locale,
-        offerNames,
       })}
     />
   );
@@ -156,7 +149,7 @@ export async function MarketingPageView({
 
   switch (slug) {
     case "home":
-      productStructuredData = renderProductStructuredData(locale, ["Free"]);
+      productStructuredData = renderProductStructuredData(locale);
       page = renderHomePage(
         locale,
         getSectionByType(pageContent.sections, "hero"),
@@ -166,7 +159,7 @@ export async function MarketingPageView({
       );
       break;
     case "pricing":
-      productStructuredData = renderProductStructuredData(locale, ["Free", "Premium"]);
+      productStructuredData = renderProductStructuredData(locale);
       page = <PricingCards
         locale={locale}
         section={getSectionByType(pageContent.sections, "pricing_tiers")}

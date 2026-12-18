@@ -9,6 +9,10 @@ export interface PricingExperienceCopy {
   readonly ownAws: string;
   readonly importExport: string;
   readonly period: string;
+  readonly styles?: {
+    readonly actionLabel: string;
+    readonly description: string;
+  };
   readonly regional: readonly [pricesFor: string, changeCountry: string, chooseCountry: string, loading: string, error: string, retry: string, checkoutNote: string, purchasesDisabled: string, countryUnavailable: string, storageUnavailable: string];
 }
 

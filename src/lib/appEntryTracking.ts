@@ -31,7 +31,9 @@ export const APP_ENTRY_PLACEMENTS = [
   "home_walkthrough",
   "home_review_cta",
   "footer",
-  "pricing",
+  "pricing_free",
+  "pricing_premium",
+  "pricing_styles",
   "features_end",
   "activity_end",
 ] as const;
