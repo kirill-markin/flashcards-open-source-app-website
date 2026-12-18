@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratis para empezar. Premium para más IA.",
   description:
-    "Premium — Precio web estándar: 6,99 USD /mes. El precio web estándar incluye impuestos. Las ofertas regionales y de las tiendas pueden variar; el precio final se muestra antes de comprar.",
+    "Premium mensual incluye estilos y hasta 1000 mensajes de IA. Si se venden aparte, un pago único te da los estilos para siempre sin subir el límite. En la app tienes 3 mensajes al mes (UTC) como invitado y 7 en total al iniciar sesión.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratis para empezar. Premium para más IA.",
       intro:
-        "Empieza en la aplicación alojada gratis y sin tarjeta de crédito, añade Premium para más chat con IA o autoaloja gratis la pila de código abierto en tu propia infraestructura de AWS.",
+        "Repasa y sincroniza gratis sin tarjeta de crédito. Elige la suscripción mensual a Premium o compra solo los estilos si se ofrece esa opción. Si alojas Nibomo en tu cuenta de AWS, pagas los servicios de AWS y de IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Gratis",
           highlighted: true,
           bullets: [
-            "50 mensajes de chat con IA al mes",
+            "En la app, los 3 mensajes de IA al mes (UTC) como invitado cuentan para el total de 7 al iniciar sesión. Los invitados en la web tienen una prueba aparte.",
             "Usa tu propia clave de la API de OpenAI; su uso no cuenta para el límite mensual",
             "Sincronización incluida entre web, iOS y Android",
             "Sin cuotas por plan para tarjetas, archivos o almacenamiento total; se aplican los límites técnicos normales por archivo y operación",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Precio web estándar: 6,99 USD /mes",
+          price: "Suscripción mensual",
           highlighted: false,
           bullets: [
-            "Prueba gratuita de 7 días para nuevos suscriptores que cumplan los requisitos; requiere un método de pago",
-            "1000 mensajes de chat con IA al mes",
-            "Colores de acento personalizados",
+            "Los nuevos suscriptores de Premium que cumplan los requisitos pueden probarlo gratis 7 días. Se requiere un método de pago",
+            "Hasta 1000 mensajes de chat con IA al mes",
+            "Temas, colores, animaciones y pistas",
             "Todo lo del plan Gratis",
             "Una sola suscripción para tu cuenta en web, iOS y Android",
             "El precio web estándar incluye impuestos. Las ofertas regionales y de las tiendas pueden variar; el precio final se muestra antes de comprar.",
             "Se renueva cada mes; cancela cuando quieras y conserva el acceso hasta el final del período",
           ],
           cta: {
-            label: "Empezar la prueba gratuita de 7 días",
+            label: "Abrir app",
             href: "https://app.nibomo.com",
           },
         },

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Kostenlos starten. Premium für mehr KI.",
   description:
-    "Premium — Standardpreis im Web: 6,99 USD /Monat. Der Standardpreis im Web enthält Steuern. Regionale Angebote und Store-Angebote können abweichen; der endgültige Preis wird vor dem Kauf angezeigt.",
+    "Das Premium-Monatsabo bietet Designs und bis zu 1.000 KI-Nachrichten. Der Einmalkauf, sofern verfügbar, gibt dir die Designs dauerhaft, ohne dein aktuelles KI-Limit zu erhöhen. Pro Monat (UTC) hast du als App-Gast 3 Nachrichten, angemeldet insgesamt 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Kostenlos starten. Premium für mehr KI.",
       intro:
-        "Starte kostenlos und ohne Kreditkarte mit der gehosteten App, buche Premium für mehr KI-Chat dazu oder hoste den Open-Source-Stack kostenlos selbst in deiner eigenen AWS-Infrastruktur.",
+        "Lerne und synchronisiere kostenlos ohne Kreditkarte. Wähle das Premium-Monatsabo oder, falls verfügbar, den Einzelkauf der Designs. Beim Selbsthosting trägst du die Kosten für AWS und KI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Kostenlos",
           highlighted: true,
           bullets: [
-            "50 KI-Chatnachrichten pro Monat",
+            "Die 3 KI-Nachrichten pro Monat (UTC) als App-Gast zählen zu den 7 nach der Anmeldung. Für Gäste im Browser gibt es eine eigene Testphase.",
             "Nutze deinen eigenen OpenAI-API-Schlüssel; diese Nutzung zählt nicht zum monatlichen Limit",
             "Synchronisierung zwischen Web, iOS und Android inklusive",
             "Keine tarifabhängigen Kontingente für Karten, Dateien oder Gesamtspeicher; normale technische Limits pro Datei und Vorgang gelten",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standardpreis im Web: 6,99 USD /Monat",
+          price: "Monatsabo",
           highlighted: false,
           bullets: [
-            "7-tägige kostenlose Testphase für berechtigte Neuabonnenten; Zahlungsmethode erforderlich",
-            "1.000 KI-Chatnachrichten pro Monat",
-            "Eigene Akzentfarben",
+            "Berechtigte Neuabonnenten können Premium 7 Tage kostenlos testen. Eine Zahlungsmethode ist erforderlich",
+            "Bis zu 1.000 KI-Chatnachrichten pro Monat",
+            "Designs, Farben, Animationen und Hinweise",
             "Alles aus dem kostenlosen Tarif",
             "Ein Abonnement für dein Konto im Web, auf iOS und Android",
             "Der Standardpreis im Web enthält Steuern. Regionale Angebote und Store-Angebote können abweichen; der endgültige Preis wird vor dem Kauf angezeigt.",
             "Verlängert sich monatlich; jederzeit kündbar, der Zugang bleibt bis zum Ende des Zeitraums bestehen",
           ],
           cta: {
-            label: "7-tägige kostenlose Testphase starten",
+            label: "App öffnen",
             href: "https://app.nibomo.com",
           },
         },

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Ingyenes kezdés. Több AI a Premiummal.",
   description:
-    "Premium — Normál webes ár: USD 6.99/hó. A normál webes ár tartalmazza az adókat. A regionális és áruházi ajánlatok eltérhetnek; a végső ár a vásárlás előtt jelenik meg.",
+    "A Premium egyéni megjelenést és havi legfeljebb 1000 AI-üzenetet kínál. Ha elérhető az egyszeri vásárlás, a beállítások örökre megmaradnak, a keret nem nő. Az alkalmazásban vendégként havi 3, belépés után összesen 7 üzeneted van (UTC szerint).",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Ingyenes kezdés. Több AI a Premiummal.",
       intro:
-        "Kezdd ingyen a felhős alkalmazással bankkártya nélkül, fizess elő a Premiumra több AI-csevegésért, vagy üzemeltesd ingyen a nyílt forráskódú rendszert a saját AWS-infrastruktúrádon.",
+        "Ismételj és szinkronizálj ingyen, bankkártya nélkül. Válaszd a havi Premium-előfizetést, vagy vedd meg csak a megjelenési beállításokat, ha külön is elérhetők. Saját üzemeltetésnél az AWS és az AI költségeit te fizeted.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Ingyenes",
           highlighted: true,
           bullets: [
-            "Havi 50 üzenet az AI-csevegésben",
+            "Az alkalmazásban vendégként havi 3 AI-üzeneted van (UTC szerint). Ezek beleszámítanak a belépés utáni 7 üzenetbe. A weben a vendégeknek külön próba jár.",
             "Használd a saját OpenAI API-kulcsodat; az ezzel járó használat nem számít bele a havi keretbe",
             "A szinkronizálás a web, az iOS és az Android között benne van",
             "Nincs csomagalapú korlát a kártyákra, a fájlokra vagy a teljes tárhelyre; a szokásos fájlonkénti és műveletenkénti technikai korlátok érvényesek",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Normál webes ár: USD 6.99/hó",
+          price: "Havi előfizetés",
           highlighted: false,
           bullets: [
-            "7 napos ingyenes próbaidőszak a jogosult új előfizetőknek; fizetési mód megadása szükséges",
-            "Havi 1000 üzenet az AI-csevegésben",
-            "Egyéni kiemelőszínek",
+            "A feltételeknek megfelelő új előfizetők 7 napig ingyen kipróbálhatják a Premiumot. Fizetési mód megadása szükséges",
+            "Havonta legfeljebb 1000 üzenet az AI-csevegésben",
+            "Témák, színek, animációk és tippek",
             "Minden, ami az Ingyenes csomagban benne van",
             "Egyetlen előfizetés a fiókodhoz a weben, iOS-en és Androidon",
             "A normál webes ár tartalmazza az adókat. A regionális és áruházi ajánlatok eltérhetnek; a végső ár a vásárlás előtt jelenik meg.",
             "Havonta megújul; bármikor lemondhatod, és a hozzáférésed az időszak végéig megmarad",
           ],
           cta: {
-            label: "7 napos ingyenes próbaidőszak indítása",
+            label: "Alkalmazás megnyitása",
             href: "https://app.nibomo.com",
           },
         },

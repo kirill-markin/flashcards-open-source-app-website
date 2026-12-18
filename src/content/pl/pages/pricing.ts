@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Zacznij za darmo. Więcej AI w Premium.",
   description:
-    "Premium — Standardowa cena w wersji webowej: USD 6.99/mies. Standardowa cena w wersji webowej zawiera podatki. Oferty regionalne i oferty w sklepach mogą się różnić; ostateczna cena jest wyświetlana przed zakupem.",
+    "Miesięczna subskrypcja Premium obejmuje style i do 1000 wiadomości AI. Jeśli style są dostępne osobno, kupujesz je raz na zawsze bez zwiększania limitu. Gość w aplikacji ma 3 wiadomości miesięcznie (UTC), po zalogowaniu łącznie 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Zacznij za darmo. Więcej AI w Premium.",
       intro:
-        "Zacznij za darmo i bez karty kredytowej w hostowanej aplikacji, dodaj Premium, aby mieć więcej wiadomości na czacie AI, albo bezpłatnie uruchom otwarty stack na własnej infrastrukturze AWS.",
+        "Powtarzaj i synchronizuj fiszki bezpłatnie, bez karty płatniczej. Wybierz miesięczną subskrypcję Premium lub kup same ustawienia wyglądu, jeśli są dostępne osobno. Przy samodzielnym hostingu płacisz za AWS i AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Za darmo",
           highlighted: true,
           bullets: [
-            "50 wiadomości na czacie AI miesięcznie",
+            "W aplikacji 3 wiadomości AI miesięcznie (UTC) wysłane jako gość wliczają się do limitu 7 po zalogowaniu. Goście w przeglądarce mają osobny okres próbny.",
             "Możesz używać własnego klucza OpenAI API; zapytania z nim nie wliczają się do miesięcznego limitu",
             "Synchronizacja między wersją webową, iOS i Androidem w cenie",
             "Brak limitów planu na karty, pliki ani łączną przestrzeń; obowiązują zwykłe techniczne limity na plik i operację",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standardowa cena w wersji webowej: USD 6.99/mies.",
+          price: "Miesięczna subskrypcja",
           highlighted: false,
           bullets: [
-            "7-dniowy bezpłatny okres próbny dla uprawnionych nowych subskrybentów; wymagana metoda płatności",
-            "1000 wiadomości na czacie AI miesięcznie",
-            "Własne kolory akcentu",
+            "Uprawnieni nowi subskrybenci mogą wypróbować Premium bezpłatnie przez 7 dni. Wymagane jest podanie metody płatności",
+            "Do 1000 wiadomości na czacie AI miesięcznie",
+            "Motywy, kolory, animacje i wskazówki",
             "Wszystko, co w planie Darmowym",
             "Jedna subskrypcja dla konta w wersji webowej, na iOS i Androidzie",
             "Standardowa cena w wersji webowej zawiera podatki. Oferty regionalne i oferty w sklepach mogą się różnić; ostateczna cena jest wyświetlana przed zakupem.",
             "Odnawia się co miesiąc; anuluj w dowolnym momencie i zachowaj dostęp do końca okresu",
           ],
           cta: {
-            label: "Wypróbuj za darmo przez 7 dni",
+            label: "Otwórz aplikację",
             href: "https://app.nibomo.com",
           },
         },

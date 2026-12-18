@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Kom i gang gratis. Mer KI med Premium.",
   description:
-    "Premium — Standardpris på nettet: USD 6.99/mnd. Standardprisen på nettet inkluderer skatter og avgifter. Regionale tilbud og butikktilbud kan variere; den endelige prisen vises før kjøp.",
+    "Premium gir deg stiler og opptil 1 000 KI-meldinger i måneden. Der engangskjøp tilbys, kan du beholde stilene for alltid uten at den nåværende KI-grensen din øker. Som gjest i appen får du 3 meldinger i måneden (UTC), totalt 7 etter innlogging.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Kom i gang gratis. Mer KI med Premium.",
       intro:
-        "Start gratis i den hostede appen uten kredittkort, legg til Premium for mer KI-chat, eller selvhost stakken med åpen kildekode gratis på din egen AWS-infrastruktur.",
+        "Repeter og synkroniser gratis uten kredittkort. Velg månedsabonnement på Premium eller kjøp bare stilene hvis de selges separat. Drifter du Nibomo selv, betaler du for AWS og KI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Gratis",
           highlighted: true,
           bullets: [
-            "50 meldinger i KI-chatten per måned",
+            "De 3 KI-meldingene du får i måneden (UTC) som gjest i appen, teller med i de 7 etter innlogging. Gjester på nett har en egen prøveperiode.",
             "Bruk din egen OpenAI API-nøkkel; bruken av den teller ikke mot månedsgrensen",
             "Synkronisering på tvers av web, iOS og Android inkludert",
             "Ingen abonnementsbaserte kvoter på kort, filer eller total lagring; vanlige tekniske grenser per fil og per operasjon gjelder",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standardpris på nettet: USD 6.99/mnd.",
+          price: "Månedsabonnement",
           highlighted: false,
           bullets: [
-            "7 dagers gratis prøveperiode for kvalifiserte nye abonnenter; betalingsmåte kreves",
-            "1000 meldinger i KI-chatten per måned",
-            "Egendefinerte aksentfarger",
+            "Nye abonnenter som oppfyller vilkårene, kan prøve Premium gratis i 7 dager. Du må oppgi en betalingsmåte",
+            "Opptil 1 000 meldinger i KI-chatten per måned",
+            "Temaer, farger, animasjoner og tips",
             "Alt i Gratis",
             "Ett abonnement for kontoen din på web, iOS og Android",
             "Standardprisen på nettet inkluderer skatter og avgifter. Regionale tilbud og butikktilbud kan variere; den endelige prisen vises før kjøp.",
             "Fornyes månedlig; si opp når som helst og behold tilgangen ut perioden",
           ],
           cta: {
-            label: "Prøv gratis i 7 dager",
+            label: "Åpne appen",
             href: "https://app.nibomo.com",
           },
         },

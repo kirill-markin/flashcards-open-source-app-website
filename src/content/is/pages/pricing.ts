@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Ókeypis til að byrja. Premium fyrir meiri gervigreind.",
   description:
-    "Premium — Staðlað vefverð: USD 6.99/mán. Staðlað vefverð er með sköttum. Svæðisbundin tilboð og tilboð í forritaverslunum geta verið mismunandi; lokaverð birtist fyrir kaup.",
+    "Premium veitir aðgang að útlitsstillingum og allt að 1.000 skilaboðum í gervigreindarspjalli á mánuði. Fáist stillingarnar sér veitir eingreiðsla varanlegan aðgang án fleiri skilaboða. Gestir í appinu fá 3 á mánuði (UTC), alls 7 eftir innskráningu.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Ókeypis til að byrja. Premium fyrir meiri gervigreind.",
       intro:
-        "Byrjaðu ókeypis í hýstu útgáfunni án kreditkorts, bættu við Premium fyrir meira gervigreindarspjall, eða hýstu opna hugbúnaðinn ókeypis á eigin AWS-innviðum.",
+        "Rifjaðu upp og samstilltu ókeypis án kreditkorts. Veldu mánaðaráskrift að Premium eða keyptu aðeins útlitsstillingar ef þær eru í boði sér. Ef þú hýsir Nibomo sjálfur greiðirðu fyrir AWS og gervigreind.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Ókeypis",
           highlighted: true,
           bullets: [
-            "50 skilaboð í gervigreindarspjalli á mánuði",
+            "Gestir í appinu fá 3 skilaboð í gervigreindarspjalli á mánuði (UTC). Þau teljast með í þeim 7 eftir innskráningu. Gestir á vefnum fá sérstakan prufuaðgang.",
             "Notaðu þinn eigin OpenAI API-lykil; notkun hans telst ekki með í mánaðarlega hámarkinu",
             "Samstilling milli vefs, iOS og Android innifalin",
             "Engir áskriftarbundnir kvótar á spjöld, skrár eða heildargeymslu; venjuleg tæknileg mörk á hverja skrá og hverja aðgerð gilda áfram",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Staðlað vefverð: USD 6.99/mán.",
+          price: "Mánaðaráskrift",
           highlighted: false,
           bullets: [
-            "7 daga ókeypis prufa fyrir nýja áskrifendur sem uppfylla skilyrði; greiðslumáti er nauðsynlegur",
-            "1000 skilaboð í gervigreindarspjalli á mánuði",
-            "Sérsniðnir áherslulitir",
+            "Nýir áskrifendur sem uppfylla skilyrðin geta prófað Premium ókeypis í 7 daga. Skrá þarf greiðslumáta",
+            "Allt að 1.000 skilaboð í gervigreindarspjalli á mánuði",
+            "Þemu, litir, hreyfimyndir og ábendingar",
             "Allt sem er innifalið í ókeypis leiðinni",
             "Ein áskrift fyrir aðganginn þinn á vefnum, iOS og Android",
             "Staðlað vefverð er með sköttum. Svæðisbundin tilboð og tilboð í forritaverslunum geta verið mismunandi; lokaverð birtist fyrir kaup.",
             "Endurnýjast mánaðarlega; segðu upp hvenær sem er og haltu aðgangi til loka tímabilsins",
           ],
           cta: {
-            label: "Hefja 7 daga ókeypis prufu",
+            label: "Opna forritið",
             href: "https://app.nibomo.com",
           },
         },
