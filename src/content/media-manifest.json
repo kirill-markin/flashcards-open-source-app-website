@@ -7879,6 +7879,21 @@
     }
   },
   {
+    "publicPath": "/blog/tcp-half-close.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/04f89eaee99e884eaa68c7d35b18c6600daca39d46eaf05b7200ea20e96c2f76.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "04f89eaee99e884eaa68c7d35b18c6600daca39d46eaf05b7200ea20e96c2f76",
+    "bytes": 157084,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/7990ca876c5b0b88f2693d244f564b492dab0244079ba7f4eb5462d1928ec5d6.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "7990ca876c5b0b88f2693d244f564b492dab0244079ba7f4eb5462d1928ec5d6",
+      "bytes": 2306127
+    }
+  },
+  {
     "publicPath": "/blog/tcp-retransmission-timeout.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0ae008802f17c915684606dc130fbd378da77a57c05ce9026a0ce2f05fec7240.webp",
     "width": 1672,
