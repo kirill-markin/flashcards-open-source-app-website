@@ -22,7 +22,7 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
   const [country, setCountry] = useState<string | null>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [storageError, setStorageError] = useState(false);
-  const [countryDialogOpen, setCountryDialogOpen] = useState(false);
+  const [countrySearchKey, setCountrySearchKey] = useState<number | null>(null);
   const request = useRef<AbortController | null>(null);
   const countryDialog = useRef<HTMLDialogElement>(null);
   const countryTrigger = useRef<HTMLButtonElement>(null);
@@ -140,7 +140,7 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
           disabled={codes.length === 0}
           onClick={() => {
             countryDialog.current?.showModal();
-            setCountryDialogOpen(true);
+            setCountrySearchKey(previous => (previous ?? 0) + 1);
           }}
           data-testid="regional-price-change-country"
         >
@@ -161,8 +161,10 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
             event.currentTarget.close();
           }
         }}
-        onClose={() => {
-          setCountryDialogOpen(false);
+        onClose={event => {
+          // A queued close event can arrive after the next showModal().
+          if (event.currentTarget.open) return;
+          setCountrySearchKey(null);
           countryTrigger.current?.focus({ preventScroll: true });
         }}
         data-testid="regional-price-country-dialog"
@@ -174,15 +176,16 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
         {countryLabel !== null && (
           <p id={`${countryDialogId}-current`} className={styles.countryCurrent} data-testid="regional-price-country-current">{countryLabel}</p>
         )}
-        {countryDialogOpen && (
+        {countrySearchKey !== null && (
           <PricingCountrySearch
+            key={countrySearchKey}
             locale={locale}
             codes={codes}
             country={country}
             copy={copy.countrySearch}
             listLabel={chooseCountry}
             onSelect={code => {
-              selectCountry(code);
+              if (code !== country) selectCountry(code);
               countryDialog.current?.close();
             }}
           />
