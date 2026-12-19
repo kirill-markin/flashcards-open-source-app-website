@@ -3,7 +3,7 @@ title: "Gizmo Export to PDF: Print Cards Without Losing the Question"
 description: "Save Gizmo cards as a PDF, check what survives printing, and adapt matching, ordering, and multi-select questions for paper study."
 image: "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/783b4ee6df37a899709a663230244e16f2c79570f863e5f9b206e2b2a9d8879d.webp"
 date: "2026-10-28"
-updated: "2026-11-12"
+updated: "2026-12-19"
 keywords:
   - "Gizmo export PDF"
   - "print Gizmo flashcards"
@@ -23,11 +23,19 @@ Gizmo documents the browser route in its [PDF export instructions](https://help.
 
 1. Find the deck in **My Decks** and open its three-dot menu.
 2. Choose **Print** to open the browser's print menu.
-3. Choose **Save as PDF**, select your settings, and save the file.
+3. Choose **Save as PDF** and select your settings.
+
+In a signed-out Chrome test on December 19, 2026, the preview and the saved PDF both had 30 pages. The first page shows two pairs labeled **Front** and **Back**. [Public Gizmo deck](https://app.gizmo.ai/decks/3425286/path)
+
+![Chrome print preview showing the first page of a Gizmo deck with two Front and Back pairs and Save as PDF selected for 30 pages](https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/490f600023bf9d63772ddedc86ef48cfea7704a9c53c0f3002c0f4050ac96669.webp)
+
+[Open the full-size print preview](https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/490f600023bf9d63772ddedc86ef48cfea7704a9c53c0f3002c0f4050ac96669.webp)
+
+Before saving, compare the longest questions and answers in the preview with the source deck. Check that the last line is visible near page breaks and that any diagrams are readable. Then click **Save** and open the PDF to check the same cards.
 
 The same help page says decks made by Gizmo can also be printed through their top menu. It doesn't establish availability for every account, plan, or platform. If **Print** is missing from your menu, use the help page's contact option to ask about your account and device.
 
-In Chrome, the print window lets you choose a destination and adjust print settings; see [Google's printing instructions](https://support.google.com/chrome/answer/1069693?hl=en). Use the paper size you intend to print on. Save with a recognizable name, such as `biology-cell-structures-2026-10-28.pdf`, then open that file.
+In Chrome, the print window lets you choose a destination and adjust print settings; see [Google's printing instructions](https://support.google.com/chrome/answer/1069693?hl=en). Use the paper size you intend to print on. Choose a recognizable filename, such as `biology-cell-structures.pdf`.
 
 Keep the source deck available for comparison. Inspect the saved PDF before sending it to a printer or taking it somewhere without internet.
 
@@ -40,7 +48,7 @@ Keep the source deck available for comparison. Inspect the saved PDF before send
 
 ### What the public deck test recovered
 
-On November 12, 2026, a signed-out Chrome export of a [public Gizmo deck](https://app.gizmo.ai/decks/3425286/path) produced a 30-page PDF with 48 distinct pairs labeled `Front` and `Back`. The test used Nibomo's shared web PDF flow before the **Import from Gizmo** option was added. It saved 48 cards in a separate workspace.
+On November 12, 2026, a signed-out Chrome export of the same public deck produced a 30-page PDF with 48 distinct pairs labeled `Front` and `Back`. The test used Nibomo's shared web PDF flow before the **Import from Gizmo** option was added. It saved 48 cards in a separate workspace.
 
 All 48 saved fronts covered the same topics as the printed fronts. All 48 saved backs matched the start of their corresponding printed answers after normalizing case, punctuation, and spacing. AI rephrased the fronts as questions and skipped entries that had a title without a visible answer. One answer was cut short in the PDF and stayed that way after import.
 

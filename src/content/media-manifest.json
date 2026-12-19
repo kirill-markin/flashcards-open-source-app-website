@@ -648,6 +648,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-new-review-order.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0bf2dae17f0a8c1fe03f317478490fd07cc676df9a95e9f6044587c784eeb305.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "0bf2dae17f0a8c1fe03f317478490fd07cc676df9a95e9f6044587c784eeb305",
+    "bytes": 216038,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/048374e5d387762a3b35d3d58c5fdc3711260cf8c030a8c079afb18fbc8d2ef3.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "048374e5d387762a3b35d3d58c5fdc3711260cf8c030a8c079afb18fbc8d2ef3",
+      "bytes": 2751338
+    }
+  },
+  {
     "publicPath": "/blog/anki-no-usable-temporary-folder.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/09763595142939339080f6052ae43397b60c1dfc604b7953e4130b07023328d9.webp",
     "width": 1672,
@@ -3506,6 +3521,21 @@
       "height": 941,
       "sha256": "8fb2e2869d18824a06311706cd61b0524e6c046b70989ad47e96d38fd7573c73",
       "bytes": 2507009
+    }
+  },
+  {
+    "publicPath": "/blog/gizmo-print-preview.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/490f600023bf9d63772ddedc86ef48cfea7704a9c53c0f3002c0f4050ac96669.webp",
+    "width": 793,
+    "height": 586,
+    "sha256": "490f600023bf9d63772ddedc86ef48cfea7704a9c53c0f3002c0f4050ac96669",
+    "bytes": 15572,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5c775cb3ce9ebd0ab03469b94b99cfe48587bb938033ef2243df01f00a57ac36.png",
+      "width": 793,
+      "height": 586,
+      "sha256": "5c775cb3ce9ebd0ab03469b94b99cfe48587bb938033ef2243df01f00a57ac36",
+      "bytes": 97179
     }
   },
   {
