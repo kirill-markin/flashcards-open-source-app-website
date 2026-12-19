@@ -53,6 +53,8 @@ In ClF₃, splitting the two lone pairs between an axial and an equatorial site 
 
 In XeF₂, any split of the three lone pairs across the axis and the plane creates two 90° LP–LP contacts. Put all three in the plane and those contacts disappear. All six boxes then read LP–B, and the two fluorines occupy opposite axial sites. That makes the molecule **linear**.
 
+Go back to PF₅ and SF₄ and draw a dipole arrow toward each fluorine. In the ideal layouts, the two axial arrows cancel in both molecules. Use the [molecular polarity flashcards](/catalog/packages/molecular-polarity-flashcards/) to check what happens when you add the three equatorial arrows in PF₅ and the two in SF₄.
+
 ## Try four problems with a fresh grid
 
 1. A classmate says the lone pair in SF₄ has four neighboring bonds wherever it goes, so both sites should be equally favorable. List the four ideal angles to those bonds for an axial lone pair and then for an equatorial one. Which site is preferred?
