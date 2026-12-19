@@ -648,6 +648,21 @@
     }
   },
   {
+    "publicPath": "/blog/anki-new-review-order.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0bf2dae17f0a8c1fe03f317478490fd07cc676df9a95e9f6044587c784eeb305.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "0bf2dae17f0a8c1fe03f317478490fd07cc676df9a95e9f6044587c784eeb305",
+    "bytes": 216038,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/048374e5d387762a3b35d3d58c5fdc3711260cf8c030a8c079afb18fbc8d2ef3.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "048374e5d387762a3b35d3d58c5fdc3711260cf8c030a8c079afb18fbc8d2ef3",
+      "bytes": 2751338
+    }
+  },
+  {
     "publicPath": "/blog/anki-no-usable-temporary-folder.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/09763595142939339080f6052ae43397b60c1dfc604b7953e4130b07023328d9.webp",
     "width": 1672,
