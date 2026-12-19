@@ -2,7 +2,7 @@
 title: "Mochi Flashcards Review (2026): Free Plan, Offline Use, and Anki Comparison"
 description: "A source-checked Mochi flashcards review covering its free plan, offline apps, Markdown notes, FSRS, sync, Anki import, exports, and self-hosting limits."
 date: "2026-03-18"
-updated: "2026-09-07"
+updated: "2026-12-19"
 image: "/blog/mochi-alternative-v3.png"
 keywords:
   - "mochi flashcards"
@@ -23,7 +23,7 @@ That small separator explains who **Mochi flashcards** suit. Mochi is a strong f
 
 For a one-device workflow, the free plan is more than a trial: no sign-up is required, and Mochi documents unlimited offline use. The catch is that cross-device sync belongs to the **US$5-per-month Pro plan**. For an Anki user, the harder cost is migration loss. Mochi can import an Anki package and its review history, but it cannot preserve every template, style, script, scheduler setting, or add-on behavior.
 
-> **Disclosure:** I am Kirill Markin, and I build [Nibomo](/). This is a source-checked workflow review, not a claim that I performed a hands-on product test. There are no affiliate links. Mochi and Anki remain the main comparison; my product appears only as a clearly labeled alternative near the end.
+> **Disclosure:** I am Kirill Markin, and I build [Nibomo](/). An AI assistant ran the Anki import test for this review. The broader comparison is based on published sources. There are no affiliate links. Mochi and Anki remain the main comparison. My product appears only as a clearly labeled alternative near the end.
 
 **Facts checked:** September 7, 2026. The latest visible [Mochi release](https://mochi.cards/changelog/) was version 26.8.2, dated August 10, 2026. Prices and app-store details can change.
 
@@ -34,7 +34,7 @@ For a one-device workflow, the free plan is more than a trial: no sign-up is req
 - **Choose Mochi** if you want Markdown notes and cards together, account-free offline use on one device, backlinks, and a binary review decision.
 - **Choose Anki** if you need mature note types, HTML/CSS templates, add-ons, free hosted sync, four review grades, or deeper FSRS controls.
 - **Do not switch yet** if you already review consistently and cannot name the workflow problem Mochi will solve. A new interface is not enough reason to put years of scheduling data and custom cards at risk.
-- **Test before migrating** if Anki is already your long-term collection. Mochi accepts `.apkg` files and can bring in review history, but it converts HTML to Markdown and removes CSS and JavaScript.
+- **Test before migrating** if Anki is already your long-term collection. Mochi accepts `.apkg` files and can bring in review history. Check how your formatting and templates look after import.
 
 ## Mochi vs Anki at a glance
 
@@ -150,11 +150,21 @@ Anki's main repository is [licensed under AGPL version 3 or later](https://githu
 
 Mochi's [import documentation](https://mochi.cards/docs/import-and-export/importing/) accepts Anki `.apkg` files, including review history. But “imported” and “equivalent” are not the same result.
 
-During import, Mochi converts HTML to Markdown and strips CSS and JavaScript. That is a format conversion between two different card models. Plain front/back material is the easiest case. A card that depends on styling, template logic, typed interactions, or JavaScript needs inspection after import.
+Mochi documents HTML-to-Markdown conversion and removal of CSS and JavaScript. The macOS importer offers a **Convert HTML to markdown** option. Plain front/back material is the easiest case. A card that depends on styling, template logic, typed interactions, or JavaScript needs inspection after import.
 
 Review history also needs an explicit export choice. Anki's [export manual](https://docs.ankiweb.net/exporting.html) says **Include Scheduling Information** controls whether review history goes into the package. If you leave it off, Mochi cannot recover history that the `.apkg` never contained.
 
 Even when history arrives, do not expect identical future due dates. The two apps can use different schedulers, grades, target retention, parameters, learning steps, and deck settings. Preserved events give the new scheduler evidence; they do not make the systems identical.
+
+### A two-card Anki import in Mochi
+
+On December 19, 2026, an AI assistant imported a disposable deck into **Mochi 26.12.2 for macOS** without signing in. The two-card `.apkg` was exported with the Anki 26.11 library using the older-version compatibility option, with media and scheduling information included. The assistant left **Convert HTML to markdown** turned off.
+
+- **Text and formatting.** Both prompts and answers came across, along with an extra Hint field. On the Jupiter card, the bold and italic text still rendered from HTML. The custom CSS text color disappeared.
+- **Image.** The attached PNG appeared on the card. The saved image matched the original byte for byte.
+- **Review history.** Anki’s Again and Easy events appeared as failed and successful reviews with the original timestamps. Mochi recorded a one-day interval for the first event, which Anki recorded as a one-minute learning step. The second card still had no reviews.
+
+The test covered one basic note type and one PNG. Audio, cloze cards, JavaScript, Markdown conversion, and future scheduling were outside its scope.
 
 ## Native backups and portable text do different jobs
 
