@@ -8,6 +8,10 @@ keywords:
   - "Nibomo ChatGPT MCP"
   - "ChatGPT 闪卡连接器"
   - "Nibomo MCP 设置"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1zh~1blog~1how-to-connect-nibomo-to-chatgpt-with-mcp.md"
 ---
 
 要将 Nibomo 连接到 ChatGPT，先把它的 MCP 服务器添加为自定义插件，再登录你的 Nibomo 账号。这两步都要完成：即使尚未登录，Nibomo 也可能已经出现在 ChatGPT 的 Plugins（插件）页面上。

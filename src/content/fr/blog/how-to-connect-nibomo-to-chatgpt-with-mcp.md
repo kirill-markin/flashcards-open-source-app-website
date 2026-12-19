@@ -8,6 +8,10 @@ keywords:
   - "Nibomo ChatGPT MCP"
   - "connecteur de cartes de révision ChatGPT"
   - "configuration MCP Nibomo"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1fr~1blog~1how-to-connect-nibomo-to-chatgpt-with-mcp.md"
 ---
 
 Pour connecter Nibomo à ChatGPT, ajoutez son serveur MCP comme plugin personnalisé, puis connectez-vous à votre compte Nibomo. Les deux étapes sont nécessaires : Nibomo peut apparaître sur la page **Plugins** de ChatGPT avant que vous ayez terminé de vous connecter.

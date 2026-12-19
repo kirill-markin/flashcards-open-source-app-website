@@ -13,6 +13,10 @@ keywords:
   - "offline flashcards app"
   - "fsrs flashcards app"
   - "self hosted flashcards"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1en~1blog~1studysmarter-alternative.md"
 ---
 
 A StudySmarter study set can sit inside a much larger study routine: notes, uploaded material, shared content, quizzes, mock exams, and a plan for the course. Nibomo deliberately narrows that routine to front/back cards and their review queue. That is the useful starting point when searching for a **StudySmarter alternative**.

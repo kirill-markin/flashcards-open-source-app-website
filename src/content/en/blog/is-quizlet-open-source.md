@@ -12,6 +12,10 @@ keywords:
   - "Quizlet API"
   - "Quizlet export"
   - "open source Quizlet alternative"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1en~1blog~1is-quizlet-open-source.md"
 ---
 
 Is Quizlet open source? **No—not its complete core web and mobile product.** As of August 29, 2026, Quizlet does not publish a buildable copy of that product under an open-source license.

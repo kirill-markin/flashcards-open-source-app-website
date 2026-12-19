@@ -8,6 +8,10 @@ keywords:
   - "Nibomo ChatGPT MCP"
   - "ChatGPT 単語カード コネクター"
   - "Nibomo MCP 設定"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1ja~1blog~1how-to-connect-nibomo-to-chatgpt-with-mcp.md"
 ---
 
 NibomoをChatGPTに接続するには、NibomoのMCPサーバーをカスタムプラグインとして追加し、その後Nibomoのアカウントにログインします。プラグインの追加だけでは、接続は完了しません。ログイン前でも、ChatGPTの「Plugins」ページにNibomoが表示されることがあります。

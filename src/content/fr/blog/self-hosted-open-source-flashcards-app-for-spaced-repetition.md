@@ -11,6 +11,10 @@ keywords:
   - "alternative à Anki"
   - "alternative à Quizlet"
   - "flashcards IA"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1fr~1blog~1self-hosted-open-source-flashcards-app-for-spaced-repetition.md"
 ---
 
 Oui, Nibomo peut être auto-hébergé. Tout le code de l'application et de l'infrastructure est open source sous licence MIT. Vous pouvez exécuter les services en local pour le développement, ou déployer sur AWS la pile de production documentée du dépôt. Si vous ne voulez pas gérer d'infrastructure, l'[application hébergée](https://app.nibomo.com/) reste disponible.
