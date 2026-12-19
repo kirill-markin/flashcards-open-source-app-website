@@ -8247,6 +8247,21 @@
     }
   },
   {
+    "publicPath": "/blog/three-set-venn-diagram-shading.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/6cc74798eac13debcecf13694c660a2b22eacd21eb67e8e4dcf7e67bffabd11c.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "6cc74798eac13debcecf13694c660a2b22eacd21eb67e8e4dcf7e67bffabd11c",
+    "bytes": 137422,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a6427659b47bd0c0c14d699875afbc45868d57b056dd0203038eb692c2ad7833.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a6427659b47bd0c0c14d699875afbc45868d57b056dd0203038eb692c2ad7833",
+      "bytes": 2202516
+    }
+  },
+  {
     "publicPath": "/blog/toefl-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/2e6272704a76bdfad228edb74e6597ee71224d317994bc1916f485e47e938a00.png",
     "width": 1672,
@@ -8540,6 +8555,36 @@
       "height": 941,
       "sha256": "af0d4a19e9576af3bd9d0a935e1ad0bd5ed095088daa066329c9d8396868e515",
       "bytes": 3101113
+    }
+  },
+  {
+    "publicPath": "/blog/venn-shading-parentheses.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4749aed0947cc7130a7aa9c54091e190c63269205a9cbb61a1dc44f8255cb5e6.webp",
+    "width": 2420,
+    "height": 1204,
+    "sha256": "4749aed0947cc7130a7aa9c54091e190c63269205a9cbb61a1dc44f8255cb5e6",
+    "bytes": 76464,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c999beb6bac9accef6df0e2c93ba312349a064987c7b809ec1e9368321ce7d50.png",
+      "width": 2420,
+      "height": 1204,
+      "sha256": "c999beb6bac9accef6df0e2c93ba312349a064987c7b809ec1e9368321ce7d50",
+      "bytes": 160368
+    }
+  },
+  {
+    "publicPath": "/blog/venn-shading-regions.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b8666f7426e4f2d013a5ddf801d1b3da2e19c5bf111226fc034d98c31dc2a26a.webp",
+    "width": 1200,
+    "height": 1056,
+    "sha256": "b8666f7426e4f2d013a5ddf801d1b3da2e19c5bf111226fc034d98c31dc2a26a",
+    "bytes": 35782,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ea93375ed6b2b441d5822865eb0e370a908cf73f9ddd959e1f0496f295016942.png",
+      "width": 1200,
+      "height": 1056,
+      "sha256": "ea93375ed6b2b441d5822865eb0e370a908cf73f9ddd959e1f0496f295016942",
+      "bytes": 84164
     }
   },
   {
