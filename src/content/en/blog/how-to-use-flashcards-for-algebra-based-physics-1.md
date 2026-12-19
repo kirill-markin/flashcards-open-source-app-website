@@ -101,6 +101,8 @@ Useful prompts include:
 - When a group of objects is treated as one system, which internal forces disappear from the net-force analysis?
 - What conditions make the normal force equal to, greater than, or less than the object's weight?
 
+The [static and kinetic friction flashcards](/catalog/packages/static-kinetic-friction-flashcards/) give you short prompts on whether the surfaces are slipping, which way friction acts, and what sets its magnitude.
+
 Do not memorize a free-body diagram as a picture. Practice rebuilding it from the chosen system and the actual interactions. The diagram belongs in problem practice; the repeated selection error belongs in the deck.
 
 If you want the broader math-and-problem-solving version of this workflow, [How to Use Flashcards for Math in 2026](/blog/how-to-use-flashcards-for-math/) is the closest companion article.
