@@ -291,7 +291,10 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "atomic-number-mass-number-practice": { th: "atomic-number-mass-number-flashcards-thai" },
   "kak-nayti-chislo-neytronov": { ru: "atomic-number-mass-number-flashcards-russian" },
   "periodic-table-atomic-number-order": { ar: "periodic-table-elements-ar" },
-  "blank-periodic-table-practice": { fa: "periodic-table-groups-periods-flashcards-persian" },
+  "blank-periodic-table-practice": {
+    fa: "periodic-table-groups-periods-flashcards-persian",
+    "zh-hant": "periodic-table-elements-zh-hant",
+  },
   "group-period-from-electron-configuration": { fa: "periodic-table-groups-periods-flashcards-persian" },
   "ion-proton-neutron-electron-practice": { fa: "periodic-table-elements-fa" },
   "blank-periodic-table-first-20": { th: "periodic-table-elements-th" },
