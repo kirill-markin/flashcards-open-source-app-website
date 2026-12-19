@@ -73,6 +73,8 @@ At carbon, each C=O connection is one bonding domain. The count is **2 + 0 → A
 
 Counting four drawn bond lines would give the wrong domain count. Adding the oxygen lone pairs would describe the wrong atom. Circle the central carbon on paper if that helps keep the count local.
 
+Compare linear CO₂ with bent H₂O. Draw an arrow along each bond toward oxygen. Why do the arrows cancel in CO₂ but not in H₂O? Check your sketches against the explanations in the [molecular polarity flashcards](/catalog/packages/molecular-polarity-flashcards/).
+
 ## Five and six domains need the same reasoning
 
 SF₄ has 6 + 4 × 7 = 34 valence electrons. Four S–F single bonds use eight, and completing the four fluorine octets uses another 24 as lone pairs. The remaining two electrons form one lone pair on sulfur. Around sulfur, 4 + 1 gives AX₄E: trigonal bipyramidal electron geometry and seesaw molecular geometry.

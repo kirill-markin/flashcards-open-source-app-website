@@ -98,6 +98,8 @@ Both assignments distribute every valence electron once, so **each set must sum 
 
 Neither number is a measured partial charge. Partial charges describe electron distribution using a specified model; neither calculation here determines them. Carbon's oxidation number of +4 in CO₂, for example, doesn't mean the molecule contains a free C⁴⁺ ion.
 
+Each oxygen in CO₂ has zero formal charge, yet it pulls the shared electrons closer than carbon does. Try the [molecular polarity flashcards](/catalog/packages/molecular-polarity-flashcards/) to explain how both C=O bonds can be polar while the molecule is nonpolar.
+
 Formal charges belong to a particular Lewis structure. If resonance forms are possible, specify which one you're using before counting. See OpenStax's [formal-charge and resonance discussion](https://openstax.org/books/chemistry-2e/pages/7-4-formal-charges-and-resonance).
 
 ## Practice choosing the rule
