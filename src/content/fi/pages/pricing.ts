@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Aloita ilmaiseksi. Premiumilla enemmän tekoälyä.",
   description:
-    "Premium — Verkon vakiohinta: USD 6.99/kk. Verkon vakiohinta sisältää verot. Alueelliset ja sovelluskauppojen tarjoukset voivat poiketa toisistaan; lopullinen hinta näytetään ennen ostoa.",
+    "Premium sisältää ulkoasuasetukset ja enintään 1 000 tekoälyviestiä kuukaudessa. Mahdollinen kertaosto avaa asetukset pysyvästi muuttamatta viestirajaa. Sovelluksessa saat vieraana 3 viestiä kuussa (UTC), kirjautuneena yhteensä 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Aloita ilmaiseksi. Premiumilla enemmän tekoälyä.",
       intro:
-        "Aloita isännöidyssä sovelluksessa ilmaiseksi ilman luottokorttia, lisää Premium saadaksesi enemmän tekoälykeskusteluja tai ylläpidä avoimen lähdekoodin pinoa itse ilmaiseksi omassa AWS-infrastruktuurissasi.",
+        "Kertaa ja synkronoi maksutta ilman luottokorttia. Valitse Premium-kuukausitilaus tai osta vain ulkoasuasetukset, jos ne ovat erikseen saatavilla. Jos ylläpidät Nibomoa itse, maksat AWS- ja tekoälykulut.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Ilmainen",
           highlighted: true,
           bullets: [
-            "50 tekoälykeskusteluviestiä kuukaudessa",
+            "Sovelluksessa saat vieraana 3 tekoälyviestiä kuussa (UTC). Ne sisältyvät kirjautuneen käyttäjän 7 viestin kiintiöön. Verkossa vierailla on oma kokeilu.",
             "Käytä omaa OpenAI API -avaintasi; sen käyttö ei kuluta kuukausirajaa",
             "Synkronointi verkon, iOS:n ja Androidin välillä sisältyy",
             "Ei tilaustasoon sidottuja kiintiöitä korteille, tiedostoille tai kokonaistallennustilalle; tavanomaiset tiedosto- ja toimintokohtaiset tekniset rajat ovat voimassa",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Verkon vakiohinta: USD 6.99/kk",
+          price: "Kuukausitilaus",
           highlighted: false,
           bullets: [
-            "7 päivän ilmainen kokeilujakso ehdot täyttäville uusille tilaajille; maksutapa vaaditaan",
-            "1000 tekoälykeskusteluviestiä kuukaudessa",
-            "Mukautetut korostusvärit",
+            "Ehdot täyttävät uudet tilaajat voivat kokeilla Premiumia ilmaiseksi 7 päivää. Maksutapa on ilmoitettava",
+            "Enintään 1 000 viestiä tekoälychatissa kuukaudessa",
+            "Teemat, värit, animaatiot ja vinkit",
             "Kaikki Ilmainen-paketin ominaisuudet",
             "Yksi tilaus tilillesi verkossa, iOS:ssä ja Androidissa",
             "Verkon vakiohinta sisältää verot. Alueelliset ja sovelluskauppojen tarjoukset voivat poiketa toisistaan; lopullinen hinta näytetään ennen ostoa.",
             "Uusiutuu kuukausittain; voit peruuttaa milloin tahansa, ja käyttöoikeus säilyy jakson loppuun",
           ],
           cta: {
-            label: "Aloita 7 päivän ilmainen kokeilujakso",
+            label: "Avaa sovellus",
             href: "https://app.nibomo.com",
           },
         },

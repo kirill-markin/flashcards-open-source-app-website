@@ -4,7 +4,7 @@ description: Integritetspolicy för Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Operatör och tillämpningsområde
 
@@ -52,9 +52,9 @@ Vi använder dessa poster för att verifiera köp, ge och återställa betald å
 
 ## Köp via Stripe och e-post om fakturering
 
-Stripe hanterar betalningar för webbprenumerationer. På de betalnings- och faktureringssidor som Stripe driftar samlar Stripe in den e-postadress, det namn, den faktureringsadress eller -plats och de betalningsuppgifter som du anger. Vi utbyter en ogenomskinlig referens till Nibomo-kontot samt identifierare för betalningssession, kund och prenumeration med Stripe. Vi tar emot faktureringsposter och aviseringar som kan innehålla kontakt- och faktureringsuppgifter, belopp, valutor, skatteuppgifter, status för provperiod och prenumeration, information om betalningar, återbetalningar och tvister samt relevanta datum. Vi lagrar varken fullständiga kortnummer eller kortens säkerhetskoder.
+Stripe hanterar betalningar på webben för prenumerationer och engångsköp av stilar. På de betalnings- och faktureringssidor som Stripe driftar samlar Stripe in den e-postadress, det namn, den faktureringsadress eller -plats och de betalningsuppgifter som du anger. Vi utbyter en kodad referens till Nibomo-kontot och identifierare för betalningssessionen, kunden och en eventuell prenumeration med Stripe. Vid engångsköp använder vi Stripes identifierare för produkt, pris, betalning (PaymentIntent) och debitering för att verifiera betalningen och följa upp återbetalningar. Vi tar emot faktureringsposter och aviseringar som kan innehålla kontakt- och faktureringsuppgifter, belopp, valutor, skatteuppgifter, status för provperiod och prenumeration, information om betalningar, återbetalningar och tvister samt relevanta datum. Vi lagrar varken fullständiga kortnummer eller kortens säkerhetskoder.
 
-Vi använder dessa uppgifter för att fullgöra vårt prenumerationsavtal, verifiera och ge betald åtkomst, hantera fakturering och skicka tjänstemeddelanden via e-post; vi sparar också poster för bokföring, avstämning och rättsliga förpliktelser eller anspråk. Faktureringsposter och faktureringshändelser som registreras på servern är oberoende av inställningen för produktanalys. Stripes egen behandling beskrivs i Stripes [integritetspolicy](https://stripe.com/privacy).
+Vi använder dessa uppgifter för att fullgöra vårt avtal med dig, verifiera köp, ge och återställa betald åtkomst, hantera fakturering och skicka tjänstemeddelanden via e-post; vi sparar också poster för bokföring, avstämning och rättsliga förpliktelser eller anspråk. Faktureringsposter och faktureringshändelser som registreras på servern är oberoende av inställningen för produktanalys. Stripes egen behandling beskrivs i Stripes [integritetspolicy](https://stripe.com/privacy).
 
 Vid nya Stripe Managed Payments-köp skickar Stripe/Link obligatoriska betalningskvitton, fakturor, återbetalningsmeddelanden och vissa prenumerationsmeddelanden, inklusive bekräftelse på provperiodens start. Behandlingen beskrivs i integritetspolicyn hos [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ När du ansluter Nibomo till en extern AI-klient via den fjärranslutna MCP-tjä
 Vi använder följande kategorier av tjänsteleverantörer för den molndrivna tjänsten:
 
 - Amazon Web Services (AWS) för drift, autentisering med Cognito, Postgres, fillagring, säkerhetskopior och driftloggar;
-- Apple för betalningar i App Store, verifiering av köp och aviseringar om prenumerationer;
-- Google för betalningar i Google Play, verifiering av köp och aviseringar om prenumerationer;
-- Stripe/Link för betalningar av webbprenumerationer, hantering av fakturering, skatteberäkning och aviseringar om betalningar;
+- Apple för betalningar i App Store, verifiering av köp och aviseringar om engångsköp och prenumerationer;
+- Google för betalningar i Google Play, verifiering av köp och aviseringar om engångsköp och prenumerationer;
+- Stripe/Link för betalningar på webben för prenumerationer och engångsköp, hantering av fakturering, skatteberäkning och aviseringar om betalningar;
 - Resend för transaktionella e-postmeddelanden för autentisering och fakturering;
 - OpenAI för valfria molndrivna AI-förfrågningar;
 - Sentry för rensad fel- och diagnostikrapportering när det är aktiverat i den aktuella molndrivna tjänsten eller appversionen;

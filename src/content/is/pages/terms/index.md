@@ -4,7 +4,7 @@ description: Þjónustuskilmálar Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: nóvember 2026
+    lastUpdated: desember 2026
 ---
 ## Þjónustan og veitandi hennar
 
@@ -38,9 +38,17 @@ Hýstir AI-eiginleikar eru valfrjálsir og nota OpenAI til vinnslu beiðnigagna 
 
 Þegar þú veitir ytri gervigreindarbiðlara heimild til að nota MCP-þjónustuna eða Agent API vinna sá biðlari og líkanaveitandi hans með gögnin sem þú biður um samkvæmt eigin skilmálum. Við berum ekki ábyrgð á virkni eða úttaki ytri biðlara.
 
+## Útlit og Nibomo Premium
+
+Með eingreiðslu færðu varanlegan aðgang að útlitsstillingunum einum og sér, án endurnýjunar. Þú getur breytt þema, lit, hreyfimyndum, ábendingum og tákni appsins ef tækið styður það. Hámarksfjöldi skilaboða í spjalli við gervigreind breytist ekki. Á meðan áskrift að Nibomo Premium er virk fylgir henni aðgangur að sömu stillingum og hærra hámark á fjölda skilaboða í spjalli við gervigreind.
+
+Sérstök kaup á útlitsstillingum koma ekki í stað gildandi áskriftar, segja henni ekki upp og hafa ekki áhrif á aðgang sem þú fékkst að gjöf. Þú heldur útlitsstillingunum sem þú keyptir sérstaklega þegar áskriftinni lýkur. Ef eingreiðslan er endurgreidd að fullu fellur aðeins niður sá aðgangur sem þú fékkst með þeim kaupum.
+
+Til að endurheimta kaup í App Store eða Google Play skaltu skrá þig inn í verslunina með sama reikningi og þú notaðir við kaupin og velja að endurheimta kaup í Nibomo-appinu. Ef þú greiddir á vefnum í gegnum Stripe skaltu skrá þig inn á sama Nibomo-aðgang og þú notaðir við kaupin.
+
 ## Áskriftir í gegnum Stripe
 
-Þegar greiðsla í gegnum Stripe er í boði er Nibomo Premium boðið á grunnverði 6,99 USD á mánuði, að meðtöldum viðeigandi sköttum. Verð getur verið mismunandi eftir landi eða verslun. Stripe Adaptive Pricing kann að birta verð í staðbundnum gjaldmiðli; Stripe sýnir endanlega upphæð og greiðslugjaldmiðil áður en þú staðfestir. Til að kaupa þarf innskráðan aðgang með netfangi; gestir þurfa fyrst að tengja netfang.
+Þegar hægt er að greiða í gegnum Stripe eru viðeigandi skattar innifaldir í bæði mánaðargjaldi Nibomo Premium og eingreiðslu fyrir útlitsstillingar. Verð getur verið mismunandi eftir landi eða verslun. Stripe Adaptive Pricing kann að birta verð í staðbundnum gjaldmiðli; Stripe sýnir endanlega upphæð og greiðslugjaldmiðil áður en þú staðfestir. Til að kaupa þarf innskráðan aðgang með netfangi; gestir þurfa fyrst að tengja netfang.
 
 Stripe-viðskiptavinir sem uppfylla skilyrði fá sjö daga ókeypis prufutímabil sem krefst greiðslumáta. Prufutímabilið býðst einu sinni á hvern Stripe-viðskiptavin; fyrri prufutímabil hjá Apple eða Google hafa ekki áhrif á hvort skilyrðin eru uppfyllt. Nema þú segir upp áður en prufutímabilinu lýkur er mánaðaráskriftin skuldfærð á greiðslumátann þinn. Eftir það endurnýjast hún sjálfkrafa í hverjum mánuði þar til henni er sagt upp. Áminningar um prufutímabil tilgreina mánaðarlegt verð; Stripe sýnir endanlega upphæð gjaldsins í greiðslugjaldmiðlinum.
 

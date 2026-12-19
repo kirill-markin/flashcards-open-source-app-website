@@ -4,7 +4,7 @@ description: Pogoji uporabe za Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Storitev in ponudnik
 
@@ -38,9 +38,17 @@ Gostovane funkcije AI so izbirne in uporabljajo OpenAI za obdelavo podatkov zaht
 
 Ko zunanjemu odjemalcu AI dovolite uporabo storitve MCP ali Agent API, ta odjemalec in njegov ponudnik modela obdelujeta podatke, ki jih zahtevate, po lastnih pogojih. Za delovanje ali rezultate zunanjega odjemalca nismo odgovorni.
 
+## Slogi in Nibomo Premium
+
+Z enkratnim plačilom dobite trajen dostop le do nastavitev videza. Spreminjate lahko temo, barvo, animacije, namige in ikono aplikacije, če naprava to podpira. Nakup se ne podaljšuje, omejitev števila sporočil v klepetu z AI pa se ne spremeni. Dokler je naročnina na Nibomo Premium aktivna, vključuje te sloge in višjo omejitev števila sporočil v klepetu z AI.
+
+Ločen nakup slogov ne nadomesti ali prekliče obstoječe naročnine in ne vpliva na dostop, ki ste ga prejeli v dar. Ko naročnina poteče, obdržite posebej kupljene sloge. Ob vračilu celotnega zneska enkratnega nakupa izgubite le dostop, ki ste ga pridobili s tem nakupom.
+
+Če želite obnoviti nakup iz trgovine App Store ali Google Play, se v trgovino prijavite z računom, ki ste ga uporabili ob nakupu, in v aplikaciji Nibomo izberite možnost za obnovitev nakupov. Če ste na spletu plačali prek storitve Stripe, se prijavite v račun Nibomo, ki ste ga uporabili ob nakupu.
+
 ## Naročnine Stripe
 
-Kadar je na voljo plačilo prek storitve Stripe, se Nibomo Premium ponuja po osnovni ceni 6,99 USD na mesec, vključno z veljavnimi davki. Cene se lahko razlikujejo glede na državo ali trgovino. Stripe Adaptive Pricing lahko prikaže ceno v lokalni valuti; Stripe pred vašo potrditvijo prikaže končni znesek in valuto obračuna. Za nakup morate biti prijavljeni v račun z e-poštnim naslovom; gostje morajo najprej povezati e-poštni naslov.
+Kadar je na voljo plačilo prek storitve Stripe, so veljavni davki vključeni v mesečno ceno naročnine na Nibomo Premium in v ceno enkratnega nakupa slogov. Cene se lahko razlikujejo glede na državo ali trgovino. Stripe Adaptive Pricing lahko prikaže ceno v lokalni valuti; Stripe pred vašo potrditvijo prikaže končni znesek in valuto obračuna. Za nakup morate biti prijavljeni v račun z e-poštnim naslovom; gostje morajo najprej povezati e-poštni naslov.
 
 Upravičene stranke storitve Stripe prejmejo sedemdnevno brezplačno preizkusno obdobje, za katero morate navesti način plačila. Preizkusno obdobje je na voljo enkrat na stranko storitve Stripe; prejšnja preizkusna obdobja prek Appla ali Googla ne vplivajo na upravičenost. Če naročnine ne prekličete pred koncem preizkusnega obdobja, se mesečna naročnina zaračuna prek vašega načina plačila. Nato se naročnina samodejno podaljšuje vsak mesec, dokler je ne prekličete. Opomniki o preizkusnem obdobju navajajo mesečno ceno; Stripe prikaže končni znesek bremenitve v valuti obračuna.
 

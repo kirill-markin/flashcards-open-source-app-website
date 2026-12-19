@@ -4,7 +4,7 @@ description: Privacy policy for Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: November 2026
+    lastUpdated: December 2026
 ---
 ## Operator and Scope
 
@@ -52,9 +52,9 @@ We use these records to verify purchases, provide and restore paid access, handl
 
 ## Stripe Purchases and Billing Emails
 
-Stripe processes payments for web subscriptions. In its hosted checkout and billing pages, Stripe collects the email address, name, billing address/location, and payment details you provide. We exchange an opaque Nibomo account reference and checkout, customer, and subscription identifiers with Stripe. We receive billing records and notifications that can include contact and billing details, amounts, currencies, tax information, trial and subscription status, payment, refund and dispute information, and relevant dates. We do not store full card numbers or card security codes.
+Stripe processes web payments for subscriptions and one-time purchases of styles. In its hosted checkout and billing pages, Stripe collects the email address, name, billing address/location, and payment details you provide. We exchange an opaque Nibomo account reference with Stripe, along with identifiers for the checkout session, customer, and subscription, if applicable. For a one-time purchase, we use Stripe’s product, price, payment (PaymentIntent), and charge identifiers to verify the payment and track refunds. We receive billing records and notifications that can include contact and billing details, amounts, currencies, tax information, trial and subscription status, payment, refund and dispute information, and relevant dates. We do not store full card numbers or card security codes.
 
-We use these data to perform our subscription contract, verify and provide paid access, manage billing, and send service emails; we also retain records for accounting, reconciliation, and legal obligations or claims. Billing records and server-recorded billing events remain independent of the product analytics switch. Stripe's own processing is described in its [Privacy Policy](https://stripe.com/privacy).
+We use these data to perform our contract with you, verify purchases, provide and restore paid access, manage billing, and send service emails; we also retain records for accounting, reconciliation, and legal obligations or claims. Billing records and server-recorded billing events remain independent of the product analytics switch. Stripe's own processing is described in its [Privacy Policy](https://stripe.com/privacy).
 
 For new Stripe Managed Payments purchases, Stripe/Link sends required payment receipts, invoices, refund notices and certain subscription notices, including trial-start confirmation. Its processing is described in the [Link](https://link.com/privacy) privacy policy.
 
@@ -117,9 +117,9 @@ When you connect Nibomo to an external AI client through the remote MCP service 
 We use the following service-provider categories for the hosted service:
 
 - Amazon Web Services (AWS) for hosting, Cognito authentication, Postgres, file storage, backups, and operational logs;
-- Apple for App Store payments, purchase verification, and subscription notifications;
-- Google for Google Play payments, purchase verification, and subscription notifications;
-- Stripe/Link for web subscription payments, billing management, tax calculation, and payment notifications;
+- Apple for App Store payments, purchase verification, and notifications about one-time purchases and subscriptions;
+- Google for Google Play payments, purchase verification, and notifications about one-time purchases and subscriptions;
+- Stripe/Link for subscription and one-time payments on the web, billing management, tax calculation, and payment notifications;
 - Resend for transactional authentication and billing emails;
 - OpenAI for optional hosted AI requests;
 - Sentry for sanitized error and diagnostic reporting when enabled in the relevant hosted service or app build;

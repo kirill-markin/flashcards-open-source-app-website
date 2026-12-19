@@ -4,7 +4,7 @@ description: Política de privadesa de Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: novembre de 2026
+    lastUpdated: desembre de 2026
 ---
 ## Operador i àmbit
 
@@ -52,9 +52,9 @@ Fem servir aquests registres per verificar compres, oferir i restaurar l'accés 
 
 ## Compres amb Stripe i correus electrònics de facturació
 
-Stripe tramita els pagaments de les subscripcions web. A les pàgines de pagament i de facturació que allotja, Stripe recull l'adreça de correu electrònic, el nom, l'adreça o la ubicació de facturació i les dades de pagament que facilites. Intercanviem amb Stripe una referència opaca del compte de Nibomo i els identificadors de la sessió de pagament, del client i de la subscripció. Rebem registres i notificacions de facturació que poden incloure dades de contacte i de facturació, imports, monedes, informació fiscal, l'estat de la subscripció i del període de prova, informació sobre pagaments, reemborsaments i disputes, i les dates rellevants. No desem números de targeta complets ni codis de seguretat de les targetes.
+Stripe tramita els pagaments al web de les subscripcions i les compres d'estils amb un sol pagament. A les pàgines de pagament i de facturació que allotja, Stripe recull l'adreça de correu electrònic, el nom, l'adreça o la ubicació de facturació i les dades de pagament que facilites. Intercanviem amb Stripe una referència opaca del compte de Nibomo i els identificadors de la sessió de pagament, del client i, si escau, de la subscripció. En les compres de pagament únic fem servir els identificadors de Stripe del producte, el preu, el pagament (PaymentIntent) i el càrrec per verificar el pagament i fer el seguiment dels reemborsaments. Rebem registres i notificacions de facturació que poden incloure dades de contacte i de facturació, imports, monedes, informació fiscal, l'estat de la subscripció i del període de prova, informació sobre pagaments, reemborsaments i disputes, i les dates rellevants. No desem números de targeta complets ni codis de seguretat de les targetes.
 
-Fem servir aquestes dades per executar el nostre contracte de subscripció, verificar i oferir l'accés de pagament, gestionar la facturació i enviar correus electrònics del servei; també conservem registres per a finalitats comptables i de conciliació, i per complir obligacions legals o atendre reclamacions. Els registres de facturació i els esdeveniments de facturació registrats al servidor no depenen de l'opció d'analítica de producte. El tractament de dades propi de Stripe es descriu a la seva [Política de privadesa](https://stripe.com/privacy).
+Fem servir aquestes dades per complir el contracte que tenim amb tu, verificar les compres, concedir i restablir l'accés de pagament, gestionar la facturació i enviar correus electrònics del servei; també conservem registres per a finalitats comptables i de conciliació, i per complir obligacions legals o atendre reclamacions. Els registres de facturació i els esdeveniments de facturació registrats al servidor no depenen de l'opció d'analítica de producte. El tractament de dades propi de Stripe es descriu a la seva [Política de privadesa](https://stripe.com/privacy).
 
 Per a les compres noves amb Stripe Managed Payments, Stripe/Link envia els rebuts de pagament, les factures i els avisos de reemborsament obligatoris, així com determinats avisos de subscripció, inclosa la confirmació d'inici de la prova. El seu tractament de dades es descriu a la política de privacitat de [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Quan connectes Nibomo a un client d'IA extern a través del servei MCP remot o d
 Fem servir les categories següents de proveïdors de serveis per al servei allotjat:
 
 - Amazon Web Services (AWS) per a l'allotjament, l'autenticació amb Cognito, Postgres, l'emmagatzematge de fitxers, les còpies de seguretat i els registres operatius;
-- Apple per als pagaments de l'App Store, la verificació de compres i les notificacions de subscripcions;
-- Google per als pagaments de Google Play, la verificació de compres i les notificacions de subscripcions;
-- Stripe/Link per als pagaments de les subscripcions web, la gestió de la facturació, el càlcul d'impostos i les notificacions de pagament;
+- Apple per als pagaments de l'App Store, la verificació de compres i les notificacions de compres de pagament únic i subscripcions;
+- Google per als pagaments de Google Play, la verificació de compres i les notificacions de compres de pagament únic i subscripcions;
+- Stripe/Link per als pagaments al web de subscripcions i compres de pagament únic, la gestió de la facturació, el càlcul d'impostos i les notificacions de pagament;
 - Resend per als correus electrònics transaccionals d'autenticació i de facturació;
 - OpenAI per a les sol·licituds opcionals d'IA allotjada;
 - Sentry per a l'informe d'errors i de diagnòstics sanejats quan està activat al servei allotjat o a la compilació de l'app corresponents;

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Začnite brezplačno. Premium za več AI.",
   description:
-    "Premium — Standardna spletna cena: USD 6.99/mesec. Standardna spletna cena vključuje davke. Regionalne ponudbe in ponudbe trgovin se lahko razlikujejo; končna cena je prikazana pred nakupom.",
+    "Premium vključuje nastavitve videza in do 1.000 sporočil v klepetu z AI na mesec. Če je na voljo enkratni nakup, videz obdržite za vedno. Nakup ne poveča vaše trenutne omejitve števila sporočil AI. Gost v aplikaciji ima 3 sporočila na mesec (UTC), po prijavi skupno 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Začnite brezplačno. Premium za več AI.",
       intro:
-        "Gostovano aplikacijo začnite uporabljati brezplačno in brez kreditne kartice, za več klepeta z AI dodajte Premium ali pa odprtokodni sistem brezplačno gostite na lastni infrastrukturi AWS.",
+        "Ponavljajte in sinhronizirajte brezplačno brez kreditne kartice. Izberite mesečno naročnino Premium ali kupite le nastavitve videza, če so na voljo posebej. Če gostovanje uredite sami, plačate stroške AWS in AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Brezplačno",
           highlighted: true,
           bullets: [
-            "50 sporočil v klepetu z AI na mesec",
+            "Kot gost imate v aplikaciji 3 sporočila AI mesečno (UTC). Štejejo v skupno omejitev 7 po prijavi. Gostje v spletu imajo ločen preizkus.",
             "Uporabite lasten ključ OpenAI API; njegova poraba se ne šteje v mesečno omejitev",
             "Vključena sinhronizacija med spletom, iOS-om in Androidom",
             "Ni omejitev paketa glede števila kartic, datotek ali skupne shrambe; veljajo običajne tehnične omejitve na datoteko in na operacijo",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standardna spletna cena: USD 6.99/mesec",
+          price: "Mesečna naročnina",
           highlighted: false,
           bullets: [
-            "7-dnevno brezplačno preizkusno obdobje za upravičene nove naročnike; potreben je način plačila",
-            "1000 sporočil v klepetu z AI na mesec",
-            "Barve poudarka po meri",
+            "Novi naročniki, ki izpolnjujejo pogoje, lahko Premium brezplačno preizkušajo 7 dni. Navesti je treba način plačila",
+            "Do 1.000 sporočil v klepetu z AI na mesec",
+            "Teme, barve, animacije in namigi",
             "Vse iz brezplačnega paketa",
             "Ena naročnina za vaš račun v spletu, iOS-u in Androidu",
             "Standardna spletna cena vključuje davke. Regionalne ponudbe in ponudbe trgovin se lahko razlikujejo; končna cena je prikazana pred nakupom.",
             "Naročnina se obnavlja mesečno; prekličete jo lahko kadar koli, dostop pa ohranite do konca obdobja",
           ],
           cta: {
-            label: "Začnite 7-dnevno brezplačno preizkusno obdobje",
+            label: "Odpri aplikacijo",
             href: "https://app.nibomo.com",
           },
         },

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Pradėkite nemokamai. Daugiau DI – su Premium.",
   description:
-    "Premium — Standartinė kaina žiniatinklyje: USD 6.99/mėn. Į standartinę kainą žiniatinklyje įskaičiuoti mokesčiai. Regioniniai ir programėlių parduotuvių pasiūlymai gali skirtis; galutinė kaina rodoma prieš perkant.",
+    "„Premium“ apima išvaizdos nuostatas ir iki 1 000 DI žinučių per mėnesį. Jei nuostatos parduodamos atskirai, mokate kartą ir jos lieka visam laikui, o limitas nesikeičia. Svečias programėlėje turi 3 žinutes per mėnesį (UTC), prisijungęs – iš viso 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Pradėkite nemokamai. Daugiau DI – su Premium.",
       intro:
-        "Pradėkite naudotis mūsų talpinama programėle nemokamai ir be banko kortelės, įsigykite Premium, jei norite daugiau DI pokalbių, arba nemokamai paleiskite atvirojo kodo sprendimą savo AWS infrastruktūroje.",
+        "Kartokite ir sinchronizuokite nemokamai, be banko kortelės. Rinkitės mėnesinę „Premium“ prenumeratą arba įsigykite tik išvaizdos nuostatas, jei jos parduodamos atskirai. Jei prieglobą tvarkote patys, mokate už AWS ir DI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Nemokamai",
           highlighted: true,
           bullets: [
-            "50 DI pokalbio žinučių per mėnesį",
+            "Svečias programėlėje gali siųsti 3 DI žinutes per mėnesį (UTC). Jos įeina į bendrą 7 žinučių limitą prisijungus. Naršyklėje svečiams skirtas atskiras bandymas.",
             "Galite naudoti savo OpenAI API raktą; su juo pateiktos užklausos į mėnesio limitą neįskaičiuojamos",
             "Sinchronizavimas tarp naršyklės, iOS ir Android įskaičiuotas",
             "Nėra plano kvotų kortelėms, failams ar bendrai saugyklai; galioja įprasti techniniai vieno failo ir vienos operacijos apribojimai",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standartinė kaina žiniatinklyje: USD 6.99/mėn.",
+          price: "Mėnesinė prenumerata",
           highlighted: false,
           bullets: [
-            "7 dienų nemokamas bandomasis laikotarpis reikalavimus atitinkantiems naujiems prenumeratoriams; reikalingas mokėjimo būdas",
-            "1000 DI pokalbio žinučių per mėnesį",
-            "Pasirinktinės akcento spalvos",
+            "Reikalavimus atitinkantys nauji prenumeratoriai gali nemokamai išbandyti „Premium“ 7 dienas. Būtina nurodyti mokėjimo būdą",
+            "Iki 1 000 žinučių pokalbyje su DI per mėnesį",
+            "Temos, spalvos, animacijos ir patarimai",
             "Viskas, kas įeina į planą „Nemokamas“",
             "Viena prenumerata jūsų paskyrai naršyklėje, iOS ir Android",
             "Į standartinę kainą žiniatinklyje įskaičiuoti mokesčiai. Regioniniai ir programėlių parduotuvių pasiūlymai gali skirtis; galutinė kaina rodoma prieš perkant.",
             "Pratęsiama kas mėnesį; atšaukite bet kada, o prieiga išliks iki laikotarpio pabaigos",
           ],
           cta: {
-            label: "Išbandyti 7 dienas nemokamai",
+            label: "Atidaryti programėlę",
             href: "https://app.nibomo.com",
           },
         },

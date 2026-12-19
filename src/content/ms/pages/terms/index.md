@@ -4,7 +4,7 @@ description: Terma perkhidmatan untuk Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: November 2026
+    lastUpdated: Disember 2026
 ---
 ## Perkhidmatan dan penyedia
 
@@ -38,9 +38,17 @@ Ciri AI yang dihoskan adalah pilihan dan menggunakan OpenAI untuk memproses data
 
 Apabila anda memberi kebenaran kepada klien AI luaran untuk menggunakan perkhidmatan MCP atau Agent API, klien itu dan penyedia modelnya memproses data yang anda minta mengikut terma mereka sendiri. Kami tidak bertanggungjawab atas cara klien luaran beroperasi atau hasil yang dikeluarkannya.
 
+## Gaya paparan dan Nibomo Premium
+
+Dengan bayaran sekali sahaja, anda mendapat akses kekal kepada tetapan penampilan sahaja tanpa pembaharuan. Anda boleh menukar tema, warna, animasi, petua dan ikon aplikasi jika peranti anda menyokongnya. Had mesej sembang AI anda tidak berubah. Selagi langganan Nibomo Premium aktif, anda mendapat akses kepada gaya ini serta had mesej sembang AI yang lebih tinggi.
+
+Pembelian gaya secara berasingan tidak menggantikan atau membatalkan langganan sedia ada dan tidak menjejaskan akses yang anda terima sebagai hadiah. Anda masih boleh menggunakan gaya yang dibeli secara berasingan selepas langganan tamat. Jika bayaran untuk pembelian sekali sahaja dipulangkan sepenuhnya, hanya akses yang diberikan melalui pembelian itu akan ditarik balik.
+
+Untuk memulihkan pembelian daripada App Store atau Google Play, log masuk ke kedai berkenaan dengan akaun yang digunakan untuk membeli, kemudian pilih pilihan untuk memulihkan pembelian dalam aplikasi Nibomo. Jika anda membayar di web melalui Stripe, log masuk ke akaun Nibomo yang digunakan semasa pembelian.
+
 ## Langganan Stripe
 
-Apabila pembayaran melalui Stripe tersedia, Nibomo Premium ditawarkan pada harga asas USD 6.99 sebulan, termasuk cukai yang berkenaan. Harga mungkin berbeza mengikut negara atau gedung aplikasi. Stripe Adaptive Pricing mungkin memaparkan harga dalam mata wang tempatan. Stripe menunjukkan jumlah akhir dan mata wang pengebilan sebelum anda mengesahkan pembelian. Untuk membeli, anda mesti log masuk ke akaun yang mempunyai alamat e-mel. Tetamu mesti memautkan alamat e-mel dahulu.
+Apabila pembayaran melalui Stripe tersedia, harga bulanan Nibomo Premium dan harga pembelian gaya secara sekali bayar termasuk cukai yang berkenaan. Harga mungkin berbeza mengikut negara atau gedung aplikasi. Stripe Adaptive Pricing mungkin memaparkan harga dalam mata wang tempatan. Stripe menunjukkan jumlah akhir dan mata wang pengebilan sebelum anda mengesahkan pembelian. Untuk membeli, anda mesti log masuk ke akaun yang mempunyai alamat e-mel. Tetamu mesti memautkan alamat e-mel dahulu.
 
 Pelanggan Stripe yang layak mendapat percubaan percuma selama tujuh hari dan mesti menyediakan kaedah pembayaran. Percubaan ini tersedia sekali bagi setiap pelanggan Stripe. Percubaan Apple atau Google yang terdahulu tidak menjejaskan kelayakan. Jika anda tidak membatalkan langganan sebelum percubaan tamat, caj langganan bulanan akan dikenakan melalui kaedah pembayaran anda. Langganan itu kemudian diperbaharui secara automatik setiap bulan sehingga dibatalkan. Peringatan percubaan menyatakan harga bulanan. Stripe menunjukkan caj akhir dalam mata wang pengebilan.
 

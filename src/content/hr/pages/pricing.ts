@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Besplatno za početak. Premium za više AI-ja.",
   description:
-    "Premium — Standardna cijena na webu: USD 6.99/mjesec. Standardna cijena na webu uključuje poreze. Regionalne ponude i ponude trgovina mogu se razlikovati; konačna cijena prikazuje se prije kupnje.",
+    "Premium uključuje postavke izgleda i do 1000 AI poruka mjesečno. Ako je dostupna jednokratna kupnja, zauvijek zadržavate izgled bez povećanja limita. Kao gost u aplikaciji imate 3 poruke mjesečno (UTC), a nakon prijave ukupno 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Besplatno za početak. Premium za više AI-ja.",
       intro:
-        "Počnite besplatno u hostiranoj aplikaciji bez kreditne kartice, dodajte Premium za više poruka u AI razgovoru ili besplatno sami hostirajte otvoreni kod na vlastitoj AWS infrastrukturi.",
+        "Ponavljajte i sinkronizirajte besplatno bez kreditne kartice. Odaberite mjesečnu pretplatu na Premium ili kupite samo postavke izgleda ako se nude zasebno. Ako sami pružate hosting, plaćate troškove AWS-a i AI-ja.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Besplatno",
           highlighted: true,
           bullets: [
-            "50 poruka u AI razgovoru mjesečno",
+            "Kao gost u aplikaciji imate 3 AI poruke mjesečno (UTC). Ubrajaju se u ukupno 7 nakon prijave. Gosti na webu imaju zasebno probno razdoblje.",
             "Koristite vlastiti OpenAI API ključ; njegova se potrošnja ne ubraja u mjesečno ograničenje",
             "Uključena sinkronizacija između weba, iOS-a i Androida",
             "Nema kvota po planu za kartice, datoteke ni ukupnu pohranu; vrijede uobičajena tehnička ograničenja po datoteci i po operaciji",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standardna cijena na webu: USD 6.99/mjesec",
+          price: "Mjesečna pretplata",
           highlighted: false,
           bullets: [
-            "Besplatno probno razdoblje od 7 dana za nove pretplatnike koji ispunjavaju uvjete; potreban je način plaćanja",
-            "1000 poruka u AI razgovoru mjesečno",
-            "Prilagođene boje naglaska",
+            "Novi pretplatnici koji ispunjavaju uvjete mogu besplatno isprobati Premium 7 dana. Potrebno je navesti način plaćanja",
+            "Do 1000 poruka u AI razgovoru mjesečno",
+            "Teme, boje, animacije i savjeti",
             "Sve što nudi plan Besplatno",
             "Jedna pretplata za vaš račun na webu, iOS-u i Androidu",
             "Standardna cijena na webu uključuje poreze. Regionalne ponude i ponude trgovina mogu se razlikovati; konačna cijena prikazuje se prije kupnje.",
             "Obnavlja se mjesečno; otkažite bilo kada i zadržite pristup do kraja razdoblja",
           ],
           cta: {
-            label: "Započnite besplatno probno razdoblje od 7 dana",
+            label: "Otvori aplikaciju",
             href: "https://app.nibomo.com",
           },
         },

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Bắt đầu miễn phí. Premium để dùng AI nhiều hơn.",
   description:
-    "Premium — Giá web tiêu chuẩn: USD 6.99/tháng. Giá web tiêu chuẩn đã bao gồm thuế. Ưu đãi theo khu vực và trên cửa hàng có thể khác nhau; giá cuối cùng được hiển thị trước khi mua.",
+    "Premium theo tháng có tùy chỉnh giao diện và tối đa 1.000 tin nhắn AI. Nếu có thể mua riêng, bạn trả một lần để dùng giao diện vĩnh viễn, không tăng hạn mức. Khách dùng ứng dụng có 3 tin mỗi tháng (UTC), tổng cộng 7 tin sau khi đăng nhập.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Bắt đầu miễn phí. Premium để dùng AI nhiều hơn.",
       intro:
-        "Bắt đầu miễn phí với ứng dụng đã được lưu trữ sẵn mà không cần thẻ tín dụng, thêm Premium để trò chuyện với AI nhiều hơn, hoặc tự lưu trữ miễn phí toàn bộ mã nguồn mở trên hạ tầng AWS của bạn.",
+        "Ôn tập và đồng bộ miễn phí mà không cần thẻ tín dụng. Đăng ký Premium theo tháng hoặc chỉ mua giao diện nếu có tùy chọn này. Nếu tự lưu trữ, bạn trả phí AWS và AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Miễn phí",
           highlighted: true,
           bullets: [
-            "50 tin nhắn trò chuyện AI mỗi tháng",
+            "Trong ứng dụng, 3 tin nhắn AI mỗi tháng (UTC) khi dùng với tư cách khách được tính vào tổng 7 tin sau khi đăng nhập. Khách trên web có lượt dùng thử riêng.",
             "Dùng khóa OpenAI API của riêng bạn; mức sử dụng qua khóa này không tính vào giới hạn hằng tháng",
             "Đồng bộ giữa web, iOS và Android đã bao gồm",
             "Không giới hạn theo gói về thẻ, tệp hay tổng dung lượng; vẫn áp dụng các giới hạn kỹ thuật thông thường cho từng tệp và từng thao tác",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Giá web tiêu chuẩn: USD 6.99/tháng",
+          price: "Đăng ký theo tháng",
           highlighted: false,
           bullets: [
-            "Dùng thử miễn phí 7 ngày cho người đăng ký mới đủ điều kiện; cần có phương thức thanh toán",
-            "1000 tin nhắn trò chuyện AI mỗi tháng",
-            "Màu nhấn tùy chỉnh",
+            "Người đăng ký mới đủ điều kiện được dùng thử Premium miễn phí 7 ngày. Cần cung cấp phương thức thanh toán",
+            "Tối đa 1.000 tin nhắn trò chuyện với AI mỗi tháng",
+            "Chủ đề, màu sắc, hiệu ứng chuyển động và gợi ý",
             "Mọi thứ trong gói Miễn phí",
             "Một gói đăng ký cho tài khoản của bạn trên web, iOS và Android",
             "Giá web tiêu chuẩn đã bao gồm thuế. Ưu đãi theo khu vực và trên cửa hàng có thể khác nhau; giá cuối cùng được hiển thị trước khi mua.",
             "Tự động gia hạn hằng tháng; hủy bất cứ lúc nào và vẫn dùng được đến hết kỳ hiện tại",
           ],
           cta: {
-            label: "Bắt đầu dùng thử miễn phí 7 ngày",
+            label: "Mở ứng dụng",
             href: "https://app.nibomo.com",
           },
         },

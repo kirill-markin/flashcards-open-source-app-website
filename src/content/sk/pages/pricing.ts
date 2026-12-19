@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Začnite zadarmo. Viac AI s Premium.",
   description:
-    "Premium — Štandardná cena na webe: USD 6.99/mesiac. Štandardná cena na webe zahŕňa dane. Regionálne ponuky a ponuky obchodov sa môžu líšiť; konečná cena sa zobrazí pred nákupom.",
+    "Premium zahŕňa nastavenia vzhľadu a až 1 000 správ v AI chate mesačne. Ak je v ponuke jednorazový nákup, vzhľad získate natrvalo bez zvýšenia limitu. Ako hosť máte v aplikácii 3 správy mesačne (UTC), po prihlásení spolu 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Začnite zadarmo. Viac AI s Premium.",
       intro:
-        "Začnite používať hosťovanú aplikáciu zadarmo a bez platobnej karty, pridajte si Premium a získajte viac AI chatu, alebo si otvorený systém bezplatne spustite na vlastnej infraštruktúre AWS.",
+        "Opakujte si a synchronizujte zadarmo bez platobnej karty. Vyberte si mesačné predplatné Premium alebo si kúpte len nastavenia vzhľadu, ak sú v ponuke samostatne. Pri vlastnom hostingu platíte za AWS a AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Zadarmo",
           highlighted: true,
           bullets: [
-            "50 správ v AI chate mesačne",
+            "Ako hosť máte v aplikácii 3 správy v AI chate mesačne (UTC). Po prihlásení sa rátajú do limitu 7 správ. Hostia na webe majú osobitný skúšobný prístup.",
             "Použite vlastný kľúč OpenAI API; jeho používanie sa nezapočítava do mesačného limitu",
             "Synchronizácia medzi webom, iOS a Androidom v cene",
             "Žiadne tarifné kvóty na kartičky, súbory ani celkové úložisko; platia bežné technické limity na jeden súbor a na jednu operáciu",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Štandardná cena na webe: USD 6.99/mesiac",
+          price: "Mesačné predplatné",
           highlighted: false,
           bullets: [
-            "7-dňové bezplatné skúšobné obdobie pre oprávnených nových predplatiteľov; vyžaduje sa spôsob platby",
-            "1000 správ v AI chate mesačne",
-            "Vlastné farby zvýraznenia",
+            "Noví predplatitelia, ktorí spĺňajú podmienky, si môžu Premium vyskúšať na 7 dní zadarmo. Vyžaduje sa spôsob platby",
+            "Až 1 000 správ v AI chate mesačne",
+            "Motívy, farby, animácie a tipy",
             "Všetko z bezplatného plánu",
             "Jedno predplatné pre váš účet na webe, v iOS aj Androide",
             "Štandardná cena na webe zahŕňa dane. Regionálne ponuky a ponuky obchodov sa môžu líšiť; konečná cena sa zobrazí pred nákupom.",
             "Obnovuje sa mesačne; zrušiť ho môžete kedykoľvek a prístup vám zostane do konca obdobia",
           ],
           cta: {
-            label: "Vyskúšať 7 dní zadarmo",
+            label: "Otvoriť aplikáciu",
             href: "https://app.nibomo.com",
           },
         },

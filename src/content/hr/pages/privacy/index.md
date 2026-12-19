@@ -4,7 +4,7 @@ description: Pravila privatnosti za Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: studeni 2026.
+    lastUpdated: prosinac 2026.
 ---
 ## Pružatelj usluge i opseg
 
@@ -52,9 +52,9 @@ Te zapise koristimo za provjeru kupnji, pružanje i vraćanje plaćenog pristupa
 
 ## Kupnje putem Stripea i e-poruke o naplati
 
-Stripe obrađuje plaćanja za web-pretplate. Na svojim hostiranim stranicama za plaćanje i naplatu Stripe prikuplja adresu e-pošte, ime, adresu za naplatu ili lokaciju i podatke za plaćanje koje navedete. Sa Stripeom razmjenjujemo neprozirni identifikator Nibomo računa te identifikatore sesija plaćanja, kupaca i pretplata. Primamo zapise o naplati i obavijesti koji mogu sadržavati kontaktne podatke i podatke za naplatu, iznose, valute, porezne informacije, status probnog razdoblja i pretplate, informacije o plaćanjima, povratima novca i sporovima te relevantne datume. Ne pohranjujemo pune brojeve kartica ni njihove sigurnosne kodove.
+Stripe obrađuje plaćanja na webu za pretplate i jednokratne kupnje stilova. Na svojim hostiranim stranicama za plaćanje i naplatu Stripe prikuplja adresu e-pošte, ime, adresu za naplatu ili lokaciju i podatke za plaćanje koje navedete. Sa Stripeom razmjenjujemo prikriveni identifikator računa Nibomo te identifikatore sesije plaćanja, kupca i eventualne pretplate. Pri jednokratnoj kupnji upotrebljavamo Stripeove identifikatore proizvoda, cijene, plaćanja (PaymentIntent) i terećenja radi provjere plaćanja i praćenja povrata novca. Primamo zapise o naplati i obavijesti koji mogu sadržavati kontaktne podatke i podatke za naplatu, iznose, valute, porezne informacije, status probnog razdoblja i pretplate, informacije o plaćanjima, povratima novca i sporovima te relevantne datume. Ne pohranjujemo pune brojeve kartica ni njihove sigurnosne kodove.
 
-Te podatke koristimo za izvršenje ugovora o pretplati, provjeru i pružanje plaćenog pristupa, upravljanje naplatom i slanje servisnih e-poruka; zapise zadržavamo i radi računovodstva i usklađivanja te ispunjavanja pravnih obveza ili radi pravnih zahtjeva. Zapisi o naplati i događaji naplate zabilježeni na poslužitelju ne ovise o postavci analitike proizvoda. Obrada podataka koju provodi sam Stripe opisana je u njegovim [Pravilima privatnosti](https://stripe.com/privacy).
+Te podatke koristimo za izvršenje ugovora s vama, provjeru kupnji, pružanje i obnovu plaćenog pristupa, upravljanje naplatom i slanje servisnih e-poruka; zapise zadržavamo i radi računovodstva i usklađivanja te ispunjavanja pravnih obveza ili radi pravnih zahtjeva. Zapisi o naplati i događaji naplate zabilježeni na poslužitelju ne ovise o postavci analitike proizvoda. Obrada podataka koju provodi sam Stripe opisana je u njegovim [Pravilima privatnosti](https://stripe.com/privacy).
 
 Za nove kupnje putem Stripe Managed Paymentsa Stripe/Link šalje obvezne potvrde o plaćanju, račune, obavijesti o povratu i određene obavijesti o pretplati, uključujući potvrdu početka probnog razdoblja. Obrada je opisana u pravilima privatnosti servisa [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Kad Nibomo povežete s vanjskim AI klijentom putem udaljene MCP usluge ili Agent
 Za hostiranu uslugu koristimo sljedeće kategorije pružatelja usluga:
 
 - Amazon Web Services (AWS) za hosting, Cognito autentifikaciju, Postgres, pohranu datoteka, sigurnosne kopije i operativne zapisnike;
-- Apple za plaćanja u App Storeu, provjeru kupnji i obavijesti o pretplatama;
-- Google za plaćanja u Google Playu, provjeru kupnji i obavijesti o pretplatama;
-- Stripe/Link za plaćanja web-pretplata, upravljanje naplatom, izračun poreza i obavijesti o plaćanjima;
+- Apple za plaćanja u App Storeu, provjeru kupnji i obavijesti o jednokratnim kupnjama i pretplatama;
+- Google za plaćanja u Google Playu, provjeru kupnji i obavijesti o jednokratnim kupnjama i pretplatama;
+- Stripe/Link za plaćanja na webu za pretplate i jednokratne kupnje, upravljanje naplatom, izračun poreza i obavijesti o plaćanjima;
 - Resend za transakcijske e-poruke za autentifikaciju i naplatu;
 - OpenAI za neobavezne hostirane AI zahtjeve;
 - Sentry za izvještavanje o pogreškama i dijagnostici, iz kojeg su uklonjeni osjetljivi podaci, kad je omogućeno u relevantnoj hostiranoj usluzi ili buildu aplikacije;

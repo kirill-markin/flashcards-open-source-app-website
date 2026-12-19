@@ -4,7 +4,7 @@ description: Nibomo gizlilik politikası.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: Kasım 2026
+    lastUpdated: Aralık 2026
 ---
 ## İşletmeci ve Kapsam
 
@@ -52,9 +52,9 @@ Bu kayıtları satın alımları doğrulamak, ücretli erişimi sağlamak ve ger
 
 ## Stripe Satın Alımları ve Faturalandırma E-postaları
 
-Web aboneliklerinin ödemelerini Stripe işler. Stripe, kendi barındırdığı ödeme ve faturalandırma sayfalarında sağladığınız e-posta adresini, adı, fatura adresini veya konumunu ve ödeme bilgilerini toplar. Stripe ile gizlenmiş bir Nibomo hesap tanımlayıcısını ve ödeme oturumu, müşteri ve abonelik tanımlayıcılarını karşılıklı olarak paylaşırız. İletişim ve faturalandırma bilgileri, tutarlar, para birimleri, vergi bilgileri, deneme ve abonelik durumu, ödeme, iade ve itiraz bilgileri ile ilgili tarihleri içerebilen faturalandırma kayıtlarını ve bildirimleri alırız. Tam kart numaralarını veya kart güvenlik kodlarını saklamayız.
+Web üzerinden yapılan abonelik ödemelerini ve tek seferlik stil alımlarına ilişkin ödemeleri Stripe işler. Stripe, kendi barındırdığı ödeme ve faturalandırma sayfalarında sağladığınız e-posta adresini, adı, fatura adresini veya konumunu ve ödeme bilgilerini toplar. Stripe ile gizlenmiş bir Nibomo hesap tanımlayıcısının yanı sıra ödeme oturumu, müşteri ve varsa abonelik tanımlayıcılarını karşılıklı olarak paylaşırız. Tek seferlik satın alma işlemlerinde ödemeyi doğrulamak ve iadeleri takip etmek için Stripe'ın ürün, fiyat, ödeme (PaymentIntent) ve tahsilat tanımlayıcılarını kullanırız. İletişim ve faturalandırma bilgileri, tutarlar, para birimleri, vergi bilgileri, deneme ve abonelik durumu, ödeme, iade ve itiraz bilgileri ile ilgili tarihleri içerebilen faturalandırma kayıtlarını ve bildirimleri alırız. Tam kart numaralarını veya kart güvenlik kodlarını saklamayız.
 
-Bu verileri abonelik sözleşmemizi ifa etmek, ücretli erişimi doğrulamak ve sağlamak, faturalandırmayı yönetmek ve hizmet e-postaları göndermek için kullanırız; kayıtları ayrıca muhasebe ve mutabakat amacıyla ve yasal yükümlülükleri yerine getirmek veya hukuki talepler için saklarız. Faturalandırma kayıtları ve sunucuda kaydedilen faturalandırma olayları, ürün analizi ayarından bağımsızdır. Stripe'ın kendi veri işleme faaliyetleri, şirketin [Gizlilik Politikası'nda](https://stripe.com/privacy) açıklanmıştır.
+Bu verileri sizinle yaptığımız sözleşmeyi yerine getirmek, satın alma işlemlerini doğrulamak, ücretli erişimi sağlamak ve geri yüklemek, faturalandırmayı yönetmek ve hizmet e-postaları göndermek için kullanırız; kayıtları ayrıca muhasebe ve mutabakat amacıyla ve yasal yükümlülükleri yerine getirmek veya hukuki talepler için saklarız. Faturalandırma kayıtları ve sunucuda kaydedilen faturalandırma olayları, ürün analizi ayarından bağımsızdır. Stripe'ın kendi veri işleme faaliyetleri, şirketin [Gizlilik Politikası'nda](https://stripe.com/privacy) açıklanmıştır.
 
 Yeni Stripe Managed Payments satın almalarında Stripe/Link zorunlu ödeme makbuzlarını, faturaları, iade bildirimlerini ve deneme başlangıcı onayı dahil belirli abonelik bildirimlerini gönderir. Veri işleme uygulamaları [Link](https://link.com/privacy) gizlilik politikasında açıklanır.
 
@@ -117,9 +117,9 @@ Nibomo'yu uzak MCP hizmeti veya Agent API aracılığıyla harici bir AI istemci
 Barındırılan hizmet için aşağıdaki hizmet sağlayıcı kategorilerini kullanırız:
 
 - barındırma, Cognito kimlik doğrulaması, Postgres, dosya depolama, yedekler ve operasyonel günlükler için Amazon Web Services (AWS);
-- App Store ödemeleri, satın alma doğrulaması ve abonelik bildirimleri için Apple;
-- Google Play ödemeleri, satın alma doğrulaması ve abonelik bildirimleri için Google;
-- web aboneliği ödemeleri, faturalandırma yönetimi, vergi hesaplama ve ödeme bildirimleri için Stripe/Link;
+- App Store ödemeleri, satın alma doğrulaması ve tek seferlik satın alma ve abonelik bildirimleri için Apple;
+- Google Play ödemeleri, satın alma doğrulaması ve tek seferlik satın alma ve abonelik bildirimleri için Google;
+- web üzerinden yapılan abonelik ve tek seferlik satın alma ödemeleri, faturalandırma yönetimi, vergi hesaplama ve ödeme bildirimleri için Stripe/Link;
 - işlemsel kimlik doğrulama ve faturalandırma e-postaları için Resend;
 - isteğe bağlı barındırılan AI istekleri için OpenAI;
 - ilgili barındırılan hizmette veya uygulama derlemesinde etkinleştirildiğinde arındırılmış hata ve tanılama raporlaması için Sentry;

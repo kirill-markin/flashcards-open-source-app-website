@@ -4,7 +4,7 @@ description: Privatlivspolitik for Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Operatør og anvendelsesområde
 
@@ -52,9 +52,9 @@ Vi bruger disse registreringer til at verificere køb, give og gendanne betalt a
 
 ## Køb via Stripe og faktureringsmails
 
-Stripe behandler betalinger for webabonnementer. På sine hostede checkout- og faktureringssider indsamler Stripe den e-mailadresse, det navn, den faktureringsadresse eller -placering og de betalingsoplysninger, du angiver. Vi udveksler en uigennemsigtig reference til Nibomo-kontoen samt checkout-, kunde- og abonnements-id'er med Stripe. Vi modtager faktureringsregistreringer og notifikationer, der kan indeholde kontakt- og faktureringsoplysninger, beløb, valutaer, skatteoplysninger, prøveperiode- og abonnementsstatus, oplysninger om betalinger, refusioner og indsigelser samt relevante datoer. Vi gemmer ikke fulde kortnumre eller kortenes sikkerhedskoder.
+Stripe behandler betalinger på nettet for abonnementer og engangskøb af stilarter. På sine hostede checkout- og faktureringssider indsamler Stripe den e-mailadresse, det navn, den faktureringsadresse eller -placering og de betalingsoplysninger, du angiver. Vi udveksler en reference, der ikke direkte identificerer indehaveren af Nibomo-kontoen, samt id'er for betalingssessionen, kunden og et eventuelt abonnement med Stripe. Ved engangskøb bruger vi Stripes id'er for produkt, pris, betaling (PaymentIntent) og opkrævning til at verificere betalingen og følge op på tilbagebetalinger. Vi modtager faktureringsregistreringer og notifikationer, der kan indeholde kontakt- og faktureringsoplysninger, beløb, valutaer, skatteoplysninger, prøveperiode- og abonnementsstatus, oplysninger om betalinger, refusioner og indsigelser samt relevante datoer. Vi gemmer ikke fulde kortnumre eller kortenes sikkerhedskoder.
 
-Vi bruger disse data til at opfylde vores abonnementsaftale, verificere og give betalt adgang, administrere fakturering og sende servicemails; vi opbevarer også registreringer af hensyn til regnskab, afstemning og retlige forpligtelser eller retskrav. Faktureringsregistreringer og faktureringshændelser registreret på serveren er uafhængige af indstillingen for produktanalyse. Stripes egen behandling af data er beskrevet i Stripes [privatlivspolitik](https://stripe.com/privacy).
+Vi bruger disse data til at opfylde vores aftale med dig, verificere køb, give og gendanne betalt adgang, administrere fakturering og sende servicemails; vi opbevarer også registreringer af hensyn til regnskab, afstemning og retlige forpligtelser eller retskrav. Faktureringsregistreringer og faktureringshændelser registreret på serveren er uafhængige af indstillingen for produktanalyse. Stripes egen behandling af data er beskrevet i Stripes [privatlivspolitik](https://stripe.com/privacy).
 
 Ved nye køb via Stripe Managed Payments sender Stripe/Link obligatoriske betalingskvitteringer, fakturaer, refusionsmeddelelser og visse abonnementsmeddelelser, herunder bekræftelse af prøvestart. Behandlingen af oplysninger er beskrevet i privatlivspolitikken hos [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Når du forbinder Nibomo til en ekstern AI-klient via den remote MCP-tjeneste el
 Vi bruger følgende kategorier af tjenesteudbydere til den hostede tjeneste:
 
 - Amazon Web Services (AWS) til hosting, Cognito-godkendelse, Postgres, fillagring, backups og driftslogge;
-- Apple til betalinger i App Store, verificering af køb og abonnementsnotifikationer;
-- Google til betalinger i Google Play, verificering af køb og abonnementsnotifikationer;
-- Stripe/Link til betalinger for webabonnementer, administration af fakturering, beregning af skatter og afgifter samt betalingsnotifikationer;
+- Apple til betalinger i App Store, verificering af køb og notifikationer om engangskøb og abonnementer;
+- Google til betalinger i Google Play, verificering af køb og notifikationer om engangskøb og abonnementer;
+- Stripe/Link til betalinger på nettet for abonnementer og engangskøb, administration af fakturering, beregning af skatter og afgifter samt betalingsnotifikationer;
 - Resend til transaktionelle godkendelses- og faktureringsmails;
 - OpenAI til valgfri hostede AI-forespørgsler;
 - Sentry til renset fejl- og diagnoserapportering, når det er aktiveret i den relevante hostede tjeneste eller appbuild;

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Börja gratis. Premium för mer AI.",
   description:
-    "Premium — Standardpris på webben: USD 6.99/månad. Standardpriset på webben inkluderar skatter. Regionala erbjudanden och butikserbjudanden kan skilja sig åt; slutpriset visas före köp.",
+    "Premium ger dig stilar och upp till 1 000 AI-meddelanden per månad. Där engångsköp erbjuds kan du behålla stilarna för alltid utan att din nuvarande AI-gräns höjs. Som gäst i appen får du 3 meddelanden per månad (UTC), totalt 7 när du loggat in.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Börja gratis. Premium för mer AI.",
       intro:
-        "Börja gratis i den molndrivna appen utan kreditkort, lägg till Premium för mer AI-chatt, eller kör stacken med öppen källkod gratis på din egen AWS-infrastruktur.",
+        "Repetera och synka gratis utan kreditkort. Välj Premium per månad eller köp bara stilarna om det alternativet finns. Om du kör Nibomo själv står du för kostnaderna för AWS och AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Gratis",
           highlighted: true,
           bullets: [
-            "50 meddelanden i AI-chatten per månad",
+            "De 3 AI-meddelanden du får per månad (UTC) som gäst i appen räknas in i de 7 du har efter inloggning. Webbgäster har en egen provperiod.",
             "Använd din egen OpenAI API-nyckel; användningen med den räknas inte mot månadsgränsen",
             "Synk mellan webben, iOS och Android ingår",
             "Inga planbaserade kvoter på kort, filer eller total lagring; vanliga tekniska gränser per fil och per åtgärd gäller",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standardpris på webben: USD 6.99/månad",
+          price: "Månadsabonnemang",
           highlighted: false,
           bullets: [
-            "7 dagars gratis provperiod för berättigade nya prenumeranter; betalningsmetod krävs",
-            "1000 meddelanden i AI-chatten per månad",
-            "Anpassade accentfärger",
+            "Nya prenumeranter som uppfyller villkoren kan prova Premium gratis i 7 dagar. En betalningsmetod krävs",
+            "Upp till 1 000 meddelanden i AI-chatten per månad",
+            "Teman, färger, animationer och tips",
             "Allt i Gratis",
             "En prenumeration för ditt konto på webben, iOS och Android",
             "Standardpriset på webben inkluderar skatter. Regionala erbjudanden och butikserbjudanden kan skilja sig åt; slutpriset visas före köp.",
             "Förnyas varje månad; säg upp när som helst och behåll åtkomsten till periodens slut",
           ],
           cta: {
-            label: "Starta 7 dagars gratis provperiod",
+            label: "Öppna appen",
             href: "https://app.nibomo.com",
           },
         },

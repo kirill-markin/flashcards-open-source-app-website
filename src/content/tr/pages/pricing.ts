@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Ücretsiz başlayın. Daha fazla yapay zekâ için Premium.",
   description:
-    "Premium — Standart web fiyatı: USD 6.99/ay. Standart web fiyatına vergiler dahildir. Bölgesel teklifler ve mağaza teklifleri farklı olabilir; nihai fiyat satın almadan önce gösterilir.",
+    "Aylık Premium aboneliğine görünüm ayarları ve 1.000’e kadar yapay zekâ mesajı dahildir. Ayrı satılıyorsa tek ödemeyle görünüm kalıcı olur, mesaj sınırı değişmez. Uygulamada misafire ayda 3, oturum açınca toplam 7 mesaj verilir (UTC).",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Ücretsiz başlayın. Daha fazla yapay zekâ için Premium.",
       intro:
-        "Barındırılan uygulamada kredi kartı olmadan ücretsiz başlayın, daha fazla yapay zekâ sohbeti için Premium ekleyin veya açık kaynak yığını kendi AWS altyapınızda ücretsiz çalıştırın.",
+        "Kredi kartı olmadan ücretsiz tekrar yapın ve kartlarınızı eşitleyin. Aylık Premium aboneliğini veya varsa yalnızca görünüm ayarlarını satın almayı seçin. Kendiniz barındırırsanız AWS ve yapay zekâ ücretlerini siz ödersiniz.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Ücretsiz",
           highlighted: true,
           bullets: [
-            "Ayda 50 yapay zekâ sohbet mesajı",
+            "Uygulamada misafire aylık 3 yapay zekâ mesajı verilir (UTC). Bunlar giriş sonrası toplam 7 mesaja dahildir. Web’de misafirlerin ayrı denemesi vardır.",
             "Kendi OpenAI API anahtarınızı kullanın; bu anahtarla yapılan kullanım aylık sınıra dahil edilmez",
             "Web, iOS ve Android arasında senkronizasyon dahil",
             "Kart, dosya veya toplam depolama için plana bağlı kota yok; olağan dosya ve işlem başına teknik sınırlar geçerlidir",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standart web fiyatı: USD 6.99/ay",
+          price: "Aylık abonelik",
           highlighted: false,
           bullets: [
-            "Uygun yeni aboneler için 7 günlük ücretsiz deneme; ödeme yöntemi gereklidir",
-            "Ayda 1000 yapay zekâ sohbet mesajı",
-            "Özel vurgu renkleri",
+            "Koşulları karşılayan yeni aboneler Premium’u 7 gün ücretsiz deneyebilir. Ödeme yöntemi gereklidir",
+            "Ayda 1.000’e kadar yapay zekâ sohbet mesajı",
+            "Temalar, renkler, animasyonlar ve ipuçları",
             "Ücretsiz plandaki her şey",
             "Web, iOS ve Android'de hesabınız için tek abonelik",
             "Standart web fiyatına vergiler dahildir. Bölgesel teklifler ve mağaza teklifleri farklı olabilir; nihai fiyat satın almadan önce gösterilir.",
             "Her ay yenilenir; istediğiniz zaman iptal edin, erişiminiz dönem sonuna kadar sürer",
           ],
           cta: {
-            label: "7 günlük ücretsiz denemeyi başlat",
+            label: "Uygulamayı Aç",
             href: "https://app.nibomo.com",
           },
         },

@@ -4,7 +4,7 @@ description: Nibomo privātuma politika.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: 2026. gada novembris
+    lastUpdated: 2026. gada decembris
 ---
 ## Uzturētājs un darbības joma
 
@@ -52,9 +52,9 @@ Google apstrādā maksājumus par Google Play pirkumiem; caur Google norēķinie
 
 ## Stripe pirkumi un norēķinu e-pasti
 
-Stripe apstrādā maksājumus par tīmekļa abonementiem. Savās mitinātajās apmaksas un norēķinu lapās Stripe vāc tevis norādīto e-pasta adresi, vārdu un uzvārdu, norēķinu adresi vai atrašanās vietu un maksājuma datus. Mēs ar Stripe apmaināmies ar aizklātu Nibomo konta atsauci un apmaksas sesijas, klienta un abonementa identifikatoriem. Mēs saņemam norēķinu ierakstus un paziņojumus, kuros var būt kontaktinformācija un norēķinu dati, summas, valūtas, nodokļu informācija, izmēģinājuma un abonementa statuss, maksājumu, atmaksu un strīdu informācija un attiecīgie datumi. Mēs neglabājam ne pilnus karšu numurus, ne karšu drošības kodus.
+Stripe apstrādā maksājumus tīmeklī par abonementiem un vienreizējiem stilu pirkumiem. Savās mitinātajās apmaksas un norēķinu lapās Stripe vāc tevis norādīto e-pasta adresi, vārdu un uzvārdu, norēķinu adresi vai atrašanās vietu un maksājuma datus. Ar Stripe apmaināmies ar aizklātu Nibomo konta atsauci un maksājuma sesijas, klienta un, ja attiecināms, abonementa identifikatoriem. Vienreizēja pirkuma gadījumā izmantojam Stripe produkta, cenas, maksājuma (PaymentIntent) un naudas ieturējuma identifikatorus, lai pārbaudītu maksājumu un izsekotu atmaksām. Mēs saņemam norēķinu ierakstus un paziņojumus, kuros var būt kontaktinformācija un norēķinu dati, summas, valūtas, nodokļu informācija, izmēģinājuma un abonementa statuss, maksājumu, atmaksu un strīdu informācija un attiecīgie datumi. Mēs neglabājam ne pilnus karšu numurus, ne karšu drošības kodus.
 
-Šos datus mēs izmantojam, lai izpildītu mūsu abonementa līgumu, pārbaudītu un nodrošinātu maksas piekļuvi, pārvaldītu norēķinus un sūtītu pakalpojuma e-pastus; ierakstus mēs glabājam arī grāmatvedības, saskaņošanas un juridisku pienākumu vai prasību nolūkā. Norēķinu ieraksti un serverī reģistrētie norēķinu notikumi nav atkarīgi no produkta analītikas iestatījuma. Stripe pašas veiktā apstrāde ir aprakstīta tās [Privātuma politikā](https://stripe.com/privacy).
+Šos datus mēs izmantojam, lai izpildītu ar tevi noslēgto līgumu, pārbaudītu pirkumus, piešķirtu un atjaunotu maksas piekļuvi, pārvaldītu norēķinus un sūtītu pakalpojuma e-pastus; ierakstus mēs glabājam arī grāmatvedības, saskaņošanas un juridisku pienākumu vai prasību nolūkā. Norēķinu ieraksti un serverī reģistrētie norēķinu notikumi nav atkarīgi no produkta analītikas iestatījuma. Stripe pašas veiktā apstrāde ir aprakstīta tās [Privātuma politikā](https://stripe.com/privacy).
 
 Jauniem Stripe Managed Payments pirkumiem Stripe/Link sūta obligātās maksājumu kvītis, rēķinus, atmaksas paziņojumus un noteiktus abonementa paziņojumus, tostarp izmēģinājuma sākuma apstiprinājumu. Datu apstrāde aprakstīta [Link](https://link.com/privacy) privātuma politikā.
 
@@ -117,9 +117,9 @@ Kad tu pieslēdz Nibomo ārējam MI klientam caur attālo MCP pakalpojumu vai Ag
 Mitinātajam pakalpojumam mēs izmantojam šādu kategoriju pakalpojumu sniedzējus:
 
 - Amazon Web Services (AWS) mitināšanai, Cognito autentifikācijai, Postgres, failu glabāšanai, dublējumkopijām un darbības žurnāliem;
-- Apple App Store maksājumiem, pirkumu pārbaudei un abonementu paziņojumiem;
-- Google Google Play maksājumiem, pirkumu pārbaudei un abonementu paziņojumiem;
-- Stripe/Link tīmekļa abonementu maksājumiem, norēķinu pārvaldībai, nodokļu aprēķinam un maksājumu paziņojumiem;
+- Apple App Store maksājumiem, pirkumu pārbaudei un paziņojumiem par vienreizējiem pirkumiem un abonementiem;
+- Google Google Play maksājumiem, pirkumu pārbaudei un paziņojumiem par vienreizējiem pirkumiem un abonementiem;
+- Stripe/Link maksājumiem tīmeklī par abonementiem un vienreizējiem pirkumiem, norēķinu pārvaldībai, nodokļu aprēķinam un maksājumu paziņojumiem;
 - Resend transakciju e-pastiem autentifikācijai un norēķiniem;
 - OpenAI neobligātiem mitinātā MI pieprasījumiem;
 - Sentry attīrītu kļūdu un diagnostikas datu ziņošanai, ja tā ir ieslēgta attiecīgajā mitinātajā pakalpojumā vai lietotnes būvējumā;

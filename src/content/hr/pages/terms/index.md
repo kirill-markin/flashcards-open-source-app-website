@@ -4,7 +4,7 @@ description: Uvjeti korištenja usluge Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: studeni 2026.
+    lastUpdated: prosinac 2026.
 ---
 ## Usluga i pružatelj
 
@@ -38,9 +38,17 @@ Hostirane AI značajke su neobavezne i koriste OpenAI za obradu podataka zahtjev
 
 Kad ovlastite vanjski AI klijent da koristi MCP uslugu ili Agent API, taj klijent i njegov pružatelj modela obrađuju prema vlastitim uvjetima podatke koje zatražite. Nismo odgovorni za rad ni rezultate vanjskog klijenta.
 
+## Stilovi i Nibomo Premium
+
+Jednokratnim plaćanjem dobivate trajan pristup samo postavkama izgleda. Možete mijenjati temu, boju, animacije, savjete i ikonu aplikacije ako uređaj to podržava. Kupnja se ne obnavlja, a ograničenje broja poruka u AI razgovoru ostaje nepromijenjeno. Dok je pretplata na Nibomo Premium aktivna, uključuje te stilove i veći dopušteni broj poruka u AI razgovoru.
+
+Zasebna kupnja stilova ne zamjenjuje niti otkazuje postojeću pretplatu i ne utječe na pristup koji ste dobili na dar. Kad pretplata istekne, zadržavate zasebno kupljene stilove. Ako vam se vrati puni iznos jednokratne kupnje, gubite samo pristup stečen tom kupnjom.
+
+Da biste obnovili kupnju iz trgovine App Store ili Google Play, prijavite se u trgovinu računom kojim ste obavili kupnju i u aplikaciji Nibomo odaberite opciju za obnovu kupnji. Ako ste na webu platili putem Stripea, prijavite se na račun Nibomo kojim ste obavili kupnju.
+
 ## Pretplate putem Stripea
 
-Kad je dostupno plaćanje putem Stripea, Nibomo Premium nudi se po osnovnoj cijeni od 6,99 USD mjesečno, uključujući primjenjive poreze. Cijene se mogu razlikovati ovisno o državi ili trgovini. Stripe Adaptive Pricing može prikazati cijenu u lokalnoj valuti; Stripe prikazuje konačni iznos i valutu naplate prije nego što potvrdite. Za kupnju morate biti prijavljeni u račun s adresom e-pošte; gosti najprije moraju povezati adresu e-pošte.
+Kad je dostupno plaćanje putem Stripea, primjenjivi porezi uključeni su i u mjesečnu cijenu pretplate na Nibomo Premium i u cijenu jednokratne kupnje stilova. Cijene se mogu razlikovati ovisno o državi ili trgovini. Stripe Adaptive Pricing može prikazati cijenu u lokalnoj valuti; Stripe prikazuje konačni iznos i valutu naplate prije nego što potvrdite. Za kupnju morate biti prijavljeni u račun s adresom e-pošte; gosti najprije moraju povezati adresu e-pošte.
 
 Kupci u Stripeu koji ispunjavaju uvjete dobivaju besplatno probno razdoblje od sedam dana uz obvezno navođenje načina plaćanja. Probno razdoblje dostupno je jednom po kupcu u Stripeu; prethodna probna razdoblja putem Applea ili Googlea ne utječu na pravo na njega. Ako ne otkažete prije isteka probnog razdoblja, s vašeg će se načina plaćanja naplatiti mjesečna pretplata. Pretplata se zatim automatski obnavlja svaki mjesec dok je ne otkažete. Podsjetnici o probnom razdoblju navode mjesečnu cijenu; Stripe prikazuje konačni iznos terećenja u valuti naplate.
 

@@ -4,7 +4,7 @@ description: Nibomo paslaugų teikimo sąlygos.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: 2026 m. lapkričio mėn.
+    lastUpdated: 2026 m. gruodžio mėn.
 ---
 ## Paslauga ir teikėjas
 
@@ -38,9 +38,17 @@ Talpinamos DI funkcijos yra neprivalomos ir naudoja OpenAI užklausų duomenims 
 
 Kai leidžiate išoriniam DI klientui naudotis MCP paslauga ar Agent API, tas klientas ir jo modelio teikėjas tvarko jūsų prašomus duomenis pagal savo sąlygas. Mes neatsakome už išorinio kliento veikimą ar jo pateikiamus rezultatus.
 
+## Stiliai ir Nibomo Premium
+
+Sumokėję vieną kartą, neribotam laikui gaunate prieigą tik prie išvaizdos nuostatų. Galite keisti temą, spalvą, animacijas, patarimus ir, jei įrenginys tai leidžia, programėlės piktogramą. Pirkinio nereikia pratęsti, o DI pokalbio žinučių limitas nesikeičia. Kol galioja Nibomo Premium prenumerata, galite naudotis šiais stiliais ir didesniu DI pokalbio žinučių limitu.
+
+Atskirai įsigijus stilius, galiojanti prenumerata nepakeičiama ir neatšaukiama, o dovanų gauta prieiga nesikeičia. Pasibaigus prenumeratai, atskirai įsigyti stiliai lieka jums. Jei grąžinama visa už vienkartinį pirkinį sumokėta suma, netenkate tik tuo pirkiniu suteiktos prieigos.
+
+Norėdami atkurti pirkinį iš App Store arba Google Play, prie parduotuvės prisijunkite naudodami tą pačią paskyrą kaip ir pirkdami, o programėlėje Nibomo pasirinkite pirkinių atkūrimo funkciją. Jei svetainėje mokėjote per Stripe, prisijunkite prie tos pačios Nibomo paskyros, kurią naudojote pirkdami.
+
 ## Stripe prenumeratos
 
-Kai galima apmokėti per Stripe, Nibomo Premium siūloma už bazinę 6,99 USD per mėnesį kainą, įskaitant taikomus mokesčius. Kainos gali skirtis pagal šalį ar parduotuvę. Stripe Adaptive Pricing gali rodyti kainą vietos valiuta; Stripe parodo galutinę sumą ir atsiskaitymo valiutą prieš jums patvirtinant. Norint pirkti, reikia būti prisijungus prie paskyros su el. pašto adresu; svečiai pirmiausia turi susieti el. pašto adresą.
+Kai galima mokėti per Stripe, į Nibomo Premium mėnesio kainą ir vienkartinę stilių įsigijimo kainą įskaičiuoti taikomi mokesčiai. Kainos gali skirtis pagal šalį ar parduotuvę. Stripe Adaptive Pricing gali rodyti kainą vietos valiuta; Stripe parodo galutinę sumą ir atsiskaitymo valiutą prieš jums patvirtinant. Norint pirkti, reikia būti prisijungus prie paskyros su el. pašto adresu; svečiai pirmiausia turi susieti el. pašto adresą.
 
 Reikalavimus atitinkantys Stripe klientai gauna septynių dienų nemokamą bandomąjį laikotarpį, kuriam reikia nurodyti mokėjimo būdą. Bandomasis laikotarpis suteikiamas vieną kartą kiekvienam Stripe klientui; ankstesni Apple ar Google bandomieji laikotarpiai neturi įtakos teisei jį gauti. Jei neatšauksite prenumeratos iki bandomojo laikotarpio pabaigos, iš jūsų mokėjimo būdo bus nuskaičiuotas mokestis už mėnesio prenumeratą. Vėliau ji automatiškai pratęsiama kas mėnesį, kol bus atšaukta. Priminimuose apie bandomąjį laikotarpį nurodoma mėnesio kaina; galutinę nuskaičiuojamą sumą atsiskaitymo valiuta parodo Stripe.
 

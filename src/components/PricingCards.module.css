@@ -31,10 +31,11 @@
 .planDescription { min-block-size: 44px; margin-block-end: 28px; color: var(--text-secondary); font-size: 14px; line-height: 1.55; }
 .action { inline-size: 100%; align-self: start; }
 .action > div { display: block; }
-.action a { display: inline-flex; inline-size: 100%; min-block-size: 46px; align-items: center; justify-content: center; padding: 10px 16px; border-radius: var(--radius-pill); font-size: 14px; font-weight: 550; line-height: 1.4; text-align: center; overflow-wrap: anywhere; }
+.action a, .disabledAction { display: inline-flex; inline-size: 100%; min-block-size: 46px; align-items: center; justify-content: center; padding: 10px 16px; border-radius: var(--radius-pill); font-size: 14px; font-weight: 550; line-height: 1.4; text-align: center; overflow-wrap: anywhere; }
+.disabledAction { background: var(--surface-muted); color: var(--text-secondary); cursor: not-allowed; }
 .subtleAction a { background: transparent; color: var(--text); border: 1px solid var(--border-strong); box-shadow: none; }
 .subtleAction a:hover { background: #1c1d1e; color: var(--text); }
-.repositoryButton:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.repositoryButton:focus-visible, .premiumCard a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .features { display: grid; align-content: start; gap: 10px; margin-block-start: 28px; list-style: none; }
 .features li { display: flex; gap: 10px; color: var(--text-secondary); font-size: 14px; line-height: 1.5; }
 .features svg { flex: 0 0 16px; inline-size: 16px; block-size: 16px; margin-block-start: 2px; color: var(--accent); }
@@ -46,35 +47,37 @@
 }
 
 .regionalPrice { display: grid; align-content: start; gap: 10px; margin-block: 20px 16px; color: var(--text-secondary); font-size: 14px; line-height: 1.5; }
-.standardPrice { font-size: 12px; color: var(--text-tertiary); }
 .regionalPrice .price { margin-block: 0 8px; color: var(--text); }
-.regionalPrice button { color: var(--accent); text-decoration: underline; cursor: pointer; }
+.retry { min-block-size: 44px; color: var(--accent-strong); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.stylesOffer { margin-block-start: 12px; padding-block-start: 8px; border-block-start: 1px solid var(--border-strong); color: var(--text-secondary); font-size: 14px; line-height: 1.5; text-align: center; overflow-wrap: anywhere; }
+.stylesOffer a { inline-size: auto; min-block-size: 44px; padding: 4px; background: transparent; color: var(--accent-strong); box-shadow: none; text-decoration: underline; text-underline-offset: 3px; }
+.stylesOffer a:hover { background: transparent; color: var(--text); }
+.stylesOffer bdi, .stylesOffer strong { color: var(--text); font-weight: 550; }
 .countryCorrection { margin-block-start: 8px; color: var(--text-secondary); font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
 .countryChange { min-block-size: 44px; padding-block: 8px; border: 0; background: transparent; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .countryChange:disabled { cursor: wait; opacity: 0.6; }
 .countryDialog { inline-size: min(420px, calc(100% - 32px)); max-block-size: calc(100dvh - 32px); margin-block: auto; margin-inline: auto; padding: 20px; overflow-y: auto; border: 1px solid var(--border-strong); border-radius: var(--radius-lg); background: var(--surface); box-shadow: var(--shadow); color: var(--text); font: inherit; text-align: start; }
+.countryDialog[open] { display: flex; flex-direction: column; gap: 12px; overflow-wrap: anywhere; overscroll-behavior: contain; }
 .countryDialog::backdrop { background: rgba(0, 0, 0, 0.58); backdrop-filter: blur(4px); }
-.countryDialogHeader { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-block-end: 16px; }
+.countryDialogHeader { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
 .countryDialogHeader h2 { flex: 1; min-inline-size: 0; font-size: 18px; font-weight: 550; overflow-wrap: anywhere; }
 .countryDialogHeader button { min-block-size: 44px; padding: 8px 12px; border: 0; border-radius: var(--radius-xs); background: transparent; color: var(--accent-strong); font: inherit; font-size: 14px; cursor: pointer; }
-.countrySelector { display: grid; gap: 8px; font-size: 14px; }
-.countrySelector select { grid-area: 2 / 1; appearance: none; inline-size: 100%; min-inline-size: 0; min-block-size: 44px; padding-block: 8px; padding-inline: 8px 40px; border: 1px solid var(--border-strong); border-radius: var(--radius-xs); color: var(--text); background: var(--bg-elevated); font: inherit; font-size: 16px; }
-.countrySelector::after {
-  content: "";
-  grid-area: 2 / 1;
-  align-self: center;
-  justify-self: end;
-  margin-inline-end: 16px;
-  inline-size: 8px;
-  block-size: 8px;
-  border-block-end: 2px solid var(--text-secondary);
-  border-inline-end: 2px solid var(--text-secondary);
-  transform: rotate(45deg);
-  pointer-events: none;
+.countryCurrent, .countryResults p { color: var(--text-secondary); font-size: 14px; }
+.countrySelector { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; font-size: 14px; }
+.countrySelector input { inline-size: 100%; min-inline-size: 0; min-block-size: 44px; padding: 8px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius-xs); color: var(--text); background: var(--bg-elevated); font: inherit; font-size: 16px; }
+.countrySelector input:focus-visible, .countryChange:focus-visible, .countryDialogHeader button:focus-visible, .retry:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.countryResults { block-size: min(308px, 44dvh); min-block-size: 88px; overflow-y: auto; overscroll-behavior: contain; }
+.countryOption { display: flex; align-items: center; gap: 8px; min-block-size: 44px; padding: 8px 12px; border-radius: var(--radius-xs); font-size: 14px; cursor: pointer; }
+.countryOption bdi:first-child { flex: 1; min-inline-size: 0; }
+.countryOption bdi:last-child { color: var(--text-secondary); }
+.countryOption[aria-selected="true"] { background: var(--accent-soft); }
+.countryOption span { color: var(--accent-strong); }
+.countryOption[data-active="true"] { outline: 2px solid var(--accent); outline-offset: -2px; }
+@media (max-width: 480px), (max-height: 480px) {
+  .countryDialog[open] { gap: 8px; padding: 12px; margin-block-start: 16px; }
 }
-.countrySelector:dir(rtl)::after { transform: rotate(-45deg); }
-.countrySelector select:focus-visible, .countryChange:focus-visible, .countryDialogHeader button:focus-visible, .regionalPrice button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @media (hover: hover) and (pointer: fine) {
   .countryChange:hover { color: var(--text); }
   .countryDialogHeader button:hover { background: var(--surface-hover); color: var(--text); }
+  .countryOption:hover { background: var(--surface-elevated); }
 }

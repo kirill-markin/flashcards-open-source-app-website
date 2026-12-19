@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Free to start. Premium for more AI.",
   description:
-    "Premium — Standard web price: USD 6.99/month. The standard web price includes taxes. Regional and store offers may differ; the final price is shown before purchase.",
+    "Monthly Premium includes styles and up to 1,000 AI messages. Where offered, buy styles once and keep them forever without increasing your current AI limit. App guests get 3 messages a month (UTC), 7 total after sign-in.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Free to start. Premium for more AI.",
       intro:
-        "Start on the hosted app free with no credit card required, add Premium for more AI chat, or self-host the open-source stack on your own AWS infrastructure for free.",
+        "Review and sync for free without a credit card. Choose monthly Premium or, where available, buy styles separately. If you self-host, you pay for AWS and AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Free",
           highlighted: true,
           bullets: [
-            "50 AI chat messages per month",
+            "App guests get 3 AI messages per month (UTC). Messages sent as a guest count toward the 7 total after sign-in. Web guests have a separate trial.",
             "Use your own OpenAI API key; its usage does not count against the monthly limit",
             "Sync across web, iOS, and Android included",
             "No plan-based quotas on cards, files, or total storage; normal per-file and per-operation technical limits apply",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Standard web price: USD 6.99/month",
+          price: "Monthly subscription",
           highlighted: false,
           bullets: [
-            "7-day free trial for eligible new subscribers; payment method required",
-            "1,000 AI chat messages per month",
-            "Custom accent colors",
+            "Eligible new Premium subscribers get a 7-day free trial. A payment method is required",
+            "Up to 1,000 AI chat messages per month",
+            "Themes, colors, animations and hints",
             "Everything in Free",
             "One subscription for your account on web, iOS, and Android",
             "The standard web price includes taxes. Regional and store offers may differ; the final price is shown before purchase.",
             "Renews monthly; cancel any time and keep access until the end of the period",
           ],
           cta: {
-            label: "Start 7-day free trial",
+            label: "Open App",
             href: "https://app.nibomo.com",
           },
         },

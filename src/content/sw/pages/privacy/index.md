@@ -4,7 +4,7 @@ description: Sera ya faragha ya Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: Novemba 2026
+    lastUpdated: Desemba 2026
 ---
 ## Mwendeshaji na wigo
 
@@ -52,9 +52,9 @@ Tunatumia rekodi hizi kuthibitisha ununuzi, kutoa na kurejesha ufikiaji wa kulip
 
 ## Ununuzi wa Stripe na barua pepe za malipo
 
-Stripe huchakata malipo ya usajili wa wavuti. Katika kurasa zake zilizopangishwa za malipo na za kusimamia malipo, Stripe hukusanya anwani ya barua pepe, jina, anwani/eneo la malipo, na maelezo ya malipo unayotoa. Tunabadilishana na Stripe rejeleo lililofichwa la akaunti ya Nibomo pamoja na vitambulisho vya vipindi vya malipo, vya mteja na vya usajili. Tunapokea rekodi za malipo na arifa zinazoweza kujumuisha maelezo ya mawasiliano na ya malipo, viasi, sarafu, taarifa za kodi, hali ya kipindi cha majaribio na ya usajili, taarifa za malipo, za kurejeshewa pesa na za mizozo, na tarehe husika. Hatuhifadhi nambari kamili za kadi wala misimbo ya usalama ya kadi.
+Stripe huchakata malipo yanayofanywa kwenye wavuti kwa ajili ya usajili na ununuzi wa mitindo kwa malipo ya mara moja. Katika kurasa zake zilizopangishwa za malipo na za kusimamia malipo, Stripe hukusanya anwani ya barua pepe, jina, anwani/eneo la malipo, na maelezo ya malipo unayotoa. Tunabadilishana na Stripe rejeleo la akaunti ya Nibomo lisilokutambulisha moja kwa moja pamoja na vitambulisho vya kipindi cha malipo, mteja na usajili ikiwa upo. Kwa ununuzi wa mara moja, tunatumia vitambulisho vya Stripe vya bidhaa, bei, malipo (PaymentIntent) na muamala wa kukata fedha (Charge) ili kuthibitisha malipo na kufuatilia urejeshaji wa fedha. Tunapokea rekodi za malipo na arifa zinazoweza kujumuisha maelezo ya mawasiliano na ya malipo, viasi, sarafu, taarifa za kodi, hali ya kipindi cha majaribio na ya usajili, taarifa za malipo, za kurejeshewa pesa na za mizozo, na tarehe husika. Hatuhifadhi nambari kamili za kadi wala misimbo ya usalama ya kadi.
 
-Tunatumia data hizi kutekeleza mkataba wetu wa usajili, kuthibitisha na kutoa ufikiaji wa kulipia, kusimamia malipo, na kutuma barua pepe za huduma; pia tunahifadhi rekodi kwa ajili ya uhasibu, ulinganishaji wa miamala, na wajibu au madai ya kisheria. Rekodi za malipo na matukio ya malipo yanayorekodiwa kwenye seva hayategemei mpangilio wa uchanganuzi wa bidhaa. Uchakataji wa Stripe wenyewe umeelezwa katika [Sera yake ya faragha](https://stripe.com/privacy).
+Tunatumia data hizi kutekeleza mkataba wetu nawe, kuthibitisha ununuzi, kutoa na kurejesha ufikiaji wa kulipia, kusimamia malipo, na kutuma barua pepe za huduma; pia tunahifadhi rekodi kwa ajili ya uhasibu, ulinganishaji wa miamala, na wajibu au madai ya kisheria. Rekodi za malipo na matukio ya malipo yanayorekodiwa kwenye seva hayategemei mpangilio wa uchanganuzi wa bidhaa. Uchakataji wa Stripe wenyewe umeelezwa katika [Sera yake ya faragha](https://stripe.com/privacy).
 
 Kwa ununuzi mpya wa Stripe Managed Payments, Stripe/Link hutuma stakabadhi za malipo, ankara na arifa za kurejeshewa pesa zinazohitajika, pamoja na baadhi ya arifa za usajili, ikiwemo uthibitisho wa kuanza kwa majaribio. Uchakataji wake wa data umeelezwa katika sera ya faragha ya [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Unapounganisha Nibomo na kiteja cha nje cha AI kupitia huduma ya mbali ya MCP au
 Tunatumia aina zifuatazo za watoa huduma kwa huduma iliyopangishwa:
 
 - Amazon Web Services (AWS) kwa upangishaji, uthibitishaji wa Cognito, Postgres, uhifadhi wa faili, nakala rudufu, na kumbukumbu za uendeshaji;
-- Apple kwa malipo ya App Store, uthibitishaji wa ununuzi, na arifa za usajili;
-- Google kwa malipo ya Google Play, uthibitishaji wa ununuzi, na arifa za usajili;
-- Stripe/Link kwa malipo ya usajili wa wavuti, usimamizi wa malipo, ukokotoaji wa kodi, na arifa za malipo;
+- Apple kwa malipo ya App Store, uthibitishaji wa ununuzi, na arifa za ununuzi wa mara moja na usajili;
+- Google kwa malipo ya Google Play, uthibitishaji wa ununuzi, na arifa za ununuzi wa mara moja na usajili;
+- Stripe/Link kwa malipo kwenye wavuti kwa ajili ya usajili na ununuzi wa mara moja, usimamizi wa malipo, ukokotoaji wa kodi, na arifa za malipo;
 - Resend kwa barua pepe za kimiamala za uthibitishaji na za malipo;
 - OpenAI kwa maombi ya hiari ya AI iliyopangishwa;
 - Sentry kwa kuripoti hitilafu na taarifa za uchunguzi zilizosafishwa pale inapowezeshwa katika huduma husika iliyopangishwa au toleo husika la programu;

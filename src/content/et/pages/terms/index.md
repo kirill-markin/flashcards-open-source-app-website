@@ -4,7 +4,7 @@ description: Nibomo kasutustingimused.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: detsember 2026
 ---
 ## Teenus ja teenusepakkuja
 
@@ -38,9 +38,17 @@ Majutatud AI funktsioonid on valikulised ja kasutavad OpenAI-d päringuandmete t
 
 Kui volitad välist AI-klienti kasutama MCP-teenust või Agent API-t, töötlevad see klient ja selle mudelipakkuja sinu taotletud andmeid oma tingimuste alusel. Me ei vastuta välise kliendi toimimise ega väljundi eest.
 
+## Kujundusstiilid ja Nibomo Premium
+
+Ühekordse maksega saad tähtajatu juurdepääsu ainult välimuse seadetele. Saad muuta teemat, värvi, animatsioone, vihjeid ja rakenduse ikooni, kui seade seda toetab. Ost ei uuene ja sinu AI-vestlussõnumite limiit ei muutu. Kehtiv Nibomo Premiumi tellimus annab juurdepääsu samadele stiilidele ja suurendab AI-vestlussõnumite limiiti.
+
+Stiilide eraldi ostmine ei asenda ega tühista kehtivat tellimust ega mõjuta kingituseks saadud juurdepääsu. Tellimuse lõppedes jäävad eraldi ostetud stiilid sulle alles. Kui ühekordse ostu eest makstud summa tagastatakse täies ulatuses, kaotad ainult selle ostuga saadud juurdepääsu.
+
+App Store'i või Google Play ostu taastamiseks logi poodi sisse sama kontoga, millega ostu tegid, ja vali Nibomo rakenduses ostude taastamine. Kui maksid veebis Stripe'i kaudu, logi sisse sellele Nibomo kontole, millega ostu tegid.
+
 ## Stripe'i tellimused
 
-Kui Stripe'i kaudu maksmine on saadaval, pakutakse Nibomo Premiumit baashinnaga 6,99 USD kuus koos kohaldatavate maksudega. Hinnad võivad riigiti või poeti erineda. Stripe Adaptive Pricing võib kuvada hinna kohalikus vääringus; Stripe näitab lõplikku summat ja arveldusvääringut enne, kui sa ostu kinnitad. Ostmiseks on vaja sisselogitud kontot, millel on e-posti aadress; külalised peavad esmalt siduma e-posti aadressi.
+Kui Stripe'i kaudu saab maksta, sisaldavad nii Nibomo Premiumi kuutasu kui ka stiilide ühekordne ostuhind kohaldatavaid makse. Hinnad võivad riigiti või poeti erineda. Stripe Adaptive Pricing võib kuvada hinna kohalikus vääringus; Stripe näitab lõplikku summat ja arveldusvääringut enne, kui sa ostu kinnitad. Ostmiseks on vaja sisselogitud kontot, millel on e-posti aadress; külalised peavad esmalt siduma e-posti aadressi.
 
 Tingimustele vastavad Stripe'i kliendid saavad seitsmepäevase tasuta prooviperioodi, mille jaoks on nõutav makseviis. Prooviperiood on saadaval üks kord Stripe'i kliendi kohta; varasemad Apple'i või Google’i prooviperioodid ei mõjuta selle saamise õigust. Kui sa ei tühista tellimust enne prooviperioodi lõppu, võetakse sinu makseviisilt tasu kuutellimuse eest. Seejärel uueneb tellimus automaatselt iga kuu, kuni see tühistatakse. Prooviperioodi meeldetuletustes on märgitud kuu hind; Stripe näitab lõplikku tasu arveldusvääringus.
 

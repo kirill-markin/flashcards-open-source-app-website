@@ -4,7 +4,7 @@ description: Datenschutzerklärung für Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: November 2026
+    lastUpdated: Dezember 2026
 ---
 ## Verantwortlicher und Geltungsbereich
 
@@ -52,9 +52,9 @@ Wir nutzen diese Daten, um Käufe zu prüfen, kostenpflichtigen Zugang bereitzus
 
 ## Stripe-Käufe und Abrechnungs-E-Mails
 
-Stripe verarbeitet Zahlungen für Web-Abonnements. Auf seinen gehosteten Zahlungs- und Abrechnungsseiten erfasst Stripe die von Ihnen angegebenen E-Mail-Adressen, Namen, Rechnungsadressen bzw. Abrechnungsstandorte und Zahlungsdaten. Wir tauschen eine undurchsichtige Nibomo-Kontoreferenz sowie Checkout-, Kunden- und Abonnementkennungen mit Stripe aus. Wir erhalten Abrechnungsdaten und Benachrichtigungen, die Kontakt- und Rechnungsdaten, Beträge, Währungen, Steuerinformationen, Test- und Abonnementstatus, Zahlungs-, Erstattungs- und Streitfalldaten sowie relevante Zeitangaben enthalten können. Wir speichern keine vollständigen Kartennummern oder Kartenprüfcodes.
+Stripe wickelt Zahlungen für Abonnements und einmalige Käufe von Designs im Web ab. Auf seinen gehosteten Zahlungs- und Abrechnungsseiten erfasst Stripe die von Ihnen angegebenen E-Mail-Adressen, Namen, Rechnungsadressen bzw. Abrechnungsstandorte und Zahlungsdaten. Wir tauschen mit Stripe eine nicht direkt zuordenbare Referenz auf Ihr Nibomo-Konto sowie die Kennungen der Checkout-Sitzung, des Kunden und gegebenenfalls des Abonnements aus. Bei einem einmaligen Kauf verwenden wir die Stripe-Kennungen für Produkt, Preis, Zahlung (PaymentIntent) und Abbuchung, um die Zahlung zu prüfen und Erstattungen nachzuverfolgen. Wir erhalten Abrechnungsdaten und Benachrichtigungen, die Kontakt- und Rechnungsdaten, Beträge, Währungen, Steuerinformationen, Test- und Abonnementstatus, Zahlungs-, Erstattungs- und Streitfalldaten sowie relevante Zeitangaben enthalten können. Wir speichern keine vollständigen Kartennummern oder Kartenprüfcodes.
 
-Wir nutzen diese Daten zur Erfüllung unseres Abonnementvertrags, zur Prüfung und Bereitstellung bezahlten Zugangs, zur Abrechnungsverwaltung und für Service-E-Mails. Außerdem bewahren wir Unterlagen für Buchhaltung, Abgleich und rechtliche Pflichten oder Ansprüche auf. Abrechnungsdaten und serverseitig erfasste Abrechnungsereignisse bleiben unabhängig vom Schalter für Produktanalyse bestehen. Stripes eigene Verarbeitung beschreibt seine [Datenschutzerklärung](https://stripe.com/privacy).
+Wir nutzen diese Daten zur Erfüllung unseres Vertrags mit Ihnen, zur Prüfung von Käufen, zur Freischaltung und Wiederherstellung des kostenpflichtigen Zugangs, zur Abrechnungsverwaltung und für Service-E-Mails. Außerdem bewahren wir Unterlagen für Buchhaltung, Abgleich und rechtliche Pflichten oder Ansprüche auf. Abrechnungsdaten und serverseitig erfasste Abrechnungsereignisse bleiben unabhängig vom Schalter für Produktanalyse bestehen. Stripes eigene Verarbeitung beschreibt seine [Datenschutzerklärung](https://stripe.com/privacy).
 
 Bei neuen Käufen über Stripe Managed Payments versendet Stripe/Link vorgeschriebene Zahlungsbelege, Rechnungen, Erstattungsmitteilungen und bestimmte Abonnementmitteilungen einschließlich der Bestätigung des Testbeginns. Die Verarbeitung ist in der Datenschutzerklärung von [Link](https://link.com/privacy) beschrieben.
 
@@ -117,9 +117,9 @@ Wenn Sie Nibomo über den Remote-MCP-Dienst oder die Agent API mit einem externe
 Für den gehosteten Dienst nutzen wir folgende Anbieterkategorien:
 
 - Amazon Web Services (AWS) für Hosting, Cognito-Authentifizierung, Postgres, Dateispeicherung, Backups und Betriebsprotokolle;
-- Apple für App-Store-Zahlungen, Kaufprüfungen und Abonnementbenachrichtigungen;
-- Google für Google-Play-Zahlungen, Kaufprüfungen und Abonnementbenachrichtigungen;
-- Stripe/Link für Zahlungen von Web-Abonnements, Abrechnungsverwaltung, Steuerberechnung und Zahlungsbenachrichtigungen;
+- Apple für App-Store-Zahlungen, Kaufprüfungen und Benachrichtigungen über einmalige Käufe und Abonnements;
+- Google für Google-Play-Zahlungen, Kaufprüfungen und Benachrichtigungen über einmalige Käufe und Abonnements;
+- Stripe/Link für Onlinezahlungen für Abonnements und einmalige Käufe, Abrechnungsverwaltung, Steuerberechnung und Zahlungsbenachrichtigungen;
 - Resend für transaktionale Authentifizierungs- und Abrechnungs-E-Mails;
 - OpenAI für optionale gehostete KI-Anfragen;
 - Sentry für bereinigte Fehler- und Diagnoseberichte, soweit dies im jeweiligen gehosteten Dienst oder App-Build aktiviert ist;

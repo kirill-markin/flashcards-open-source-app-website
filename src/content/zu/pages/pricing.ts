@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Qala mahhala. I-Premium ukuze uthole i-AI eningi.",
   description:
-    "Premium — Intengo evamile yewebhu: USD 6.99/inyanga. Intengo evamile yewebhu ihlanganisa izintela. Izipesheli zezifunda nezezitolo zingahluka; intengo yokugcina iboniswa ngaphambi kokuthenga.",
+    "I-Premium ifaka izitayela nemilayezo ye-AI efika ku-1 000 ngenyanga. Uma zithengiswa zodwa, khokha kanye uzigcine unomphela ngaphandle kokwenyusa umkhawulo. Isivakashi kuhlelo sithola imilayezo engu-3 ngenyanga (UTC), ibe ngu-7 isiyonke ngemva kokungena.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Qala mahhala. I-Premium ukuze uthole i-AI eningi.",
       intro:
-        "Qala ohlelweni olusingathiwe mahhala, kungadingeki ikhadi lesikweletu, engeza i-Premium ukuze uthole ingxoxo ye-AI eyengeziwe, noma uzisingathele mahhala isistimu enomthombo ovulekile kwingqalasizinda yakho ye-AWS.",
+        "Buyekeza futhi uvumelanise amakhadi mahhala ngaphandle kwekhadi lesikweletu. Khetha ukubhalisa kwe-Premium kwanyanga zonke noma uthenge izitayela kuphela uma zithengiswa zodwa. Uma uzisingathela i-Nibomo, ukhokhela i-AWS ne-AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Mahhala",
           highlighted: true,
           bullets: [
-            "Imilayezo yengxoxo ye-AI engu-50 ngenyanga",
+            "Isivakashi kuhlelo sithola imilayezo ye-AI engu-3 ngenyanga (UTC). Ibalwa kwengu-7 isiyonke ngemva kokungena. Kuwebhu izivakashi zinesivivinyo sazo.",
             "Sebenzisa ukhiye wakho we-OpenAI API; ukusetshenziswa kwawo akubalwa emkhawulweni wanyanga zonke",
             "Ukuvumelanisa phakathi kwewebhu, i-iOS ne-Android kufakiwe",
             "Ayikho imikhawulo yohlelo lwentengo kumakhadi, kumafayela noma kusikhala sokugcina sesamba; kusebenza imikhawulo evamile yobuchwepheshe yefayela ngalinye neyomsebenzi ngamunye",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Intengo evamile yewebhu: USD 6.99/inyanga",
+          price: "Ukubhalisa kwanyanga zonke",
           highlighted: false,
           bullets: [
-            "Isivivinyo samahhala sezinsuku ezingu-7 sababhalisi abasha abafanelekayo; kudingeka indlela yokukhokha",
-            "Imilayezo yengxoxo ye-AI engu-1000 ngenyanga",
-            "Imibala yokugqamisa oyikhethayo",
+            "Ababhalisile abasha abafanelekayo bangazama i-Premium mahhala izinsuku ezingu-7. Kudingeka indlela yokukhokha",
+            "Imilayezo yengxoxo ye-AI efika ku-1 000 ngenyanga",
+            "Amatimu, imibala, ukugqwayiza namacebiso",
             "Konke okusohlelweni lwamahhala",
             "Ukubhalisa okukodwa kwe-akhawunti yakho kuwebhu, i-iOS ne-Android",
             "Intengo evamile yewebhu ihlanganisa izintela. Izipesheli zezifunda nezezitolo zingahluka; intengo yokugcina iboniswa ngaphambi kokuthenga.",
             "Kuvuselelwa njalo ngenyanga; khansela noma nini futhi ugcine ukufinyelela kuze kuphele isikhathi samanje",
           ],
           cta: {
-            label: "Qala isivivinyo samahhala sezinsuku ezingu-7",
+            label: "Vula uhlelo",
             href: "https://app.nibomo.com",
           },
         },

@@ -11,8 +11,7 @@ export interface PricingCard {
   readonly label: string;
   readonly description: string;
   readonly features: readonly [string, string, string];
-  readonly amount: string;
-  readonly period: string | null;
+  readonly amount: string | null;
   readonly actionLabel: string;
 }
 
@@ -33,20 +32,17 @@ export function getPricingCards(section: PricingTiersSection, locale: AppLocale)
   return [
     {
       kind: "free", tier: free, label: copy.labels[0], description: copy.descriptions[0],
-      amount: "$0", period: null, actionLabel: getUiCopy(locale).auth.startStudyingFree,
-      features: locale === "en"
-        ? ["50 AI chat messages / month", "Web, iOS & Android sync", copy.ownApiKey]
-        : [requireBullet(free, 0, locale), requireBullet(free, 2, locale), copy.ownApiKey],
+      amount: "$0", actionLabel: getUiCopy(locale).auth.startStudyingFree,
+      features: [requireBullet(free, 0, locale), requireBullet(free, 2, locale), copy.ownApiKey],
     },
     {
-      kind: "premium", tier: premium, label: copy.labels[1], description: `${premium.price} · ${copy.descriptions[1]}`,
-      amount: new Intl.NumberFormat(locale, { style: "currency", currency: "USD" }).format(6.99),
-      period: copy.period, actionLabel: getUiCopy(locale).auth.openApp,
-      features: [locale === "en" ? "1,000 AI chat messages / month" : requireBullet(premium, 1, locale), requireBullet(premium, 3, locale), requireBullet(premium, 2, locale)],
+      kind: "premium", tier: premium, label: copy.labels[1], description: copy.descriptions[1],
+      amount: null, actionLabel: getUiCopy(locale).auth.openApp,
+      features: [requireBullet(premium, 1, locale), requireBullet(premium, 3, locale), requireBullet(premium, 2, locale)],
     },
     {
       kind: "selfHosted", tier: selfHosted, label: copy.labels[2], description: copy.descriptions[2],
-      amount: selfHosted.price, period: null,
+      amount: selfHosted.price,
       actionLabel: locale === "en" ? "Explore on GitHub" : selfHosted.cta.label,
       features: [locale === "en" ? "Open-source app & AWS CDK" : requireBullet(selfHosted, 0, locale), copy.ownAws, copy.importExport],
     },

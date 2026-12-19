@@ -4,7 +4,7 @@ description: Användarvillkor för Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Tjänsten och leverantören
 
@@ -38,9 +38,17 @@ Värdbaserade AI-funktioner är frivilliga och använder OpenAI för att behandl
 
 När du ger en extern AI-klient behörighet att använda MCP-tjänsten eller Agent API behandlar den klienten och dess modelleverantör de data du begär enligt sina egna villkor. Vi ansvarar inte för en extern klients funktion eller det den genererar.
 
+## Stilar och Nibomo Premium
+
+Med en engångsbetalning får du permanent tillgång till enbart inställningarna för utseende, utan förnyelse. Du kan ändra tema, färg, animationer, tips och, på enheter som har stöd för det, appikonen. Din gräns för meddelanden i AI-chatten ändras inte. Så länge din prenumeration på Nibomo Premium är aktiv ingår både dessa stilar och en högre gräns för meddelanden i AI-chatten.
+
+Ett separat köp av stilar ersätter inte en befintlig prenumeration och avslutar den inte heller. Tillgång som du har fått i gåva påverkas inte. När prenumerationen upphör behåller du de stilar du har köpt separat. Om hela beloppet för engångsköpet återbetalas upphör bara den åtkomst som köpet gav dig.
+
+För att återställa ett köp från App Store eller Google Play loggar du in i butiken med det konto som du använde vid köpet och väljer alternativet för att återställa köp i Nibomo-appen. Om du betalade på webben via Stripe loggar du in på det Nibomo-konto som du använde vid köpet.
+
 ## Prenumerationer via Stripe
 
-När betalning via Stripe är tillgänglig erbjuds Nibomo Premium till ett grundpris av 6,99 USD per månad inklusive tillämpliga skatter. Priserna kan variera beroende på land eller butik. Stripe Adaptive Pricing kan visa ett pris i lokal valuta; Stripe visar det slutliga beloppet och faktureringsvalutan innan du bekräftar. För att köpa måste du vara inloggad på ett konto med en e-postadress; gäster måste först koppla en e-postadress.
+När betalning via Stripe är tillgänglig ingår tillämpliga skatter i både månadspriset för Nibomo Premium och engångspriset för stilar. Priserna kan variera beroende på land eller butik. Stripe Adaptive Pricing kan visa ett pris i lokal valuta; Stripe visar det slutliga beloppet och faktureringsvalutan innan du bekräftar. För att köpa måste du vara inloggad på ett konto med en e-postadress; gäster måste först koppla en e-postadress.
 
 Berättigade Stripe-kunder får en kostnadsfri provperiod på sju dagar, som kräver en betalningsmetod. Provperioden är tillgänglig en gång per Stripe-kund; tidigare provperioder via Apple eller Google påverkar inte rätten till den. Om du inte avslutar prenumerationen innan provperioden löper ut debiteras din betalningsmetod för månadsprenumerationen. Därefter förnyas den automatiskt varje månad tills den avslutas. Påminnelser om provperioden anger det månatliga priset; Stripe visar den slutliga debiteringen i faktureringsvalutan.
 

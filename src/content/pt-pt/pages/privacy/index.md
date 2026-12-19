@@ -4,7 +4,7 @@ description: Política de Privacidade do Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: novembro de 2026
+    lastUpdated: dezembro de 2026
 ---
 ## Responsável e âmbito
 
@@ -52,9 +52,9 @@ Usamos estes registos para verificar compras, fornecer e restabelecer o acesso p
 
 ## Compras através da Stripe e e-mails de faturação
 
-A Stripe processa pagamentos de subscrições na Web. Nas suas páginas de pagamento e faturação, a Stripe recolhe o endereço de e-mail, o nome, a morada ou localização de faturação e os dados de pagamento que fornece. Partilhamos com a Stripe uma referência opaca da conta Nibomo e identificadores da sessão de pagamento, do cliente e da subscrição. Recebemos registos e notificações de faturação que podem incluir dados de contacto e de faturação, montantes, moedas, informações fiscais, o estado do período experimental e da subscrição, informações sobre pagamentos, reembolsos e litígios e as datas pertinentes. Não guardamos números completos de cartão nem códigos de segurança de cartões.
+A Stripe processa os pagamentos na Web de subscrições e de compras de estilos com pagamento único. Nas suas páginas de pagamento e faturação, a Stripe recolhe o endereço de e-mail, o nome, a morada ou localização de faturação e os dados de pagamento que fornece. Partilhamos com a Stripe uma referência opaca da conta Nibomo e os identificadores da sessão de pagamento, do cliente e, se aplicável, da subscrição. Nas compras com pagamento único, utilizamos os identificadores da Stripe relativos ao produto, ao preço, ao pagamento (PaymentIntent) e ao débito para verificar o pagamento e acompanhar os reembolsos. Recebemos registos e notificações de faturação que podem incluir dados de contacto e de faturação, montantes, moedas, informações fiscais, o estado do período experimental e da subscrição, informações sobre pagamentos, reembolsos e litígios e as datas pertinentes. Não guardamos números completos de cartão nem códigos de segurança de cartões.
 
-Usamos estes dados para executar o contrato de subscrição, verificar e fornecer o acesso pago, gerir a faturação e enviar e-mails de serviço. Também conservamos registos para contabilidade, reconciliação de transações e cumprimento de obrigações legais ou declaração, exercício ou defesa de direitos. Os registos e eventos de faturação no servidor são conservados independentemente da definição de análise de produto. O tratamento pela própria Stripe está descrito na sua [Política de Privacidade](https://stripe.com/privacy).
+Usamos estes dados para executar o contrato celebrado consigo, verificar as compras, conceder e restabelecer o acesso pago, gerir a faturação e enviar e-mails de serviço. Também conservamos registos para contabilidade, reconciliação de transações e cumprimento de obrigações legais ou declaração, exercício ou defesa de direitos. Os registos e eventos de faturação no servidor são conservados independentemente da definição de análise de produto. O tratamento pela própria Stripe está descrito na sua [Política de Privacidade](https://stripe.com/privacy).
 
 Nas novas compras através do Stripe Managed Payments, a Stripe/Link envia os recibos de pagamento, as faturas e os avisos de reembolso obrigatórios, bem como determinados avisos de subscrição, incluindo a confirmação do início do período experimental. O tratamento dos dados está descrito na política de privacidade do [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Quando liga o Nibomo a um cliente de IA externo através do serviço MCP remoto 
 Usamos as seguintes categorias de fornecedores para o serviço alojado:
 
 - Amazon Web Services (AWS) para alojamento, autenticação através do Cognito, Postgres, armazenamento de ficheiros, cópias de segurança e registos operacionais;
-- Apple para pagamentos na App Store, verificação de compras e notificações de subscrições;
-- Google para pagamentos no Google Play, verificação de compras e notificações de subscrições;
-- Stripe/Link para pagamentos de subscrições na Web, gestão da faturação, cálculo de impostos e notificações de pagamentos;
+- Apple para pagamentos na App Store, verificação de compras e notificações de compras com pagamento único e de subscrições;
+- Google para pagamentos no Google Play, verificação de compras e notificações de compras com pagamento único e de subscrições;
+- Stripe/Link para pagamentos na Web de subscrições e compras de pagamento único, gestão da faturação, cálculo de impostos e notificações de pagamentos;
 - Resend para e-mails transacionais de autenticação e faturação;
 - OpenAI para os pedidos opcionais de IA alojada;
 - Sentry para relatórios de erros e diagnósticos com dados sensíveis removidos, quando ativado no serviço alojado ou na compilação da aplicação em causa;

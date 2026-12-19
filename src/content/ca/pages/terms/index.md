@@ -4,7 +4,7 @@ description: Condicions del servei de Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: novembre de 2026
+    lastUpdated: desembre de 2026
 ---
 ## Servei i proveïdor
 
@@ -38,9 +38,17 @@ Les funcions d’IA allotjades són opcionals i fan servir OpenAI per tractar le
 
 Quan autoritzes un client d'IA extern a fer servir el servei MCP o l'Agent API, aquest client i el seu proveïdor de models tracten les dades que sol·licites segons les seves pròpies condicions. No som responsables del funcionament ni dels resultats d'un client extern.
 
+## Estils i Nibomo Premium
+
+Amb un sol pagament obtens accés permanent, sense renovacions, només a les opcions d'aparença. Pots canviar el tema, el color, les animacions, els suggeriments i, si el dispositiu ho permet, la icona de l'aplicació. El límit de missatges al xat amb IA no canvia. Mentre és activa, la subscripció a Nibomo Premium inclou aquests estils i un límit de missatges al xat amb IA més alt.
+
+Comprar els estils per separat no substitueix ni cancel·la cap subscripció vigent ni afecta l'accés que hagis rebut de regal. Quan s'acabi la subscripció, conservaràs els estils comprats per separat. Si se't reemborsa tot l'import de la compra de pagament únic, només perdràs l'accés que et donava aquesta compra.
+
+Per restaurar una compra de l'App Store o de Google Play, inicia la sessió a la botiga amb el compte que vas fer servir per comprar i tria l'opció de restaurar les compres a l'aplicació de Nibomo. Si vas pagar al web a través de Stripe, inicia la sessió amb el compte de Nibomo amb què vas fer la compra.
+
 ## Subscripcions de Stripe
 
-Quan el pagament amb Stripe està disponible, Nibomo Premium s'ofereix a un preu base de 6,99 USD al mes, impostos aplicables inclosos. Els preus poden variar segons el país o la botiga. Stripe Adaptive Pricing pot mostrar un preu en moneda local; Stripe mostra l'import final i la moneda de facturació abans que confirmis. Per comprar cal haver iniciat la sessió amb un compte que tingui una adreça de correu electrònic; els convidats primer han de vincular una adreça de correu electrònic.
+Quan el pagament amb Stripe està disponible, tant el preu mensual de Nibomo Premium com el preu de la compra única dels estils inclouen els impostos aplicables. Els preus poden variar segons el país o la botiga. Stripe Adaptive Pricing pot mostrar un preu en moneda local; Stripe mostra l'import final i la moneda de facturació abans que confirmis. Per comprar cal haver iniciat la sessió amb un compte que tingui una adreça de correu electrònic; els convidats primer han de vincular una adreça de correu electrònic.
 
 Els clients de Stripe que compleixin els requisits tenen un període de prova gratuït de set dies, per al qual cal indicar un mètode de pagament. El període de prova només està disponible una vegada per client de Stripe; els períodes de prova anteriors d'Apple o de Google no afecten aquests requisits. Tret que cancel·lis abans que acabi el període de prova, es carregarà la subscripció mensual al teu mètode de pagament. A partir d'aleshores, la subscripció es renova automàticament cada mes fins que es cancel·li. Els recordatoris del període de prova indiquen el preu mensual; Stripe mostra el càrrec final en la moneda de facturació.
 

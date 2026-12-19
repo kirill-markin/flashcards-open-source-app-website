@@ -4,7 +4,7 @@ description: Politika zasebnosti za Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: november 2026
+    lastUpdated: december 2026
 ---
 ## Upravljavec in obseg
 
@@ -52,9 +52,9 @@ Te zapise uporabljamo za preverjanje nakupov, zagotavljanje in obnovo plačljive
 
 ## Nakupi prek storitve Stripe in e-poštna sporočila o obračunavanju
 
-Plačila za spletne naročnine obdeluje Stripe. Na svojih gostovanih straneh za plačilo in obračunavanje Stripe zbira e-poštni naslov, ime, naslov za obračun ali lokacijo in plačilne podatke, ki jih navedete. S storitvijo Stripe izmenjujemo prikriti identifikator računa Nibomo ter identifikatorje sej plačila, strank in naročnin. Prejemamo evidence obračunavanja in obvestila, ki lahko vsebujejo kontaktne podatke in podatke za obračun, zneske, valute, davčne podatke, stanje preizkusne dobe in naročnine, podatke o plačilih, vračilih in sporih ter ustrezne datume. Ne hranimo niti polnih številk kartic niti njihovih varnostnih kod.
+Stripe obdeluje spletna plačila za naročnine in enkratne nakupe slogov. Na svojih gostovanih straneh za plačilo in obračunavanje Stripe zbira e-poštni naslov, ime, naslov za obračun ali lokacijo in plačilne podatke, ki jih navedete. S storitvijo Stripe izmenjujemo prikriti identifikator računa Nibomo ter identifikatorje plačilne seje, stranke in morebitne naročnine. Pri enkratnem nakupu uporabljamo identifikatorje izdelka, cene, plačila (PaymentIntent) in bremenitve v storitvi Stripe, da preverimo plačilo in spremljamo vračila. Prejemamo evidence obračunavanja in obvestila, ki lahko vsebujejo kontaktne podatke in podatke za obračun, zneske, valute, davčne podatke, stanje preizkusne dobe in naročnine, podatke o plačilih, vračilih in sporih ter ustrezne datume. Ne hranimo niti polnih številk kartic niti njihovih varnostnih kod.
 
-Te podatke uporabljamo za izpolnjevanje pogodbe o naročnini, preverjanje in zagotavljanje plačljivega dostopa, upravljanje obračunavanja in pošiljanje servisnih e-poštnih sporočil; evidence hranimo tudi za namene računovodstva in usklajevanja ter zaradi zakonskih obveznosti ali pravnih zahtevkov. Evidence obračunavanja in dogodki obračunavanja, zabeleženi na strežniku, so neodvisni od nastavitve analitike izdelka. Obdelavo podatkov, ki jo izvaja Stripe sam, opisuje njegova [Politika zasebnosti](https://stripe.com/privacy).
+Te podatke uporabljamo za izpolnjevanje pogodbe z vami, preverjanje nakupov, omogočanje in obnovitev plačljivega dostopa, upravljanje obračunavanja in pošiljanje servisnih e-poštnih sporočil; evidence hranimo tudi za namene računovodstva in usklajevanja ter zaradi zakonskih obveznosti ali pravnih zahtevkov. Evidence obračunavanja in dogodki obračunavanja, zabeleženi na strežniku, so neodvisni od nastavitve analitike izdelka. Obdelavo podatkov, ki jo izvaja Stripe sam, opisuje njegova [Politika zasebnosti](https://stripe.com/privacy).
 
 Za nove nakupe Stripe Managed Payments Stripe/Link pošilja obvezna potrdila o plačilih, račune, obvestila o vračilih ter določena obvestila o naročnini, vključno s potrditvijo začetka preizkusnega obdobja. Obdelava podatkov je opisana v pravilniku o zasebnosti storitve [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Ko Nibomo povežete z zunanjim odjemalcem AI prek oddaljene storitve MCP ali Age
 Za gostovano storitev uporabljamo naslednje kategorije ponudnikov storitev:
 
 - Amazon Web Services (AWS) za gostovanje, preverjanje pristnosti Cognito, Postgres, shranjevanje datotek, varnostne kopije in operativne dnevnike;
-- Apple za plačila v App Store, preverjanje nakupov in obvestila o naročninah;
-- Google za plačila v Google Play, preverjanje nakupov in obvestila o naročninah;
-- Stripe/Link za plačila spletnih naročnin, upravljanje obračunavanja, izračun davkov in obvestila o plačilih;
+- Apple za plačila v App Store, preverjanje nakupov in obvestila o enkratnih nakupih in naročninah;
+- Google za plačila v Google Play, preverjanje nakupov in obvestila o enkratnih nakupih in naročninah;
+- Stripe/Link za spletna plačila za naročnine in enkratne nakupe, upravljanje obračunavanja, izračun davkov in obvestila o plačilih;
 - Resend za transakcijska e-poštna sporočila za preverjanje pristnosti in obračunavanje;
 - OpenAI za neobvezne gostovane zahteve AI;
 - Sentry za prečiščeno poročanje o napakah in diagnostiko, kadar je omogočeno v ustrezni gostovani storitvi ali gradnji aplikacije;

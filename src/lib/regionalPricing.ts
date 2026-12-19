@@ -1,10 +1,15 @@
 import { PRODUCT_API_ORIGIN, SITE_URL } from "./site";
 
 interface RegionalPrice {
-  readonly currency: string;
+  readonly currency: "usd";
   readonly unitAmount: number;
-  readonly interval: "month";
   readonly taxBehavior: "inclusive";
+}
+
+export interface RegionalProduct {
+  readonly price: RegionalPrice;
+  readonly salesAvailable: boolean;
+  readonly salesUnavailableReason: "purchases_disabled" | "country_unavailable" | null;
 }
 
 export type PublicRegionalOffer = {
@@ -14,11 +19,9 @@ export type PublicRegionalOffer = {
   readonly countrySource: "explicit" | "ip";
   readonly offer: {
     readonly pricingBand: "full" | "discounted";
-    readonly basePrice: RegionalPrice;
-    readonly trialDays: 7;
-    readonly trialEligibility: "eligible_new_subscribers";
-    readonly salesAvailable: boolean;
-    readonly salesUnavailableReason: "purchases_disabled" | "country_unavailable" | null;
+    // Missing styles means the API does not offer them. A null product can be retried.
+    readonly premium: RegionalProduct | null;
+    readonly styles?: RegionalProduct | null;
   };
 } | {
   readonly state: "needs_country";
@@ -29,15 +32,29 @@ export type PublicRegionalOffer = {
   readonly offer: null;
 };
 
-function object(value: unknown): Record<string, unknown> {
-  if (typeof value !== "object" || value === null || Array.isArray(value)) {
-    throw new TypeError("Regional offer must contain a JSON object.");
-  }
-  return value as Record<string, unknown>;
+function isObject(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
-function parseRegionalOffer(value: unknown): PublicRegionalOffer {
-  const data = object(value);
+function parseProduct(offer: Record<string, unknown>, price: Record<string, unknown>): RegionalProduct | null {
+  const { currency, unitAmount, taxBehavior } = price;
+  const { salesAvailable, salesUnavailableReason } = offer;
+  if (currency !== "usd"
+    || typeof unitAmount !== "number" || !Number.isSafeInteger(unitAmount) || unitAmount <= 0 || taxBehavior !== "inclusive"
+    || (salesUnavailableReason !== null && salesUnavailableReason !== "purchases_disabled" && salesUnavailableReason !== "country_unavailable")
+    || salesAvailable !== (salesUnavailableReason === null)) {
+    return null;
+  }
+  return { price: { currency, unitAmount, taxBehavior }, salesAvailable, salesUnavailableReason };
+}
+
+function parseStyles(value: unknown): RegionalProduct | null {
+  if (!isObject(value) || !isObject(value.price) || value.price.interval !== undefined) return null;
+  return parseProduct(value, value.price);
+}
+
+function parseRegionalOffer(data: unknown): PublicRegionalOffer {
+  if (!isObject(data)) throw new TypeError("Regional offer must contain a JSON object.");
   const codes = data.supportedCountryCodes;
   if (!Array.isArray(codes) || codes.length === 0 || !codes.every((code: unknown) => typeof code === "string" && /^[A-Z]{2}$/.test(code)) || new Set(codes).size !== codes.length) {
     throw new TypeError("Regional offer has an invalid supported country list.");
@@ -45,29 +62,34 @@ function parseRegionalOffer(value: unknown): PublicRegionalOffer {
   if (data.state === "needs_country" && data.selectedCountry === null && data.countrySource === null && data.offer === null && (data.reason === "unknown_country" || data.reason === "detection_unavailable")) {
     return { state: data.state, supportedCountryCodes: codes, selectedCountry: null, countrySource: null, offer: null, reason: data.reason };
   }
-  const offer = object(data.offer);
-  const price = object(offer.basePrice);
+  const offer = data.offer;
   if (data.state !== "offer" || typeof data.selectedCountry !== "string" || !codes.includes(data.selectedCountry) || (data.countrySource !== "explicit" && data.countrySource !== "ip")
-    || (offer.pricingBand !== "full" && offer.pricingBand !== "discounted") || offer.trialDays !== 7 || offer.trialEligibility !== "eligible_new_subscribers"
-    || typeof offer.salesAvailable !== "boolean" || ![null, "purchases_disabled", "country_unavailable"].includes(offer.salesUnavailableReason as string | null)
-    || (offer.salesAvailable !== (offer.salesUnavailableReason === null))
-    || typeof price.currency !== "string" || !/^[a-zA-Z]{3}$/.test(price.currency) || typeof price.unitAmount !== "number" || !Number.isSafeInteger(price.unitAmount) || price.unitAmount < 0
-    || price.interval !== "month" || price.taxBehavior !== "inclusive") {
-    throw new TypeError("Regional offer has invalid price, country, or availability fields.");
+    || !isObject(offer) || (offer.pricingBand !== "full" && offer.pricingBand !== "discounted")) {
+    throw new TypeError("Regional offer has invalid country or pricing band fields.");
+  }
+  const hasValidTrial = offer.trialDays === 7 && offer.trialEligibility === "eligible_new_subscribers";
+  const premium = hasValidTrial && isObject(offer.basePrice) && offer.basePrice.interval === "month"
+    ? parseProduct(offer, offer.basePrice) : null;
+  const styles = offer.styles === undefined ? undefined : parseStyles(offer.styles);
+  const premiumPriceUnavailable = hasValidTrial && offer.basePrice === null && offer.salesAvailable === false
+    && offer.salesUnavailableReason === "price_unavailable";
+  const stylesPriceUnavailable = isObject(offer.styles) && offer.styles.price === null && offer.styles.salesAvailable === false
+    && (offer.styles.salesUnavailableReason === "price_unavailable" || offer.styles.salesUnavailableReason === "purchases_disabled");
+  const invalidPremium = premium === null && !premiumPriceUnavailable;
+  const invalidStyles = styles === null && !stylesPriceUnavailable;
+  if (invalidPremium || invalidStyles) {
+    console.error("Invalid regional price or sales terms", { selectedCountry: data.selectedCountry, invalidPremium, invalidStyles });
   }
   return {
     state: data.state, supportedCountryCodes: codes, selectedCountry: data.selectedCountry, countrySource: data.countrySource,
-    offer: {
-      pricingBand: offer.pricingBand, trialDays: offer.trialDays, trialEligibility: offer.trialEligibility,
-      salesAvailable: offer.salesAvailable, salesUnavailableReason: offer.salesUnavailableReason as "purchases_disabled" | "country_unavailable" | null,
-      basePrice: { currency: price.currency, unitAmount: price.unitAmount, interval: price.interval, taxBehavior: price.taxBehavior },
-    },
+    offer: { pricingBand: offer.pricingBand, premium, styles },
   };
 }
 
 export async function fetchRegionalOffer(country: string | null, signal: AbortSignal): Promise<PublicRegionalOffer> {
   const url = new URL("/v1/billing/regional-offer", PRODUCT_API_ORIGIN);
   if (country !== null) url.searchParams.set("country", country);
+  url.searchParams.set("allowPartial", "true");
   const response = await fetch(url, { credentials: "omit", cache: "no-store", signal });
   if (!response.ok) {
     throw new Error(`Regional offer request failed: country=${country ?? "IP"}, status=${response.status}, requestId=${response.headers.get("x-request-id")}, body=${await response.text()}`);

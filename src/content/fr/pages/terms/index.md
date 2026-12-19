@@ -4,7 +4,7 @@ description: Conditions d'utilisation de Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: novembre 2026
+    lastUpdated: décembre 2026
 ---
 ## Service et fournisseur
 
@@ -38,9 +38,17 @@ Les fonctions d’IA hébergée sont facultatives et utilisent OpenAI pour trait
 
 Lorsque vous autorisez un client IA externe à utiliser le service MCP ou l'API Agent, ce client et son fournisseur de modèle traitent les données que vous demandez selon leurs propres conditions. Nous ne sommes pas responsables du fonctionnement ni des résultats d'un client externe.
 
+## Styles et Nibomo Premium
+
+Un paiement unique vous donne un accès permanent aux seuls réglages d’apparence, sans renouvellement. Vous pouvez modifier le thème, la couleur, les animations, les conseils et, si votre appareil le permet, l’icône de l’application. Votre limite de messages dans le chat avec l’IA reste inchangée. Tant qu’il est actif, l’abonnement à Nibomo Premium comprend ces styles et une limite de messages dans le chat avec l’IA plus élevée.
+
+L’achat séparé des styles ne remplace ni ne résilie un abonnement en cours et ne modifie pas les droits d’accès qui vous ont été offerts. À la fin de votre abonnement, vous conservez les styles achetés séparément. Le remboursement intégral de l’achat unique met fin uniquement aux droits d’accès accordés par cet achat.
+
+Pour restaurer un achat effectué sur l’App Store ou sur Google Play, connectez-vous à la boutique avec le compte utilisé pour l’achat et choisissez l’option de restauration des achats dans l’application Nibomo. Si vous avez payé sur le Web via Stripe, connectez-vous au compte Nibomo utilisé pour l’achat.
+
 ## Abonnements Stripe
 
-Lorsque le paiement Stripe est disponible, Nibomo Premium est proposé au prix de base de 6,99 USD par mois, taxes applicables comprises. Les prix peuvent varier selon le pays ou la boutique. Stripe Adaptive Pricing peut afficher un prix en devise locale ; Stripe indique le montant final et la devise de facturation avant votre confirmation. L'achat nécessite une connexion à un compte avec une adresse e-mail ; les invités doivent d'abord associer une adresse e-mail.
+Lorsque le paiement par Stripe est disponible, le prix mensuel de Nibomo Premium et le prix d’achat unique des styles comprennent les taxes applicables. Les prix peuvent varier selon le pays ou la boutique. Stripe Adaptive Pricing peut afficher un prix en devise locale ; Stripe indique le montant final et la devise de facturation avant votre confirmation. L'achat nécessite une connexion à un compte avec une adresse e-mail ; les invités doivent d'abord associer une adresse e-mail.
 
 Les clients Stripe éligibles bénéficient d'un essai gratuit de sept jours nécessitant un moyen de paiement. L'essai est disponible une fois par client Stripe ; les essais Apple ou Google antérieurs n'affectent pas l'éligibilité. Sans résiliation avant la fin de l'essai, votre moyen de paiement est débité du montant de l'abonnement mensuel. Celui-ci se renouvelle ensuite automatiquement chaque mois jusqu'à sa résiliation. Les rappels d'essai indiquent le prix mensuel ; Stripe affiche le montant final à payer dans la devise de facturation.
 

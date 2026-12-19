@@ -4,7 +4,7 @@ description: Nibomo privatumo politika.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: 2026 m. lapkričio mėn.
+    lastUpdated: 2026 m. gruodžio mėn.
 ---
 ## Operatorius ir taikymo sritis
 
@@ -52,9 +52,9 @@ Už Google Play pirkimus mokėjimus apdoroja Google; per Google atsiskaitymą ne
 
 ## Stripe pirkimai ir atsiskaitymo el. laiškai
 
-Už interneto prenumeratas mokėjimus apdoroja Stripe. Savo talpinamuose apmokėjimo ir atsiskaitymo puslapiuose Stripe renka jūsų pateiktą el. pašto adresą, vardą ir pavardę, atsiskaitymo adresą ar vietą ir mokėjimo duomenis. Su Stripe keičiamės užmaskuota Nibomo paskyros nuoroda ir apmokėjimo sesijos, kliento ir prenumeratos identifikatoriais. Gauname atsiskaitymo įrašus ir pranešimus, kuriuose gali būti kontaktiniai ir atsiskaitymo duomenys, sumos, valiutos, mokestinė informacija, bandomojo laikotarpio ir prenumeratos būsena, mokėjimų, pinigų grąžinimo ir ginčų informacija bei susijusios datos. Nesaugome nei pilnų kortelių numerių, nei kortelių saugos kodų.
+Stripe apdoroja mokėjimus internetu už prenumeratas ir vienkartinius stilių pirkinius. Savo talpinamuose apmokėjimo ir atsiskaitymo puslapiuose Stripe renka jūsų pateiktą el. pašto adresą, vardą ir pavardę, atsiskaitymo adresą ar vietą ir mokėjimo duomenis. Su Stripe keičiamės užmaskuota Nibomo paskyros nuoroda ir mokėjimo sesijos, kliento bei, jei taikoma, prenumeratos identifikatoriais. Vienkartinio pirkimo atveju naudojame Stripe produkto, kainos, mokėjimo (PaymentIntent) ir lėšų nurašymo identifikatorius, kad patikrintume mokėjimą ir galėtume stebėti pinigų grąžinimą. Gauname atsiskaitymo įrašus ir pranešimus, kuriuose gali būti kontaktiniai ir atsiskaitymo duomenys, sumos, valiutos, mokestinė informacija, bandomojo laikotarpio ir prenumeratos būsena, mokėjimų, pinigų grąžinimo ir ginčų informacija bei susijusios datos. Nesaugome nei pilnų kortelių numerių, nei kortelių saugos kodų.
 
-Šiuos duomenis naudojame prenumeratos sutarčiai vykdyti, mokamai prieigai patikrinti ir suteikti, atsiskaitymams valdyti ir paslaugos el. laiškams siųsti; įrašus taip pat saugome apskaitos, operacijų suderinimo ir teisinių prievolių vykdymo ar teisinių reikalavimų tikslais. Atsiskaitymo įrašai ir serveryje registruojami atsiskaitymo įvykiai nepriklauso nuo produkto analitikos nustatymo. Kaip duomenis tvarko pati Stripe, aprašyta jos [privatumo politikoje](https://stripe.com/privacy).
+Šiuos duomenis naudojame su jumis sudarytai sutarčiai vykdyti, pirkiniams patikrinti, mokamai prieigai suteikti ir atkurti, atsiskaitymams valdyti ir paslaugos el. laiškams siųsti; įrašus taip pat saugome apskaitos, operacijų suderinimo ir teisinių prievolių vykdymo ar teisinių reikalavimų tikslais. Atsiskaitymo įrašai ir serveryje registruojami atsiskaitymo įvykiai nepriklauso nuo produkto analitikos nustatymo. Kaip duomenis tvarko pati Stripe, aprašyta jos [privatumo politikoje](https://stripe.com/privacy).
 
 Naujų Stripe Managed Payments pirkimų atveju Stripe/Link siunčia privalomus mokėjimo kvitus, sąskaitas faktūras, pranešimus apie pinigų grąžinimą ir tam tikrus prenumeratos pranešimus, įskaitant bandomojo laikotarpio pradžios patvirtinimą. Duomenų tvarkymas aprašytas [Link](https://link.com/privacy) privatumo politikoje.
 
@@ -117,9 +117,9 @@ Kai prijungiate Nibomo prie išorinio DI kliento per nuotolinę MCP paslaugą ar
 Talpinamai paslaugai naudojame šių kategorijų paslaugų teikėjus:
 
 - Amazon Web Services (AWS) – talpinimui, Cognito autentifikavimui, Postgres, failų saugyklai, atsarginėms kopijoms ir operaciniams žurnalams;
-- Apple – App Store mokėjimams, pirkimų patikrinimui ir prenumeratų pranešimams;
-- Google – Google Play mokėjimams, pirkimų patikrinimui ir prenumeratų pranešimams;
-- Stripe/Link – interneto prenumeratų mokėjimams, atsiskaitymų valdymui, mokesčių apskaičiavimui ir mokėjimų pranešimams;
+- Apple – App Store mokėjimams, pirkimų patikrinimui ir pranešimams apie vienkartinius pirkimus ir prenumeratas;
+- Google – Google Play mokėjimams, pirkimų patikrinimui ir pranešimams apie vienkartinius pirkimus ir prenumeratas;
+- Stripe/Link – mokėjimams internetu už prenumeratas ir vienkartinius pirkinius, atsiskaitymų valdymui, mokesčių apskaičiavimui ir mokėjimų pranešimams;
 - Resend – sisteminiams autentifikavimo ir atsiskaitymo el. laiškams;
 - OpenAI – neprivalomoms talpinamo DI užklausoms;
 - Sentry – išvalytoms klaidų ir diagnostikos ataskaitoms, kai tai įjungta atitinkamoje talpinamoje paslaugoje ar programėlės versijoje;

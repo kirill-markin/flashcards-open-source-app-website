@@ -4,7 +4,7 @@ description: Inqubomgomo yobumfihlo ye-Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: Novemba 2026
+    lastUpdated: Disemba 2026
 ---
 ## Umqhubi nobubanzi
 
@@ -52,9 +52,9 @@ Sisebenzisa lawa marekhodi ukuqinisekisa ukuthenga, ukunikeza nokubuyisela ukufi
 
 ## Ukuthenga kwe-Stripe nama-imeyili ezinkokhelo
 
-I-Stripe icubungula izinkokhelo zokubhalisela kwewebhu. Emakhasini ayo okukhokha nawezinkokhelo ayisingathayo, i-Stripe iqoqa ikheli le-imeyili, igama, ikheli/indawo yokukhokha, nemininingwane yokukhokha oyinikezayo. Sishintshana ne-Stripe ngereferensi ye-akhawunti ye-Nibomo efihliwe kanye nezihlonzi zeseshini yokukhokha, zekhasimende, nezokubhalisela. Sithola amarekhodi ezinkokhelo nezaziso ezingafaka imininingwane yokuxhumana neyokukhokha, amanani emali, izinhlobo zemali, ulwazi lwentela, isimo sesikhathi sokuzama nesokubhalisela, ulwazi lokukhokha, lokubuyiselwa kwemali nolwezingxabano, nezinsuku ezifanele. Asizigcini izinombolo zamakhadi ezigcwele noma amakhodi okuphepha amakhadi.
+I-Stripe icubungula izinkokhelo ezenziwa kuwebhu zokubhalisela nezokuthenga izitayela ngokukhokha kanye. Emakhasini ayo okukhokha nawezinkokhelo ayisingathayo, i-Stripe iqoqa ikheli le-imeyili, igama, ikheli/indawo yokukhokha, nemininingwane yokukhokha oyinikezayo. Sishintshana ne-Stripe ngereferensi ye-akhawunti ye-Nibomo engavezi ngokuqondile ukuthi ungubani kanye nezihlonzi zeseshini yokukhokha, zekhasimende nezokubhalisela uma kukhona. Uma ukhokha kanye, sisebenzisa izihlonzi ze-Stripe zomkhiqizo, zentengo, zenkokhelo (PaymentIntent) nezokudonswa kwemali ukuze siqinisekise inkokhelo futhi silandelele ukubuyiselwa kwemali. Sithola amarekhodi ezinkokhelo nezaziso ezingafaka imininingwane yokuxhumana neyokukhokha, amanani emali, izinhlobo zemali, ulwazi lwentela, isimo sesikhathi sokuzama nesokubhalisela, ulwazi lokukhokha, lokubuyiselwa kwemali nolwezingxabano, nezinsuku ezifanele. Asizigcini izinombolo zamakhadi ezigcwele noma amakhodi okuphepha amakhadi.
 
-Sisebenzisa le datha ukuze sifeze isivumelwano sethu sokubhalisela, siqinisekise futhi sinikeze ukufinyelela okukhokhelwayo, siphathe izinkokhelo, futhi sithumele ama-imeyili esevisi; siphinde sigcine amarekhodi ngenxa yamarekhodi ezimali, ukuqhathanisa ukuthengiselana, nezibopho noma izimangalo zomthetho. Amarekhodi ezinkokhelo nezehlakalo zezinkokhelo ezirekhodwa kuseva azincikile kusilungiselelo sokuhlaziywa komkhiqizo. Ukucubungula kwe-Stripe uqobo kuchazwe [kuNqubomgomo Yobumfihlo](https://stripe.com/privacy) yayo.
+Sisebenzisa le datha ukuze sifeze isivumelwano sethu nawe, siqinisekise okuthengiwe, sinikeze futhi sibuyisele ukufinyelela okukhokhelwayo, siphathe izinkokhelo, futhi sithumele ama-imeyili esevisi; siphinde sigcine amarekhodi ngenxa yamarekhodi ezimali, ukuqhathanisa ukuthengiselana, nezibopho noma izimangalo zomthetho. Amarekhodi ezinkokhelo nezehlakalo zezinkokhelo ezirekhodwa kuseva azincikile kusilungiselelo sokuhlaziywa komkhiqizo. Ukucubungula kwe-Stripe uqobo kuchazwe [kuNqubomgomo Yobumfihlo](https://stripe.com/privacy) yayo.
 
 Ekuthengeni okusha nge-Stripe Managed Payments, i-Stripe/Link ithumela amarisidi okukhokha, ama-invoyisi, izaziso zokubuyiselwa imali ezidingekayo kanye nezaziso ezithile zokubhalisela, kuhlanganise nokuqinisekiswa kokuqala kwesikhathi sokuzama. Ukucutshungulwa kwedatha kuchazwe kunqubomgomo yobumfihlo ye-[Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Uma uxhuma i-Nibomo neklayenti le-AI langaphandle ngesevisi ye-MCP ekude noma ng
 Sisebenzisa lezi zigaba zabahlinzeki besevisi kusevisi esingathiwe:
 
 - I-Amazon Web Services (AWS) yokusingatha, ukuqinisekisa ubuwena nge-Cognito, i-Postgres, ukugcinwa kwamafayela, izipele, namarekhodi okusebenza;
-- I-Apple yezinkokhelo ze-App Store, ukuqinisekiswa kokuthenga, nezaziso zokubhalisela;
-- I-Google yezinkokhelo ze-Google Play, ukuqinisekiswa kokuthenga, nezaziso zokubhalisela;
-- I-Stripe/Link yezinkokhelo zokubhalisela kwewebhu, ukuphathwa kwezinkokhelo, ukubalwa kwentela, nezaziso zokukhokha;
+- I-Apple yezinkokhelo ze-App Store, ukuqinisekiswa kokuthenga, nezaziso zokuthenga ngokukhokha kanye nezokubhalisela;
+- I-Google yezinkokhelo ze-Google Play, ukuqinisekiswa kokuthenga, nezaziso zokuthenga ngokukhokha kanye nezokubhalisela;
+- I-Stripe/Link yezinkokhelo ezenziwa kuwebhu zokubhalisela nezokuthenga ngokukhokha kanye, ukuphathwa kwezinkokhelo, ukubalwa kwentela, nezaziso zokukhokha;
 - I-Resend yama-imeyili okuqinisekisa ubuwena nawezinkokhelo athunyelwa ngokuzenzakalela;
 - I-OpenAI yezicelo ze-AI ezisingathiwe ezingaphoqelekile;
 - I-Sentry yokubika amaphutha nemininingwane yokuhlola ehlanziwe lapho kuvuliwe kusevisi esingathiwe efanele noma ekwakhiweni kohlelo;

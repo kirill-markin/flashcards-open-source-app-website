@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Anza bila malipo. Premium kwa AI zaidi.",
   description:
-    "Premium — Bei ya kawaida ya wavuti: USD 6.99/mwezi. Bei ya kawaida ya wavuti inajumuisha kodi. Ofa za kikanda na za maduka zinaweza kutofautiana; bei ya mwisho huonyeshwa kabla ya kununua.",
+    "Premium inajumuisha mitindo na hadi ujumbe 1,000 wa AI kwa mwezi. Ikiwa inauzwa kando, lipa mara moja upate mitindo ya kudumu bila kuongeza kikomo. Mgeni kwenye programu ana ujumbe 3 kwa mwezi (UTC), na jumla ya 7 baada ya kuingia.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Anza bila malipo. Premium kwa AI zaidi.",
       intro:
-        "Anza kwenye programu iliyopangishwa bila malipo na bila kadi ya mkopo, ongeza Premium upate gumzo zaidi la AI, au jipangie mwenyewe mrundikano wa chanzo huria kwenye miundombinu yako ya AWS bila malipo.",
+        "Rudia na usawazishe kadi bila malipo wala kadi ya mkopo. Chagua usajili wa kila mwezi wa Premium au ununue mitindo pekee ikiwa inauzwa kando. Ukipangisha Nibomo mwenyewe, unalipia huduma za AWS na AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Bila malipo",
           highlighted: true,
           bullets: [
-            "Ujumbe 50 wa gumzo la AI kwa mwezi",
+            "Mgeni kwenye programu ana ujumbe 3 wa AI kwa mwezi (UTC). Ujumbe aliotuma huhesabiwa katika jumla ya 7 baada ya kuingia. Wageni wa wavuti wana jaribio tofauti.",
             "Tumia ufunguo wako mwenyewe wa OpenAI API; matumizi yake hayahesabiwi kwenye kikomo cha kila mwezi",
             "Usawazishaji kati ya wavuti, iOS na Android umejumuishwa",
             "Hakuna mgao unaotegemea mpango kwa kadi, faili au hifadhi yote; mipaka ya kawaida ya kiufundi kwa kila faili na kila operesheni inatumika",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Bei ya kawaida ya wavuti: USD 6.99/mwezi",
+          price: "Usajili wa kila mwezi",
           highlighted: false,
           bullets: [
-            "Majaribio ya siku 7 bila malipo kwa wanaojisajili wapya wanaostahiki; njia ya malipo inahitajika",
-            "Ujumbe 1000 wa gumzo la AI kwa mwezi",
-            "Rangi maalumu za msisitizo",
+            "Wasajili wapya wanaostahiki wanaweza kujaribu Premium bila malipo kwa siku 7. Ni lazima waweke njia ya malipo",
+            "Hadi ujumbe 1,000 wa gumzo la AI kwa mwezi",
+            "Mandhari, rangi, uhuishaji na vidokezo",
             "Kila kitu kilicho kwenye mpango wa Bila malipo",
             "Usajili mmoja kwa akaunti yako kwenye wavuti, iOS na Android",
             "Bei ya kawaida ya wavuti inajumuisha kodi. Ofa za kikanda na za maduka zinaweza kutofautiana; bei ya mwisho huonyeshwa kabla ya kununua.",
             "Hujisasisha kila mwezi; ghairi wakati wowote na uendelee kuwa na ufikiaji hadi mwisho wa kipindi",
           ],
           cta: {
-            label: "Anza majaribio ya siku 7 bila malipo",
+            label: "Fungua programu",
             href: "https://app.nibomo.com",
           },
         },

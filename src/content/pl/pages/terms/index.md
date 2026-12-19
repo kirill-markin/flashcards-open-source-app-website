@@ -4,7 +4,7 @@ description: Warunki korzystania z Nibomo.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: listopad 2026
+    lastUpdated: grudzień 2026
 ---
 ## Usługa i usługodawca
 
@@ -38,9 +38,17 @@ Hostowane funkcje AI są opcjonalne i wykorzystują OpenAI do przetwarzania dany
 
 Gdy upoważnisz zewnętrznego klienta AI do korzystania z usługi MCP lub Agent API, ten klient i dostawca jego modelu przetwarzają dane, o które prosisz, zgodnie z własnymi warunkami. Nie odpowiadamy za działanie ani wyniki zewnętrznego klienta.
 
+## Style i Nibomo Premium
+
+Jednorazowa opłata daje stały dostęp wyłącznie do ustawień wyglądu, bez odnowień. Możesz zmieniać motyw, kolor, animacje, wskazówki i ikonę aplikacji, jeśli urządzenie na to pozwala. Limit wiadomości na czacie AI pozostaje bez zmian. Aktywna subskrypcja Nibomo Premium obejmuje te same style i wyższy limit wiadomości na czacie AI.
+
+Osobny zakup stylów nie zastępuje ani nie anuluje aktywnej subskrypcji i nie wpływa na dostęp otrzymany w prezencie. Po zakończeniu subskrypcji zachowujesz style kupione osobno. W razie zwrotu pełnej kwoty za jednorazowy zakup tracisz tylko dostęp przyznany na podstawie tego zakupu.
+
+Aby przywrócić zakup z App Store lub Google Play, zaloguj się w sklepie na konto użyte do zakupu i wybierz opcję przywracania zakupów w aplikacji Nibomo. W przypadku płatności przez Stripe w serwisie internetowym zaloguj się na konto Nibomo użyte do zakupu.
+
 ## Subskrypcje Stripe
 
-Gdy dostępna jest płatność przez Stripe, oferujemy Nibomo Premium w cenie bazowej 6,99 USD miesięcznie, łącznie z obowiązującymi podatkami. Ceny mogą się różnić w zależności od kraju lub sklepu. Stripe Adaptive Pricing może wyświetlić cenę w walucie lokalnej; Stripe pokazuje ostateczną kwotę i walutę rozliczenia, zanim potwierdzisz zakup. Zakupu można dokonać tylko po zalogowaniu się na konto z adresem e-mail; goście muszą najpierw powiązać adres e-mail.
+Gdy dostępna jest płatność przez Stripe, zarówno miesięczna cena Nibomo Premium, jak i jednorazowa opłata za style obejmują obowiązujące podatki. Ceny mogą się różnić w zależności od kraju lub sklepu. Stripe Adaptive Pricing może wyświetlić cenę w walucie lokalnej; Stripe pokazuje ostateczną kwotę i walutę rozliczenia, zanim potwierdzisz zakup. Zakupu można dokonać tylko po zalogowaniu się na konto z adresem e-mail; goście muszą najpierw powiązać adres e-mail.
 
 Uprawnieni klienci Stripe otrzymują siedmiodniowy bezpłatny okres próbny, który wymaga podania metody płatności. Okres próbny jest dostępny raz na klienta Stripe; wcześniejsze okresy próbne w Apple lub Google nie wpływają na uprawnienie do niego. Jeśli nie anulujesz subskrypcji przed końcem okresu próbnego, Twoja metoda płatności zostanie obciążona opłatą za subskrypcję miesięczną. Następnie subskrypcja odnawia się automatycznie co miesiąc aż do anulowania. Przypomnienia o okresie próbnym podają miesięczną cenę; Stripe pokazuje ostateczną kwotę obciążenia w walucie rozliczenia.
 

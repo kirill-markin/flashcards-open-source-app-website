@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratuït per començar. Premium per a més IA.",
   description:
-    "Premium — Preu web estàndard: USD 6.99/mes. El preu web estàndard inclou impostos. Les ofertes regionals i de les botigues poden variar; el preu final es mostra abans de comprar.",
+    "Premium inclou estils i fins a 1.000 missatges d’IA al mes. La compra única, si s’ofereix, et dona els estils per sempre sense apujar el límit. A l’app tens 3 missatges al mes (UTC) com a convidat i 7 en total en iniciar sessió.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratuït per començar. Premium per a més IA.",
       intro:
-        "Comença a l'app allotjada de franc i sense targeta de crèdit, afegeix Premium per xatejar més amb la IA, o autoallotja de franc la pila de codi obert a la teva pròpia infraestructura d'AWS.",
+        "Repassa i sincronitza de franc, sense targeta de crèdit. Tria la subscripció mensual a Premium o compra només els estils si s’ofereixen per separat. Si allotges Nibomo pel teu compte, pagues els serveis d’AWS i d’IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -18,7 +18,7 @@ export const PRICING_PAGE_CONTENT: PageContent = {
           price: "Gratuït",
           highlighted: true,
           bullets: [
-            "50 missatges al xat amb IA al mes",
+            "A l’app, els 3 missatges d’IA al mes (UTC) com a convidat compten dins del total de 7 en iniciar sessió. Al web, els convidats tenen una prova a part.",
             "Fes servir la teva pròpia clau de l'API d'OpenAI; el seu ús no compta dins del límit mensual",
             "Sincronització entre el web, iOS i Android inclosa",
             "Sense quotes per pla en targetes, fitxers ni emmagatzematge total; s'apliquen els límits tècnics habituals per fitxer i per operació",
@@ -33,19 +33,19 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Preu web estàndard: USD 6.99/mes",
+          price: "Subscripció mensual",
           highlighted: false,
           bullets: [
-            "Prova gratuïta de 7 dies per a subscriptors nous que compleixin els requisits; cal un mètode de pagament",
-            "1000 missatges al xat amb IA al mes",
-            "Colors d'accent personalitzats",
+            "Els nous subscriptors de Premium que compleixin els requisits tenen 7 dies de prova gratuïta. Cal un mètode de pagament",
+            "Fins a 1.000 missatges al xat amb IA al mes",
+            "Temes, colors, animacions i consells",
             "Tot el que inclou el pla Gratuït",
             "Una sola subscripció per al teu compte al web, iOS i Android",
             "El preu web estàndard inclou impostos. Les ofertes regionals i de les botigues poden variar; el preu final es mostra abans de comprar.",
             "Es renova cada mes; cancel·la quan vulguis i conserva l'accés fins al final del període",
           ],
           cta: {
-            label: "Comença la prova gratuïta de 7 dies",
+            label: "Obre l'app",
             href: "https://app.nibomo.com",
           },
         },

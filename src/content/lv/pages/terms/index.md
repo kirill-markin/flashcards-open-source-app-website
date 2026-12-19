@@ -4,7 +4,7 @@ description: Nibomo lietošanas noteikumi.
 slug: terms
 sections:
   - type: legal_page
-    lastUpdated: 2026. gada novembris
+    lastUpdated: 2026. gada decembris
 ---
 ## Pakalpojums un pakalpojuma sniedzējs
 
@@ -38,9 +38,17 @@ Mitinātās MI funkcijas ir izvēles un izmanto OpenAI pieprasījumu datu apstr�
 
 Ja tu atļauj ārējam MI klientam izmantot MCP pakalpojumu vai Agent API, šis klients un tā modeļu pakalpojumu sniedzējs apstrādā tevis pieprasītos datus saskaņā ar saviem noteikumiem. Mēs neesam atbildīgi par ārēja klienta darbību vai tā rezultātiem.
 
+## Stili un Nibomo Premium
+
+Veicot vienreizēju maksājumu, tu iegūsti pastāvīgu piekļuvi tikai izskata iestatījumiem. Vari mainīt motīvu, krāsu, animācijas, padomus un, ja ierīce to atbalsta, lietotnes ikonu. Pirkums nav jāatjauno, un tavs MI sarunu ziņu limits nemainās. Kamēr Nibomo Premium abonements ir aktīvs, tajā ir iekļauti šie stili un lielāks MI sarunu ziņu limits.
+
+Atsevišķa stilu iegāde neaizstāj un neatceļ esošu abonementu un neietekmē dāvanā saņemto piekļuvi. Kad abonements beidzas, atsevišķi iegādātie stili tev paliek. Ja tiek atmaksāta visa par vienreizējo pirkumu samaksātā summa, tu zaudē tikai ar šo pirkumu iegūto piekļuvi.
+
+Lai atjaunotu App Store vai Google Play veikto pirkumu, pieraksties veikalā ar to pašu kontu, ar kuru veici pirkumu, un lietotnē Nibomo izvēlies pirkumu atjaunošanas iespēju. Ja tīmeklī maksāji ar Stripe, pieraksties tajā Nibomo kontā, kuru izmantoji pirkumam.
+
 ## Stripe abonementi
 
-Kad ir pieejama apmaksa ar Stripe, Nibomo Premium tiek piedāvāts par pamatcenu USD 6,99 mēnesī, ieskaitot piemērojamos nodokļus. Cenas var atšķirties atkarībā no valsts vai veikala. Stripe Adaptive Pricing var parādīt cenu vietējā valūtā; Stripe parāda galīgo summu un norēķinu valūtu, pirms tu apstiprini pirkumu. Lai iegādātos, nepieciešams konts, kurā esi pieteicies un kuram ir e-pasta adrese; viesiem vispirms jāpiesaista e-pasta adrese.
+Ja ir pieejama apmaksa ar Stripe, gan Nibomo Premium mēneša maksā, gan vienreizējā maksā par stiliem ir iekļauti piemērojamie nodokļi. Cenas var atšķirties atkarībā no valsts vai veikala. Stripe Adaptive Pricing var parādīt cenu vietējā valūtā; Stripe parāda galīgo summu un norēķinu valūtu, pirms tu apstiprini pirkumu. Lai iegādātos, nepieciešams konts, kurā esi pieteicies un kuram ir e-pasta adrese; viesiem vispirms jāpiesaista e-pasta adrese.
 
 Atbilstošie Stripe klienti saņem septiņu dienu bezmaksas izmēģinājumu, kam jānorāda maksājuma veids. Izmēģinājums ir pieejams vienu reizi katram Stripe klientam; iepriekšējie Apple vai Google izmēģinājumi neietekmē tiesības uz to. Ja neatcelsi abonementu pirms izmēģinājuma beigām, no tava maksājuma veida tiks iekasēta maksa par mēneša abonementu. Pēc tam tas automātiski pagarinās katru mēnesi, līdz tiek atcelts. Atgādinājumos par izmēģinājumu norādīta mēneša cena; galīgo maksu norēķinu valūtā parāda Stripe.
 

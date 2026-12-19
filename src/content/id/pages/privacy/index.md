@@ -4,7 +4,7 @@ description: Kebijakan privasi untuk Nibomo.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: November 2026
+    lastUpdated: Desember 2026
 ---
 ## Operator dan Cakupan
 
@@ -52,9 +52,9 @@ Kami menggunakan catatan ini untuk memverifikasi pembelian, menyediakan dan memu
 
 ## Pembelian Stripe dan Email Penagihan
 
-Stripe memproses pembayaran untuk langganan web. Di halaman checkout dan penagihan yang di-hosting olehnya, Stripe mengumpulkan alamat email, nama, alamat/lokasi penagihan, dan detail pembayaran yang Anda berikan. Kami bertukar referensi akun Nibomo yang tersamar serta pengenal checkout, pelanggan, dan langganan dengan Stripe. Kami menerima catatan penagihan dan notifikasi yang dapat mencakup detail kontak dan penagihan, jumlah, mata uang, informasi pajak, status uji coba dan langganan, informasi pembayaran, pengembalian dana, dan sengketa, serta tanggal-tanggal yang relevan. Kami tidak menyimpan nomor kartu lengkap atau kode keamanan kartu.
+Stripe memproses pembayaran di web untuk langganan dan pembelian gaya tampilan dengan sekali bayar. Di halaman checkout dan penagihan yang di-hosting olehnya, Stripe mengumpulkan alamat email, nama, alamat/lokasi penagihan, dan detail pembayaran yang Anda berikan. Kami bertukar referensi akun Nibomo yang tersamar serta pengenal sesi pembayaran, pelanggan, dan langganan jika ada, dengan Stripe. Untuk pembelian sekali bayar, kami menggunakan pengenal produk, harga, pembayaran (PaymentIntent), dan penagihan dari Stripe untuk memverifikasi pembayaran dan melacak pengembalian dana. Kami menerima catatan penagihan dan notifikasi yang dapat mencakup detail kontak dan penagihan, jumlah, mata uang, informasi pajak, status uji coba dan langganan, informasi pembayaran, pengembalian dana, dan sengketa, serta tanggal-tanggal yang relevan. Kami tidak menyimpan nomor kartu lengkap atau kode keamanan kartu.
 
-Kami menggunakan data ini untuk melaksanakan kontrak langganan kami, memverifikasi dan menyediakan akses berbayar, mengelola penagihan, dan mengirim email layanan; kami juga menyimpan catatan untuk akuntansi, rekonsiliasi, serta kewajiban atau tuntutan hukum. Catatan penagihan dan peristiwa penagihan yang dicatat di server tidak bergantung pada pengaturan analitik produk. Pemrosesan oleh Stripe sendiri dijelaskan dalam [Kebijakan Privasi](https://stripe.com/privacy) miliknya.
+Kami menggunakan data ini untuk memenuhi kontrak kami dengan Anda, memverifikasi pembelian, menyediakan dan memulihkan akses berbayar, mengelola penagihan, dan mengirim email layanan; kami juga menyimpan catatan untuk akuntansi, rekonsiliasi, serta kewajiban atau tuntutan hukum. Catatan penagihan dan peristiwa penagihan yang dicatat di server tidak bergantung pada pengaturan analitik produk. Pemrosesan oleh Stripe sendiri dijelaskan dalam [Kebijakan Privasi](https://stripe.com/privacy) miliknya.
 
 Untuk pembelian baru Stripe Managed Payments, Stripe/Link mengirim tanda terima pembayaran, faktur, pemberitahuan pengembalian dana yang wajib, serta pemberitahuan langganan tertentu, termasuk konfirmasi dimulainya uji coba. Pemrosesan datanya dijelaskan dalam kebijakan privasi [Link](https://link.com/privacy).
 
@@ -117,9 +117,9 @@ Saat Anda menghubungkan Nibomo ke klien AI eksternal melalui layanan MCP jarak j
 Kami menggunakan kategori penyedia layanan berikut untuk layanan terkelola:
 
 - Amazon Web Services (AWS) untuk hosting, autentikasi Cognito, Postgres, penyimpanan berkas, backup, dan log operasional;
-- Apple untuk pembayaran App Store, verifikasi pembelian, dan notifikasi langganan;
-- Google untuk pembayaran Google Play, verifikasi pembelian, dan notifikasi langganan;
-- Stripe/Link untuk pembayaran langganan web, pengelolaan penagihan, perhitungan pajak, dan notifikasi pembayaran;
+- Apple untuk pembayaran App Store, verifikasi pembelian, dan notifikasi pembelian sekali bayar dan langganan;
+- Google untuk pembayaran Google Play, verifikasi pembelian, dan notifikasi pembelian sekali bayar dan langganan;
+- Stripe/Link untuk pembayaran di web untuk langganan dan pembelian sekali bayar, pengelolaan penagihan, perhitungan pajak, dan notifikasi pembayaran;
 - Resend untuk email transaksional autentikasi dan penagihan;
 - OpenAI untuk permintaan AI terkelola yang opsional;
 - Sentry untuk pelaporan error dan diagnostik yang telah disanitasi jika diaktifkan di layanan terkelola atau build aplikasi yang relevan;
