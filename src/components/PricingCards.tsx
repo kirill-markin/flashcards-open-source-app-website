@@ -5,35 +5,27 @@ import { TrackedSelfHostCtaLink } from "./TrackedSelfHostCtaLink";
 import type { AppLocale } from "@/lib/i18n";
 import type { PricingTiersSection } from "@/lib/content/types";
 import { formatHeadingText } from "@/lib/headingText";
-import { getPricingCards, getPricingTerms, type PricingCard } from "@/lib/pricingCards";
+import { getPricingCards, type SidePlan } from "@/lib/pricingCards";
 import { getPricingExperienceCopy } from "@/lib/pricingExperienceCopy";
 import { getUiCopy } from "@/lib/uiCopy";
 import styles from "./PricingCards.module.css";
 
-function PlanCard({ card, locale }: { readonly card: PricingCard; readonly locale: AppLocale }): React.JSX.Element {
-  const premium = card.kind === "premium";
+function SideCard({ plan, locale }: { readonly plan: SidePlan; readonly locale: AppLocale }): React.JSX.Element {
   return (
-    <article className={`${styles.planCard} ${premium ? styles.premiumCard : ""}`} data-pricing-plan={card.kind}>
-      <div className={styles.planHeading}>
-        <h2>{formatHeadingText(card.tier.name)}</h2>
-        <span className={premium ? styles.badge : styles.smallLabel}>{card.label}</span>
-      </div>
-      {premium ? <RegionalPremiumOffer locale={locale} copy={getPricingExperienceCopy(locale)} actionLabel={card.actionLabel} closeLabel={getUiCopy(locale).analyticsConsentWithdrawal.close}>
-        <p className={styles.planDescription}>{card.description}</p>
-      </RegionalPremiumOffer> : <>
-        <p className={styles.price}><strong><bdi>{card.amount}</bdi></strong></p>
-        <p className={styles.planDescription}>{card.description}</p>
-        <div className={`${styles.action} ${styles.subtleAction}`}>
-          {card.tier.type === "auth_tier" ? (
-            <AuthButton locale={locale} placement="pricing_free" label={card.actionLabel} />
-          ) : (
-            <TrackedSelfHostCtaLink locale={locale} className={styles.repositoryButton} href={card.tier.cta.href} label={card.actionLabel} />
-          )}
-        </div>
-      </>}
+    <article className={styles.planCard} data-pricing-plan={plan.kind}>
+      <h2>{formatHeadingText(plan.title)}</h2>
+      <p className={styles.price}><strong><bdi>{plan.amount}</bdi></strong></p>
+      <p className={styles.note}>{plan.note}</p>
       <ul className={styles.features}>
-        {card.features.map(feature => <li key={feature}><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg><span>{feature}</span></li>)}
+        {plan.features.map(feature => <li key={feature}>{feature}</li>)}
       </ul>
+      {plan.kind === "free" ? (
+        <div className={styles.action}>
+          <AuthButton locale={locale} placement="pricing_free" label={plan.actionLabel} />
+        </div>
+      ) : (
+        <TrackedSelfHostCtaLink locale={locale} className={styles.repositoryButton} href={plan.href} label={plan.actionLabel} />
+      )}
     </article>
   );
 }
@@ -44,16 +36,28 @@ export function PricingCards({ section, locale, breadcrumbStructuredData }: {
   readonly breadcrumbStructuredData: React.ReactNode;
 }): React.JSX.Element {
   const copy = getPricingExperienceCopy(locale);
+  const plans = getPricingCards(section, locale);
   return (
     <div className={styles.page}>
       {breadcrumbStructuredData}
       <header className={styles.cardsIntro}>
         <MarketingHeading badge={getMarketingHeadingBadge(locale, "pricing")} id="pricing-heading" title={copy.heading} />
       </header>
-      <section className={styles.threeCards} aria-labelledby="pricing-heading">
-        {getPricingCards(section, locale).map(card => <PlanCard card={card} locale={locale} key={card.kind} />)}
-      </section>
-      <p className={styles.terms}>{getPricingTerms(section, locale)}</p>
+      <RegionalPremiumOffer
+        locale={locale}
+        regional={copy.regional}
+        countrySearch={copy.countrySearch}
+        closeLabel={getUiCopy(locale).analyticsConsentWithdrawal.close}
+        premiumPlan={plans.premium}
+        stylesPlan={plans.styles}
+        free={<SideCard plan={plans.free} locale={locale} />}
+        selfHosted={<SideCard plan={plans.selfHosted} locale={locale} />}
+      >
+        <details className={styles.terms}>
+          <summary>{copy.compact.termsLabel}</summary>
+          {plans.terms.map(term => <p key={term}>{term}</p>)}
+        </details>
+      </RegionalPremiumOffer>
     </div>
   );
 }

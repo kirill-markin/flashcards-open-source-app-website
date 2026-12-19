@@ -1,18 +1,33 @@
+import { getAppUrl } from "./auth";
 import type { AppLocale } from "./localeConfig";
 import type { PricingTier, PricingTiersSection } from "./content/types";
 import { getPricingExperienceCopy } from "./pricingExperienceCopy";
 import { getUiCopy } from "./uiCopy";
 
-export type PricingPlanKind = "free" | "premium" | "selfHosted";
-
-export interface PricingCard {
-  readonly kind: PricingPlanKind;
-  readonly tier: PricingTier;
-  readonly label: string;
-  readonly description: string;
-  readonly features: readonly [string, string, string];
-  readonly amount: string | null;
+interface Plan {
+  readonly title: string;
+  readonly features: readonly string[];
   readonly actionLabel: string;
+}
+
+export interface SidePlan extends Plan {
+  readonly kind: "free" | "selfHosted";
+  readonly amount: string;
+  readonly note: string;
+  readonly href: string;
+}
+
+export interface PaidPlan extends Plan {
+  readonly period: string;
+  readonly limitation?: string;
+}
+
+interface PricingPlans {
+  readonly free: SidePlan;
+  readonly premium: PaidPlan & { readonly href: string };
+  readonly styles: PaidPlan & { readonly limitation: string };
+  readonly selfHosted: SidePlan;
+  readonly terms: readonly string[];
 }
 
 function requireBullet(tier: PricingTier, index: number, locale: AppLocale): string {
@@ -23,41 +38,36 @@ function requireBullet(tier: PricingTier, index: number, locale: AppLocale): str
   return bullet;
 }
 
-export function getPricingCards(section: PricingTiersSection, locale: AppLocale): readonly [PricingCard, PricingCard, PricingCard] {
+export function getPricingCards(section: PricingTiersSection, locale: AppLocale): PricingPlans {
   const [free, premium, selfHosted] = section.tiers;
   if (section.tiers.length !== 3 || free?.type !== "auth_tier" || premium?.type !== "auth_tier" || selfHosted?.type !== "link_tier") {
     throw new Error(`Pricing requires two hosted plans followed by a self-hosted plan for ${locale}.`);
   }
-  const copy = getPricingExperienceCopy(locale);
-  return [
-    {
-      kind: "free", tier: free, label: copy.labels[0], description: copy.descriptions[0],
-      amount: "$0", actionLabel: getUiCopy(locale).auth.startStudyingFree,
-      features: [requireBullet(free, 0, locale), requireBullet(free, 2, locale), copy.ownApiKey],
+  const { compact, period, regional, stylesTerms } = getPricingExperienceCopy(locale);
+  const [appearance, noExtraMessages] = compact.stylesFeatures;
+  return {
+    free: {
+      kind: "free", title: compact.freeTitle, amount: "$0", note: compact.freeNote,
+      features: compact.freeFeatures, actionLabel: getUiCopy(locale).auth.startStudyingFree, href: getAppUrl(free.cta.href, locale),
     },
-    {
-      kind: "premium", tier: premium, label: copy.labels[1], description: copy.descriptions[1],
-      amount: null, actionLabel: getUiCopy(locale).auth.openApp,
-      features: [requireBullet(premium, 1, locale), requireBullet(premium, 3, locale), requireBullet(premium, 2, locale)],
+    premium: {
+      title: premium.name, period, features: compact.premiumFeatures, actionLabel: compact.premiumAction,
+      href: getAppUrl(premium.cta.href, locale),
     },
-    {
-      kind: "selfHosted", tier: selfHosted, label: copy.labels[2], description: copy.descriptions[2],
-      amount: selfHosted.price,
-      actionLabel: locale === "en" ? "Explore on GitHub" : selfHosted.cta.label,
-      features: [locale === "en" ? "Open-source app & AWS CDK" : requireBullet(selfHosted, 0, locale), copy.ownAws, copy.importExport],
+    styles: {
+      title: compact.stylesTitle, period: compact.lifetime, features: [appearance],
+      limitation: noExtraMessages, actionLabel: compact.stylesAction,
     },
-  ];
-}
-
-export function getPricingTerms(section: PricingTiersSection, locale: AppLocale): string {
-  const [, premium, selfHosted] = getPricingCards(section, locale);
-  if (locale === "en") {
-    return `Free needs no credit card. Premium: 7-day trial for eligible new subscribers; payment method required. ${requireBullet(premium.tier, 5, locale)} Renews monthly; cancel any time. Self-hosting: you pay hosting and AI costs.`;
-  }
-  return [
-    requireBullet(premium.tier, 0, locale),
-    requireBullet(premium.tier, 5, locale),
-    requireBullet(premium.tier, 6, locale),
-    requireBullet(selfHosted.tier, 3, locale),
-  ].join(" · ");
+    selfHosted: {
+      kind: "selfHosted", title: selfHosted.name, amount: selfHosted.price, note: compact.selfHostedNote,
+      features: compact.selfHostedFeatures, actionLabel: compact.selfHostedAction, href: selfHosted.cta.href,
+    },
+    terms: [
+      requireBullet(free, 0, locale),
+      compact.ownKeyTerms,
+      [requireBullet(premium, 0, locale), requireBullet(premium, 6, locale)].join(" · "),
+      stylesTerms,
+      [requireBullet(premium, 5, locale), regional[6]].join(" "),
+    ],
+  };
 }
