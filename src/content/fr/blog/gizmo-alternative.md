@@ -12,6 +12,10 @@ keywords:
   - "limite Gizmo Magic Import"
   - "alternative à Gizmo"
   - "export Gizmo"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1fr~1blog~1gizmo-alternative.md"
 ---
 
 Si vous voulez importer d'un coup une semaine de notes dans Gizmo sans payer, le chiffre à retenir est **20 minutes**. La limite actuelle de Gizmo Magic Import est une attente de 20 minutes entre deux imports, et non un quota journalier fixe. Gizmo Unlimited supprime cette attente.

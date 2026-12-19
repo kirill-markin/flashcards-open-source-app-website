@@ -15,6 +15,10 @@ keywords:
   - "RemNote 免费套餐"
   - "Mochi 免费套餐"
   - "开源 Quizlet 替代品"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1zh~1blog~1free-quizlet-alternative.md"
 ---
 
 Quizlet 免费账户依然能用来学习抽认卡、做练习题、查看图表和参加学习活动。真正不方便的是后面的限制：未订阅用户每套学习集只能免费完成有限轮次的 Learn 学习，每套学习集只能免费做一次 Test 模拟测试，离线学习也属于 Quizlet 的付费功能。

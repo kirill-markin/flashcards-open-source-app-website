@@ -8,6 +8,10 @@ keywords:
   - "Nibomo ChatGPT MCP"
   - "ChatGPT फ़्लैशकार्ड कनेक्टर"
   - "Nibomo MCP सेटअप"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1hi~1blog~1how-to-connect-nibomo-to-chatgpt-with-mcp.md"
 ---
 
 Nibomo को ChatGPT से जोड़ने के लिए उसका MCP सर्वर कस्टम प्लगइन के तौर पर जोड़ें, फिर अपने Nibomo खाते में साइन इन करें। दोनों चरण ज़रूरी हैं: साइन इन पूरा होने से पहले भी ChatGPT के Plugins पेज पर Nibomo दिख सकता है।

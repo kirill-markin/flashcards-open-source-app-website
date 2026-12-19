@@ -15,6 +15,10 @@ keywords:
   - "forfait gratuit RemNote"
   - "forfait gratuit Mochi"
   - "alternative open source à Quizlet"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1fr~1blog~1free-quizlet-alternative.md"
 ---
 
 Un compte Quizlet gratuit permet toujours de réviser des flashcards, de s'entraîner avec des questions, d'utiliser des schémas et de faire des activités. La partie gênante arrive plus tard : sans abonnement, vous n'avez qu'un nombre limité de tours en mode Learn par jeu, un seul test d'entraînement gratuit en mode Test par jeu, et l'étude hors ligne figure parmi les fonctions payantes de Quizlet.

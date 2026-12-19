@@ -8,6 +8,10 @@ keywords:
   - "Nibomo ChatGPT MCP"
   - "ربط البطاقات التعليمية بـ ChatGPT"
   - "إعداد MCP في Nibomo"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1ar~1blog~1how-to-connect-nibomo-to-chatgpt-with-mcp.md"
 ---
 
 لربط Nibomo بـ ChatGPT، أضف خادم MCP الخاص به بوصفه إضافة مخصّصة، ثم سجّل الدخول إلى حسابك في Nibomo. تحتاج إلى إتمام الخطوتين: فقد يظهر Nibomo في صفحة **Plugins** في ChatGPT قبل اكتمال تسجيل الدخول.

@@ -8,6 +8,10 @@ keywords:
   - "Nibomo ChatGPT MCP"
   - "карточки в ChatGPT через плагин"
   - "настройка MCP Nibomo"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1ru~1blog~1how-to-connect-nibomo-to-chatgpt-with-mcp.md"
 ---
 
 Чтобы подключить Nibomo к ChatGPT, добавьте его MCP-сервер как пользовательский плагин, а затем войдите в свой аккаунт Nibomo. Нужны оба шага: Nibomo может появиться на странице Plugins («Плагины») в ChatGPT ещё до того, как вы войдёте в аккаунт.

@@ -8,6 +8,10 @@ keywords:
   - "Nibomo ChatGPT MCP"
   - "ChatGPT Lernkarten-Plugin"
   - "Nibomo MCP einrichten"
+status: retired
+retiredAt: "2026-12-19"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-19.json#/records/src~1content~1de~1blog~1how-to-connect-nibomo-to-chatgpt-with-mcp.md"
 ---
 
 Um Nibomo mit ChatGPT zu verbinden, fügst du den MCP-Server als benutzerdefiniertes Plugin hinzu und meldest dich anschließend bei deinem Nibomo-Konto an. Beide Schritte sind nötig: Nibomo kann bereits auf der Seite „Plugins“ in ChatGPT erscheinen, bevor die Anmeldung abgeschlossen ist.
