@@ -13,11 +13,13 @@ export interface PricingExperienceCopy {
     readonly actionLabel: string;
     readonly description: string;
   };
+  readonly countrySearch: { readonly label: string; readonly empty: string };
   readonly regional: readonly [pricesFor: string, changeCountry: string, chooseCountry: string, loading: string, error: string, retry: string, checkoutNote: string, purchasesDisabled: string, countryUnavailable: string, storageUnavailable: string];
 }
 
 const ENGLISH_COPY: PricingExperienceCopy = {
   regional: ["Prices for {country}", "Change country", "Choose a country", "Loading your price…", "Your price could not be loaded.", "Retry", "Checkout confirms the final amount and currency.", "Purchases of this option are paused.", "This option is not sold in this country.", "Country could not be saved. Your selection still works for this visit."],
+  countrySearch: { label: "Search by country name or code", empty: "No countries found" },
   heading: ["Start free", "Make room for more"],
   labels: ["A place to begin", "More AI", "On your terms"],
   descriptions: ["Start a daily learning habit. Create cards and review across your devices.", "Monthly Premium includes styles. Where offered, pay once to keep styles forever, with no extra AI messages, trial or renewal.", "Run Nibomo on your own AWS. You manage the hosting and AI provider costs."],
@@ -31,6 +33,7 @@ const ENGLISH_COPY: PricingExperienceCopy = {
 
 const FRENCH_COPY: PricingExperienceCopy = {
   regional: ["Tarifs pour {country}", "Changer de pays", "Choisir un pays", "Chargement de votre tarif…", "Votre tarif n’a pas pu être chargé.", "Réessayer", "Le paiement confirme le montant final et la devise.", "La vente de cette option est temporairement suspendue.", "Cette option n’est pas en vente dans ce pays.", "Le pays n’a pas pu être enregistré. Votre choix reste actif pour cette visite."],
+  countrySearch: { label: "Rechercher un pays par nom ou par code", empty: "Aucun pays trouvé" },
   heading: ["Commencez gratuitement", "Faites place à plus"],
   labels: ["Pour commencer", "Plus d’IA", "À votre façon"],
   descriptions: ["Prenez l’habitude d’apprendre chaque jour. Créez des cartes et révisez sur tous vos appareils.", "L’abonnement mensuel inclut les styles. Si l’achat à vie est proposé, un seul paiement suffit, sans messages IA supplémentaires, essai ni renouvellement.", "Hébergez Nibomo sur votre propre compte AWS. Vous gérez les coûts d’hébergement et des fournisseurs d’IA."],
@@ -44,6 +47,7 @@ const FRENCH_COPY: PricingExperienceCopy = {
 
 const PORTUGUESE_COPY: PricingExperienceCopy = {
   regional: ["Preços para {country}", "Alterar país", "Escolha um país", "A carregar o seu preço…", "Não foi possível carregar o seu preço.", "Tentar novamente", "O pagamento confirma o valor final e a moeda.", "A venda desta opção está temporariamente suspensa.", "Esta opção não está à venda neste país.", "Não foi possível guardar o país. A sua escolha mantém-se nesta visita."],
+  countrySearch: { label: "Pesquisar por nome ou código do país", empty: "Nenhum país encontrado" },
   heading: ["Comece grátis", "Abra espaço para mais"],
   labels: ["Para começar", "Mais IA", "Do seu jeito"],
   descriptions: ["Crie o hábito de aprender todos os dias. Crie cartões e revise em todos os seus dispositivos.", "A assinatura mensal inclui os estilos. Se forem vendidos à parte, você paga uma vez e fica com eles para sempre, sem mensagens extras de IA, teste ou renovação.", "Execute o Nibomo na sua própria conta AWS. Você gerencia os custos de hospedagem e dos provedores de IA."],
@@ -59,6 +63,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   en: ENGLISH_COPY,
   es: {
     regional: ["Precios para {country}", "Cambiar país", "Elige un país", "Cargando tu precio…", "No se pudo cargar tu precio.", "Reintentar", "El pago confirma el importe y la moneda finales.", "La venta de esta opción está suspendida temporalmente.", "Esta opción no se vende en este país.", "No se pudo guardar el país. Tu selección sigue activa durante esta visita."],
+    countrySearch: { label: "Buscar por nombre o código de país", empty: "No se encontraron países" },
     heading: ["Empieza gratis", "Haz espacio para más"],
     labels: ["Para empezar", "Más IA", "A tu manera"],
     descriptions: ["Crea un hábito de aprendizaje diario. Crea tarjetas y repasa en todos tus dispositivos.", "La suscripción mensual incluye los estilos. Si se venden aparte, puedes conservarlos para siempre con un pago único, sin mensajes extra de IA, prueba ni renovación.", "Ejecuta Nibomo en tu propia cuenta de AWS. Tú gestionas los costes de alojamiento y de los proveedores de IA."],
@@ -71,6 +76,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   de: {
     regional: ["Preise für {country}", "Land ändern", "Land auswählen", "Dein Preis wird geladen…", "Dein Preis konnte nicht geladen werden.", "Erneut versuchen", "Beim Checkout werden Endbetrag und Währung bestätigt.", "Der Verkauf dieser Option ist vorübergehend ausgesetzt.", "Diese Option ist in diesem Land nicht erhältlich.", "Das Land konnte nicht gespeichert werden. Deine Auswahl gilt für diesen Besuch."],
+    countrySearch: { label: "Land nach Namen oder Code suchen", empty: "Keine Länder gefunden" },
     heading: ["Kostenlos starten", "Platz für mehr schaffen"],
     labels: ["Zum Einstieg", "Mehr KI", "Nach deinen Regeln"],
     descriptions: ["Mach Lernen zur täglichen Gewohnheit. Erstelle Karten und wiederhole auf all deinen Geräten.", "Das Monatsabo enthält die Designs. Wenn verfügbar, schaltet ein Einmalkauf sie dauerhaft frei, ohne mehr KI-Nachrichten, Testphase oder Verlängerung.", "Betreibe Nibomo in deinem eigenen AWS-Konto. Du verwaltest die Kosten für Hosting und KI-Anbieter."],
@@ -85,6 +91,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   pt: PORTUGUESE_COPY,
   ru: {
     regional: ["Цены для страны: {country}", "Изменить страну", "Выберите страну", "Загружаем вашу цену…", "Не удалось загрузить вашу цену.", "Повторить", "При оплате будут подтверждены итоговая сумма и валюта.", "Покупка этого варианта временно приостановлена.", "В этой стране этот вариант не продаётся.", "Не удалось сохранить страну. Выбор действует в течение этого посещения."],
+    countrySearch: { label: "Поиск по названию или коду страны", empty: "Страны не найдены" },
     heading: ["Начните бесплатно", "Больше возможностей"],
     labels: ["Для начала", "Больше ИИ", "На ваших условиях"],
     descriptions: ["Учитесь понемногу каждый день. Создавайте карточки и повторяйте их на всех устройствах.", "Оформление входит в месячную подписку. Разовая покупка, если доступна, открывает его навсегда без пробного периода, продления и повышения лимита ИИ.", "Запустите Nibomo в своём аккаунте AWS. Вы управляете хостингом и оплачиваете услуги провайдеров ИИ."],
@@ -97,6 +104,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   it: {
     regional: ["Prezzi per {country}", "Cambia paese", "Scegli un paese", "Caricamento del prezzo…", "Impossibile caricare il prezzo.", "Riprova", "Il pagamento conferma importo finale e valuta.", "La vendita di questa opzione è temporaneamente sospesa.", "Questa opzione non è in vendita in questo paese.", "Impossibile salvare il paese. La scelta resta valida per questa visita."],
+    countrySearch: { label: "Cerca per nome o codice del paese", empty: "Nessun paese trovato" },
     heading: ["Inizia gratis", "Fai spazio a più possibilità"],
     labels: ["Per iniziare", "Più IA", "A modo tuo"],
     descriptions: ["Prendi l’abitudine di imparare ogni giorno. Crea schede e ripassa su tutti i tuoi dispositivi.", "L’abbonamento mensile include gli stili. Se venduti a parte, un solo pagamento li sblocca per sempre, senza messaggi IA extra, prova o rinnovo.", "Esegui Nibomo sul tuo account AWS. Gestisci i costi di hosting e dei fornitori di IA."],
@@ -109,6 +117,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   nl: {
     regional: ["Prijzen voor {country}", "Land wijzigen", "Kies een land", "Je prijs wordt geladen…", "Je prijs kon niet worden geladen.", "Opnieuw proberen", "Bij het afrekenen worden het definitieve bedrag en de valuta bevestigd.", "Deze optie is tijdelijk niet te koop.", "Deze optie is in dit land niet te koop.", "Het land kon niet worden opgeslagen. Je keuze blijft geldig tijdens dit bezoek."],
+    countrySearch: { label: "Zoeken op landnaam of landcode", empty: "Geen landen gevonden" },
     heading: ["Begin gratis", "Maak ruimte voor meer"],
     labels: ["Om te beginnen", "Meer AI", "Op jouw manier"],
     descriptions: ["Maak van leren een dagelijkse gewoonte. Maak kaarten en herhaal ze op al je apparaten.", "Het maandabonnement bevat de stijlen. Als ze los te koop zijn, houd je ze na één betaling voorgoed, zonder extra AI-berichten, proefperiode of verlenging.", "Draai Nibomo op je eigen AWS-account. Je beheert de kosten voor hosting en AI-providers."],
@@ -121,6 +130,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   pl: {
     regional: ["Ceny dla kraju: {country}", "Zmień kraj", "Wybierz kraj", "Wczytywanie ceny…", "Nie udało się wczytać ceny.", "Spróbuj ponownie", "Przy płatności potwierdzisz końcową kwotę i walutę.", "Sprzedaż tej opcji jest tymczasowo wstrzymana.", "W tym kraju nie można kupić tej opcji.", "Nie udało się zapisać kraju. Wybór obowiązuje podczas tej wizyty."],
+    countrySearch: { label: "Szukaj według nazwy lub kodu kraju", empty: "Nie znaleziono krajów" },
     heading: ["Zacznij za darmo", "Zyskaj więcej możliwości"],
     labels: ["Na początek", "Więcej AI", "Na Twoich zasadach"],
     descriptions: ["Ucz się trochę każdego dnia. Twórz fiszki i powtarzaj je na wszystkich urządzeniach.", "Miesięczna subskrypcja obejmuje style. Jeśli są dostępne osobno, kupujesz je raz na zawsze, bez dodatkowych wiadomości AI, okresu próbnego i odnowień.", "Uruchom Nibomo na swoim koncie AWS. Zarządzaj kosztami hostingu i dostawców AI."],
@@ -133,6 +143,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   sv: {
     regional: ["Priser för {country}", "Byt land", "Välj ett land", "Laddar ditt pris…", "Ditt pris kunde inte laddas.", "Försök igen", "I kassan bekräftas slutbelopp och valuta.", "Försäljningen av det här alternativet är pausad.", "Det här alternativet säljs inte i det här landet.", "Landet kunde inte sparas. Ditt val gäller under detta besök."],
+    countrySearch: { label: "Sök på landets namn eller kod", empty: "Inga länder hittades" },
     heading: ["Börja gratis", "Gör plats för mer"],
     labels: ["För att komma igång", "Mer AI", "På dina villkor"],
     descriptions: ["Gör lärandet till en daglig vana. Skapa kort och repetera på alla dina enheter.", "Stilarna ingår i månadsabonnemanget. Om de säljs separat får du dem för alltid med en engångsbetalning, utan fler AI-meddelanden, provperiod eller förnyelse.", "Kör Nibomo på ditt eget AWS-konto. Du hanterar kostnaderna för hosting och AI-leverantörer."],
@@ -145,6 +156,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   da: {
     regional: ["Priser for {country}", "Skift land", "Vælg et land", "Indlæser din pris…", "Din pris kunne ikke indlæses.", "Prøv igen", "Ved betaling bekræftes det endelige beløb og valutaen.", "Salget af denne variant er sat på pause.", "Denne variant sælges ikke i dette land.", "Landet kunne ikke gemmes. Dit valg gælder under dette besøg."],
+    countrySearch: { label: "Søg på landenavn eller landekode", empty: "Ingen lande fundet" },
     heading: ["Start gratis", "Gør plads til mere"],
     labels: ["Til at komme i gang", "Mere AI", "På dine vilkår"],
     descriptions: ["Gør læring til en daglig vane. Opret kort og repetér på alle dine enheder.", "Månedsabonnementet omfatter stilene. Sælges de separat, beholder du dem for altid med én betaling uden ekstra AI-beskeder, prøveperiode eller fornyelse.", "Kør Nibomo på din egen AWS-konto. Du styrer udgifterne til hosting og AI-udbydere."],
@@ -157,6 +169,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   nb: {
     regional: ["Priser for {country}", "Endre land", "Velg et land", "Laster inn prisen din…", "Prisen din kunne ikke lastes inn.", "Prøv igjen", "Ved betaling bekreftes endelig beløp og valuta.", "Salget av dette alternativet er satt på pause.", "Dette alternativet selges ikke i dette landet.", "Landet kunne ikke lagres. Valget ditt gjelder under dette besøket."],
+    countrySearch: { label: "Søk etter landsnavn eller landskode", empty: "Fant ingen land" },
     heading: ["Start gratis", "Gjør plass til mer"],
     labels: ["For å komme i gang", "Mer KI", "På dine vilkår"],
     descriptions: ["Gjør læring til en daglig vane. Lag kort og repeter på alle enhetene dine.", "Stilene følger med månedsabonnementet. Selges de separat, betaler du én gang og beholder dem for alltid, uten ekstra KI-meldinger, prøveperiode eller fornyelse.", "Kjør Nibomo på din egen AWS-konto. Du styrer kostnadene for hosting og KI-leverandører."],
@@ -169,6 +182,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   fi: {
     regional: ["Hinnat maassa {country}", "Vaihda maata", "Valitse maa", "Hintaasi ladataan…", "Hintaasi ei voitu ladata.", "Yritä uudelleen", "Lopullinen summa ja valuutta vahvistetaan kassalla.", "Tämän vaihtoehdon myynti on tilapäisesti keskeytetty.", "Tätä vaihtoehtoa ei voi ostaa tässä maassa.", "Maata ei voitu tallentaa. Valintasi on voimassa tämän käynnin ajan."],
+    countrySearch: { label: "Hae maan nimellä tai maakoodilla", empty: "Maita ei löytynyt" },
     heading: ["Aloita ilmaiseksi", "Tilaa useammille mahdollisuuksille"],
     labels: ["Alkuun pääsemiseen", "Enemmän tekoälyä", "Omilla ehdoillasi"],
     descriptions: ["Tee oppimisesta päivittäinen tapa. Luo kortteja ja kertaa kaikilla laitteillasi.", "Kuukausitilaus sisältää ulkoasuasetukset. Jos ne myydään erikseen, saat ne pysyvästi kertamaksulla ilman lisäviestejä, kokeilua tai uusimista.", "Käytä Nibomoa omalla AWS-tililläsi. Hallitset itse hostingin ja tekoälypalvelujen kustannuksia."],
@@ -181,6 +195,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   cs: {
     regional: ["Ceny pro zemi: {country}", "Změnit zemi", "Vyberte zemi", "Načítání ceny…", "Cenu se nepodařilo načíst.", "Zkusit znovu", "Při platbě se potvrdí konečná částka a měna.", "Prodej této varianty je dočasně pozastaven.", "V této zemi nelze tuto variantu zakoupit.", "Zemi se nepodařilo uložit. Výběr platí po dobu této návštěvy."],
+    countrySearch: { label: "Hledat podle názvu nebo kódu země", empty: "Nebyly nalezeny žádné země" },
     heading: ["Začněte zdarma", "Získejte více možností"],
     labels: ["Pro začátek", "Více AI", "Podle vašich pravidel"],
     descriptions: ["Vytvořte si každodenní studijní návyk. Tvořte kartičky a opakujte na všech svých zařízeních.", "Vzhled je součástí měsíčního předplatného. Pokud se prodává zvlášť, jednou zaplatíte a máte ho napořád, bez zpráv AI navíc, zkušební doby či obnovování.", "Provozujte Nibomo na vlastním účtu AWS. Spravujete náklady na hosting a poskytovatele AI."],
@@ -193,6 +208,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   sk: {
     regional: ["Ceny pre krajinu: {country}", "Zmeniť krajinu", "Vyberte krajinu", "Načítava sa cena…", "Cenu sa nepodarilo načítať.", "Skúsiť znova", "Pri platbe sa potvrdí konečná suma a mena.", "Predaj tohto variantu je dočasne pozastavený.", "V tejto krajine si tento variant nemôžete kúpiť.", "Krajinu sa nepodarilo uložiť. Výber platí počas tejto návštevy."],
+    countrySearch: { label: "Hľadať podľa názvu alebo kódu krajiny", empty: "Nenašli sa žiadne krajiny" },
     heading: ["Začnite zadarmo", "Získajte viac možností"],
     labels: ["Na začiatok", "Viac AI", "Podľa vašich pravidiel"],
     descriptions: ["Vytvorte si každodenný študijný návyk. Tvorte kartičky a opakujte na všetkých svojich zariadeniach.", "Vzhľad je súčasťou mesačného predplatného. Ak sa predáva zvlášť, zaplatíte raz a máte ho natrvalo, bez ďalších AI správ, skúšobnej doby či obnovovania.", "Prevádzkujte Nibomo na vlastnom účte AWS. Spravujete náklady na hosting a poskytovateľov AI."],
@@ -205,6 +221,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   sl: {
     regional: ["Cene za državo: {country}", "Spremeni državo", "Izberite državo", "Nalaganje cene…", "Cene ni bilo mogoče naložiti.", "Poskusi znova", "Pri plačilu se potrdita končni znesek in valuta.", "Prodaja te možnosti je začasno ustavljena.", "V tej državi te možnosti ni mogoče kupiti.", "Države ni bilo mogoče shraniti. Izbira velja za ta obisk."],
+    countrySearch: { label: "Išči po imenu ali kodi države", empty: "Ni najdenih držav" },
     heading: ["Začnite brezplačno", "Več prostora za več možnosti"],
     labels: ["Za začetek", "Več UI", "Po vaših pravilih"],
     descriptions: ["Naj učenje postane vsakodnevna navada. Ustvarjajte kartice in ponavljajte na vseh svojih napravah.", "Mesečna naročnina vključuje nastavitve videza. Če so naprodaj posebej, jih enkrat plačate in obdržite za vedno, brez dodatnih sporočil AI, preizkusa ali podaljšanja.", "Poganjajte Nibomo v svojem računu AWS. Upravljate stroške gostovanja in ponudnikov umetne inteligence."],
@@ -217,6 +234,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   hr: {
     regional: ["Cijene za {country}", "Promijeni državu", "Odaberi državu", "Učitavanje cijene…", "Cijena se nije mogla učitati.", "Pokušaj ponovno", "Pri plaćanju potvrđuju se konačni iznos i valuta.", "Prodaja ove opcije privremeno je obustavljena.", "Ovu opciju nije moguće kupiti u ovoj državi.", "Država se nije mogla spremiti. Odabir vrijedi tijekom ovog posjeta."],
+    countrySearch: { label: "Pretraži po nazivu ili kodu države", empty: "Nije pronađena nijedna država" },
     heading: ["Počnite besplatno", "Više prostora za više mogućnosti"],
     labels: ["Za početak", "Više AI-ja", "Po vašim pravilima"],
     descriptions: ["Neka učenje postane svakodnevna navika. Stvarajte kartice i ponavljajte na svim svojim uređajima.", "Mjesečna pretplata uključuje postavke izgleda. Ako se nude zasebno, jednom ih platite i zadržite zauvijek, bez dodatnih AI poruka, probnog razdoblja ili obnove.", "Pokrenite Nibomo na vlastitom AWS računu. Upravljate troškovima hostinga i pružatelja AI usluga."],
@@ -229,6 +247,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   hu: {
     regional: ["Árak ehhez az országhoz: {country}", "Ország módosítása", "Válassz országot", "Ár betöltése…", "Az árat nem sikerült betölteni.", "Újrapróbálás", "A fizetésnél megerősítjük a végösszeget és a pénznemet.", "Ez az opció átmenetileg nem vásárolható meg.", "Ez az opció ebben az országban nem vásárolható meg.", "Az országot nem sikerült menteni. A választás erre a látogatásra érvényes."],
+    countrySearch: { label: "Keresés országnév vagy országkód alapján", empty: "Nem található ilyen ország" },
     heading: ["Kezdd ingyen", "Adj teret a több lehetőségnek"],
     labels: ["Kezdéshez", "Több MI", "A saját feltételeiddel"],
     descriptions: ["Tedd a tanulást napi szokássá. Készíts kártyákat, és ismételj minden eszközödön.", "A havi előfizetés része az egyéni megjelenés. Ha külön is kapható, egyszeri díjért örökre a tiéd, plusz AI-üzenetek, próbaidő és megújítás nélkül.", "Futtasd a Nibomót a saját AWS-fiókodban. Te kezeled a tárhely és az MI-szolgáltatók költségeit."],
@@ -241,6 +260,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ro: {
     regional: ["Prețuri pentru {country}", "Schimbă țara", "Alege o țară", "Se încarcă prețul…", "Prețul nu a putut fi încărcat.", "Reîncearcă", "La plată se confirmă suma finală și moneda.", "Vânzarea acestei opțiuni este suspendată temporar.", "Această opțiune nu se vinde în această țară.", "Țara nu a putut fi salvată. Alegerea rămâne valabilă pentru această vizită."],
+    countrySearch: { label: "Caută după numele sau codul țării", empty: "Nu s-a găsit nicio țară" },
     heading: ["Începe gratuit", "Fă loc pentru mai mult"],
     labels: ["Pentru început", "Mai multă IA", "În condițiile tale"],
     descriptions: ["Transformă învățarea într-un obicei zilnic. Creează carduri și repetă pe toate dispozitivele tale.", "Abonamentul lunar include stilurile. Dacă se vând separat, le poți păstra definitiv cu o singură plată, fără mesaje AI în plus, perioadă de probă sau reînnoire.", "Rulează Nibomo în propriul cont AWS. Gestionezi costurile găzduirii și ale furnizorilor de IA."],
@@ -253,6 +273,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   bg: {
     regional: ["Цени за {country}", "Промяна на държавата", "Изберете държава", "Зареждане на цената…", "Цената не можа да се зареди.", "Опитайте отново", "При плащане се потвърждават крайната сума и валутата.", "Продажбата на този вариант е временно спряна.", "Този вариант не се продава в тази държава.", "Държавата не можа да се запази. Изборът важи за това посещение."],
+    countrySearch: { label: "Търсене по име или код на държавата", empty: "Няма намерени държави" },
     heading: ["Започнете безплатно", "Повече място за повече възможности"],
     labels: ["За начало", "Повече ИИ", "По вашите правила"],
     descriptions: ["Превърнете ученето в ежедневен навик. Създавайте карти и преговаряйте на всичките си устройства.", "Месечният абонамент включва оформлението. Ако се продава отделно, плащате веднъж и го запазвате завинаги, без повече ИИ съобщения, пробен период или подновяване.", "Стартирайте Nibomo в собствения си AWS акаунт. Вие управлявате разходите за хостинг и доставчици на ИИ."],
@@ -265,6 +286,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   uk: {
     regional: ["Ціни для країни: {country}", "Змінити країну", "Виберіть країну", "Завантажуємо вашу ціну…", "Не вдалося завантажити вашу ціну.", "Повторити", "Під час оплати буде підтверджено остаточну суму та валюту.", "Продаж цього варіанта тимчасово призупинено.", "У цій країні цей варіант не продається.", "Не вдалося зберегти країну. Вибір діє протягом цього відвідування."],
+    countrySearch: { label: "Пошук за назвою або кодом країни", empty: "Країн не знайдено" },
     heading: ["Почніть безкоштовно", "Більше можливостей"],
     labels: ["Для початку", "Більше ШІ", "На ваших умовах"],
     descriptions: ["Навчайтеся потроху щодня. Створюйте картки й повторюйте їх на всіх пристроях.", "Місячна підписка включає оформлення. Разова покупка, якщо доступна, дає його назавжди без підвищення ліміту ШІ, пробного періоду й поновлення.", "Запустіть Nibomo у власному акаунті AWS. Ви керуєте хостингом і сплачуєте послуги провайдерів ШІ."],
@@ -277,6 +299,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   el: {
     regional: ["Τιμές για {country}", "Αλλαγή χώρας", "Επιλέξτε χώρα", "Φόρτωση της τιμής σας…", "Δεν ήταν δυνατή η φόρτωση της τιμής σας.", "Δοκιμάστε ξανά", "Στην πληρωμή επιβεβαιώνονται το τελικό ποσό και το νόμισμα.", "Η αγορά αυτής της επιλογής έχει ανασταλεί προσωρινά.", "Αυτή η επιλογή δεν διατίθεται για αγορά σε αυτή τη χώρα.", "Δεν ήταν δυνατή η αποθήκευση της χώρας. Η επιλογή ισχύει για αυτήν την επίσκεψη."],
+    countrySearch: { label: "Αναζήτηση με όνομα ή κωδικό χώρας", empty: "Δεν βρέθηκαν χώρες" },
     heading: ["Ξεκινήστε δωρεάν", "Κάντε χώρο για περισσότερα"],
     labels: ["Για αρχή", "Περισσότερη ΤΝ", "Με τους δικούς σας όρους"],
     descriptions: ["Κάντε τη μάθηση καθημερινή συνήθεια. Δημιουργήστε κάρτες και κάντε επανάληψη σε όλες τις συσκευές σας.", "Η μηνιαία συνδρομή καλύπτει την εμφάνιση. Αν διατίθεται χωριστά, πληρώνετε μία φορά για μόνιμη πρόσβαση, χωρίς επιπλέον μηνύματα AI, δοκιμή ή ανανέωση.", "Εκτελέστε το Nibomo στον δικό σας λογαριασμό AWS. Διαχειρίζεστε τα έξοδα φιλοξενίας και των παρόχων ΤΝ."],
@@ -289,6 +312,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   tr: {
     regional: ["{country} için fiyatlar", "Ülkeyi değiştir", "Bir ülke seçin", "Fiyatınız yükleniyor…", "Fiyatınız yüklenemedi.", "Yeniden dene", "Son tutar ve para birimi ödeme sırasında onaylanır.", "Bu seçeneğin satışı geçici olarak durduruldu.", "Bu seçenek bu ülkede satılmıyor.", "Ülke kaydedilemedi. Seçiminiz bu ziyaret boyunca geçerlidir."],
+    countrySearch: { label: "Ülke adına veya koduna göre ara", empty: "Ülke bulunamadı" },
     heading: ["Ücretsiz başlayın", "Daha fazlasına yer açın"],
     labels: ["Başlangıç için", "Daha fazla yapay zekâ", "Sizin koşullarınızda"],
     descriptions: ["Her gün öğrenme alışkanlığı edinin. Kartlar oluşturun ve tüm cihazlarınızda tekrar yapın.", "Aylık aboneliğe görünüm ayarları dahildir. Ayrı satılıyorsa tek ödemeyle kalıcı olarak açılır. Ek yapay zekâ mesajı, deneme veya yenileme yoktur.", "Nibomo’yu kendi AWS hesabınızda çalıştırın. Barındırma ve yapay zekâ sağlayıcılarının maliyetlerini siz yönetirsiniz."],
@@ -301,6 +325,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ca: {
     regional: ["Preus per a {country}", "Canvia el país", "Tria un país", "S’està carregant el preu…", "No s’ha pogut carregar el preu.", "Torna-ho a provar", "El pagament confirma l’import final i la moneda.", "La venda d’aquesta opció està suspesa temporalment.", "Aquesta opció no es ven en aquest país.", "No s’ha pogut desar el país. La tria continua activa durant aquesta visita."],
+    countrySearch: { label: "Cerca per nom o codi de país", empty: "No s’ha trobat cap país" },
     heading: ["Comença gratis", "Fes lloc per a més"],
     labels: ["Per començar", "Més IA", "A la teva manera"],
     descriptions: ["Crea un hàbit d’aprenentatge diari. Crea targetes i repassa en tots els teus dispositius.", "La subscripció mensual inclou els estils. Si es venen a part, un sol pagament te’ls dona per sempre, sense més missatges d’IA, prova ni renovació.", "Executa Nibomo al teu propi compte d’AWS. Tu gestiones els costos d’allotjament i dels proveïdors d’IA."],
@@ -313,6 +338,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   et: {
     regional: ["Hinnad riigis {country}", "Muuda riiki", "Vali riik", "Sinu hinna laadimine…", "Sinu hinda ei saanud laadida.", "Proovi uuesti", "Lõplik summa ja valuuta kinnitatakse maksmisel.", "Selle valiku müük on ajutiselt peatatud.", "Seda valikut ei saa selles riigis osta.", "Riiki ei saanud salvestada. Valik kehtib selle külastuse ajal."],
+    countrySearch: { label: "Otsi riigi nime või koodi järgi", empty: "Ühtegi riiki ei leitud" },
     heading: ["Alusta tasuta", "Tee ruumi rohkemale"],
     labels: ["Alustamiseks", "Rohkem tehisaru", "Sinu tingimustel"],
     descriptions: ["Muuda õppimine igapäevaseks harjumuseks. Loo õpikaarte ja korda kõigis oma seadmetes.", "Kuutellimus sisaldab välimuse seadeid. Kui neid saab eraldi osta, saad need ühe maksega jäädavalt, ilma AI lisasõnumite, prooviperioodi ja pikendamiseta.", "Käivita Nibomo oma AWS-i kontol. Sina haldad majutuse ja tehisaruteenuste kulusid."],
@@ -325,6 +351,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   is: {
     regional: ["Verð fyrir {country}", "Breyta landi", "Veldu land", "Hleð verðinu þínu…", "Ekki tókst að hlaða verðinu þínu.", "Reyna aftur", "Lokaupphæð og gjaldmiðill eru staðfest við greiðslu.", "Sala á þessum valkosti er í hléi.", "Þessi valkostur er ekki til sölu í þessu landi.", "Ekki tókst að vista landið. Valið gildir í þessari heimsókn."],
+    countrySearch: { label: "Leita eftir heiti lands eða landskóða", empty: "Engin lönd fundust" },
     heading: ["Byrjaðu ókeypis", "Skapaðu pláss fyrir meira"],
     labels: ["Til að byrja", "Meiri gervigreind", "Á þínum forsendum"],
     descriptions: ["Gerðu nám að daglegri venju. Búðu til námskort og rifjaðu upp í öllum tækjunum þínum.", "Útlitsstillingar fylgja mánaðaráskrift. Fáist þær sér veitir eingreiðsla varanlegan aðgang án aukaskilaboða í gervigreindarspjalli, prufu eða endurnýjunar.", "Keyrðu Nibomo á eigin AWS-reikningi. Þú sérð um kostnað við hýsingu og gervigreindarþjónustu."],
@@ -337,6 +364,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   lt: {
     regional: ["Kainos šaliai: {country}", "Keisti šalį", "Pasirinkite šalį", "Įkeliama jūsų kaina…", "Nepavyko įkelti jūsų kainos.", "Bandyti dar kartą", "Mokant patvirtinama galutinė suma ir valiuta.", "Šios parinkties pardavimas laikinai sustabdytas.", "Šioje šalyje šios parinkties įsigyti negalima.", "Nepavyko išsaugoti šalies. Pasirinkimas galioja šio apsilankymo metu."],
+    countrySearch: { label: "Ieškoti pagal šalies pavadinimą arba kodą", empty: "Šalių nerasta" },
     heading: ["Pradėkite nemokamai", "Daugiau vietos galimybėms"],
     labels: ["Pradžiai", "Daugiau DI", "Jūsų sąlygomis"],
     descriptions: ["Paverskite mokymąsi kasdieniu įpročiu. Kurkite mokymosi korteles ir kartokite visuose savo įrenginiuose.", "Į mėnesio prenumeratą įeina išvaizdos nuostatos. Jei jos parduodamos atskirai, vienu mokėjimu jas gaunate visam laikui, be papildomų DI žinučių, išbandymo ir pratęsimo.", "Paleiskite Nibomo savo AWS paskyroje. Jūs valdote prieglobos ir DI paslaugų teikėjų išlaidas."],
@@ -349,6 +377,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   lv: {
     regional: ["Cenas valstij: {country}", "Mainīt valsti", "Izvēlieties valsti", "Ielādē cenu…", "Neizdevās ielādēt cenu.", "Mēģināt vēlreiz", "Maksājuma laikā apstiprina galīgo summu un valūtu.", "Šī opcija uz laiku nav nopērkama.", "Šajā valstī šo opciju nevar iegādāties.", "Neizdevās saglabāt valsti. Izvēle ir spēkā šī apmeklējuma laikā."],
+    countrySearch: { label: "Meklēt pēc valsts nosaukuma vai koda", empty: "Neviena valsts nav atrasta" },
     heading: ["Sāciet bez maksas", "Vairāk vietas iespējām"],
     labels: ["Sākumam", "Vairāk MI", "Pēc jūsu noteikumiem"],
     descriptions: ["Padariet mācīšanos par ikdienas ieradumu. Veidojiet mācību kartītes un atkārtojiet visās savās ierīcēs.", "Mēneša abonements ietver izskata iestatījumus. Ja tos piedāvā atsevišķi, maksā vienreiz un lieto vienmēr, bez papildu MI ziņām, izmēģinājuma vai atjaunošanas.", "Darbiniet Nibomo savā AWS kontā. Jūs pārvaldāt mitināšanas un MI pakalpojumu sniedzēju izmaksas."],
@@ -361,6 +390,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ar: {
     regional: ["الأسعار في {country}", "تغيير البلد", "اختر بلدًا", "جارٍ تحميل السعر…", "تعذّر تحميل السعر.", "إعادة المحاولة", "تؤكد صفحة الدفع المبلغ النهائي والعملة.", "شراء هذا الخيار متوقف مؤقتًا.", "لا يمكن شراء هذا الخيار في هذا البلد.", "تعذّر حفظ البلد. يظل اختيارك ساريًا خلال هذه الزيارة."],
+    countrySearch: { label: "البحث باسم البلد أو رمزه", empty: "لم يُعثر على أي بلد" },
     heading: ["ابدأ مجانًا", "مساحة لمزيد من الإمكانات"],
     labels: ["للبداية", "مزيد من الذكاء الاصطناعي", "وفق شروطك"],
     descriptions: ["اجعل التعلّم عادة يومية. أنشئ بطاقات وراجعها على جميع أجهزتك.", "يشمل الاشتراك الشهري تخصيص المظهر. عند توفّر الشراء المنفصل، تدفع مرة واحدة لتحتفظ بالمظهر للأبد، من دون رسائل ذكاء اصطناعي إضافية أو فترة تجريبية أو تجديد.", "شغّل Nibomo على حساب AWS الخاص بك. أنت تدير تكاليف الاستضافة ومزوّدي الذكاء الاصطناعي."],
@@ -373,6 +403,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   fa: {
     regional: ["قیمت‌ها برای {country}", "تغییر کشور", "کشوری انتخاب کنید", "در حال بارگذاری قیمت…", "قیمت بارگذاری نشد.", "تلاش دوباره", "مبلغ نهایی و ارز هنگام پرداخت تأیید می‌شوند.", "خرید این گزینه موقتاً متوقف شده است.", "امکان خرید این گزینه در این کشور وجود ندارد.", "کشور ذخیره نشد. انتخاب شما در این بازدید همچنان معتبر است."],
+    countrySearch: { label: "جست‌وجو بر اساس نام یا کد کشور", empty: "کشوری پیدا نشد" },
     heading: ["رایگان شروع کنید", "فضای بیشتری برای امکانات بیشتر"],
     labels: ["برای شروع", "هوش مصنوعی بیشتر", "با شرایط خودتان"],
     descriptions: ["یادگیری را به عادتی روزانه تبدیل کنید. کارت بسازید و در همه دستگاه‌هایتان مرور کنید.", "اشتراک ماهانه شامل تنظیمات ظاهر است. در صورت عرضهٔ جداگانه، با یک بار پرداخت آن‌ها را برای همیشه دارید، بدون پیام هوش مصنوعی بیشتر، دورهٔ آزمایشی یا تمدید.", "Nibomo را در حساب AWS خودتان اجرا کنید. مدیریت هزینه‌های میزبانی و ارائه‌دهندگان هوش مصنوعی با شماست."],
@@ -385,6 +416,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   he: {
     regional: ["מחירים עבור {country}", "שינוי מדינה", "בחירת מדינה", "המחיר שלך נטען…", "לא ניתן לטעון את המחיר שלך.", "ניסיון נוסף", "בעת התשלום יאושרו הסכום הסופי והמטבע.", "רכישת אפשרות זו הושהתה זמנית.", "לא ניתן לרכוש אפשרות זו במדינה זו.", "לא ניתן לשמור את המדינה. הבחירה תקפה לביקור הנוכחי."],
+    countrySearch: { label: "חיפוש לפי שם מדינה או קוד מדינה", empty: "לא נמצאו מדינות" },
     heading: ["מתחילים בחינם", "מקום לעוד אפשרויות"],
     labels: ["כדי להתחיל", "יותר AI", "בתנאים שלכם"],
     descriptions: ["הפכו את הלמידה להרגל יומי. צרו כרטיסיות ותרגלו בכל המכשירים שלכם.", "המינוי החודשי כולל הגדרות מראה. אם הן נמכרות בנפרד, תשלום חד־פעמי מקנה אותן לתמיד, בלי תוספת הודעות AI, תקופת ניסיון או חידוש.", "הריצו את Nibomo בחשבון AWS משלכם. אתם מנהלים את עלויות האירוח וספקי ה-AI."],
@@ -397,6 +429,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   zh: {
     regional: ["{country}的价格", "更改国家或地区", "选择国家或地区", "正在加载价格…", "无法加载价格。", "重试", "结账时将确认最终金额和币种。", "此选项已暂停销售。", "在此国家或地区无法购买此选项。", "无法保存国家或地区。本次访问仍将使用您的选择。"],
+    countrySearch: { label: "搜索国家或地区（名称或代码）", empty: "未找到匹配的国家或地区" },
     heading: ["免费开始", "解锁更多可能"],
     labels: ["轻松入门", "更多 AI", "由你掌控"],
     descriptions: ["养成每天学习的习惯。创建卡片，在所有设备上复习。", "月度订阅包含外观设置。如可单独购买，付费一次即可永久使用这些设置，不增加 AI 消息额度，无试用期，也不续费。", "在自己的 AWS 账户上运行 Nibomo。托管和 AI 服务的费用由你管理。"],
@@ -409,6 +442,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ja: {
     regional: ["{country}向けの価格", "国を変更", "国を選択", "価格を読み込み中…", "価格を読み込めませんでした。", "再試行", "最終金額と通貨は決済時に確認できます。", "このオプションの販売は一時停止中です。", "この国ではこのオプションを購入できません。", "国を保存できませんでした。今回の訪問では選択が有効です。"],
+    countrySearch: { label: "国名または国コードで検索", empty: "該当する国がありません" },
     heading: ["無料で始める", "もっとできる余地を"],
     labels: ["まずはここから", "もっとAIを", "自分のやり方で"],
     descriptions: ["毎日の学習を習慣にしましょう。カードを作り、すべての端末で復習できます。", "月額プランには外観設定が含まれます。買い切りを選べる場合は、一度の支払いで外観設定をずっと使えます。AI の増枠、無料体験、更新はありません。", "自分のAWSアカウントでNibomoを運用できます。ホスティングとAIサービスの費用は自分で管理します。"],
@@ -421,6 +455,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ko: {
     regional: ["{country} 기준 가격", "국가 변경", "국가 선택", "가격을 불러오는 중…", "가격을 불러오지 못했습니다.", "다시 시도", "최종 금액과 통화는 결제 시 확인됩니다.", "이 옵션의 판매가 일시 중단되었습니다.", "이 국가에서는 이 옵션을 구매할 수 없습니다.", "국가를 저장하지 못했습니다. 이번 방문에는 선택이 유지됩니다."],
+    countrySearch: { label: "국가 이름 또는 코드로 검색", empty: "일치하는 국가가 없습니다" },
     heading: ["무료로 시작하세요", "더 많은 가능성을 열어보세요"],
     labels: ["시작하기", "더 많은 AI", "원하는 방식으로"],
     descriptions: ["매일 학습하는 습관을 만들어 보세요. 카드를 만들고 모든 기기에서 복습할 수 있어요.", "월 구독에는 꾸미기 설정이 포함됩니다. 별도 구매가 가능하면 한 번 결제로 꾸미기 설정을 영구 이용할 수 있습니다. 추가 AI 메시지, 무료 체험, 갱신은 없습니다.", "내 AWS 계정에서 Nibomo를 실행하세요. 호스팅과 AI 서비스 비용은 직접 관리해요."],
@@ -433,6 +468,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   vi: {
     regional: ["Giá cho {country}", "Đổi quốc gia", "Chọn quốc gia", "Đang tải giá…", "Không thể tải giá của bạn.", "Thử lại", "Số tiền cuối cùng và loại tiền được xác nhận khi thanh toán.", "Tạm ngừng bán tùy chọn này.", "Tùy chọn này không được bán tại quốc gia này.", "Không thể lưu quốc gia. Lựa chọn vẫn có hiệu lực trong lần truy cập này."],
+    countrySearch: { label: "Tìm theo tên hoặc mã quốc gia", empty: "Không tìm thấy quốc gia nào" },
     heading: ["Bắt đầu miễn phí", "Thêm chỗ cho nhiều khả năng"],
     labels: ["Để bắt đầu", "Thêm AI", "Theo cách của bạn"],
     descriptions: ["Tạo thói quen học mỗi ngày. Tạo thẻ và ôn tập trên mọi thiết bị của bạn.", "Gói tháng bao gồm các tùy chỉnh giao diện. Nếu có tùy chọn mua riêng, bạn trả một lần để dùng vĩnh viễn, không kèm thêm tin nhắn AI, dùng thử hay gia hạn.", "Chạy Nibomo trên tài khoản AWS của bạn. Bạn quản lý chi phí lưu trữ và nhà cung cấp AI."],
@@ -445,6 +481,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   id: {
     regional: ["Harga untuk {country}", "Ubah negara", "Pilih negara", "Memuat harga Anda…", "Harga Anda tidak dapat dimuat.", "Coba lagi", "Jumlah akhir dan mata uang dikonfirmasi saat pembayaran.", "Penjualan opsi ini dihentikan sementara.", "Opsi ini tidak dapat dibeli di negara ini.", "Negara tidak dapat disimpan. Pilihan Anda tetap berlaku selama kunjungan ini."],
+    countrySearch: { label: "Cari berdasarkan nama atau kode negara", empty: "Tidak ada negara yang ditemukan" },
     heading: ["Mulai gratis", "Ruang untuk lebih banyak"],
     labels: ["Untuk memulai", "Lebih banyak AI", "Sesuai pilihanmu"],
     descriptions: ["Bangun kebiasaan belajar setiap hari. Buat kartu dan ulangi pelajaran di semua perangkatmu.", "Langganan bulanan mencakup pengaturan tampilan. Jika dijual terpisah, sekali bayar untuk akses permanen tanpa pesan AI ekstra, uji coba, atau perpanjangan.", "Jalankan Nibomo di akun AWS milikmu. Kamu mengelola biaya hosting dan penyedia AI."],
@@ -457,6 +494,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   hi: {
     regional: ["{country} के लिए कीमतें", "देश बदलें", "देश चुनें", "आपकी कीमत लोड हो रही है…", "आपकी कीमत लोड नहीं हो सकी।", "फिर कोशिश करें", "अंतिम राशि और मुद्रा की पुष्टि भुगतान के समय होती है।", "इस विकल्प की बिक्री फ़िलहाल रुकी हुई है।", "इस देश में यह विकल्प नहीं खरीदा जा सकता।", "देश सेव नहीं हो सका। इस विज़िट में आपका चयन लागू रहेगा।"],
+    countrySearch: { label: "देश के नाम या कोड से खोजें", empty: "कोई देश नहीं मिला" },
     heading: ["मुफ़्त शुरू करें", "और ज़्यादा के लिए जगह बनाएँ"],
     labels: ["शुरुआत के लिए", "ज़्यादा AI", "आपकी शर्तों पर"],
     descriptions: ["हर दिन सीखने की आदत बनाएँ। कार्ड बनाएँ और अपने सभी डिवाइस पर रिव्यू करें।", "मासिक सदस्यता में स्टाइल शामिल हैं। अगर अलग से खरीदने का विकल्प हो, तो एक बार भुगतान करके स्टाइल हमेशा के लिए पाएँ। इसमें अतिरिक्त AI संदेश, ट्रायल या रिन्यूअल नहीं है।", "अपने AWS अकाउंट पर Nibomo चलाएँ। होस्टिंग और AI सेवा प्रदाताओं का खर्च आप संभालते हैं।"],
@@ -469,6 +507,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   bn: {
     regional: ["দেশভিত্তিক মূল্য: {country}", "দেশ পরিবর্তন করুন", "দেশ বেছে নিন", "আপনার মূল্য লোড হচ্ছে…", "আপনার মূল্য লোড করা যায়নি।", "আবার চেষ্টা করুন", "চূড়ান্ত পরিমাণ ও মুদ্রা পেমেন্টের সময় নিশ্চিত করা হয়।", "আপাতত এই বিকল্পটি কেনা যাচ্ছে না।", "এই দেশে এই বিকল্পটি কেনা যায় না।", "দেশ সেভ করা যায়নি। এই ভিজিটে আপনার নির্বাচন কার্যকর থাকবে।"],
+    countrySearch: { label: "দেশের নাম বা কোড দিয়ে খুঁজুন", empty: "কোনো দেশ পাওয়া যায়নি" },
     heading: ["বিনামূল্যে শুরু করুন", "আরও সম্ভাবনার জন্য জায়গা"],
     labels: ["শুরু করার জন্য", "আরও AI", "আপনার শর্তে"],
     descriptions: ["প্রতিদিন শেখার অভ্যাস গড়ুন। কার্ড তৈরি করুন এবং আপনার সব ডিভাইসে রিভিউ করুন।", "মাসিক সাবস্ক্রিপশনে স্টাইল অন্তর্ভুক্ত। আলাদা করে কেনার সুযোগ থাকলে একবার টাকা দিলেই স্টাইল স্থায়ীভাবে পাবেন। এতে বাড়তি AI বার্তা, ট্রায়াল বা নবায়ন নেই।", "আপনার নিজস্ব AWS অ্যাকাউন্টে Nibomo চালান। হোস্টিং ও AI সেবা প্রদানকারীদের খরচ আপনি পরিচালনা করেন।"],
@@ -481,6 +520,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   gu: {
     regional: ["{country} માટે કિંમતો", "દેશ બદલો", "દેશ પસંદ કરો", "તમારી કિંમત લોડ થઈ રહી છે…", "તમારી કિંમત લોડ થઈ શકી નહીં.", "ફરી પ્રયાસ કરો", "અંતિમ રકમ અને ચલણની પુષ્ટિ ચુકવણી વખતે થાય છે.", "આ વિકલ્પનું વેચાણ હાલ પૂરતું બંધ છે.", "આ દેશમાં આ વિકલ્પ ખરીદી શકાતો નથી.", "દેશ સાચવી શકાયો નહીં. આ મુલાકાત દરમિયાન તમારી પસંદગી લાગુ રહેશે."],
+    countrySearch: { label: "દેશના નામ અથવા કોડ વડે શોધો", empty: "કોઈ દેશ મળ્યો નથી" },
     heading: ["મફતમાં શરૂ કરો", "વધુ શક્યતાઓ માટે જગ્યા"],
     labels: ["શરૂઆત માટે", "વધુ AI", "તમારી શરતો પર"],
     descriptions: ["દરરોજ શીખવાની ટેવ બનાવો. કાર્ડ બનાવો અને તમારા બધા ઉપકરણો પર રિવ્યૂ કરો.", "માસિક સબ્સ્ક્રિપ્શનમાં સ્ટાઇલ સામેલ છે. અલગથી ખરીદવાનો વિકલ્પ હોય તો એક વાર ચૂકવીને સ્ટાઇલ કાયમ માટે મેળવો. તેમાં વધારાના AI સંદેશા, અજમાયશ કે રિન્યૂઅલ નથી.", "તમારા પોતાના AWS ખાતામાં Nibomo ચલાવો. હોસ્ટિંગ અને AI સેવા પ્રદાતાઓનો ખર્ચ તમે સંભાળો છો."],
@@ -493,6 +533,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   kn: {
     regional: ["{country} ಗಾಗಿ ಬೆಲೆಗಳು", "ದೇಶ ಬದಲಿಸಿ", "ದೇಶ ಆಯ್ಕೆಮಾಡಿ", "ನಿಮ್ಮ ಬೆಲೆ ಲೋಡ್ ಆಗುತ್ತಿದೆ…", "ನಿಮ್ಮ ಬೆಲೆಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ.", "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ", "ಅಂತಿಮ ಮೊತ್ತ ಮತ್ತು ಕರೆನ್ಸಿಯನ್ನು ಪಾವತಿ ಸಮಯದಲ್ಲಿ ದೃಢೀಕರಿಸಲಾಗುತ್ತದೆ.", "ಈ ಆಯ್ಕೆಯ ಮಾರಾಟವನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ.", "ಈ ದೇಶದಲ್ಲಿ ಈ ಆಯ್ಕೆಯನ್ನು ಖರೀದಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.", "ದೇಶವನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಈ ಭೇಟಿಯಲ್ಲಿ ನಿಮ್ಮ ಆಯ್ಕೆ ಅನ್ವಯಿಸುತ್ತದೆ."],
+    countrySearch: { label: "ದೇಶದ ಹೆಸರು ಅಥವಾ ಕೋಡ್ ಮೂಲಕ ಹುಡುಕಿ", empty: "ಯಾವುದೇ ದೇಶ ಕಂಡುಬಂದಿಲ್ಲ" },
     heading: ["ಉಚಿತವಾಗಿ ಆರಂಭಿಸಿ", "ಹೆಚ್ಚಿನ ಸಾಧ್ಯತೆಗಳಿಗೆ ಜಾಗ"],
     labels: ["ಆರಂಭಿಸಲು", "ಹೆಚ್ಚು AI", "ನಿಮ್ಮ ಷರತ್ತುಗಳಲ್ಲಿ"],
     descriptions: ["ಪ್ರತಿದಿನ ಕಲಿಯುವ ಅಭ್ಯಾಸ ಬೆಳೆಸಿಕೊಳ್ಳಿ. ಕಾರ್ಡ್‌ಗಳನ್ನು ರಚಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಎಲ್ಲ ಸಾಧನಗಳಲ್ಲಿ ರಿವ್ಯೂ ಮಾಡಿ.", "ಮಾಸಿಕ ಚಂದಾದಾರಿಕೆಯಲ್ಲಿ ಸ್ಟೈಲ್‌ಗಳು ಸೇರಿವೆ. ಪ್ರತ್ಯೇಕವಾಗಿ ಸಿಕ್ಕರೆ ಒಮ್ಮೆ ಪಾವತಿಸಿ ಶಾಶ್ವತವಾಗಿ ಪಡೆಯಿರಿ. ಹೆಚ್ಚುವರಿ AI ಸಂದೇಶಗಳು, ಪ್ರಯೋಗಾವಧಿ ಅಥವಾ ನವೀಕರಣ ಇಲ್ಲ.", "ನಿಮ್ಮ ಸ್ವಂತ AWS ಖಾತೆಯಲ್ಲಿ Nibomo ಚಲಾಯಿಸಿ. ಹೋಸ್ಟಿಂಗ್ ಮತ್ತು AI ಸೇವಾ ಪೂರೈಕೆದಾರರ ವೆಚ್ಚವನ್ನು ನೀವೇ ನಿರ್ವಹಿಸುತ್ತೀರಿ."],
@@ -505,6 +546,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ml: {
     regional: ["{country} എന്ന രാജ്യത്തിനുള്ള വിലകൾ", "രാജ്യം മാറ്റുക", "രാജ്യം തിരഞ്ഞെടുക്കുക", "നിങ്ങളുടെ വില ലോഡ് ചെയ്യുന്നു…", "നിങ്ങളുടെ വില ലോഡ് ചെയ്യാനായില്ല.", "വീണ്ടും ശ്രമിക്കുക", "അവസാന തുകയും കറൻസിയും പണമടയ്ക്കുമ്പോൾ സ്ഥിരീകരിക്കും.", "ഈ ഓപ്ഷന്റെ വിൽപ്പന താൽക്കാലികമായി നിർത്തിയിരിക്കുന്നു.", "ഈ രാജ്യത്ത് ഈ ഓപ്ഷൻ വാങ്ങാനാകില്ല.", "രാജ്യം സേവ് ചെയ്യാനായില്ല. ഈ സന്ദർശനത്തിൽ നിങ്ങളുടെ തിരഞ്ഞെടുപ്പ് ബാധകമാണ്."],
+    countrySearch: { label: "രാജ്യത്തിന്റെ പേരോ കോഡോ ഉപയോഗിച്ച് തിരയുക", empty: "രാജ്യങ്ങളൊന്നും കണ്ടെത്തിയില്ല" },
     heading: ["സൗജന്യമായി തുടങ്ങൂ", "കൂടുതൽ സാധ്യതകൾക്ക് ഇടം"],
     labels: ["തുടങ്ങാൻ", "കൂടുതൽ AI", "നിങ്ങളുടെ നിബന്ധനകളിൽ"],
     descriptions: ["എല്ലാ ദിവസവും പഠിക്കുന്ന ശീലം വളർത്തൂ. കാർഡുകൾ സൃഷ്ടിച്ച് നിങ്ങളുടെ എല്ലാ ഉപകരണങ്ങളിലും റിവ്യൂ ചെയ്യൂ.", "മാസവരിയിൽ സ്റ്റൈലുകൾ ഉൾപ്പെടുന്നു. പ്രത്യേകം വാങ്ങാൻ കഴിയുമെങ്കിൽ ഒറ്റത്തവണ പണമടച്ച് അവ എന്നേക്കുമായി സ്വന്തമാക്കാം. അധിക AI സന്ദേശങ്ങളോ ട്രയലോ പുതുക്കലോ ഇല്ല.", "നിങ്ങളുടെ സ്വന്തം AWS അക്കൗണ്ടിൽ Nibomo പ്രവർത്തിപ്പിക്കൂ. ഹോസ്റ്റിംഗിന്റെയും AI സേവനദാതാക്കളുടെയും ചെലവ് നിങ്ങൾ നിയന്ത്രിക്കുന്നു."],
@@ -517,6 +559,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   mr: {
     regional: ["{country} साठी किंमती", "देश बदला", "देश निवडा", "तुमची किंमत लोड होत आहे…", "तुमची किंमत लोड करता आली नाही.", "पुन्हा प्रयत्न करा", "अंतिम रक्कम आणि चलनाची खात्री पेमेंटच्या वेळी होते.", "या पर्यायाची विक्री सध्या थांबवली आहे.", "या देशात हा पर्याय खरेदी करता येत नाही.", "देश जतन करता आला नाही. या भेटीत तुमची निवड लागू राहील."],
+    countrySearch: { label: "देशाचे नाव किंवा कोड वापरून शोधा", empty: "कोणताही देश सापडला नाही" },
     heading: ["मोफत सुरुवात करा", "अधिक शक्यतांसाठी जागा"],
     labels: ["सुरुवातीसाठी", "अधिक AI", "तुमच्या अटींवर"],
     descriptions: ["दररोज शिकण्याची सवय लावा. कार्ड तयार करा आणि तुमच्या सर्व डिव्हाइसवर रिव्ह्यू करा.", "मासिक सदस्यत्वात स्टाइल समाविष्ट आहेत. स्वतंत्र खरेदीचा पर्याय असल्यास एकदाच पैसे भरून स्टाइल कायमच्या मिळवा. यात अतिरिक्त AI संदेश, चाचणी कालावधी किंवा नूतनीकरण नाही.", "तुमच्या स्वतःच्या AWS खात्यावर Nibomo चालवा. होस्टिंग आणि AI सेवा पुरवठादारांचा खर्च तुम्ही सांभाळता."],
@@ -529,6 +572,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   pa: {
     regional: ["{country} ਲਈ ਕੀਮਤਾਂ", "ਦੇਸ਼ ਬਦਲੋ", "ਦੇਸ਼ ਚੁਣੋ", "ਤੁਹਾਡੀ ਕੀਮਤ ਲੋਡ ਹੋ ਰਹੀ ਹੈ…", "ਤੁਹਾਡੀ ਕੀਮਤ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀ।", "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ", "ਅੰਤਿਮ ਰਕਮ ਅਤੇ ਮੁਦਰਾ ਦੀ ਪੁਸ਼ਟੀ ਭੁਗਤਾਨ ਵੇਲੇ ਹੁੰਦੀ ਹੈ।", "ਇਸ ਵਿਕਲਪ ਦੀ ਵਿਕਰੀ ਫ਼ਿਲਹਾਲ ਰੋਕੀ ਗਈ ਹੈ।", "ਇਸ ਦੇਸ਼ ਵਿੱਚ ਇਹ ਵਿਕਲਪ ਨਹੀਂ ਖਰੀਦਿਆ ਜਾ ਸਕਦਾ।", "ਦੇਸ਼ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਇਸ ਫੇਰੀ ਵਿੱਚ ਤੁਹਾਡੀ ਚੋਣ ਲਾਗੂ ਰਹੇਗੀ।"],
+    countrySearch: { label: "ਦੇਸ਼ ਦੇ ਨਾਮ ਜਾਂ ਕੋਡ ਨਾਲ ਖੋਜੋ", empty: "ਕੋਈ ਦੇਸ਼ ਨਹੀਂ ਮਿਲਿਆ" },
     heading: ["ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਕਰੋ", "ਹੋਰ ਸੰਭਾਵਨਾਵਾਂ ਲਈ ਥਾਂ"],
     labels: ["ਸ਼ੁਰੂਆਤ ਲਈ", "ਹੋਰ AI", "ਤੁਹਾਡੀਆਂ ਸ਼ਰਤਾਂ ’ਤੇ"],
     descriptions: ["ਹਰ ਰੋਜ਼ ਸਿੱਖਣ ਦੀ ਆਦਤ ਬਣਾਓ। ਕਾਰਡ ਬਣਾਓ ਅਤੇ ਆਪਣੇ ਸਾਰੇ ਡਿਵਾਈਸਾਂ ’ਤੇ ਰਿਵਿਊ ਕਰੋ।", "ਮਹੀਨਾਵਾਰ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਵਿੱਚ ਸਟਾਈਲ ਸ਼ਾਮਲ ਹਨ। ਜੇ ਵੱਖਰੇ ਖਰੀਦਣ ਦਾ ਵਿਕਲਪ ਹੋਵੇ, ਤਾਂ ਇੱਕ ਵਾਰ ਭੁਗਤਾਨ ਕਰਕੇ ਸਟਾਈਲ ਹਮੇਸ਼ਾ ਲਈ ਲਓ। ਇਸ ਵਿੱਚ ਵਾਧੂ AI ਸੁਨੇਹੇ, ਅਜ਼ਮਾਇਸ਼ ਜਾਂ ਨਵੀਨੀਕਰਨ ਨਹੀਂ ਹਨ।", "ਆਪਣੇ AWS ਖਾਤੇ ’ਤੇ Nibomo ਚਲਾਓ। ਹੋਸਟਿੰਗ ਅਤੇ AI ਸੇਵਾ ਪ੍ਰਦਾਤਾਵਾਂ ਦਾ ਖ਼ਰਚ ਤੁਸੀਂ ਸੰਭਾਲਦੇ ਹੋ।"],
@@ -541,6 +585,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ta: {
     regional: ["{country} நாட்டுக்கான விலைகள்", "நாட்டை மாற்று", "நாட்டைத் தேர்ந்தெடு", "உங்கள் விலை ஏற்றப்படுகிறது…", "உங்கள் விலையை ஏற்ற முடியவில்லை.", "மீண்டும் முயல்க", "இறுதித் தொகையும் நாணயமும் கட்டணம் செலுத்தும்போது உறுதிப்படுத்தப்படும்.", "இந்த விருப்பத்தின் விற்பனை தற்காலிகமாக நிறுத்தப்பட்டுள்ளது.", "இந்த நாட்டில் இந்த விருப்பத்தை வாங்க முடியாது.", "நாட்டைச் சேமிக்க முடியவில்லை. இந்த வருகையில் உங்கள் தேர்வு பொருந்தும்."],
+    countrySearch: { label: "நாட்டின் பெயர் அல்லது குறியீட்டைக் கொண்டு தேடு", empty: "எந்த நாடும் கிடைக்கவில்லை" },
     heading: ["இலவசமாகத் தொடங்குங்கள்", "மேலும் வாய்ப்புகளுக்கு இடம்"],
     labels: ["தொடங்குவதற்கு", "மேலும் AI", "உங்கள் விருப்பப்படி"],
     descriptions: ["தினமும் கற்கும் பழக்கத்தை உருவாக்குங்கள். கார்டுகளை உருவாக்கி உங்கள் எல்லாச் சாதனங்களிலும் ரிவ்யூ செய்யுங்கள்.", "மாதச் சந்தாவில் ஸ்டைல்கள் அடங்கும். தனியாகக் கிடைத்தால் ஒரே கட்டணத்தில் நிரந்தரமாகப் பெறலாம். கூடுதல் AI செய்திகள், சோதனைக் காலம், புதுப்பிப்பு இல்லை.", "உங்கள் சொந்த AWS கணக்கில் Nibomoவை இயக்குங்கள். ஹோஸ்டிங் மற்றும் AI சேவை வழங்குநர்களின் செலவை நீங்களே நிர்வகிக்கிறீர்கள்."],
@@ -553,6 +598,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   te: {
     regional: ["{country} కోసం ధరలు", "దేశాన్ని మార్చండి", "దేశాన్ని ఎంచుకోండి", "మీ ధర లోడ్ అవుతోంది…", "మీ ధరను లోడ్ చేయలేకపోయాము.", "మళ్లీ ప్రయత్నించండి", "తుది మొత్తం మరియు కరెన్సీ చెల్లింపు సమయంలో నిర్ధారించబడతాయి.", "ఈ ఎంపిక విక్రయాన్ని తాత్కాలికంగా నిలిపివేశాం.", "ఈ దేశంలో ఈ ఎంపికను కొనుగోలు చేయలేరు.", "దేశాన్ని సేవ్ చేయలేకపోయాము. ఈ సందర్శనలో మీ ఎంపిక అమలులో ఉంటుంది."],
+    countrySearch: { label: "దేశం పేరు లేదా కోడ్‌తో వెతకండి", empty: "సరిపోలే దేశం లేదు" },
     heading: ["ఉచితంగా ప్రారంభించండి", "మరిన్ని అవకాశాలకు చోటు"],
     labels: ["ప్రారంభించడానికి", "మరింత AI", "మీ నిబంధనలపై"],
     descriptions: ["ప్రతిరోజూ నేర్చుకునే అలవాటు చేసుకోండి. కార్డులు సృష్టించి మీ అన్ని పరికరాల్లో రివ్యూ చేయండి.", "నెలవారీ సబ్‌స్క్రిప్షన్‌లో స్టైల్‌లు ఉంటాయి. విడిగా కొనుగోలు చేసే అవకాశం ఉంటే ఒక్కసారి చెల్లించి స్టైల్‌లను శాశ్వతంగా పొందవచ్చు. ఇందులో అదనపు AI సందేశాలు, ట్రయల్ లేదా పునరుద్ధరణ ఉండవు.", "మీ సొంత AWS ఖాతాలో Nibomoను నడపండి. హోస్టింగ్ మరియు AI సేవా ప్రదాతల ఖర్చులను మీరే నిర్వహిస్తారు."],
@@ -565,6 +611,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ur: {
     regional: ["{country} کے لیے قیمتیں", "ملک بدلیں", "ملک منتخب کریں", "آپ کی قیمت لوڈ ہو رہی ہے…", "آپ کی قیمت لوڈ نہیں ہو سکی۔", "دوبارہ کوشش کریں", "حتمی رقم اور کرنسی کی تصدیق ادائیگی کے وقت ہوتی ہے۔", "اس آپشن کی فروخت عارضی طور پر روک دی گئی ہے۔", "اس ملک میں یہ آپشن نہیں خریدا جا سکتا۔", "ملک محفوظ نہیں ہو سکا۔ اس دورے میں آپ کا انتخاب برقرار رہے گا۔"],
+    countrySearch: { label: "ملک کے نام یا کوڈ سے تلاش کریں", empty: "کوئی ملک نہیں ملا" },
     heading: ["مفت شروع کریں", "مزید امکانات کے لیے جگہ"],
     labels: ["شروع کرنے کے لیے", "مزید AI", "آپ کی شرائط پر"],
     descriptions: ["ہر روز سیکھنے کی عادت بنائیں۔ کارڈ بنائیں اور اپنے تمام آلات پر ریویو کریں۔", "ماہانہ سبسکرپشن میں ظاہری شکل کی ترتیبات شامل ہیں۔ اگر الگ دستیاب ہوں تو ایک بار ادائیگی پر یہ ہمیشہ کے لیے ملتی ہیں، بغیر اضافی AI پیغامات، آزمائش یا تجدید کے۔", "اپنے AWS اکاؤنٹ پر Nibomo چلائیں۔ ہوسٹنگ اور AI سروس فراہم کرنے والوں کے اخراجات آپ سنبھالتے ہیں۔"],
@@ -577,6 +624,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   sw: {
     regional: ["Bei za {country}", "Badilisha nchi", "Chagua nchi", "Inapakia bei yako…", "Bei yako haikuweza kupakiwa.", "Jaribu tena", "Kiasi cha mwisho na sarafu huthibitishwa wakati wa malipo.", "Uuzaji wa chaguo hili umesitishwa kwa muda.", "Huwezi kununua chaguo hili katika nchi hii.", "Nchi haikuweza kuhifadhiwa. Chaguo lako bado linatumika katika ziara hii."],
+    countrySearch: { label: "Tafuta kwa jina au msimbo wa nchi", empty: "Hakuna nchi iliyopatikana" },
     heading: ["Anza bila malipo", "Nafasi kwa zaidi"],
     labels: ["Kwa kuanzia", "AI zaidi", "Kwa masharti yako"],
     descriptions: ["Jenga tabia ya kujifunza kila siku. Unda kadi na upitie kwenye vifaa vyako vyote.", "Usajili wa mwezi unajumuisha mitindo. Ikiwa inauzwa kando, lipa mara moja uitumie daima bila ujumbe zaidi wa AI, majaribio au kulipia upya.", "Endesha Nibomo kwenye akaunti yako ya AWS. Unasimamia gharama za upangishaji na watoa huduma za AI."],
@@ -589,6 +637,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   zu: {
     regional: ["Amanani: {country}", "Shintsha izwe", "Khetha izwe", "Kulayishwa inani lakho…", "Inani lakho alikwazanga ukulayishwa.", "Zama futhi", "Isamba sokugcina nemali esetshenziswayo kuqinisekiswa lapho ukhokha.", "Ukuthengiswa kwale nketho kumiswe okwesikhashana.", "Awukwazi ukuthenga le nketho kuleli zwe.", "Izwe alikwazanga ukulondolozwa. Okukhethile kusasebenza kulokhu kuvakasha."],
+    countrySearch: { label: "Sesha ngegama noma ngekhodi yezwe", empty: "Alikho izwe elitholiwe" },
     heading: ["Qala mahhala", "Yenza indawo yokuningi"],
     labels: ["Ukuze uqale", "I-AI eyengeziwe", "Ngokwemibandela yakho"],
     descriptions: ["Zijwayeze ukufunda nsuku zonke. Yakha amakhadi futhi ubuyekeze kuwo wonke amadivayisi akho.", "Ukubhalisa ngenyanga kufaka izitayela. Uma zitholakala zodwa, ukhokha kanye uzigcine unomphela. Akukho milayezo ye-AI eyengeziwe, sivivinyo noma ukuvuselela.", "Sebenzisa i-Nibomo ku-akhawunti yakho ye-AWS. Uwena ophethe izindleko zokusingathwa nezabahlinzeki be-AI."],
@@ -601,6 +650,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   th: {
     regional: ["ราคาสำหรับ {country}", "เปลี่ยนประเทศ", "เลือกประเทศ", "กำลังโหลดราคาของคุณ…", "ไม่สามารถโหลดราคาของคุณได้", "ลองอีกครั้ง", "ยอดเงินสุดท้ายและสกุลเงินจะได้รับการยืนยันเมื่อชำระเงิน", "ระงับการขายตัวเลือกนี้ชั่วคราว", "ไม่สามารถซื้อตัวเลือกนี้ได้ในประเทศนี้", "ไม่สามารถบันทึกประเทศได้ ตัวเลือกของคุณยังใช้ได้ในการเข้าชมครั้งนี้"],
+    countrySearch: { label: "ค้นหาด้วยชื่อหรือรหัสประเทศ", empty: "ไม่พบประเทศที่ตรงกัน" },
     heading: ["เริ่มใช้ฟรี", "เพิ่มพื้นที่ให้ความเป็นไปได้"],
     labels: ["สำหรับเริ่มต้น", "AI เพิ่มเติม", "ในแบบของคุณ"],
     descriptions: ["สร้างนิสัยเรียนรู้ทุกวัน สร้างการ์ดและทบทวนบนอุปกรณ์ทุกเครื่องของคุณ", "สมาชิกรายเดือนปรับรูปลักษณ์ได้ หากมีตัวเลือกซื้อแยก คุณจ่ายครั้งเดียวเพื่อใช้การตั้งค่ารูปลักษณ์ได้ถาวร โดยไม่มีข้อความ AI เพิ่ม ไม่มีช่วงทดลองใช้หรือการต่ออายุ", "ใช้งาน Nibomo บนบัญชี AWS ของคุณ คุณจัดการค่าโฮสติ้งและค่าบริการ AI เอง"],
@@ -635,6 +685,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   "zh-hant": {
     regional: ["{country}的價格", "變更國家或地區", "選擇國家或地區", "正在載入價格…", "無法載入價格。", "重試", "結帳時會確認最終金額與幣別。", "此選項暫停銷售。", "在這個國家或地區無法購買此選項。", "無法儲存國家或地區。這次造訪仍會套用你的選擇。"],
+    countrySearch: { label: "搜尋國家或地區（名稱或代碼）", empty: "找不到符合的國家或地區" },
     heading: ["免費開始", "給學習多一點助力"],
     labels: ["輕鬆入門", "更多 AI 用量", "由你掌控"],
     descriptions: ["養成每天學習的習慣。製作閃卡，在各個裝置上複習。", "月繳方案包含外觀設定。若可單獨購買，一次付費即可永久使用這些設定，不增加 AI 訊息額度，沒有試用期，也不會續費。", "在自己的 AWS 帳戶上架設 Nibomo。由你管理主機與 AI 服務的費用。"],
@@ -647,6 +698,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   ms: {
     regional: ["Harga untuk {country}", "Tukar negara", "Pilih negara", "Memuatkan harga anda…", "Harga anda tidak dapat dimuatkan.", "Cuba lagi", "Jumlah akhir dan mata wang disahkan semasa pembayaran.", "Jualan pilihan ini dihentikan buat sementara waktu.", "Pilihan ini tidak boleh dibeli di negara ini.", "Negara tidak dapat disimpan. Pilihan anda masih terpakai untuk lawatan ini."],
+    countrySearch: { label: "Cari mengikut nama atau kod negara", empty: "Tiada negara ditemui" },
     heading: ["Mula secara percuma", "Lebih banyak pilihan"],
     labels: ["Untuk bermula", "Lebih banyak AI", "Ikut cara anda"],
     descriptions: ["Jadikan belajar amalan harian. Buat kad dan ulang kaji pada semua peranti anda.", "Langganan bulanan merangkumi tetapan penampilan. Jika dijual berasingan, bayar sekali untuk akses kekal tanpa mesej AI tambahan, percubaan atau pembaharuan.", "Jalankan Nibomo pada akaun AWS anda sendiri. Anda mengurus kos pengehosan dan penyedia AI."],
@@ -659,6 +711,7 @@ const COPY: Readonly<Record<AppLocale, PricingExperienceCopy>> = {
   },
   or: {
     regional: ["{country} ପାଇଁ ମୂଲ୍ୟ", "ଦେଶ ବଦଳାନ୍ତୁ", "ଦେଶ ବାଛନ୍ତୁ", "ଆପଣଙ୍କ ପାଇଁ ମୂଲ୍ୟ ଲୋଡ୍ ହେଉଛି…", "ଆପଣଙ୍କ ପାଇଁ ମୂଲ୍ୟ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ।", "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ", "ଦେୟ ଦେବା ବେଳେ ଚୂଡ଼ାନ୍ତ ରାଶି ଓ ମୁଦ୍ରା ନିଶ୍ଚିତ ହେବ।", "ଏହି ବିକଳ୍ପର ବିକ୍ରି ସାମୟିକ ଭାବେ ବନ୍ଦ ଅଛି।", "ଏହି ଦେଶରେ ଏହି ବିକଳ୍ପ କିଣିହେବ ନାହିଁ।", "ଦେଶ ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ଏଥର ପାଇଁ ଆପଣଙ୍କ ପସନ୍ଦ ଲାଗୁ ରହିବ।"],
+    countrySearch: { label: "ଦେଶର ନାମ କିମ୍ବା କୋଡ୍ ଦେଇ ଖୋଜନ୍ତୁ", empty: "କୌଣସି ଦେଶ ମିଳିଲା ନାହିଁ" },
     heading: ["ମାଗଣାରେ ଆରମ୍ଭ କରନ୍ତୁ", "ଆହୁରି ସୁବିଧା ପାଆନ୍ତୁ"],
     labels: ["ଆରମ୍ଭ ପାଇଁ", "ଅଧିକ AI ବ୍ୟବହାର", "ନିଜ ସୁବିଧା ଅନୁସାରେ"],
     descriptions: ["ପ୍ରତିଦିନ ଶିଖିବାର ଅଭ୍ୟାସ ଗଢ଼ନ୍ତୁ। ନିଜ ସବୁ ଡିଭାଇସ୍‌ରେ କାର୍ଡ ତିଆରି କରନ୍ତୁ ଓ ଅଭ୍ୟାସ କରନ୍ତୁ।", "ମାସିକ ସବ୍‌ସ୍କ୍ରିପ୍‌ସନ୍‌ରେ ଷ୍ଟାଇଲ୍ ମିଳେ। ଅଲଗା କିଣିବାର ସୁବିଧା ଥିଲେ ଥରେ ଦେୟ ଦେଇ ସବୁଦିନ ପାଇଁ ଷ୍ଟାଇଲ୍ ନିଅନ୍ତୁ। ଏଥିରେ ଅଧିକ AI ସନ୍ଦେଶ, ଟ୍ରାଏଲ୍ କିମ୍ବା ନବୀକରଣ ନାହିଁ।", "ନିଜ AWS ଆକାଉଣ୍ଟରେ Nibomo ଚଲାନ୍ତୁ। ହୋଷ୍ଟିଂ ଓ AI ସେବାର ଖର୍ଚ୍ଚ ଆପଣ ସମ୍ଭାଳିବେ।"],

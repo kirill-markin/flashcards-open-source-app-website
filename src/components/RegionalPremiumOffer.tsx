@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { AuthButton } from "./AuthButton";
+import { PricingCountrySearch } from "./PricingCountrySearch";
 import type { AppLocale } from "@/lib/i18n";
 import { getIntlLocale } from "@/lib/localeConfig";
 import type { PricingExperienceCopy } from "@/lib/pricingExperienceCopy";
@@ -21,6 +22,7 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
   const [country, setCountry] = useState<string | null>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [storageError, setStorageError] = useState(false);
+  const [countryDialogOpen, setCountryDialogOpen] = useState(false);
   const request = useRef<AbortController | null>(null);
   const countryDialog = useRef<HTMLDialogElement>(null);
   const countryTrigger = useRef<HTMLButtonElement>(null);
@@ -83,9 +85,9 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
     }
     startLoad(selected);
   };
-  const names = new Intl.DisplayNames([locale], { type: "region" });
-  const countries = codes.map(code => ({ code, name: names.of(code) ?? code })).sort((a, b) => a.name.localeCompare(b.name, locale));
-  const countryName = country === null ? "" : names.of(country) ?? country;
+  const countryLabel = country === null ? null
+    : pricesFor.replace("{country}", new Intl.DisplayNames(locale, { type: "region" }).of(country) ?? country);
+  const countryAction = country === null ? chooseCountry : changeCountry;
   const premium = result?.offer?.premium;
   const stylesOffer = result?.offer?.styles;
   const stylesCopy = copy.styles;
@@ -128,23 +130,63 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
         </div>
       )}
       <p className={styles.countryCorrection}>
-        {country !== null && <><span>{pricesFor.replace("{country}", countryName)}</span><span aria-hidden="true"> · </span></>}
-        <button ref={countryTrigger} className={styles.countryChange} type="button" aria-haspopup="dialog" aria-controls={countryDialogId} disabled={codes.length === 0} onClick={() => countryDialog.current?.showModal()} data-testid="regional-price-change-country">
-          {country === null ? chooseCountry : changeCountry}
+        {countryLabel !== null && <><span>{countryLabel}</span><span aria-hidden="true"> · </span></>}
+        <button
+          ref={countryTrigger}
+          className={styles.countryChange}
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls={countryDialogId}
+          disabled={codes.length === 0}
+          onClick={() => {
+            countryDialog.current?.showModal();
+            setCountryDialogOpen(true);
+          }}
+          data-testid="regional-price-change-country"
+        >
+          {countryAction}
         </button>
       </p>
-      <dialog ref={countryDialog} id={countryDialogId} className={styles.countryDialog} aria-labelledby={`${countryDialogId}-title`} onCancel={event => event.stopPropagation()} onClose={() => countryTrigger.current?.focus({ preventScroll: true })} data-testid="regional-price-country-dialog">
+      <dialog
+        ref={countryDialog}
+        id={countryDialogId}
+        className={styles.countryDialog}
+        aria-labelledby={`${countryDialogId}-title`}
+        aria-describedby={countryLabel === null ? undefined : `${countryDialogId}-current`}
+        onCancel={event => event.stopPropagation()}
+        onKeyDown={event => {
+          if (event.key === "Escape" && !event.nativeEvent.isComposing && event.nativeEvent.keyCode !== 229) {
+            event.preventDefault();
+            event.stopPropagation();
+            event.currentTarget.close();
+          }
+        }}
+        onClose={() => {
+          setCountryDialogOpen(false);
+          countryTrigger.current?.focus({ preventScroll: true });
+        }}
+        data-testid="regional-price-country-dialog"
+      >
         <div className={styles.countryDialogHeader}>
-          <h2 id={`${countryDialogId}-title`}>{changeCountry}</h2>
+          <h2 id={`${countryDialogId}-title`}>{countryAction}</h2>
           <form method="dialog"><button type="submit" data-testid="regional-price-country-close">{closeLabel}</button></form>
         </div>
-        <label className={styles.countrySelector}>
-          <span>{chooseCountry}</span>
-          <select value={country ?? ""} disabled={codes.length === 0} onChange={event => selectCountry(event.target.value)} data-testid="regional-price-country">
-            <option value="" disabled>{chooseCountry}</option>
-            {countries.map(item => <option key={item.code} value={item.code}>{item.name}</option>)}
-          </select>
-        </label>
+        {countryLabel !== null && (
+          <p id={`${countryDialogId}-current`} className={styles.countryCurrent} data-testid="regional-price-country-current">{countryLabel}</p>
+        )}
+        {countryDialogOpen && (
+          <PricingCountrySearch
+            locale={locale}
+            codes={codes}
+            country={country}
+            copy={copy.countrySearch}
+            listLabel={chooseCountry}
+            onSelect={code => {
+              selectCountry(code);
+              countryDialog.current?.close();
+            }}
+          />
+        )}
       </dialog>
     </div>
   </>;
