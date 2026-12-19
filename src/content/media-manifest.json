@@ -3524,6 +3524,21 @@
     }
   },
   {
+    "publicPath": "/blog/gizmo-print-preview.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/490f600023bf9d63772ddedc86ef48cfea7704a9c53c0f3002c0f4050ac96669.webp",
+    "width": 793,
+    "height": 586,
+    "sha256": "490f600023bf9d63772ddedc86ef48cfea7704a9c53c0f3002c0f4050ac96669",
+    "bytes": 15572,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5c775cb3ce9ebd0ab03469b94b99cfe48587bb938033ef2243df01f00a57ac36.png",
+      "width": 793,
+      "height": 586,
+      "sha256": "5c775cb3ce9ebd0ab03469b94b99cfe48587bb938033ef2243df01f00a57ac36",
+      "bytes": 97179
+    }
+  },
+  {
     "publicPath": "/blog/gizmo-to-anki.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5ad1d1a70bb2123be8ded5fe90b93ba1daec68dd1a6d554edd37388b70790273.webp",
     "width": 1672,
