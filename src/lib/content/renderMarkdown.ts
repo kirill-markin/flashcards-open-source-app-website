@@ -1,4 +1,4 @@
-import { getPricingCards, getPricingTerms } from "@/lib/pricingCards";
+import { getPricingCards } from "@/lib/pricingCards";
 import { getPricingExperienceCopy } from "@/lib/pricingExperienceCopy";
 import { formatHeadingText } from "@/lib/headingText";
 import { getAppUrl } from "@/lib/auth";
@@ -223,17 +223,18 @@ function renderPricingTiersSection(
 ): void {
   const copy = getPricingExperienceCopy(locale);
   lines.push(`## ${copy.heading.map(formatHeadingText).join(" ")}`, "");
-  getPricingCards(section, locale).forEach(card => {
-    const price = card.amount === null ? "" : ` — ${card.amount}`;
-    lines.push(`### ${formatHeadingText(card.tier.name)}${price}`, "");
-    lines.push(card.description, "");
-    card.features.forEach(feature => lines.push(`- ${feature}`));
-    const href = card.tier.type === "auth_tier"
-      ? getAppUrl(card.tier.cta.href, locale)
-      : card.tier.cta.href;
-    lines.push("", `[${card.actionLabel}](${href})`, "");
-  });
-  lines.push(getPricingTerms(section, locale), "");
+  const { free, premium, styles, selfHosted, terms } = getPricingCards(section, locale);
+  for (const plan of [free, premium, styles, selfHosted]) {
+    const price = "amount" in plan ? ` — ${plan.amount}` : ` ${plan.period}`;
+    lines.push(`### ${formatHeadingText(plan.title)}${price}`, "");
+    if ("note" in plan) lines.push(plan.note, "");
+    plan.features.forEach(feature => lines.push(`- ${feature}`));
+    if ("limitation" in plan) lines.push(`- ${plan.limitation}`);
+    lines.push("");
+    if ("href" in plan) lines.push(`[${plan.actionLabel}](${plan.href})`, "");
+  }
+  lines.push(`### ${formatHeadingText(copy.compact.termsLabel)}`, "");
+  terms.forEach(term => lines.push(term, ""));
 }
 
 function renderLegalPageSection(

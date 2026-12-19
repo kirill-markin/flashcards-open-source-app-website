@@ -5,18 +5,26 @@ import { AuthButton } from "./AuthButton";
 import { PricingCountrySearch } from "./PricingCountrySearch";
 import type { AppLocale } from "@/lib/i18n";
 import { getIntlLocale } from "@/lib/localeConfig";
+import { formatHeadingText } from "@/lib/headingText";
+import type { PaidPlan } from "@/lib/pricingCards";
 import type { PricingExperienceCopy } from "@/lib/pricingExperienceCopy";
 import { fetchRegionalOffer, readPricingCountry, rememberPricingCountry, type PublicRegionalOffer, type RegionalProduct } from "@/lib/regionalPricing";
 import styles from "./PricingCards.module.css";
 
-export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, children }: {
+export function RegionalPremiumOffer({
+  locale, regional, countrySearch, premiumPlan, stylesPlan, free, selfHosted, closeLabel, children,
+}: {
   readonly locale: AppLocale;
-  readonly copy: PricingExperienceCopy;
-  readonly actionLabel: string;
+  readonly regional: PricingExperienceCopy["regional"];
+  readonly countrySearch: PricingExperienceCopy["countrySearch"];
+  readonly premiumPlan: PaidPlan;
+  readonly stylesPlan: PaidPlan;
+  readonly free: ReactNode;
+  readonly selfHosted: ReactNode;
   readonly closeLabel: string;
   readonly children: ReactNode;
 }): React.JSX.Element {
-  const [pricesFor, changeCountry, chooseCountry, loading, error, retry, checkoutNote, purchasesDisabled, countryUnavailable, storageUnavailable] = copy.regional;
+  const [pricesFor, changeCountry, chooseCountry, loading, error, retry, , purchasesDisabled, countryUnavailable, storageUnavailable] = regional;
   const [result, setResult] = useState<PublicRegionalOffer | null>(null);
   const [codes, setCodes] = useState<readonly string[]>([]);
   const [country, setCountry] = useState<string | null>(null);
@@ -90,7 +98,6 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
   const countryAction = country === null ? chooseCountry : changeCountry;
   const premium = result?.offer?.premium;
   const stylesOffer = result?.offer?.styles;
-  const stylesCopy = copy.styles;
   const formatPrice = ({ price }: RegionalProduct): string =>
     new Intl.NumberFormat(getIntlLocale(locale), { style: "currency", currency: price.currency }).format(price.unitAmount / 100);
   const renderPriceStatus = (product: RegionalProduct | null | undefined, retryId: string): ReactNode => {
@@ -103,32 +110,45 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
     return <p>{product.salesUnavailableReason === "country_unavailable" ? countryUnavailable : purchasesDisabled}</p>;
   };
 
-  return <>
-    <div className={styles.regionalPrice} data-regional-pricing-state={status}>
-      <div id={premiumDetailsId} aria-live="polite" aria-atomic="true">
-        {premium && <p className={styles.price}><strong><bdi>{formatPrice(premium)}</bdi></strong><span>{copy.period}</span></p>}
-        {renderPriceStatus(premium, "regional-price-retry")}
-        {premium?.salesAvailable && <p>{checkoutNote}</p>}
+  const renderDetails = (plan: PaidPlan, product: RegionalProduct | null | undefined, id: string, retryId: string): ReactNode => (
+    <div id={id}>
+      <h2>{formatHeadingText(plan.title)}</h2>
+      <div className={styles.regionalPrice} aria-live="polite" aria-atomic="true">
+        {product && <p className={styles.price}><strong><bdi>{formatPrice(product)}</bdi></strong><span>{plan.period}</span></p>}
+        {renderPriceStatus(product, retryId)}
       </div>
-      {storageError && <p role="status">{storageUnavailable}</p>}
+      <ul className={styles.features}>
+        {plan.features.map(feature => <li key={feature}>{feature}</li>)}
+        {plan.limitation && <li className={styles.limitation}>{plan.limitation}</li>}
+      </ul>
     </div>
-    {children}
-    <div className={styles.action}>
-      {premium?.salesAvailable && country !== null
-        ? <AuthButton locale={locale} placement="pricing_premium" label={actionLabel} pricingCountry={country} describedBy={premiumDetailsId} />
-        : <button type="button" className={styles.disabledAction} disabled>{actionLabel}</button>}
-      {stylesOffer !== undefined && stylesCopy?.actionLabel?.trim() && stylesCopy.description?.trim() && (
-        <div className={styles.stylesOffer} aria-live="polite" aria-atomic="true" data-testid="regional-styles-offer">
-          {stylesOffer?.salesAvailable && country !== null
-            ? <AuthButton locale={locale} placement="pricing_styles" offer="styles" pricingCountry={country} label={stylesCopy.actionLabel} describedBy={stylesDetailsId} />
-            : <strong>{stylesCopy.actionLabel}</strong>}
-          <p id={stylesDetailsId}>
-            {stylesOffer && <><bdi>{formatPrice(stylesOffer)}</bdi>{" · "}</>}
-            {stylesCopy.description}
-          </p>
-          {renderPriceStatus(stylesOffer, "regional-styles-retry")}
+  );
+
+  return <>
+    <section className={styles.threeCards} aria-labelledby="pricing-heading">
+      {free}
+      <article className={styles.premiumCard} data-pricing-plan="premium" data-regional-pricing-state={status}>
+        {renderDetails(premiumPlan, premium, premiumDetailsId, "regional-price-retry")}
+        <div className={styles.action}>
+          {premium?.salesAvailable && country !== null
+            ? <AuthButton locale={locale} placement="pricing_premium" label={premiumPlan.actionLabel} pricingCountry={country} describedBy={premiumDetailsId} />
+            : <button type="button" disabled aria-describedby={premiumDetailsId}>{premiumPlan.actionLabel}</button>}
         </div>
-      )}
+        {(stylesOffer !== undefined || (result === null && status === "loading")) && (
+          <section className={styles.stylesOffer} data-testid="regional-styles-offer">
+            {renderDetails(stylesPlan, stylesOffer, stylesDetailsId, "regional-styles-retry")}
+            <div className={styles.action}>
+              {stylesOffer?.salesAvailable && country !== null
+                ? <AuthButton locale={locale} placement="pricing_styles" offer="styles" pricingCountry={country} label={stylesPlan.actionLabel} describedBy={stylesDetailsId} />
+                : <button type="button" disabled aria-describedby={stylesDetailsId}>{stylesPlan.actionLabel}</button>}
+            </div>
+          </section>
+        )}
+      </article>
+      {selfHosted}
+    </section>
+    <div className={styles.footer}>
+      {children}
       <p className={styles.countryCorrection}>
         {countryLabel !== null && <><span>{countryLabel}</span><span aria-hidden="true"> · </span></>}
         <button
@@ -147,6 +167,7 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
           {countryAction}
         </button>
       </p>
+      {storageError && <p role="status">{storageUnavailable}</p>}
       <dialog
         ref={countryDialog}
         id={countryDialogId}
@@ -182,7 +203,7 @@ export function RegionalPremiumOffer({ locale, copy, actionLabel, closeLabel, ch
             locale={locale}
             codes={codes}
             country={country}
-            copy={copy.countrySearch}
+            copy={countrySearch}
             listLabel={chooseCountry}
             onSelect={code => {
               if (code !== country) selectCountry(code);
