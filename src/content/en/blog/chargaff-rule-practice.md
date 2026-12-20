@@ -118,6 +118,8 @@ Use the fully paired A/T/G/C model whenever a question specifies a duplex. For e
 
 When an answer goes wrong, save a short prompt about the decision that caused it. “600 bp: how many nucleotides across both strands?” checks a different step from “36% GC: what percentage is G?” Try each from memory before uncovering the answer, then return after a gap. Regular recall with spaced review helps you retain the steps rather than just recognize a worked solution.
 
+Try the [Chargaff’s Rule flashcards](/catalog/packages/chargaff-rule-flashcards/) for more problems like question 5, where you decide whether you have enough information to calculate a base percentage.
+
 For wider English-language review, the [AP Biology flashcards](/catalog/packages/ap-biology-flashcards-complete-course-review/) include DNA base pairing among broader course topics. Use that deck for broader recall and the eight questions here for denominator and count practice.
 
 *This worksheet was drafted with AI assistance. Its examples and practice questions were created for this article, and the numerical answers were checked by calculation.*
