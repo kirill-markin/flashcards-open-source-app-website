@@ -6273,6 +6273,21 @@
     }
   },
   {
+    "publicPath": "/blog/one-letter-element-symbols.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3b66dee498f7b61bf1bd749b18474dab7734bddacb06fd3c22dfed80abcf5e13.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3b66dee498f7b61bf1bd749b18474dab7734bddacb06fd3c22dfed80abcf5e13",
+    "bytes": 75868,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8876294a1946b51bded925dd74c9167b1e99ee68ef2bbbaf0ca1700e897006b0.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "8876294a1946b51bded925dd74c9167b1e99ee68ef2bbbaf0ca1700e897006b0",
+      "bytes": 1778648
+    }
+  },
+  {
     "publicPath": "/blog/osmolarity-vs-tonicity.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d575ac86c13e82665b6018b6e9e8cf0a13c137b8be9aa088e613601a73b5c4c7.png",
     "width": 1672,
