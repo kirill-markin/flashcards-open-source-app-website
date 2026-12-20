@@ -292,6 +292,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "kak-nayti-chislo-neytronov": { ru: "atomic-number-mass-number-flashcards-russian" },
   "periodic-table-atomic-number-order": { ar: "periodic-table-elements-ar" },
   "one-letter-element-symbols": { ja: "periodic-table-elements-ja" },
+  "first-20-element-symbols-quiz": { "zh-hant": "periodic-table-elements-zh-hant" },
   "blank-periodic-table-practice": {
     fa: "periodic-table-groups-periods-flashcards-persian",
     "zh-hant": "periodic-table-elements-zh-hant",
