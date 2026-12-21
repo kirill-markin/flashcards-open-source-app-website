@@ -5027,6 +5027,21 @@
     }
   },
   {
+    "publicPath": "/blog/interpret-p-value-in-context.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/71940c727eb0edfabdcf2d9d5fe68dc60d8e6f1fde589032cc7c55ddc5b7fdb1.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "71940c727eb0edfabdcf2d9d5fe68dc60d8e6f1fde589032cc7c55ddc5b7fdb1",
+    "bytes": 201262,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/73372c9e137d94a5e8ada04694b9d1fb5923d7843d69832cbb511ca810cf3474.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "73372c9e137d94a5e8ada04694b9d1fb5923d7843d69832cbb511ca810cf3474",
+      "bytes": 2622021
+    }
+  },
+  {
     "publicPath": "/blog/interval-inversion.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1b370a0dbed434b36a298261d082cc0470f029e749088ec5b44d55ca769516e5.png",
     "width": 1672,
