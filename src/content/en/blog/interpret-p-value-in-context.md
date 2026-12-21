@@ -47,6 +47,8 @@ For the majority question, 41 yes votes point in the wrong direction. For the tw
 
 The last row can look odd. The council was looking for low support and got 59 yes votes. For a left-tailed test, start at the **observed** 59 and include every smaller count. Even 58 counts. It’s a step in the direction the council was looking for, though it’s still above 50. Almost the entire curve lies to the left of 59.
 
+Cover the last two columns and name the tail or tails for each of the three alternatives. Try the same exercise with the [one-tailed vs. two-tailed test flashcards](/catalog/packages/one-tailed-vs-two-tailed-test-flashcards/).
+
 ### Where the numbers come from
 
 The council sampled 5% of the school, small enough to treat the responses as approximately independent under the 10% condition. Under the null, you’d expect 50 yes votes and 50 no votes, both well above 10.

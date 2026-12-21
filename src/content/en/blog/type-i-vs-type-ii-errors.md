@@ -171,6 +171,8 @@ At **exactly 0.4 mm**, both nulls are true: equality belongs to both ≤ and ≥
 
 The tests ask different directional questions. The same operational outcome can follow different kinds of statistical error.
 
+For a one-sample t test, “above the limit” points to the right tail and “below the limit” to the left. The [one-tailed vs. two-tailed test flashcards](/catalog/packages/one-tailed-vs-two-tailed-test-flashcards/) include a z test example where choosing the direction after seeing the result doubles the Type I error rate.
+
 ### 5. A Type I error is possible, but unconfirmed
 
 If Δ really is zero, the rejection is a Type I error. If Δ is nonzero, it is a correct rejection. The p-value and threshold don't reveal which reality holds. A Type II error requires nonrejection, so it isn't the error possible after this decision.

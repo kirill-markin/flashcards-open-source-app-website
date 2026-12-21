@@ -155,6 +155,8 @@ Using the six complete pairs, someone changes the definition from after-minus-be
 
 **Answer:** every difference changes sign. The mean becomes **−2.5** and t becomes approximately **−5.83874**. The SD stays **1.04881**, the SE stays **0.42817**, and df stays **5**. Distances from the mean haven’t changed. A two-sided test against zero has the same p-value; a directional hypothesis must be rewritten to describe the same substantive direction. Under the new definition, an increase gives a negative difference.
 
+Try the quiz score questions in the [one-tailed vs. two-tailed test deck](/catalog/packages/one-tailed-vs-two-tailed-test-flashcards/). Which tail would you use to test for a gain in mean score with each subtraction order?
+
 ### 7. Many trials from a few people
 
 Eight participants each complete fifty trials under A and fifty under B. An analyst calls the four hundred A trials and four hundred B trials independent samples. Another analyst calls them four hundred independent pairs because the trial numbers match.

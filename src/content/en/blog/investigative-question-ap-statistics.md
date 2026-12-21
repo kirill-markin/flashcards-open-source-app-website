@@ -77,6 +77,8 @@ An interval aims to estimate the amount of support with uncertainty. A direction
 
 For the estimation version, you don't invent interval endpoints before collecting data. You name the parameter and ask for an interval estimate. For the test versions, “most” and “different from half” lead to different alternatives. These questions identify the intended analysis; carrying it out also requires checking the method's conditions.
 
+One of the [one-tailed vs. two-tailed test flashcards](/catalog/packages/one-tailed-vs-two-tailed-test-flashcards/) asks whether a majority of riders use a pass. Write the alternative before you flip the card.
+
 Choose the purpose before examining results. [Topic 1.1.B of the Course and Exam Description](https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf#page=36), printed page 31, requires keeping that purpose fixed through the analysis. If a majority test comes back unconvincing, quietly relabeling it as a two-sided investigation changes the question you planned to answer.
 
 Once you have an interval estimate for a population proportion, use [Confidence Interval Interpretation Flashcards](/catalog/packages/confidence-interval-interpretation-flashcards/) to practice explaining what the given endpoints mean in context.
