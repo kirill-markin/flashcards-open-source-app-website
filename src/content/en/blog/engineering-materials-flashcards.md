@@ -79,6 +79,8 @@ After the design stabilizes, injection moulding becomes a candidate for repeated
 
 **Quote the changing metal prototypes separately from the proposed plastic production run.** Compare total costs at the required quantities and assess the moulded grade against the housing requirements. A successful metal prototype can check aspects of fit and layout; it doesn't demonstrate the plastic version's impact performance or long-term behaviour. Changing both material and process creates a new combination to verify.
 
+The [Design Fundamentals flashcards](/catalog/packages/design-fundamentals-flashcards/) use a chair to illustrate what a prototype can test. A model at one-tenth scale shows the chair's proportions, but it can't tell you whether an adult will find it comfortable.
+
 For the thermal-shaping distinction, use the separate [thermoplastic vs thermoset practice article](/blog/thermoplastic-vs-thermoset-practice/). Here, the extra question is whether a particular grade and process can make a part that does the job.
 
 ## Case 3: a PA6 clamp must keep its grip
