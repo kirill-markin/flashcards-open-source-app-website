@@ -7544,6 +7544,21 @@
     "bytes": 2396307
   },
   {
+    "publicPath": "/blog/search-within-quizlet-set.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c5da0cdda836d02b5eb276287bd8b19be99c13da2116e18b9784ad79ace863e5.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c5da0cdda836d02b5eb276287bd8b19be99c13da2116e18b9784ad79ace863e5",
+    "bytes": 157882,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4106c92fac06ee6453e06af7356e343d102a6aaedf31d77c37e1c63e0ac65791.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4106c92fac06ee6453e06af7356e343d102a6aaedf31d77c37e1c63e0ac65791",
+      "bytes": 2221578
+    }
+  },
+  {
     "publicPath": "/blog/segmented-bar-chart-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1c77d021098ded4a0f7623ec2af5f0a1ff46b5f8791866950d1c07141cf81abe.webp",
     "width": 1672,
