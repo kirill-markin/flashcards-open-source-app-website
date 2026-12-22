@@ -173,6 +173,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "karst-glacial-landforms-bilingual-practice": {
     "zh-hant": "karst-glacial-landforms-traditional-chinese",
   },
+  "miami-fl-airport-codes": { es: "us-state-abbreviations-flashcards-es" },
   "us-address-form-practice": { es: "us-state-abbreviations-flashcards-es" },
   "us-state-capitals": { es: "us-state-capitals-flashcards-spanish" },
   "us-state-abbreviations": {

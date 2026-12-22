@@ -5764,6 +5764,21 @@
     "bytes": 2189126
   },
   {
+    "publicPath": "/blog/miami-fl-airport-codes.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/bc3a4f309d5c96a66f4e979765183f71132f0a38360388f63b63f13367b07e4a.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "bc3a4f309d5c96a66f4e979765183f71132f0a38360388f63b63f13367b07e4a",
+    "bytes": 215148,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1c5b6f3f4333e6f32217ae9d6778eb38b5845f85b572b9bc534502a5afdee7d2.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "1c5b6f3f4333e6f32217ae9d6778eb38b5845f85b572b9bc534502a5afdee7d2",
+      "bytes": 2710184
+    }
+  },
+  {
     "publicPath": "/blog/midpoint-elasticity-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/69a0b2d19c9338de57482d70948c7c849a45020b426911ade80f006931bcd054.webp",
     "width": 1672,
