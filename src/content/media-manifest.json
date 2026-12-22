@@ -2504,6 +2504,21 @@
     "bytes": 2123940
   },
   {
+    "publicPath": "/blog/elements-per-period.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/82385bcfa7c485f0d47af9dc83b1cdb5898af4dbd24896bd8c7461355c8239c2.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "82385bcfa7c485f0d47af9dc83b1cdb5898af4dbd24896bd8c7461355c8239c2",
+    "bytes": 212520,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f5cc45c0ed276ce0ccf967568659cdb59b42d217763f54de802777a7c3d30fd8.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f5cc45c0ed276ce0ccf967568659cdb59b42d217763f54de802777a7c3d30fd8",
+      "bytes": 2614841
+    }
+  },
+  {
     "publicPath": "/blog/empirical-and-molecular-formula-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/be890430530f079240898d35199ac0653ab8fa99747fadc0c519f7a2f1daed36.png",
     "width": 1672,
