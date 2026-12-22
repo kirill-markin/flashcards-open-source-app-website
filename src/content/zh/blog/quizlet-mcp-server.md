@@ -12,6 +12,10 @@ keywords:
   - "Quizlet Codex"
   - "Quizlet ChatGPT 应用"
   - "Quizlet API 替代方案"
+status: retired
+retiredAt: "2026-12-22"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-22.json#/records/src~1content~1zh~1blog~1quizlet-mcp-server.md"
 ---
 
 截至 2026 年 9 月 12 日，Quizlet 的公开文档中没有 MCP 服务器的相关说明，也没有可自助接入的公共开发者 API。如果你想找一个能直接粘贴到 Claude、Codex 或其他 MCP 客户端里的 Quizlet MCP URL，目前在 Quizlet 的公开文档中找不到这样的接入方式。

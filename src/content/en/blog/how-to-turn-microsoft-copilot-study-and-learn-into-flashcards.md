@@ -12,6 +12,10 @@ keywords:
   - "Copilot flashcards FSRS"
   - "Microsoft 365 Copilot study app"
   - "AI tutor to flashcards"
+status: retired
+retiredAt: "2026-12-22"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-22.json#/records/src~1content~1en~1blog~1how-to-turn-microsoft-copilot-study-and-learn-into-flashcards.md"
 ---
 
 Yesterday I opened Microsoft 365 Copilot, dropped in a PowerPoint deck and one PDF, and watched Study and Learn turn them into a tidy little session. It asked what I already knew, slowed the topic down, and gave me practice instead of dumping an answer. Good product decision. Also a familiar problem. Two days later, the parts I hesitated on were already fading.

@@ -15,6 +15,10 @@ keywords:
   - "mochi hébergement"
   - "flashcards markdown"
   - "mochi répétition espacée"
+status: retired
+retiredAt: "2026-12-22"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-22.json#/records/src~1content~1fr~1blog~1mochi-alternative.md"
 ---
 
 Mochi part d'un document Markdown, pas du formulaire recto-verso habituel. Ajoutez une ligne de trois tirets et le document gagne des faces à réviser. Laissez-le tel quel comme note, liez-le à une autre carte, ou archivez-le pour qu'il reste consultable sans entrer dans la file de révision.
