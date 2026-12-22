@@ -69,6 +69,8 @@ Check: `(2.00e-4)*(4.00e-4)^2 = 3.20e-11`.
 
 The coefficient 2 does two jobs. It makes `[X⁻] = 2s` through particle counting, and it becomes the exponent on `[X⁻]` in Ksp. B²⁺ has coefficient 1, so its concentration has exponent 1 despite its 2+ charge. Keep the parentheses: `(2s)^2 = 4s^2`, whereas `2s^2` squares only `s`.
 
+If you already know `[X⁻]` after mixing, use `Qsp = [B²⁺][X⁻]²` for BX₂. Doubling `[X⁻]` again would make Qsp four times too large. Try spotting that mistake in the [Qsp vs Ksp flashcards](/catalog/packages/qsp-vs-ksp-precipitation-flashcards/).
+
 ## 3. The same salt with X⁻ already present
 
 Now dissolve BX₂ in a solution initially containing **0.0200 M X⁻** and no B²⁺. Keep its Ksp at **3.20 × 10⁻¹¹**.

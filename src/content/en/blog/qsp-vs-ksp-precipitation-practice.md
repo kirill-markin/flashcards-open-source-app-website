@@ -88,6 +88,8 @@ Use **Ksp = 1.8 × 10⁻⁸** for MX₂ in each problem. Keep extra digits until
 
 **4.** The mixed cation concentration is `0.00600 × 60.0 / 90.0 = 0.00400 M`. At saturation, the mixture needs `[X⁻] = sqrt((1.8 × 10⁻⁸) / 0.00400) ≈ 0.0021213 M`, or about `0.0021213 × 90.0 = 0.19092 mmol` of X⁻ in total. The first stock already supplies `0.00100 × 60.0 = 0.0600 mmol`. The second stock must supply the remaining `0.19092 − 0.0600 = 0.13092 mmol` in 30.0 mL, so its concentration is **about 0.00436 M X⁻**. Forgetting the contribution from the first stock would give a threshold of about 0.00636 M.
 
+For more practice, try the [Qsp vs Ksp flashcards](/catalog/packages/qsp-vs-ksp-precipitation-flashcards/). The 30 cards ask you to predict precipitation after mixing, spot errors in the calculation, and work backward to find the stock concentration that gives exact saturation.
+
 ## Three quick recall cards
 
 | Front | Back |

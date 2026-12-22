@@ -129,6 +129,8 @@ Reset to A = 1, B = 1, C = 2 mol/L and K = 4 for **each** question. Write the po
 
 For a separate hypothetical equilibrium `R(s) ⇌ S(s) + G(g)`, suppose both pure solids are present. Adding more R at fixed temperature and gas volume doesn't change Q, provided it leaves the gas concentration unchanged. Pure-solid activities are taken as 1, so neither solid amount appears in the expression. No net shift follows merely from adding R. [UT Austin's activity explanation](https://ch302.cm.utexas.edu/chemEQ/equilibrium/chemEQ-all.php) covers this omission.
 
+The same rule applies to a salt dissolving in water. Only the dissolved ions appear in Qsp. In the [Qsp vs Ksp flashcards](/catalog/packages/qsp-vs-ksp-precipitation-flashcards/), you compare Qsp just after mixing with Ksp to decide whether precipitation is favored.
+
 For dissolution calculations, the [Ksp and molar-solubility worksheet](/blog/ksp-molar-solubility-practice/) works through finding actual equilibrium concentrations.
 
 ## Review the decision you missed
