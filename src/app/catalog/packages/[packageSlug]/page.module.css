@@ -345,9 +345,12 @@
   padding-inline-start: 22px;
 }
 
-.cardSide > .markdown > ul,
-.cardSide > .markdown > ol {
-  padding-inline-start: 0;
+.markdown ul {
+  list-style: disc;
+}
+
+.markdown ol {
+  list-style: decimal;
 }
 
 .markdown code {
