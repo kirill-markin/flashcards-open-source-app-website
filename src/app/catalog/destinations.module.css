@@ -237,6 +237,14 @@
   padding-inline-start: 22px;
 }
 
+.markdown ul {
+  list-style: disc;
+}
+
+.markdown ol {
+  list-style: decimal;
+}
+
 .markdown h1,
 .markdown h2,
 .markdown h3,
