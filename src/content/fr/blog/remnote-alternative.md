@@ -13,6 +13,10 @@ keywords:
   - "alternative open source à remnote"
   - "alternative à remnote auto-hébergée"
   - "application de flashcards hors ligne"
+status: retired
+retiredAt: "2026-12-22"
+retirementReason: "Below the search and engagement thresholds after review for current use."
+retirementEvidence: "docs/content-retirement/2026-12-22.json#/records/src~1content~1fr~1blog~1remnote-alternative.md"
 ---
 
 RemNote appelle son export Anki **Flashcards Only**. Les puces sans carte sont ignorées, et le paquet ne contient ni vos notes liées, ni vos PDF, ni votre flux de travail Reader. Une application de remplacement peut accepter chaque question et chaque réponse tout en laissant derrière elle le système qui rendait ces cartes utiles.
