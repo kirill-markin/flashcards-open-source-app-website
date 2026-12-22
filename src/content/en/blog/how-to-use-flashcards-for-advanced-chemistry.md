@@ -140,6 +140,8 @@ A lot of students make chemistry cards that sound smart and still fall apart on 
 
 They remember what titration is. Then they miss a question about why the indicator changed late, which variable should stay controlled, or what observation actually supports the claim. They remember solubility rules. Then they misread the setup because they did not track what was mixed, what stayed aqueous, and what the precipitate means.
 
+One of the [Qsp vs Ksp flashcards](/catalog/packages/qsp-vs-ksp-precipitation-flashcards/) asks how a mixture can still look clear when `Qsp > Ksp`. Precipitation is favored, but the first crystals can take time to form.
+
 That is why I would keep a separate slice of cards for lab and data interpretation:
 
 - what the control or comparison actually is
