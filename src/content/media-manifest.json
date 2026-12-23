@@ -3191,6 +3191,21 @@
     }
   },
   {
+    "publicPath": "/blog/freud-id-ego-superego-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/96595676b278ece477bc7f302d7576347f71d96edefa15107217a62caa2df672.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "96595676b278ece477bc7f302d7576347f71d96edefa15107217a62caa2df672",
+    "bytes": 175306,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ec7346be267b8ee44aa76dc4aee46a14b2795139e97838495ffe18d5c71a9cd9.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ec7346be267b8ee44aa76dc4aee46a14b2795139e97838495ffe18d5c71a9cd9",
+      "bytes": 2417417
+    }
+  },
+  {
     "publicPath": "/blog/fsrs-settings-v2.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0f13f4f72039285bcd797120e287150fb82a4fa6c161e9df180d667b0a6ee273.png",
     "width": 1717,

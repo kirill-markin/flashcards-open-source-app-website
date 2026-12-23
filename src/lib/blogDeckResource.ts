@@ -437,6 +437,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "how-to-use-flashcards-for-ap-biology": { en: "ap-biology-flashcards-complete-course-review" },
   "how-to-use-flashcards-for-ap-psychology": { en: "ap-psychology-flashcards" },
+  "freud-id-ego-superego-practice": { fa: "freud-personality-model-persian" },
   "prospective-vs-retrospective-memory": { en: "ap-psychology-flashcards" },
   "ap-statistics-flashcards": { en: "ap-statistics-flashcards" },
   "parameter-vs-statistic-practice": { en: "ap-statistics-flashcards" },
