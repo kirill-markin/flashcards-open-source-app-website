@@ -106,6 +106,8 @@ Each row has expected counts of **17.5, 13, and 9.5**. The expected-count condit
 
 **3. Treat the responses as matched pairs.** The two rows reuse the same riders, so the usual chi-square tests here don’t apply to the before and after totals. Ask for each rider’s matched answers. Even identical totals could hide riders who switched in opposite directions.
 
+Try the bus survey in the [paired vs. independent samples flashcards](/catalog/packages/paired-vs-independent-samples-flashcards/). It reports trip times before and after a route change. Can you tell from the dates alone whether the survey followed the same riders?
+
 ## Practice recalling the reason for the test
 
 Nibomo’s 250-card English AP Statistics deck asks “When is a chi-square test for independence appropriate?” and “When is a chi-square test for homogeneity appropriate?” For each card, name a sampling or assignment design and say what population or treatment claim it lets you test. Check your answer, then revisit the prompts at spaced intervals. [AP Statistics flashcard deck](/catalog/packages/ap-statistics-flashcards/)

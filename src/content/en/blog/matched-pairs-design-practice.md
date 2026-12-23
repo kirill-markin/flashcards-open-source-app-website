@@ -67,6 +67,8 @@ Write the actual assignment steps where a plan needs repair. All five situations
 
 Tomorrow, sketch an assignment plan for two tiles from each kiln batch that will get different coatings. Check for one fresh flip per batch and one tile per coating. Matching by batch keeps firing conditions comparable.
 
+How would you collect paired typing speeds for two keyboards with just one group of volunteers? Check your plan against the keyboard example in the [paired vs. independent samples flashcards](/catalog/packages/paired-vs-independent-samples-flashcards/).
+
 For more prompts on what defines a matched pairs design and why researchers block, try the [250-card English AP Statistics deck](/catalog/packages/ap-statistics-flashcards/). Answer before revealing the back, then try again a few days later. Practicing recall at spaced intervals can make the rule easier to remember when you see a new problem. [Research on spaced retrieval](https://pubmed.ncbi.nlm.nih.gov/21574747/).
 
 *AI assisted with drafting the text and exercises. The illustration was AI-generated.*

@@ -183,6 +183,8 @@ This is one specific way to investigate the stated association. It preserves bot
 
 Measure each plant's height before treatment and again after 21 days; growth is the second measurement minus the first. Assigned fertilizer is the explanatory variable, and height increase is the response.
 
+You pair the two heights for each plant, then compare mean growth across fertilizer groups without matching plants one to one. Practice spotting which measurements belong together with the [paired vs. independent samples flashcards](/catalog/packages/paired-vs-independent-samples-flashcards/).
+
 The target comparison is mean growth these plants would have under A versus under B. Calling those means `μA` and `μB`, the alternative is `Hₐ: μA − μB > 0`, with null difference zero. The observed group means provide evidence about that comparison. Random assignment supports the causal investigation; results and suitable analysis must still supply the answer. The question keeps its scope to these plants under these conditions.
 
 ### 7. Keep the original two-sided question

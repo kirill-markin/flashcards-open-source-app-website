@@ -101,6 +101,8 @@ If records arrive in separate files, join before and after records on ID. Check 
 
 If the IDs or another reliable link are gone, stop and recover the matching information. The design remains paired even when the file is damaged.
 
+Try the two-person example in the [paired vs. independent samples flashcards](/catalog/packages/paired-vs-independent-samples-flashcards/). Swap the final scores and calculate both gains again. Which summary would alert you to the mix-up?
+
 ## Why the independent-samples formula doesn’t fix this
 
 For two genuinely independent groups, the Welch standard-error estimate is:

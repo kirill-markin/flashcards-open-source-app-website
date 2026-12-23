@@ -118,6 +118,8 @@ Give a short study setup and choose the parameter and procedure family before do
 
 This prompt makes you identify the population, parameter, variable type, and purpose instead of merely recognizing a procedure name.
 
+For Unit 4, compare two scenarios in the [paired vs. independent samples flashcards](/catalog/packages/paired-vs-independent-samples-flashcards/). Two tutors grade the same essays. In a separate study, researchers randomly assign each person to one of two checkout screens and time them as they work alone. Which study gives you one difference per pair, and which calls for comparing two independent group means?
+
 ### 2. Conditions cards
 
 Do not memorize one floating checklist for every procedure. Ask how a condition would be verified in a specific scenario.
