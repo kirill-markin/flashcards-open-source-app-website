@@ -240,7 +240,7 @@ Si vous vous trompez dans un exercice, repérez d’abord le choix qui a mené �
 | Pour calculer la probabilité de A sachant `B ∪ C`, quel groupe fournit le dénominateur ? | Tous les éléments de B ou de C, y compris ceux qui sont dans les deux. L’effectif de ce groupe doit être strictement positif. |
 | L’effectif de la réunion est plausible, mais une région exclusive a un effectif négatif. Le diagramme est-il valide ? | Non. Chaque région disjointe doit avoir un effectif positif ou nul. Cette vérification s’applique même si le total de la réunion semble possible. |
 
-Pour continuer à calculer des effectifs d’intersection avec ou sans le centre, à choisir le dénominateur ou à repérer des effectifs impossibles, essayez les [cartes de révision sur les diagrammes de Venn à trois ensembles](/fr/catalog/packages/three-set-venn-diagram-flashcards/) (cartes en anglais).
+Pour continuer à calculer des effectifs d’intersection avec ou sans le centre, à choisir le dénominateur ou à repérer des effectifs impossibles, essayez les [cartes de révision sur les diagrammes de Venn à trois ensembles](/fr/catalog/packages/three-set-venn-diagram-flashcards-fr/).
 
 Le [guide pour créer de meilleures cartes de révision](/blog/how-to-make-better-flashcards/) (en anglais) montre comment poser une question qui demande de retrouver une seule information précise. Après avoir revu la carte, reprenez l’exercice manqué avec un diagramme vierge. Indiquez quels effectifs sont inclusifs ou exclusifs avant de remplir le centre.
 
