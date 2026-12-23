@@ -1249,6 +1249,21 @@
     }
   },
   {
+    "publicPath": "/blog/az-900-verwaltung-kosten-monitoring-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3f5a85c955f82dde8b171076404220f6127da1958da66f508ca15287dfb4d933.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3f5a85c955f82dde8b171076404220f6127da1958da66f508ca15287dfb4d933",
+    "bytes": 170026,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/17298fca3c33466825b3ee6e00099d043b25dd53b9be446221d6ca475b044b37.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "17298fca3c33466825b3ee6e00099d043b25dd53b9be446221d6ca475b044b37",
+      "bytes": 2579969
+    }
+  },
+  {
     "publicPath": "/blog/balancing-redox-reactions-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/184618fb75aed7a87f390284c209f42638765e229e6af89336697fa9d531d206.png",
     "width": 1672,
