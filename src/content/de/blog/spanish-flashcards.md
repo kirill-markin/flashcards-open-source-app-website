@@ -129,6 +129,8 @@ Das Imperfekt `iba` beschreibt hier eine wiederholte Gewohnheit in der Vergangen
 
 Soll der Unterschied selbst gelernt werden, dürfen beide Beispiele auf die Rückseite einer eigenen Erklärungskarte. Karten für die aktive Sprachproduktion bleiben besser kleiner. Sonst verdeckt eine einzige Bewertung, ob der Fehler beim Subjekt, beim Stamm, bei der Endung oder bei der Wahl des Tempus lag.
 
+Redet Ana generell wenig (*es callada*) oder ist sie gerade still (*está callada*)? Auf den [Karteikarten zu *ser* und *estar* mit Adjektiven](/de/catalog/packages/ser-estar-adjektive-spanisch/) liest du die Situation auf Deutsch und ergänzt den spanischen Satz.
+
 ## Speichere Wendungen, die eine Aufgabe erfüllen
 
 Rückwärtskarten aus der Ausgangssprache ins Spanische werden schnell mehrdeutig. Das englische `bill` etwa kann eine Restaurantrechnung, einen Gesetzentwurf, einen Geldschein, eine formelle Rechnung oder den Schnabel eines Tieres bezeichnen. Selbst für das deutsche `Ich möchte` gibt es mehrere natürliche spanische Antworten.
