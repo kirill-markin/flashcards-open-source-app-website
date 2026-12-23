@@ -86,6 +86,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "rioplatense-spanish-voseo-household": {
     ru: "rioplatense-spanish-voseo-household-russian-speakers",
   },
+  "vos-usted-znakomstvo-na-ispanskom": {
+    ru: "rioplatense-spanish-introductions-russian-speakers",
+  },
   "spanish-verb-forms-french-speakers": { fr: "spanish-verb-forms-french-speakers" },
   "hungarian-shop-cafe-phrases-practice": { ru: "hungarian-shops-cafes-russian-speakers" },
   "dutch-everyday-vocabulary-flashcards": {

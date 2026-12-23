@@ -8731,6 +8731,21 @@
     "bytes": 2373440
   },
   {
+    "publicPath": "/blog/vos-usted-znakomstvo-na-ispanskom.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b0f17a305deeec72db0cde81aad4f9293ac4a862555624948af42e9039ca93a5.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "b0f17a305deeec72db0cde81aad4f9293ac4a862555624948af42e9039ca93a5",
+    "bytes": 141104,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d5dc2ff40359c0d39d4a14663e384d7348877d0abb99442497862db9ec88cc92.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d5dc2ff40359c0d39d4a14663e384d7348877d0abb99442497862db9ec88cc92",
+      "bytes": 2398668
+    }
+  },
+  {
     "publicPath": "/blog/weighted-average-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a494839f0493a25b0951fa4e507afcb9240f72ea6d251166d5564039030f3eaf.webp",
     "width": 1672,
