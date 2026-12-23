@@ -382,7 +382,10 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "conditional-probability-two-way-tables": { en: "conditional-probability-two-way-table-flashcards" },
   "reverse-probability-tree": { en: "conditional-probability-two-way-table-flashcards" },
   "conditional-probability-venn-diagrams": { en: "conditional-probability-two-way-table-flashcards" },
-  "three-set-venn-diagram-problems": { en: "three-set-venn-diagram-flashcards" },
+  "three-set-venn-diagram-problems": {
+    en: "three-set-venn-diagram-flashcards",
+    fr: "three-set-venn-diagram-flashcards-fr",
+  },
   "three-set-venn-diagram-minimum-maximum": { en: "three-set-venn-diagram-flashcards" },
   "three-set-venn-diagram-shading": { en: "three-set-venn-diagram-flashcards" },
   "hypergeometric-distribution-practice": { en: "probability-without-replacement-flashcards" },
