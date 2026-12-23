@@ -119,6 +119,8 @@ Repeated retrieval supported delayed vocabulary recall in [Karpicke and Roediger
 
 After recalling a phrase, change one detail and try again: the person you address, the object, or the practical problem. Keep this separate from grading the original card. For sentence-building problems, the [German word-order practice](/blog/german-verb-second-word-order/) helps you check statements and separable verbs. For prompt design, the [language-learning flashcard guide](/blog/how-to-use-flashcards-for-language-learning/) has more examples.
 
+Try changing situation 7. The line is still bad, so you offer to call back. In *Ich rufe Sie zurück*, which two words give you *zurückrufen*? The [German separable verbs deck for English speakers](/catalog/packages/german-separable-verbs-daily-life/) gives you more practice spotting both parts.
+
 ## Optional practice for Italian-speaking learners
 
 The German everyday expressions deck for Italian speakers contains **80 Italian situation prompts, with German model responses and Italian explanations**. It covers courtesy, clarification, requests, reactions, agreement, organization, services, and contact exchanges. A2–B1 is an approximate editorial audience guide, rather than a complete CEFR course or an exam alignment claim.

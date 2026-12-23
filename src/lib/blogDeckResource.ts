@@ -45,15 +45,18 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "crossing-over-vs-independent-assortment": { en: "ap-biology-flashcards-complete-course-review" },
   "le-chatelier-principle-practice": { en: "ap-chemistry-flashcards" },
   "sap-idoc-status-codes": { en: "sap-idoc-status-codes" },
+  "malik-fuehrungsgrundsaetze-fallbeispiele": { de: "malik-grundsaetze-fuehrung-lernen" },
   "albanian-introductions-family-practice": { de: "everyday-albanian-german-speakers" },
   "korean-vocabulary-recall-practice": { en: "korean-everyday-vocabulary" },
   "german-nursing-vocabulary-korean-practice": { ko: "german-nursing-vocabulary-korean-speakers" },
   "japanese-small-tsu": { en: "basic-hiragana-romaji" },
   "hiragana-and-katakana-practice": { en: "basic-hiragana-romaji" },
   "japanese-masu-dictionary-te-form": { en: "japanese-masu-dictionary-te-form" },
+  "japanese-counters-choose-and-read": { en: "japanese-counters-object-readings" },
   "japanese-destination-and-transport-phrases-practice": {
     en: "japanese-transport-and-destination-english-speakers",
   },
+  "japanese-new-year-vocabulary-practice": { en: "japanese-new-year-vocabulary" },
   "japanese-countries-nationalities-russian-practice": {
     ru: "japanese-countries-nationalities-russian-speakers",
   },
@@ -78,12 +81,18 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     en: "lebanese-arabic-adjective-agreement-flashcards",
   },
   "spanische-reflexive-verben-tagesablauf-uebungen": { de: "spanish-reflexive-daily-routines-german-speakers" },
+  "ser-oder-estar-adjektive-uebungen": { de: "ser-estar-adjektive-spanisch" },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
   "spanisch-wegbeschreibung-ortsangaben-uebungen": { de: "spanish-street-directions-german-speakers" },
+  "wetter-spanisch-hace-hay-esta-uebungen": { de: "spanisch-wetter-ausdruecke" },
   "spanish-restaurant-requests-german-practice": { de: "spanish-restaurant-requests-german-speakers" },
+  "kleidung-spanisch-einkaufen-uebungen": { de: "spanisch-kleidung-einkaufen" },
   "spanish-market-cafe-french-practice": { fr: "spanish-market-cafe-vocabulary-french-speakers" },
   "rioplatense-spanish-voseo-household": {
     ru: "rioplatense-spanish-voseo-household-russian-speakers",
+  },
+  "vos-usted-znakomstvo-na-ispanskom": {
+    ru: "rioplatense-spanish-introductions-russian-speakers",
   },
   "spanish-verb-forms-french-speakers": { fr: "spanish-verb-forms-french-speakers" },
   "hungarian-shop-cafe-phrases-practice": { ru: "hungarian-shops-cafes-russian-speakers" },
@@ -91,6 +100,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     en: "dutch-home-work-family-vocabulary",
     ru: "dutch-home-work-family-vocabulary-ru",
   },
+  "dutch-adverbs-time-and-reason-practice": { en: "dutch-adverbs-context-english-speakers" },
   "dutch-everyday-object-words-practice": { en: "dutch-everyday-objects-english-speakers" },
   "dutch-separable-verbs-household-russian-practice": { ru: "dutch-separable-household-verbs-russian-speakers" },
   "gmdss-goc-flashcards": { en: "gmdss-goc-radio-concepts" },
@@ -107,6 +117,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     ru: "everyday-english-vocabulary-russian-speakers",
   },
   "english-vocabulary-polish-speakers": { pl: "english-everyday-vocabulary-polish-speakers" },
+  "englische-abstrakte-nomen-uebersetzen": { de: "englisch-abstrakte-nomen-im-kontext" },
   "turkish-greetings-polish-practice": { pl: "turkish-greetings-polish-speakers" },
   "turkish-numbers-polish-practice": { pl: "turkish-numbers-1-100-polish-speakers" },
   "phrasal-verbs-contexto-ejercicios-espanol": {
@@ -118,14 +129,19 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "hkdse-english-writing-collocation-practice": {
     "zh-hant": "hkdse-english-writing-collocations",
   },
+  "hkdse-english-argument-sentence-practice": {
+    "zh-hant": "hkdse-english-argument-sentence-patterns",
+  },
   "russian-adjective-agreement-describing-people-practice": {
     en: "russian-adjective-agreement-describing-people",
   },
   "russian-beginner-vocabulary-flashcards": { en: "russian-beginner-everyday-vocabulary" },
   "russian-clothing-wear-put-on-practice": { en: "russian-clothes-wear-put-on-flashcards" },
   "german-noun-gender-plurals": { ru: "german-noun-gender-plurals-russian-speakers" },
+  "german-time-words-articles-practice": { en: "german-time-nouns-articles" },
   "swedish-everyday-vocabulary-flashcards": { en: "swedish-everyday-vocabulary" },
   "german-phrases-planning-decisions-practice": { en: "german-planning-discussion-phrases-english-speakers" },
+  "german-separable-verbs-prefix-practice": { en: "german-separable-verbs-daily-life" },
   "german-everyday-expressions": { it: "german-everyday-expressions-italian-speakers" },
   "german-verb-constructions-spanish-speakers": {
     es: "german-expressions-verb-constructions-spanish-speakers",
@@ -429,6 +445,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "how-to-use-flashcards-for-ap-biology": { en: "ap-biology-flashcards-complete-course-review" },
   "how-to-use-flashcards-for-ap-psychology": { en: "ap-psychology-flashcards" },
+  "freud-id-ego-superego-practice": { fa: "freud-personality-model-persian" },
   "prospective-vs-retrospective-memory": { en: "ap-psychology-flashcards" },
   "ap-statistics-flashcards": { en: "ap-statistics-flashcards" },
   "parameter-vs-statistic-practice": { en: "ap-statistics-flashcards" },
@@ -450,6 +467,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "how-to-use-flashcards-for-security-plus": { en: "comptia-security-plus-sy0-701-flashcards" },
   "how-to-use-flashcards-for-aws-solutions-architect-associate": { en: "aws-solutions-architect-associate-saa-c03-flashcards" },
   "az-900-azure-regionen-hosting-speicher-uebungen": { de: "az-900-azure-architektur-hosting-speicher-deutsch" },
+  "az-900-verwaltung-kosten-monitoring-uebungen": { de: "az-900-kosten-verwaltung-monitoring" },
   "ccsp-flashcards": {
     en: "ccsp-2026-exam-flashcards",
     ja: "ccsp-2026-japanese-flashcards",
@@ -466,10 +484,12 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "massa-especifica-teor-de-umidade-solos-exercicios": { pt: "massa-especifica-umidade-solos-flashcards" },
   "indice-vazios-porosidade-saturacao-solo-exercicios": { pt: "indice-vazios-porosidade-saturacao-solo-flashcards" },
   "engineering-materials-flashcards": { en: "engineering-materials-properties-processing" },
+  "zugversuch-spannungs-dehnungs-diagramm-lesen": { de: "zugversuch-streckgrenze-dehngrenze" },
   "curva-granulometrica-solos-porcentagem-passante-exercicios": { pt: "granulometria-solos-porcentagem-passante-flashcards" },
   "toefl-flashcards": { en: "toefl-ibt-task-strategy-flashcards" },
   "eu-lkw-lenkzeiten-wochenruhe-uebungen": { de: "eu-lkw-lenkzeiten-wochenruhe-karteikarten" },
   "eu-ai-act-2026-flashcards": { en: "eu-ai-act-2026-essentials-flashcards" },
+  "iso-9001-kapitel-fallbeispiele": { de: "iso-9001-kapitel-zuordnen" },
 };
 
 export interface BlogDeckResource {

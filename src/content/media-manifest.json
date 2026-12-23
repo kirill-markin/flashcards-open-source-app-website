@@ -1249,6 +1249,21 @@
     }
   },
   {
+    "publicPath": "/blog/az-900-verwaltung-kosten-monitoring-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3f5a85c955f82dde8b171076404220f6127da1958da66f508ca15287dfb4d933.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3f5a85c955f82dde8b171076404220f6127da1958da66f508ca15287dfb4d933",
+    "bytes": 170026,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/17298fca3c33466825b3ee6e00099d043b25dd53b9be446221d6ca475b044b37.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "17298fca3c33466825b3ee6e00099d043b25dd53b9be446221d6ca475b044b37",
+      "bytes": 2579969
+    }
+  },
+  {
     "publicPath": "/blog/balancing-redox-reactions-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/184618fb75aed7a87f390284c209f42638765e229e6af89336697fa9d531d206.png",
     "width": 1672,
@@ -2307,6 +2322,21 @@
     }
   },
   {
+    "publicPath": "/blog/dutch-adverbs-time-and-reason-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5dcbedc766ba758dbdc5bce4ee08dc409af6c29ed0f7044790e4d7489a09ef90.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "5dcbedc766ba758dbdc5bce4ee08dc409af6c29ed0f7044790e4d7489a09ef90",
+    "bytes": 226860,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f078aaf08d6536f4840e9a5b73e8eace3cc99c106ec25e332a7d3c7042dc8339.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f078aaf08d6536f4840e9a5b73e8eace3cc99c106ec25e332a7d3c7042dc8339",
+      "bytes": 2679574
+    }
+  },
+  {
     "publicPath": "/blog/dutch-everyday-object-words-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ac5b7dfce08645dbf7ea55cb5322027a0883c741918f62ec1313619eb6c31e4e.webp",
     "width": 1672,
@@ -2554,6 +2584,21 @@
       "height": 941,
       "sha256": "429b544e890b0bfb5ac9365fca68c8c64168387749d77906ff6eabe67604b5e3",
       "bytes": 2089561
+    }
+  },
+  {
+    "publicPath": "/blog/englische-abstrakte-nomen-uebersetzen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/220b46bace541fadd062ef6b24e23b2dbfd356a4dd2291a2ae303e44b48bc680.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "220b46bace541fadd062ef6b24e23b2dbfd356a4dd2291a2ae303e44b48bc680",
+    "bytes": 158528,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c6a6e2474f79a30a66b83c1fbf1347515dbf87578c9fe653004ddf276cb83e6f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "c6a6e2474f79a30a66b83c1fbf1347515dbf87578c9fe653004ddf276cb83e6f",
+      "bytes": 2424151
     }
   },
   {
@@ -3191,6 +3236,21 @@
     }
   },
   {
+    "publicPath": "/blog/freud-id-ego-superego-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/96595676b278ece477bc7f302d7576347f71d96edefa15107217a62caa2df672.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "96595676b278ece477bc7f302d7576347f71d96edefa15107217a62caa2df672",
+    "bytes": 175306,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ec7346be267b8ee44aa76dc4aee46a14b2795139e97838495ffe18d5c71a9cd9.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ec7346be267b8ee44aa76dc4aee46a14b2795139e97838495ffe18d5c71a9cd9",
+      "bytes": 2417417
+    }
+  },
+  {
     "publicPath": "/blog/fsrs-settings-v2.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0f13f4f72039285bcd797120e287150fb82a4fa6c161e9df180d667b0a6ee273.png",
     "width": 1717,
@@ -3370,6 +3430,36 @@
       "height": 941,
       "sha256": "ad2ee5d161562fcd672e92b6a4d97150f49ca9ef1d609a8987b8e667f00dcd52",
       "bytes": 2785694
+    }
+  },
+  {
+    "publicPath": "/blog/german-separable-verbs-prefix-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4b6baf977bfe0bdd8adcf4d321c38f470aa4b4f2c86dc5d858bea29c4a92da25.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "4b6baf977bfe0bdd8adcf4d321c38f470aa4b4f2c86dc5d858bea29c4a92da25",
+    "bytes": 230180,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d62ecd30b4e06c05150314f7975b19f9bd3c77a33f80ce7beb997be278f76a64.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d62ecd30b4e06c05150314f7975b19f9bd3c77a33f80ce7beb997be278f76a64",
+      "bytes": 2710303
+    }
+  },
+  {
+    "publicPath": "/blog/german-time-words-articles-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4094b26e4212a2c66fef481de1f6a478d3ea7ad115ebd3b91396df5a7077e046.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "4094b26e4212a2c66fef481de1f6a478d3ea7ad115ebd3b91396df5a7077e046",
+    "bytes": 130468,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3f323d9f381bfa5252dadad2b1127ec49d354a999684a4320cfb731160985de7.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "3f323d9f381bfa5252dadad2b1127ec49d354a999684a4320cfb731160985de7",
+      "bytes": 2246991
     }
   },
   {
@@ -3710,6 +3800,21 @@
       "height": 941,
       "sha256": "3b3bbda69817f0925243caf556b49c2d9223f416e0f0305cc13820860a427424",
       "bytes": 3308508
+    }
+  },
+  {
+    "publicPath": "/blog/hkdse-english-argument-sentence-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/7ebd26e877601b66f6a2f541e2ee4234beba052486e5da3a21902859f692d8f9.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "7ebd26e877601b66f6a2f541e2ee4234beba052486e5da3a21902859f692d8f9",
+    "bytes": 182744,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3a6dbf3e56dfc55c2a15d30e422b5f032c7f4b4eb09bac94f2bcd35aa41955cd.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "3a6dbf3e56dfc55c2a15d30e422b5f032c7f4b4eb09bac94f2bcd35aa41955cd",
+      "bytes": 2400725
     }
   },
   {
@@ -5143,6 +5248,21 @@
     "bytes": 1917895
   },
   {
+    "publicPath": "/blog/iso-9001-kapitel-fallbeispiele.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ed5a11310fe682bbd375a7d8d6dedbbce7a5b903fa5117903cbc9e61d62f4fee.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "ed5a11310fe682bbd375a7d8d6dedbbce7a5b903fa5117903cbc9e61d62f4fee",
+    "bytes": 338414,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/cde5bf7fed10f08a2a8a70a1650ff4a9c2e35ae4f5b8fb9d7aeb50797f17574f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "cde5bf7fed10f08a2a8a70a1650ff4a9c2e35ae4f5b8fb9d7aeb50797f17574f",
+      "bytes": 3157122
+    }
+  },
+  {
     "publicPath": "/blog/isoelectronic-ions-ionic-radius.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/067155f35f6097938879ba552b45a359ceb4fa1af5131a7c1f29ca4256a8447e.png",
     "width": 1672,
@@ -5163,6 +5283,21 @@
       "height": 941,
       "sha256": "af75351d3774f6f83545057d61e19dc845809d02200b213b93b1211b3e28b4f1",
       "bytes": 3105160
+    }
+  },
+  {
+    "publicPath": "/blog/japanese-counters-choose-and-read.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d75055e8424c5245eac91c25ac02141b60ad524acec16d672cdee9de0df46436.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "d75055e8424c5245eac91c25ac02141b60ad524acec16d672cdee9de0df46436",
+    "bytes": 157248,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b97f2698e44ab4b97cccd43db86c5dd25675a6c7d3d3ba107943cc96294c5578.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "b97f2698e44ab4b97cccd43db86c5dd25675a6c7d3d3ba107943cc96294c5578",
+      "bytes": 2243635
     }
   },
   {
@@ -5223,6 +5358,21 @@
       "height": 941,
       "sha256": "bd41c654ebadc3c806913446f0791f2d8f6876b626b0a299d71949142e99be31",
       "bytes": 2330700
+    }
+  },
+  {
+    "publicPath": "/blog/japanese-new-year-vocabulary-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/709fe2915a8dd8a60563a25ca50f6a3914b18b4cb9f2376be2512a73029e4248.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "709fe2915a8dd8a60563a25ca50f6a3914b18b4cb9f2376be2512a73029e4248",
+    "bytes": 175762,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3ac0d89d1c60e1aca9d48b1d2585e11fe137211f868aca87e7e365aeed9c95fd.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "3ac0d89d1c60e1aca9d48b1d2585e11fe137211f868aca87e7e365aeed9c95fd",
+      "bytes": 2364713
     }
   },
   {
@@ -5321,6 +5471,21 @@
       "height": 941,
       "sha256": "e8f673dfc8d83449fb76094d7e60f0c49f77f9801fc47b119b57b60dd3408d8a",
       "bytes": 3102281
+    }
+  },
+  {
+    "publicPath": "/blog/kleidung-spanisch-einkaufen-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1a6dd24569c16dce96cb50563aebadb50aa8bb47f6057b2d35f37ca4c54dcff8.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "1a6dd24569c16dce96cb50563aebadb50aa8bb47f6057b2d35f37ca4c54dcff8",
+    "bytes": 175388,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/239c77a51841fecc2531126efa66695a5b9d879809f2aecf921e5a93e247916f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "239c77a51841fecc2531126efa66695a5b9d879809f2aecf921e5a93e247916f",
+      "bytes": 2507874
     }
   },
   {
@@ -5617,6 +5782,21 @@
       "height": 941,
       "sha256": "f8f13eb461455b77309d3f3adeb2cb15374c9d159bf78fa747a36f9aa83b762f",
       "bytes": 2454964
+    }
+  },
+  {
+    "publicPath": "/blog/malik-fuehrungsgrundsaetze-fallbeispiele.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/fdf2a442e26654d8420c2dfe049705b59193a1b4dd870cfe32fe36cea6c0258c.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "fdf2a442e26654d8420c2dfe049705b59193a1b4dd870cfe32fe36cea6c0258c",
+    "bytes": 173020,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/68068ffef33a81820c1831fd81167314ca9768ea1ffcee174c2d53273702db39.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "68068ffef33a81820c1831fd81167314ca9768ea1ffcee174c2d53273702db39",
+      "bytes": 2510974
     }
   },
   {
@@ -7649,6 +7829,21 @@
     }
   },
   {
+    "publicPath": "/blog/ser-oder-estar-adjektive-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/866343720d1b2d4102a48a0ab2f8b0c8426e8f7f9210de15ab48387501aceaf1.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "866343720d1b2d4102a48a0ab2f8b0c8426e8f7f9210de15ab48387501aceaf1",
+    "bytes": 203106,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/57e7e419ff0f089123fe96ac9f898e0b48a6ef8165c3dc74d5019c1e7e12127a.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "57e7e419ff0f089123fe96ac9f898e0b48a6ef8165c3dc74d5019c1e7e12127a",
+      "bytes": 2622688
+    }
+  },
+  {
     "publicPath": "/blog/serial-dilution-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/161988942eb0476cb279f5cbe4e611223a901219282e85ebac09c26445849437.webp",
     "width": 1672,
@@ -8716,6 +8911,21 @@
     "bytes": 2373440
   },
   {
+    "publicPath": "/blog/vos-usted-znakomstvo-na-ispanskom.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b0f17a305deeec72db0cde81aad4f9293ac4a862555624948af42e9039ca93a5.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "b0f17a305deeec72db0cde81aad4f9293ac4a862555624948af42e9039ca93a5",
+    "bytes": 141104,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d5dc2ff40359c0d39d4a14663e384d7348877d0abb99442497862db9ec88cc92.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d5dc2ff40359c0d39d4a14663e384d7348877d0abb99442497862db9ec88cc92",
+      "bytes": 2398668
+    }
+  },
+  {
     "publicPath": "/blog/weighted-average-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a494839f0493a25b0951fa4e507afcb9240f72ea6d251166d5564039030f3eaf.webp",
     "width": 1672,
@@ -8728,6 +8938,21 @@
       "height": 941,
       "sha256": "2fe9528b7d6fec9db96b20b24544372d52b86c9e7f2571a3bb3bf14867128aa3",
       "bytes": 2636187
+    }
+  },
+  {
+    "publicPath": "/blog/wetter-spanisch-hace-hay-esta-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/fa2ae0982ed723ffca001548431c948e5cc5c89e35f2cb0e687e9f808f9faa88.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "fa2ae0982ed723ffca001548431c948e5cc5c89e35f2cb0e687e9f808f9faa88",
+    "bytes": 248076,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/97670bc7006e0ea341b1a80e69b2012590d9ba7a243b49ffc26b16c463025312.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "97670bc7006e0ea341b1a80e69b2012590d9ba7a243b49ffc26b16c463025312",
+      "bytes": 2690732
     }
   },
   {
@@ -8777,6 +9002,21 @@
     "height": 941,
     "sha256": "791cdf53b745777a1b34e2174bd0ae27590cbe573b6d52d8f2c34fdefcf3b830",
     "bytes": 1976826
+  },
+  {
+    "publicPath": "/blog/zugversuch-spannungs-dehnungs-diagramm-lesen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3d200c325ecbf6322a6af6cc27b7cba697e6a9de10fcb43ad04d953d23cb380d.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3d200c325ecbf6322a6af6cc27b7cba697e6a9de10fcb43ad04d953d23cb380d",
+    "bytes": 99660,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d5dab34724d366eb65af3f8bd7979acab5f4aa0ae5e631fe1317ab66b0afb629.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d5dab34724d366eb65af3f8bd7979acab5f4aa0ae5e631fe1317ab66b0afb629",
+      "bytes": 2088570
+    }
   },
   {
     "publicPath": "/features/cta-background.png",

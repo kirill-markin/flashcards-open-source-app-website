@@ -67,6 +67,8 @@ Say both sides aloud before reading the model replies. Use the suggested opening
 
 **Move it to Sunday.** *Wir müssen bedenken, dass der Raum am Samstag schon belegt ist. Wie wäre es mit Sonntag um zehn?* (“We need to bear in mind that the room is already booked on Saturday. How about Sunday at ten?”) Your partner can answer *Ja, so machen wir’s. Ich bringe den Kleiderständer mit.* (“Yes, let’s do that. I’ll bring the clothes rack.”)
 
+Which verb did you use in that last line? *Bringe … mit* gives you *mitbringen* (“to bring along”). Try the same step with more plans and invitations in the [German separable verbs deck for English speakers](/catalog/packages/german-separable-verbs-daily-life/).
+
 To practice recalling individual phrases, use the [German Phrases for Planning and Making Decisions deck for English speakers](/catalog/packages/german-planning-discussion-phrases-english-speakers/). Its 26 cards give you English cues for German answers. Say the German phrase aloud before revealing it. Come back after a gap and retrieve it again so it’s easier to remember later. Then use it in a new plan, such as picking a time and place to meet a friend. [Vocabulary retrieval study](https://pubmed.ncbi.nlm.nih.gov/18276894/), [research review on spaced practice](https://pubmed.ncbi.nlm.nih.gov/16719566/)
 
 *AI was used to research, draft, and edit this guide. The dialogue and practice scenarios were written for this article.*

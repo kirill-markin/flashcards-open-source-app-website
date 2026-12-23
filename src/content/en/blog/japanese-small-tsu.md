@@ -26,6 +26,8 @@ Play both words in questions 1 and 2 of the TUFS audio exercise. Listen to さ�
 
 The small っ also shows up when you change verb forms. 行きます (いきます, “go”) becomes 行って (いって) in the て form. Try that change alongside regular endings in the [Japanese verb conjugation worksheet](/blog/japanese-masu-dictionary-te-form/).
 
+Try two counts from the [Japanese counters flashcards](/catalog/packages/japanese-counters-object-readings/). In ろっこ (six eggs, using 個), hold the *k* silently. In いっさつ (one book), keep the *s* going through the extra beat.
+
 ## Small っ practice
 
 Say the words out loud and jot down your answers before you scroll. If two words sound the same when you say them, count your taps and note what your mouth did.

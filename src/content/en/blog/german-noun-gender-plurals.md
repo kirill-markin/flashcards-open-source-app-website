@@ -114,6 +114,8 @@ Cover the form table and the answer key. For **article**, write the nominative s
 
 Count article and plural results separately, each out of six. If all six articles were right but three plurals were wrong, put those three plural prompts into the next round. The errors tell you what to practise more precisely than a combined total does.
 
+For a round without plurals, try the [German time words flashcards for English speakers](/catalog/packages/german-time-nouns-articles/). Given *Nacht*, say *die Nacht* and give the English meaning, “night.”
+
 ## Continue with the Russian-language deck, if it fits
 
 The companion [German noun gender and plurals deck for Russian speakers](/ru/catalog/packages/german-noun-gender-plurals-russian-speakers/) contains **144 cards covering 72 nouns**, with separate article and plural prompts. It includes Russian meanings, explanations, and translations of short German examples. Its six groups cover home, people, food and shopping, town and travel, study and work, and everyday time and life vocabulary. It is an optional review resource, not a full German course or an English-prompt deck.

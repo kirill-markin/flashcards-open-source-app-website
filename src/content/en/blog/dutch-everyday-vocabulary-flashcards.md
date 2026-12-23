@@ -102,6 +102,8 @@ Cover the earlier tables and the answers below. Recall the words introduced on t
 
 An error here tells you what to revisit. It doesn't measure your overall Dutch level. Once the forms are familiar, change a small detail in a sentence and try using it in a real exchange. Listening, pronunciation, and conversation need practice beyond these written tasks.
 
+Which comes first, the call or the message? *Eerst stuur ik mijn collega een bericht. Daarna bel ik haar.* The message comes first. Try explaining the order of events in English with the [Dutch adverb flashcards](/catalog/packages/dutch-adverbs-context-english-speakers/).
+
 ## Continue with the companion set
 
 The [Dutch everyday vocabulary: home, work and family deck](/catalog/packages/dutch-home-work-family-vocabulary/) uses **English prompts and explanations, with Dutch target words and examples**. It separates singular noun-and-article production, plural recall, verb meaning in context, and present-tense *ik* completions. You can also practise with the complete exercises and answers on this page.

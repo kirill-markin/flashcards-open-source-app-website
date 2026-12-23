@@ -95,6 +95,8 @@ Das RAE-Wörterbuch führt [`mano` als feminin](https://dle.rae.es/mano) und [`p
 
 Eine Substantivkarte muss nicht gleichzeitig den Artikel im Singular, den Plural, die Übersetzung, drei Bedeutungen, einen Aussprachehinweis und zwei Redewendungen enthalten. Lege eine eigene Karte für Plural oder Kongruenz an, sobald dein Kurs das verlangt oder ein Fehler den Bedarf zeigt. Auch hier gilt: Eine klar umrissene Entscheidung lässt sich leichter beantworten und bei Bedarf reparieren.
 
+Bei den [Karteikarten zu Kleidung und Einkaufen](/de/catalog/packages/spanisch-kleidung-einkaufen/) liest du zum Beispiel „das Hemd“ und antwortest auf Spanisch mit `la camisa`. Das deutsche Wort ist sächlich, das spanische weiblich.
+
 ## Frage immer nur eine Verbform ab
 
 Eine Konjugationstabelle ist als Nachschlagehilfe nützlich. Auf der Rückseite einer einzelnen Karte wird daraus jedoch das Aufsagen eines ganzen Paradigmas statt einer kurzen Wiederholung.
@@ -129,6 +131,8 @@ Das Imperfekt `iba` beschreibt hier eine wiederholte Gewohnheit in der Vergangen
 
 Soll der Unterschied selbst gelernt werden, dürfen beide Beispiele auf die Rückseite einer eigenen Erklärungskarte. Karten für die aktive Sprachproduktion bleiben besser kleiner. Sonst verdeckt eine einzige Bewertung, ob der Fehler beim Subjekt, beim Stamm, bei der Endung oder bei der Wahl des Tempus lag.
 
+Redet Ana generell wenig (*es callada*) oder ist sie gerade still (*está callada*)? Auf den [Karteikarten zu *ser* und *estar* mit Adjektiven](/de/catalog/packages/ser-estar-adjektive-spanisch/) liest du die Situation auf Deutsch und ergänzt den spanischen Satz.
+
 ## Speichere Wendungen, die eine Aufgabe erfüllen
 
 Rückwärtskarten aus der Ausgangssprache ins Spanische werden schnell mehrdeutig. Das englische `bill` etwa kann eine Restaurantrechnung, einen Gesetzentwurf, einen Geldschein, eine formelle Rechnung oder den Schnabel eines Tieres bezeichnen. Selbst für das deutsche `Ich möchte` gibt es mehrere natürliche spanische Antworten.
@@ -151,6 +155,8 @@ Rückseite: La cuenta
 ```
 
 Auch das sind **Spanisch-Vokabelkarten**. Die gespeicherte Einheit ist hier allerdings eine direkt verwendbare Wendung. Der Cervantes-Rahmen widmet kommunikativen Funktionen ein eigenes Inventar: Informationen erfragen, etwas bestätigen, beschreiben, eine Meinung äußern oder um etwas bitten. Diesen Ansatz kannst du für ein alltagstaugliches Deck übernehmen.
+
+Mit den [Spanisch-Karteikarten zum Wetter](/de/catalog/packages/spanisch-wetter-ausdruecke/) übst du zum Beispiel, einer Freundin zu sagen, dass es nicht mehr regnet (*Ya no llueve*).
 
 Sinnvolle Kategorien für solche Wendungen sind:
 

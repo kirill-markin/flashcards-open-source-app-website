@@ -66,6 +66,8 @@ The verb carrying the main action isn't always the finite one. Compare these thr
 
 The meanings are “Today I have to buy bread,” “Today I bought bread,” and “Today I'm calling Lara.” In each, the bold parts form a frame around the middle of the clause. [Dartmouth's word-order guide](https://germanstudiesdepartmenaluser.host.dartmouth.edu/WordOrder/WordOrder.html) explains this split between the finite verb and its infinitive, participle, or separable prefix.
 
+Change *an* to *zurück* in the last example. Now you’re calling Lara back. The [German separable verbs deck for English speakers](/catalog/packages/german-separable-verbs-daily-life/) asks you to rebuild infinitives like *anrufen* and *zurückrufen* from split forms.
+
 For the modal example, *muss* agrees with *ich*; *kaufen* stays an infinitive. Changing to *du* gives *Heute musst du Brot kaufen*. The [University of Texas modal-verb reference](https://www.coerll.utexas.edu/gg/gr/vm_01.html) supplies these forms and the modal-plus-infinitive pattern.
 
 ## Check the clause boundary
