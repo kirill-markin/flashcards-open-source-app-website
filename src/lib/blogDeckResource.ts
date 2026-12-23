@@ -114,6 +114,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     ru: "everyday-english-vocabulary-russian-speakers",
   },
   "english-vocabulary-polish-speakers": { pl: "english-everyday-vocabulary-polish-speakers" },
+  "englische-abstrakte-nomen-uebersetzen": { de: "englisch-abstrakte-nomen-im-kontext" },
   "turkish-greetings-polish-practice": { pl: "turkish-greetings-polish-speakers" },
   "turkish-numbers-polish-practice": { pl: "turkish-numbers-1-100-polish-speakers" },
   "phrasal-verbs-contexto-ejercicios-espanol": {
