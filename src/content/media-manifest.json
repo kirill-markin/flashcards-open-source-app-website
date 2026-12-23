@@ -8926,6 +8926,21 @@
     }
   },
   {
+    "publicPath": "/blog/wetter-spanisch-hace-hay-esta-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/fa2ae0982ed723ffca001548431c948e5cc5c89e35f2cb0e687e9f808f9faa88.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "fa2ae0982ed723ffca001548431c948e5cc5c89e35f2cb0e687e9f808f9faa88",
+    "bytes": 248076,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/97670bc7006e0ea341b1a80e69b2012590d9ba7a243b49ffc26b16c463025312.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "97670bc7006e0ea341b1a80e69b2012590d9ba7a243b49ffc26b16c463025312",
+      "bytes": 2690732
+    }
+  },
+  {
     "publicPath": "/blog/what-is-fsrs.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/46cce54372f4f92ffa9dadc4bd43cc567b6f868b610fcae131b2e9653976aab7.png",
     "width": 1536,

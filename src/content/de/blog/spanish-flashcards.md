@@ -156,6 +156,8 @@ Rückseite: La cuenta
 
 Auch das sind **Spanisch-Vokabelkarten**. Die gespeicherte Einheit ist hier allerdings eine direkt verwendbare Wendung. Der Cervantes-Rahmen widmet kommunikativen Funktionen ein eigenes Inventar: Informationen erfragen, etwas bestätigen, beschreiben, eine Meinung äußern oder um etwas bitten. Diesen Ansatz kannst du für ein alltagstaugliches Deck übernehmen.
 
+Mit den [Spanisch-Karteikarten zum Wetter](/de/catalog/packages/spanisch-wetter-ausdruecke/) übst du zum Beispiel, einer Freundin zu sagen, dass es nicht mehr regnet (*Ya no llueve*).
+
 Sinnvolle Kategorien für solche Wendungen sind:
 
 - jemanden bitten, etwas zu wiederholen oder langsamer zu sprechen
