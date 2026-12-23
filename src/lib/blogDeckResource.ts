@@ -122,6 +122,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "hkdse-english-writing-collocation-practice": {
     "zh-hant": "hkdse-english-writing-collocations",
   },
+  "hkdse-english-argument-sentence-practice": {
+    "zh-hant": "hkdse-english-argument-sentence-patterns",
+  },
   "russian-adjective-agreement-describing-people-practice": {
     en: "russian-adjective-agreement-describing-people",
   },

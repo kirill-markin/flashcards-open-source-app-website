@@ -52,6 +52,8 @@ keywords:
 5. **reduce food waste**。**Reduce** 說的是減少。**Wipe out food waste** 卻是把廚餘完全消除，單憑改變份量很難支持這麼強的說法。這句用 **could** 表達可能的結果，再用 **if** 說明條件。選小份的同學吃剩的食物要比以往少，這個做法才可能減少廚餘。環保署的指引也建議，學校訂購預先分份的飯盒時，供應商可按學生的食量提供不同份量。 [劍橋詞典的 reduce 詞條](https://dictionary.cambridge.org/dictionary/english/reduce) · [wipe out 詞條](https://dictionary.cambridge.org/dictionary/english/wipe-out) · [環保署《學校推行環保午膳指引》第 5.1 節](https://www.wastereduction.gov.hk/sites/default/files/green_lunch/school_green_lunch_guideline_chi.pdf#page=4)
 6. **be responsible for**。交代職責時，**for** 後可接名詞或動詞的 **-ing** 形式，這句接的是 **updating**。**Be in charge of updating** 也合適，記得連介詞一起寫。這句讓校方看到截單後仍可改單會多出哪項工作，以及由誰負責。 [劍橋詞典的 responsible 詞條](https://dictionary.cambridge.org/dictionary/english/responsible)
 
+第 5 題用了 **if** 和 **could**。試把「提供小份午餐」換成「延長校內圖書館開放時間」，用一句英文說明同學可能得到甚麼好處。你可以用 [DSE 英文作文句式卡](/zh-hant/catalog/packages/hkdse-english-argument-sentence-patterns/)，按繁體中文提示寫出整句英文，再翻卡核對。
+
 ## 換個題材，試寫三句
 
 香港公共圖書館建議讀者最少在到期前一個工作天辦理網上續借。萬一續借不成功，還有時間還書。假設你要向班主任提議，讓全班知道可以怎樣續借。先引述圖書館的建議，再回應有同學可能擔心示範會佔用上課時間，最後交代由誰跟進。用第 3 和第 6 題練過的搭配寫好三句，再看例子。 [香港公共圖書館的網上續借須知](https://www.hkpl.gov.hk/tc/about-us/services/lending/renew-internet.html)

@@ -3728,6 +3728,21 @@
     }
   },
   {
+    "publicPath": "/blog/hkdse-english-argument-sentence-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/7ebd26e877601b66f6a2f541e2ee4234beba052486e5da3a21902859f692d8f9.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "7ebd26e877601b66f6a2f541e2ee4234beba052486e5da3a21902859f692d8f9",
+    "bytes": 182744,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3a6dbf3e56dfc55c2a15d30e422b5f032c7f4b4eb09bac94f2bcd35aa41955cd.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "3a6dbf3e56dfc55c2a15d30e422b5f032c7f4b4eb09bac94f2bcd35aa41955cd",
+      "bytes": 2400725
+    }
+  },
+  {
     "publicPath": "/blog/hkdse-english-writing-collocation-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0467be89deea2198453774d8ac5f79f1bbf6dacb31117d2ab954c75784f12e81.webp",
     "width": 1734,
