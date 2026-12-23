@@ -95,6 +95,8 @@ Das RAE-Wörterbuch führt [`mano` als feminin](https://dle.rae.es/mano) und [`p
 
 Eine Substantivkarte muss nicht gleichzeitig den Artikel im Singular, den Plural, die Übersetzung, drei Bedeutungen, einen Aussprachehinweis und zwei Redewendungen enthalten. Lege eine eigene Karte für Plural oder Kongruenz an, sobald dein Kurs das verlangt oder ein Fehler den Bedarf zeigt. Auch hier gilt: Eine klar umrissene Entscheidung lässt sich leichter beantworten und bei Bedarf reparieren.
 
+Bei den [Karteikarten zu Kleidung und Einkaufen](/de/catalog/packages/spanisch-kleidung-einkaufen/) liest du zum Beispiel „das Hemd“ und antwortest auf Spanisch mit `la camisa`. Das deutsche Wort ist sächlich, das spanische weiblich.
+
 ## Frage immer nur eine Verbform ab
 
 Eine Konjugationstabelle ist als Nachschlagehilfe nützlich. Auf der Rückseite einer einzelnen Karte wird daraus jedoch das Aufsagen eines ganzen Paradigmas statt einer kurzen Wiederholung.

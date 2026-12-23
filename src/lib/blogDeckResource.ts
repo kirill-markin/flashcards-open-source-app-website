@@ -82,6 +82,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
   "spanisch-wegbeschreibung-ortsangaben-uebungen": { de: "spanish-street-directions-german-speakers" },
   "spanish-restaurant-requests-german-practice": { de: "spanish-restaurant-requests-german-speakers" },
+  "kleidung-spanisch-einkaufen-uebungen": { de: "spanisch-kleidung-einkaufen" },
   "spanish-market-cafe-french-practice": { fr: "spanish-market-cafe-vocabulary-french-speakers" },
   "rioplatense-spanish-voseo-household": {
     ru: "rioplatense-spanish-voseo-household-russian-speakers",
