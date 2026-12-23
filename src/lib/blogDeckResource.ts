@@ -316,6 +316,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     "zh-hant": "periodic-table-elements-zh-hant",
   },
   "group-period-from-electron-configuration": { fa: "periodic-table-groups-periods-flashcards-persian" },
+  "atomic-number-from-group-and-period": { fa: "periodic-table-elements-fa" },
   "ion-proton-neutron-electron-practice": { fa: "periodic-table-elements-fa" },
   "blank-periodic-table-first-20": { th: "periodic-table-elements-th" },
   "natural-vs-synthetic-elements": { fa: "natural-synthetic-elements-isotopes-persian" },

@@ -1181,6 +1181,21 @@
     "bytes": 2279910
   },
   {
+    "publicPath": "/blog/atomic-number-from-group-and-period.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5df8c17c9ffb76097be9b323ec03d85a7cf923a2afd9ed37f926d642cc781422.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "5df8c17c9ffb76097be9b323ec03d85a7cf923a2afd9ed37f926d642cc781422",
+    "bytes": 271372,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/bd6e8800cc9050d048085aa8243246eb328c42bc8960a14abe45d60211c6aae5.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "bd6e8800cc9050d048085aa8243246eb328c42bc8960a14abe45d60211c6aae5",
+      "bytes": 2916101
+    }
+  },
+  {
     "publicPath": "/blog/atomic-number-mass-number-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/dfd9478d2f472d1e9737f7aee3e852229d464e0a77e29ba9508cc0acf456a5a8.webp",
     "width": 1672,
