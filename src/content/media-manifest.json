@@ -5173,6 +5173,21 @@
     "bytes": 1917895
   },
   {
+    "publicPath": "/blog/iso-9001-kapitel-fallbeispiele.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ed5a11310fe682bbd375a7d8d6dedbbce7a5b903fa5117903cbc9e61d62f4fee.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "ed5a11310fe682bbd375a7d8d6dedbbce7a5b903fa5117903cbc9e61d62f4fee",
+    "bytes": 338414,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/cde5bf7fed10f08a2a8a70a1650ff4a9c2e35ae4f5b8fb9d7aeb50797f17574f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "cde5bf7fed10f08a2a8a70a1650ff4a9c2e35ae4f5b8fb9d7aeb50797f17574f",
+      "bytes": 3157122
+    }
+  },
+  {
     "publicPath": "/blog/isoelectronic-ions-ionic-radius.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/067155f35f6097938879ba552b45a359ceb4fa1af5131a7c1f29ca4256a8447e.png",
     "width": 1672,
