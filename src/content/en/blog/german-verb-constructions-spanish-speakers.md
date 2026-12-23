@@ -60,6 +60,8 @@ Write out the noun phrase when checking: *mein Bruder → meinen Bruder*, *der K
 
 Keep the separable prefixes too: *teilnehmen → Ich nehme … teil*; *abhängen → Das hängt … ab*. If sentence formation is the difficulty, the separate [German verb-second word-order practice](/blog/german-verb-second-word-order/) works through main clauses and separable verbs.
 
+Compare *Ich denke an meinen Bruder* with *Ich rufe meinen Bruder an*. In the second sentence, *an* belongs to *anrufen* (“to call”). The [German separable verbs deck with English translations](/catalog/packages/german-separable-verbs-daily-life/) lets you practise finding the infinitive in sentences like this.
+
 ## Check German reflexivity independently of Spanish
 
 Spanish offers both **Recuerdo aquel día** and **Me acuerdo de aquel día**. The RAE explains these patterns under [recordar](https://www.rae.es/dpd/recordar) and [acordar, acordarse](https://www.rae.es/dpd/acordar). Either can cue **Ich erinnere mich an jenen Tag**. Choosing the Spanish verb without a pronoun doesn’t remove German *mich*.

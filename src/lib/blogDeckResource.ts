@@ -130,6 +130,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "german-noun-gender-plurals": { ru: "german-noun-gender-plurals-russian-speakers" },
   "swedish-everyday-vocabulary-flashcards": { en: "swedish-everyday-vocabulary" },
   "german-phrases-planning-decisions-practice": { en: "german-planning-discussion-phrases-english-speakers" },
+  "german-separable-verbs-prefix-practice": { en: "german-separable-verbs-daily-life" },
   "german-everyday-expressions": { it: "german-everyday-expressions-italian-speakers" },
   "german-verb-constructions-spanish-speakers": {
     es: "german-expressions-verb-constructions-spanish-speakers",
