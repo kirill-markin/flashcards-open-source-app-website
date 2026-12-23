@@ -8779,6 +8779,21 @@
     "bytes": 1976826
   },
   {
+    "publicPath": "/blog/zugversuch-spannungs-dehnungs-diagramm-lesen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3d200c325ecbf6322a6af6cc27b7cba697e6a9de10fcb43ad04d953d23cb380d.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3d200c325ecbf6322a6af6cc27b7cba697e6a9de10fcb43ad04d953d23cb380d",
+    "bytes": 99660,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d5dab34724d366eb65af3f8bd7979acab5f4aa0ae5e631fe1317ab66b0afb629.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d5dab34724d366eb65af3f8bd7979acab5f4aa0ae5e631fe1317ab66b0afb629",
+      "bytes": 2088570
+    }
+  },
+  {
     "publicPath": "/features/cta-background.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1d1e9faef075aa09e87784821138af046eedf993a06c0ced2c05b6abf8f42916.png",
     "width": 1180,
