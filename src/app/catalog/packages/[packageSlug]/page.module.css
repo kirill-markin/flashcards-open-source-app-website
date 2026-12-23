@@ -544,9 +544,12 @@
  * An inline formula stays on the surrounding text baseline inside its
  * paragraph. KaTeX renders at 1.21em by default, which makes even a simple
  * formula grow the prose line box, so card formulas match the prose size.
+ * Formulas read left to right in every language, including RTL prose.
  */
 .cardSide > .markdown :global(.katex) {
+  direction: ltr;
   font-size: 1em;
+  unicode-bidi: isolate;
 }
 
 /*
