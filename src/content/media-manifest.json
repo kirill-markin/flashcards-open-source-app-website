@@ -8322,6 +8322,21 @@
     }
   },
   {
+    "publicPath": "/blog/three-set-venn-diagram-minimum-maximum.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c3329ee523717491da0caf2bbe16cbd817ffddf434ea156e6b967327c5727d54.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c3329ee523717491da0caf2bbe16cbd817ffddf434ea156e6b967327c5727d54",
+    "bytes": 292554,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f0d834ad7f1b5ce12775c26660eba66c409127e984e45f44b61a5e821f80e71b.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f0d834ad7f1b5ce12775c26660eba66c409127e984e45f44b61a5e821f80e71b",
+      "bytes": 3063372
+    }
+  },
+  {
     "publicPath": "/blog/three-set-venn-diagram-problems.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/96677b7f7c945be838719c7de0c1f464cac75fbb053b94a1df3ecd92e768f3a5.webp",
     "width": 1672,
