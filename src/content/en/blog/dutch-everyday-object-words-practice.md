@@ -62,6 +62,8 @@ Try a few of the same nouns tomorrow in a different order, with the answers cove
 
 ![A hand shines a flashlight on a brass key under a wooden cabinet.](https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ac5b7dfce08645dbf7ea55cb5322027a0883c741918f62ec1313619eb6c31e4e.webp)
 
+What makes the speaker fetch each tool in clues 3 and 6? *Mijn fietsband is zacht. Daarom haal ik de fietspomp uit de schuur.* The [Dutch adverb flashcards](/catalog/packages/dutch-adverbs-context-english-speakers/) ask you to explain in English what *daarom* (“that’s why”) points back to.
+
 When you're ready to go from an English cue to a Dutch word or write a Dutch plural, use the [Dutch vocabulary guide for home, work, and family](/blog/dutch-everyday-vocabulary-flashcards/). It has separate prompts for those skills.
 
 *AI tools helped create the practice sentences, explanations, and illustration. The Dutch spellings and articles were checked against the [official Dutch Word List](https://woordenlijst.org/) and the language references above.*

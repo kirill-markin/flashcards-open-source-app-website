@@ -2307,6 +2307,21 @@
     }
   },
   {
+    "publicPath": "/blog/dutch-adverbs-time-and-reason-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5dcbedc766ba758dbdc5bce4ee08dc409af6c29ed0f7044790e4d7489a09ef90.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "5dcbedc766ba758dbdc5bce4ee08dc409af6c29ed0f7044790e4d7489a09ef90",
+    "bytes": 226860,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f078aaf08d6536f4840e9a5b73e8eace3cc99c106ec25e332a7d3c7042dc8339.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f078aaf08d6536f4840e9a5b73e8eace3cc99c106ec25e332a7d3c7042dc8339",
+      "bytes": 2679574
+    }
+  },
+  {
     "publicPath": "/blog/dutch-everyday-object-words-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ac5b7dfce08645dbf7ea55cb5322027a0883c741918f62ec1313619eb6c31e4e.webp",
     "width": 1672,
