@@ -5331,6 +5331,21 @@
     }
   },
   {
+    "publicPath": "/blog/japanese-new-year-vocabulary-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/709fe2915a8dd8a60563a25ca50f6a3914b18b4cb9f2376be2512a73029e4248.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "709fe2915a8dd8a60563a25ca50f6a3914b18b4cb9f2376be2512a73029e4248",
+    "bytes": 175762,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3ac0d89d1c60e1aca9d48b1d2585e11fe137211f868aca87e7e365aeed9c95fd.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "3ac0d89d1c60e1aca9d48b1d2585e11fe137211f868aca87e7e365aeed9c95fd",
+      "bytes": 2364713
+    }
+  },
+  {
     "publicPath": "/blog/japanese-question-words-russian-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/726d1d485caf51fe535bdbeeb3215b177dfd457472dea0a1d7368e9bf6374806.webp",
     "width": 1672,
