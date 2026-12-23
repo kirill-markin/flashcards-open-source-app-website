@@ -5241,6 +5241,21 @@
     }
   },
   {
+    "publicPath": "/blog/japanese-counters-choose-and-read.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d75055e8424c5245eac91c25ac02141b60ad524acec16d672cdee9de0df46436.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "d75055e8424c5245eac91c25ac02141b60ad524acec16d672cdee9de0df46436",
+    "bytes": 157248,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b97f2698e44ab4b97cccd43db86c5dd25675a6c7d3d3ba107943cc96294c5578.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "b97f2698e44ab4b97cccd43db86c5dd25675a6c7d3d3ba107943cc96294c5578",
+      "bytes": 2243635
+    }
+  },
+  {
     "publicPath": "/blog/japanese-countries-nationalities-russian-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/64e243c769e96465538444e636cd14bbc0cda3e465a3e7ece20356d4c01e4622.webp",
     "width": 1672,

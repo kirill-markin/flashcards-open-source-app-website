@@ -51,6 +51,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "japanese-small-tsu": { en: "basic-hiragana-romaji" },
   "hiragana-and-katakana-practice": { en: "basic-hiragana-romaji" },
   "japanese-masu-dictionary-te-form": { en: "japanese-masu-dictionary-te-form" },
+  "japanese-counters-choose-and-read": { en: "japanese-counters-object-readings" },
   "japanese-destination-and-transport-phrases-practice": {
     en: "japanese-transport-and-destination-english-speakers",
   },
