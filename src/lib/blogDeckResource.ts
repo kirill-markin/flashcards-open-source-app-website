@@ -136,6 +136,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "russian-beginner-vocabulary-flashcards": { en: "russian-beginner-everyday-vocabulary" },
   "russian-clothing-wear-put-on-practice": { en: "russian-clothes-wear-put-on-flashcards" },
   "german-noun-gender-plurals": { ru: "german-noun-gender-plurals-russian-speakers" },
+  "german-time-words-articles-practice": { en: "german-time-nouns-articles" },
   "swedish-everyday-vocabulary-flashcards": { en: "swedish-everyday-vocabulary" },
   "german-phrases-planning-decisions-practice": { en: "german-planning-discussion-phrases-english-speakers" },
   "german-separable-verbs-prefix-practice": { en: "german-separable-verbs-daily-life" },
