@@ -199,6 +199,8 @@ Therefore, **`x = 8`**. Now work outward with 8 in the center:
 
 For example, A-and-B-only is `22 − 8 = 14`, and A-only is `50 − 14 − 10 − 8 = 18`. The seven inside entries add to 82; with the 18 outside, all 100 items are accounted for.
 
+Now suppose you don’t know how many items are outside. The union is still `74 + x`, so the outside count is `26 − x`. Try putting 0 and then 16 in the center. Both work, but 17 would leave `16 − 17 = −1` in B and C only. The [minimum and maximum overlap flashcards](/catalog/packages/three-set-venn-diagram-minimum-maximum-flashcards/) give you more practice finding the range of possible center counts.
+
 ### 5. Add the center to an exclusive pair count
 
 Each whole set contains four regions:
