@@ -5238,6 +5238,21 @@
     }
   },
   {
+    "publicPath": "/blog/ions-with-18-electrons.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9abd82822f59095f4de83ceaf202576d1d837d07ec7487ab531cd331256bd540.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "9abd82822f59095f4de83ceaf202576d1d837d07ec7487ab531cd331256bd540",
+    "bytes": 201972,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/fd24c6f298f26dca658cbca84f1630ab193b756aad83ef1265081220f9eabf05.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "fd24c6f298f26dca658cbca84f1630ab193b756aad83ef1265081220f9eabf05",
+      "bytes": 2532225
+    }
+  },
+  {
     "publicPath": "/blog/ipv4-subnetting-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c9138e91475e925e3e75247c7ab7d919fa92f1b6db323cfe61fa3ebb31b052e2.png",
     "width": 1672,
