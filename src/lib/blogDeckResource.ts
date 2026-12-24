@@ -455,6 +455,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "investigative-question-ap-statistics": { en: "statistical-investigative-questions-flashcards" },
   "interpret-p-value-in-context": { en: "ap-statistics-flashcards" },
   "observational-unit-practice": { en: "ap-statistics-flashcards" },
+  "explanatory-vs-response-variable": { en: "ap-statistics-flashcards" },
   "confounding-variable-practice": { en: "ap-statistics-flashcards" },
   "box-plot-vs-histogram": { en: "ap-statistics-flashcards" },
   "segmented-bar-chart-practice": { en: "ap-statistics-flashcards" },

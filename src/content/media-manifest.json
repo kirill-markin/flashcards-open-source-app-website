@@ -2775,6 +2775,21 @@
     }
   },
   {
+    "publicPath": "/blog/explanatory-vs-response-variable.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/6b94808110b241ad1a25063af2e33bf866b0665016c028f5d3d8d3988cbd58c3.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "6b94808110b241ad1a25063af2e33bf866b0665016c028f5d3d8d3988cbd58c3",
+    "bytes": 314600,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/63e055396aab97176b892ce2a2b8105d139bdea98d550b652504ec8d5ba0405e.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "63e055396aab97176b892ce2a2b8105d139bdea98d550b652504ec8d5ba0405e",
+      "bytes": 3112903
+    }
+  },
+  {
     "publicPath": "/blog/export-selected-anki-cards.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/cab529222c52a44a9ece1298849d839e0cc1c3d954f493324fd96ae0a4bc21a6.webp",
     "width": 1672,
