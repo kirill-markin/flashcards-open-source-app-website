@@ -98,6 +98,8 @@ Only the last row changes. With `N` campers, the number who skipped all three wo
 2. **28 campers.** Now `3 − x` has to be at least zero. Even the smallest possible center of 4 would require 29 campers. There’s **no solution**.
 3. **40 campers.** The outside count is `15 − x`. This time the 8 guitar players who sang in the choir set the upper limit. **4 through 8** all work. At 8, seven campers skipped everything.
 
+In all three problems, you could reuse the same six attendance counts. Try the [minimum and maximum overlap flashcards](/catalog/packages/three-set-venn-diagram-minimum-maximum-flashcards/) to practice finding both limits when the group sizes and pair counts change too.
+
 ## Remember to check outside the circles
 
 It’s easy to stop once all seven regions inside the circles look right. Here’s a flashcard you can use to catch that mistake.
