@@ -149,6 +149,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "german-appointments-paperwork-spanish-practice": {
     es: "german-appointments-paperwork-spanish-speakers",
   },
+  "linux-umask-practice": { en: "linux-file-permissions-flashcards" },
   "find-perm": { en: "gnu-find-permission-flashcards" },
   "find-delete": { en: "linux-command-line-flashcards" },
   "find-operator-precedence": { en: "gnu-find-expression-prune-flashcards" },
