@@ -23,6 +23,8 @@ Each printer has one time for each batch size from 1 to 9 pages. Fit the dataset
 
 For a one-page batch, the model predicts 12 + 3 × 1 = 15 seconds. Printer B took 19 seconds, so its residual is 19 − 15 = **+4 seconds**. The line predicts four seconds too little. Printer A took 14 seconds, giving a residual of 14 − 15 = **−1 second**. The same line predicts one second too much for that batch.
 
+One of the [explanatory vs. response variable flashcards](/catalog/packages/explanatory-vs-response-variable-flashcards/) asks you to fix the axes on a scatterplot of page count and printing time. What goes on the vertical axis of the corrected scatterplot? Compare it with the vertical axis of the residual plots below.
+
 ## Read the two residual plots
 
 Plot batch size on the horizontal axis and the residual in seconds on the vertical axis. Each point represents one batch. The point at (1, +4) for printer B sits four seconds above the zero line because the batch took four seconds longer than predicted.

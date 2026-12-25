@@ -165,6 +165,8 @@ Physics experiments ask you to connect a claim to measurements. Flashcards can k
 
 A card that asks `How do I run the cart lab?` is too broad. A card that asks `Which graph would test whether acceleration is proportional to net force when mass is constant?` has one clear job.
 
+One of the [flashcards on explanatory and response variables](/catalog/packages/explanatory-vs-response-variable-flashcards/) compares how long tea takes to cool to 40 °C in ceramic and glass cups. What does the lab vary, and what would you time?
+
 Keep full experimental design outside the deck. You still need to plan procedures, handle equipment, analyze unfamiliar data, and explain limitations in complete sentences. Cards help when one reusable decision keeps slowing that work down.
 
 For calculations with supplied ± amounts, the [measurement uncertainty flashcards](/catalog/packages/measurement-uncertainty-flashcards/) practice choosing absolute or percentage uncertainty and carrying it into the next operation. Each calculation states its classroom interval model or operative rule; products, quotients, and powers use first-order approximations. Check your lab’s uncertainty model before applying those rules to measurements.

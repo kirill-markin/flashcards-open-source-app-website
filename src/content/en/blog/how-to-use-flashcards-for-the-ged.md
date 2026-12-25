@@ -121,6 +121,8 @@ Examples:
 
 Small science cards do more work than giant chapter summaries because they fix the exact place where your thinking keeps getting loose.
 
+Try the guitar example in the [explanatory vs. response variable flashcards](/catalog/packages/explanatory-vs-response-variable-flashcards/). A teacher compares errors across three guitar models. If every student plays for 10 minutes, can playing time explain a difference between groups?
+
 This subject also responds well to cards made from explanations. GED's current [practice questions page](https://www.ged.com/study/practice-questions.html) leans on instant, step-by-step feedback. That is useful because many science misses come from one bad read of a graph, not from forgetting a whole chapter.
 
 For wrong answers and practice explanations, extract the reusable rule or distinction in your own words. Use a fresh question to check whether the card helped.

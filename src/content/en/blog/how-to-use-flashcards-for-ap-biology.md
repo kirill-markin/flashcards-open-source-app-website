@@ -164,6 +164,8 @@ Examples:
 - What makes a control a **negative control** instead of a positive one?
 - When does an AP Biology setup support a claim about **cause** instead of only a pattern?
 
+In the [explanatory vs. response variable flashcards](/catalog/packages/explanatory-vs-response-variable-flashcards/), a gardener gives seedlings 8 or 12 hours of light a day and measures their height after a month. Which variable did the gardener change? That’s the independent variable in this experiment.
+
 For general study-design practice, the [Random Sampling vs Random Assignment Flashcards](/catalog/packages/random-sampling-vs-random-assignment-flashcards/) ask which conclusions a short study supports, including whether its design permits a causal comparison. Apply that distinction again in your biology practice questions.
 
 Use practice misses to identify a concept, comparison, or causal link worth reviewing. Write it in your own words, then return to a new question to test whether you can apply it.

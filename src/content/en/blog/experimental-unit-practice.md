@@ -38,6 +38,8 @@ Each jar gets one treatment assignment for all six swatches, so the **eight jars
 
 The treatment is repeated across four separate washes per detergent. Within each jar, the six swatches share one wash. A slightly cooler wash, for instance, could affect all six scores. The lab can use all 48 scores by averaging the six scores per jar or using a method that accounts for which scores came from the same jar. [Penn State’s lesson on experimental units and replication](https://online.stat.psu.edu/stat502/Lesson07).
 
+Switching from swatches to jars changes the experimental unit. In both designs, detergent type is the explanatory variable and stain score is the response. Practice [identifying the explanatory and response variables](/catalog/packages/explanatory-vs-response-variable-flashcards/) in other short studies.
+
 ## Experimental unit practice worksheet
 
 In each scenario, find the treatment assignment if there is one. Name the experimental unit in context and give the number of units if you can. Then name what’s measured and count the readings.

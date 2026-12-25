@@ -150,6 +150,8 @@ Store the parts a complete interpretation needs, then write the full sentence in
 
 **Back:** The predicted change in the response variable for a one-unit increase in the explanatory variable, with the direction, both variables, and their units stated in context.
 
+Before you interpret a slope, check which way the prediction goes. In the [explanatory vs. response variable flashcards](/catalog/packages/explanatory-vs-response-variable-flashcards/), a cyclist estimates ride time from distance. Another card reverses the prediction. Name the response in each case.
+
 Use separate cards for a standard deviation, residual, probability, confidence interval, and p-value. One combined answer makes retrieval muddy. For focused probability review, the [conditional probability two-way table flashcards](/catalog/packages/conditional-probability-two-way-table-flashcards/) practice given-group and denominator choices before you return to fresh problems.
 
 For focused practice with one-proportion intervals, use [Confidence Interval Interpretation Flashcards](/catalog/packages/confidence-interval-interpretation-flashcards/) to turn a pair of endpoints into a full interpretation sentence.
