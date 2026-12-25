@@ -187,6 +187,8 @@ You pair the two heights for each plant, then compare mean growth across fertili
 
 The target comparison is mean growth these plants would have under A versus under B. Calling those means `μA` and `μB`, the alternative is `Hₐ: μA − μB > 0`, with null difference zero. The observed group means provide evidence about that comparison. Random assignment supports the causal investigation; results and suitable analysis must still supply the answer. The question keeps its scope to these plants under these conditions.
 
+The [explanatory vs. response variable flashcards](/catalog/packages/explanatory-vs-response-variable-flashcards/) give you a similar question about a typing course. A tutor measures speed before and after the course. What response would you compare across teaching methods to see how much students improved?
+
 ### 7. Keep the original two-sided question
 
 > Does the population mean weight of all 500-gram bags produced by this company on Monday differ from 500 grams?

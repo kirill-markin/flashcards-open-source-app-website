@@ -49,6 +49,8 @@ Use measured group counts when you have them. A strong predictor of the response
 
 For each scenario, identify the explanatory and response variables. Then propose or assess a candidate confounder, explain the direction of each link where you can, and write a conclusion the design supports.
 
+To practice that first step on its own, try the [explanatory vs. response variable flashcards](/catalog/packages/explanatory-vs-response-variable-flashcards/). In one study, walkers choose their own routes. Can route still be the explanatory variable when a guide compares travel times?
+
 ### 1. Covered bird feeders
 
 Researchers record more bird visits per hour at covered feeders than at open feeders. Residents chose the feeders for their own gardens. Suggest one garden feature that could affect which feeder people buy and how often birds visit. Explain how it could help produce the observed result.
