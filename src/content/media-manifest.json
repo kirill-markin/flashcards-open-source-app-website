@@ -6405,6 +6405,21 @@
     "bytes": 2462138
   },
   {
+    "publicPath": "/blog/morse-code-numbers-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/668a9202be403adf0b3c3a5fb8723981e35d8343161600e2ad12dd29bf60c3dc.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "668a9202be403adf0b3c3a5fb8723981e35d8343161600e2ad12dd29bf60c3dc",
+    "bytes": 107060,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/e446dd5e88121859a058eeedf1a39282621db1ad8f3f325faccf4ae87482f0a6.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e446dd5e88121859a058eeedf1a39282621db1ad8f3f325faccf4ae87482f0a6",
+      "bytes": 2032697
+    }
+  },
+  {
     "publicPath": "/blog/mrna-translation-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1c6e60de158dbea780a0cae6a2efc70c31e33a0181d8c8b003ac44183ac296d9.png",
     "width": 1672,
