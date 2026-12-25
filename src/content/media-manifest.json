@@ -5777,6 +5777,21 @@
     "bytes": 2306417
   },
   {
+    "publicPath": "/blog/linux-umask-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/38c60d2436504d50d486487d9fd951f646ba4207229f760ae39c2860b6006d26.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "38c60d2436504d50d486487d9fd951f646ba4207229f760ae39c2860b6006d26",
+    "bytes": 471988,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/26a8e827ec258f9c5006303ba86afcf1ab190f9fa9d313c7d32782e74934d04a.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "26a8e827ec258f9c5006303ba86afcf1ab190f9fa9d313c7d32782e74934d04a",
+      "bytes": 3814713
+    }
+  },
+  {
     "publicPath": "/blog/loaded-voltage-divider-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a7a408b63ea9249af8a6e98349f03429fbe1a999e3a21862abaffc26bb3fd9b1.webp",
     "width": 1672,
