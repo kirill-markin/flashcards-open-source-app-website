@@ -7987,6 +7987,21 @@
     "bytes": 2144855
   },
   {
+    "publicPath": "/blog/si-base-units-recall.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/78a6bcbed18c566e16da6b555285478ba4040c38701d8c059a3868cf44776e79.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "78a6bcbed18c566e16da6b555285478ba4040c38701d8c059a3868cf44776e79",
+    "bytes": 189818,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c5065dc2d3557fe37a26fb242efd3a6390f636b7f8cf0a5895501b1b92e7fe87.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "c5065dc2d3557fe37a26fb242efd3a6390f636b7f8cf0a5895501b1b92e7fe87",
+      "bytes": 2577032
+    }
+  },
+  {
     "publicPath": "/blog/significant-figures-mixed-operations.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9f5090dab4cc6376148567dd366ee8cc8340ef0fe938e91744dfab1795dd4164.png",
     "width": 1672,
