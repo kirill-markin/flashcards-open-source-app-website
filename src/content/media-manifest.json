@@ -1196,6 +1196,21 @@
     }
   },
   {
+    "publicPath": "/blog/atomic-number-gaps-in-a-group.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/306d14cfa8d7f6489d6325ecf8aa39d4de17d695645611e394c94d0c892e260e.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "306d14cfa8d7f6489d6325ecf8aa39d4de17d695645611e394c94d0c892e260e",
+    "bytes": 278644,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/69d9e7eaaf4284b7d1108340da8f159096cd200a53645e63f7d79ef6b516a467.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "69d9e7eaaf4284b7d1108340da8f159096cd200a53645e63f7d79ef6b516a467",
+      "bytes": 2843362
+    }
+  },
+  {
     "publicPath": "/blog/atomic-number-mass-number-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/dfd9478d2f472d1e9737f7aee3e852229d464e0a77e29ba9508cc0acf456a5a8.webp",
     "width": 1672,
