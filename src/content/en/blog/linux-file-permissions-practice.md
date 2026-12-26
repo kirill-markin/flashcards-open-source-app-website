@@ -43,6 +43,8 @@ Calculate these separately, starting from `640` each time:
 
 The first two commands illustrate the difference between adding and replacing. They aren't proposed settings for these text files.
 
+Could `notes.txt` have started at `640` even if the program that created it asked for `666`? The [Linux umask flashcards](/catalog/packages/linux-umask-flashcards/) let you work backwards from a new file's permissions to see which masks fit.
+
 ## Check the user, the path, and the operation
 
 Choose a class separately for every object along the path:
