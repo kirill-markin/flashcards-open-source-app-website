@@ -119,7 +119,7 @@ To check question 4, change the [directory request](https://docs.python.org/3.12
 
 ## What to practice tomorrow
 
-Write down just `666 → 640` and `770 → 750`. See if you can name the one permission neither request tested before you do any arithmetic.
+Write down just `666 → 640` and `770 → 750`. See if you can name the one permission neither request tested before you do any arithmetic. Then try the [Linux umask flashcards](/catalog/packages/linux-umask-flashcards/). Some cards ask you to choose which mode to request next to tell two masks apart.
 
 If converting `-wx` to `3` slowed you down, the [32 Linux file permissions flashcards in English](/catalog/packages/linux-file-permissions-flashcards/) cover `rwx`, octal modes, directory access and `chmod`. Try to recall each answer before flipping the card. Spacing those attempts over several days helps you remember the conversions long after you’ve finished the worksheet.
 
