@@ -15,6 +15,10 @@ keywords:
   - "RemNote 무료 요금제"
   - "Mochi 무료 요금제"
   - "오픈 소스 Quizlet 대안"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1ko~1blog~1free-quizlet-alternative.md"
 ---
 
 Quizlet 무료 계정으로도 플래시카드, 연습 문제, 다이어그램, 활동을 이용할 수 있습니다. 불편함은 그다음에 나타납니다. 구독하지 않으면 세트마다 Learn 학습 횟수가 제한되고, Test 연습 시험은 세트당 한 번만 무료입니다. 오프라인 학습도 유료 기능에 포함됩니다.

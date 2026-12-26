@@ -15,6 +15,10 @@ keywords:
   - "RemNote ਮੁਫ਼ਤ ਪਲਾਨ"
   - "Mochi ਮੁਫ਼ਤ ਪਲਾਨ"
   - "Quizlet ਦਾ ਓਪਨ ਸੋਰਸ ਵਿਕਲਪ"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1pa~1blog~1free-quizlet-alternative.md"
 ---
 
 Quizlet ਦੇ ਮੁਫ਼ਤ ਖਾਤੇ ਨਾਲ ਤੁਸੀਂ ਅਜੇ ਵੀ ਫਲੈਸ਼ਕਾਰਡਾਂ ਤੋਂ ਪੜ੍ਹ ਸਕਦੇ ਹੋ, ਅਭਿਆਸ ਦੇ ਸਵਾਲ, ਡਾਇਗ੍ਰਾਮ ਅਤੇ ਗਤੀਵਿਧੀਆਂ ਵਰਤ ਸਕਦੇ ਹੋ। ਮੁਸ਼ਕਲ ਬਾਅਦ ਵਿੱਚ ਆਉਂਦੀ ਹੈ: ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਾ ਲੈਣ ਵਾਲਿਆਂ ਨੂੰ ਹਰ ਸੈੱਟ ਲਈ Learn ਦੇ ਸੀਮਤ ਰਾਊਂਡ ਅਤੇ Test ਵਿੱਚ ਸਿਰਫ਼ ਇੱਕ ਮੁਫ਼ਤ ਅਭਿਆਸ ਟੈਸਟ ਮਿਲਦਾ ਹੈ। ਆਫ਼ਲਾਈਨ ਪੜ੍ਹਾਈ Quizlet ਦੀਆਂ ਪੈਸੇ ਵਾਲੀਆਂ ਸਹੂਲਤਾਂ ਵਿੱਚ ਹੈ।

@@ -14,6 +14,10 @@ keywords:
   - "subpruebas técnicas del ASVAB"
   - "flashcards de Arithmetic Reasoning"
   - "flashcards de Mathematics Knowledge"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1es~1blog~1asvab-flashcards.md"
 ---
 
 El ASVAB consta de 10 pruebas, pero solo cuatro se combinan para calcular el AFQT, que determina si una persona cumple los requisitos para alistarse: Word Knowledge, Paragraph Comprehension, Arithmetic Reasoning y Mathematics Knowledge. Las puntuaciones de todas las pruebas del ASVAB también se usan en la clasificación de los aspirantes para puestos militares. Un único mazo enorme llamado «ASVAB» oculta esa diferencia.

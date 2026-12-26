@@ -13,6 +13,10 @@ keywords:
   - "Quizlet 代替"
   - "Anki 代替"
   - "セルフホスト フラッシュカード"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1ja~1blog~1anki-vs-quizlet-vs-open-source-flashcards-app.md"
 ---
 
 **AnkiとQuizletのどちらを選ぶべきか**という問いに、もはや「本気で勉強するならAnki、それ以外ならQuizlet」と答えることはできません。2026年現在、AnkiにはFSRSと成熟したローカルコレクション管理、Quizletには洗練されたクラス機能とAI学習ツールがあります。Nibomoは、FSRSとAIを標準搭載し、スタック全体をセルフホストできます。ただし、製品も周辺エコシステムもまだ発展途上です。どれが**おすすめのフラッシュカードアプリ**かは、こうした違いのどれを重視するかで決まります。

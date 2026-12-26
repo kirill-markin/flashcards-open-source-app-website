@@ -15,6 +15,10 @@ keywords:
   - "RemNote मोफत प्लॅन"
   - "Mochi मोफत प्लॅन"
   - "Quizlet चा ओपन-सोर्स पर्याय"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1mr~1blog~1free-quizlet-alternative.md"
 ---
 
 Quizlet च्या मोफत खात्यात अजूनही फ्लॅशकार्ड्स, सराव प्रश्न, आकृत्या आणि उपक्रम वापरून अभ्यास करता येतो. अडचण नंतर लक्षात येते: सदस्यत्व नसलेल्यांना प्रत्येक संचासाठी Learn च्या मोजक्याच फेऱ्या आणि Test मोडमध्ये एकच मोफत सराव चाचणी मिळते. ऑफलाइन अभ्यास मात्र Quizlet च्या सशुल्क सुविधांमध्ये येतो.

@@ -15,6 +15,10 @@ keywords:
   - "RemNote besplatni plan"
   - "Mochi besplatni plan"
   - "alternativa Quizletu otvorenog koda"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1hr~1blog~1free-quizlet-alternative.md"
 ---
 
 Besplatni račun na Quizletu i dalje omogućuje učenje uz kartice, odgovaranje na pitanja za vježbu, rad s dijagramima i druge aktivnosti. Na ograničenja nailazite kasnije: korisnici bez pretplate dobivaju samo ograničen broj krugova u načinu Learn za svaki skup, jedan besplatan probni test po skupu, a učenje bez interneta spada u plaćene značajke Quizleta.

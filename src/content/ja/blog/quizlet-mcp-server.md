@@ -12,6 +12,10 @@ keywords:
   - "Quizlet Codex"
   - "Quizlet ChatGPT アプリ"
   - "Quizlet API 代替"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1ja~1blog~1quizlet-mcp-server.md"
 ---
 
 2026年9月12日現在、Quizletの公開ドキュメントには、MCPサーバーも、セルフサービスで使える開発者向け公開APIも記載されていません。Claude、Codex、その他のMCPクライアントに貼り付ける「Quizlet MCP」のURLを探しても、Quizletが公式に案内する設定方法は今のところありません。

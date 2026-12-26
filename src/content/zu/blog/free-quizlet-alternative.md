@@ -15,6 +15,10 @@ keywords:
   - "uhlelo lwamahhala lwe-RemNote"
   - "uhlelo lwamahhala lwe-Mochi"
   - "enye indlela ye-Quizlet enekhodi evulekile"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1zu~1blog~1free-quizlet-alternative.md"
 ---
 
 I-akhawunti yamahhala ye-Quizlet isakuvumela ukusebenzisa amakhadi okufunda, imibuzo yokuzilolonga, imidwebo nemisebenzi. Inkinga ivela kamuva: abangabhalisile ohlelweni olukhokhelwayo bathola imizuliswano embalwa kuphela ye-Learn ngesethi ngayinye, isivivinyo esisodwa samahhala se-Test ngesethi, kanti ukufunda ngaphandle kwe-inthanethi kuyingxenye yezici ezikhokhelwayo ze-Quizlet.

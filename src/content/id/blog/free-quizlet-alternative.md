@@ -15,6 +15,10 @@ keywords:
   - "paket gratis RemNote"
   - "paket gratis Mochi"
   - "alternatif Quizlet sumber terbuka"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1id~1blog~1free-quizlet-alternative.md"
 ---
 
 Dengan akun Quizlet gratis, Anda masih bisa belajar menggunakan kartu, soal latihan, diagram, dan berbagai aktivitas. Kendalanya baru terasa kemudian: pengguna tanpa langganan hanya mendapat sejumlah putaran Learn untuk setiap set, satu latihan Test gratis per set, dan harus berlangganan untuk belajar offline.

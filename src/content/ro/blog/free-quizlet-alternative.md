@@ -15,6 +15,10 @@ keywords:
   - "plan gratuit RemNote"
   - "plan gratuit Mochi"
   - "alternativă open source la Quizlet"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1ro~1blog~1free-quizlet-alternative.md"
 ---
 
 Un cont gratuit Quizlet îți permite în continuare să înveți cu fișe, întrebări de antrenament, diagrame și activități. Partea neplăcută apare mai târziu: fără abonament, ai doar un număr limitat de runde Learn pentru fiecare set și un singur test de antrenament gratuit în modul Test pentru fiecare set, iar învățarea offline se află printre funcțiile plătite ale Quizlet.

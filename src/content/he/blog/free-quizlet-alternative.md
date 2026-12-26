@@ -15,6 +15,10 @@ keywords:
   - "המסלול החינמי של RemNote"
   - "המסלול החינמי של Mochi"
   - "חלופה ל-Quizlet בקוד פתוח"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1he~1blog~1free-quizlet-alternative.md"
 ---
 
 חשבון חינמי ב-Quizlet עדיין מאפשר ללמוד בכרטיסיות, לתרגל שאלות ולהשתמש בתרשימים ובפעילויות. הקושי מתגלה בהמשך: בלי מנוי מקבלים רק מספר מוגבל של סבבים במצב Learn לכל ערכה, מבחן תרגול אחד בחינם במצב Test לכל ערכה, ולימוד ללא חיבור לאינטרנט כלול בתכונות בתשלום של Quizlet.

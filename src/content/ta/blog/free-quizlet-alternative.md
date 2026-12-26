@@ -15,6 +15,10 @@ keywords:
   - "RemNote இலவச திட்டம்"
   - "Mochi இலவச திட்டம்"
   - "திறந்த மூல Quizlet மாற்று"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1ta~1blog~1free-quizlet-alternative.md"
 ---
 
 இலவச Quizlet கணக்கில் இப்போதும் ஃபிளாஷ்கார்டுகள் மூலம் படிக்கலாம்; பயிற்சிக் கேள்விகள், வரைபடங்கள், செயல்பாடுகளையும் பயன்படுத்தலாம். சிக்கல் பிறகுதான் தெரிகிறது: சந்தா இல்லாதவர்களுக்கு ஒவ்வொரு தொகுப்பிலும் சில Learn சுற்றுகள் மட்டுமே கிடைக்கும். ஒவ்வொரு தொகுப்புக்கும் ஒரு இலவச Test பயிற்சித் தேர்வு மட்டுமே உண்டு. ஆஃப்லைனில் படிப்பதும் Quizlet-இன் கட்டண அம்சங்களில் ஒன்று.

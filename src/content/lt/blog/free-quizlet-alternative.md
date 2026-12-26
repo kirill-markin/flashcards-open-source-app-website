@@ -15,6 +15,10 @@ keywords:
   - "RemNote nemokamas planas"
   - "Mochi nemokamas planas"
   - "atvirojo kodo Quizlet alternatyva"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1lt~1blog~1free-quizlet-alternative.md"
 ---
 
 Nemokama „Quizlet“ paskyra vis dar leidžia mokytis su kortelėmis, atsakinėti į mokomuosius klausimus, naudotis diagramomis ir atlikti užduotis. Nepatogumai prasideda vėliau: neprenumeruojantys naudotojai kiekvienam rinkiniui gauna tik ribotą „Learn“ etapų skaičių ir vieną nemokamą bandomąjį testą „Test“ režimu, o mokymasis be interneto priskiriamas mokamoms „Quizlet“ funkcijoms.

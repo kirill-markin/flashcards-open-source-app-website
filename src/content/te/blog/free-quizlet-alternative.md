@@ -15,6 +15,10 @@ keywords:
   - "RemNote ఉచిత ప్లాన్"
   - "Mochi ఉచిత ప్లాన్"
   - "ఓపెన్ సోర్స్ Quizlet ప్రత్యామ్నాయం"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1te~1blog~1free-quizlet-alternative.md"
 ---
 
 ఉచిత Quizlet ఖాతాతో ఇప్పటికీ ఫ్లాష్‌కార్డులు చదవచ్చు, ప్రశ్నలకు సమాధానాలు సాధన చేయవచ్చు, రేఖాచిత్రాలు, కార్యకలాపాలను ఉపయోగించవచ్చు. ఇబ్బంది తర్వాత కనిపిస్తుంది: సబ్‌స్క్రిప్షన్ లేనివారికి ఒక్కో సెట్‌లో పరిమిత సంఖ్యలో Learn రౌండ్‌లు, Test మోడ్‌లో ఒక్క ఉచిత సాధన పరీక్ష మాత్రమే లభిస్తాయి. ఆఫ్‌లైన్‌లో చదివే సదుపాయం Quizlet చెల్లింపు ఫీచర్లలో ఉంది.
