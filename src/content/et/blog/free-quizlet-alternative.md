@@ -15,6 +15,10 @@ keywords:
   - "RemNote’i tasuta pakett"
   - "Mochi tasuta pakett"
   - "avatud lähtekoodiga Quizleti alternatiiv"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1et~1blog~1free-quizlet-alternative.md"
 ---
 
 Tasuta Quizleti kontoga saab endiselt õppida õpikaartide, harjutusküsimuste, diagrammide ja tegevuste abil. Ebamugav osa ilmneb hiljem: tellimuseta kasutajad saavad iga komplektiga teha vaid piiratud arvu Learn-voorusid ja ühe tasuta harjutustesti ning võrguühenduseta õppimine kuulub Quizleti tasuliste võimaluste hulka.

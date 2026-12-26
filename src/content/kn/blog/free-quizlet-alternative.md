@@ -15,6 +15,10 @@ keywords:
   - "RemNote ಉಚಿತ ಯೋಜನೆ"
   - "Mochi ಉಚಿತ ಯೋಜನೆ"
   - "ಓಪನ್ ಸೋರ್ಸ್ Quizlet ಪರ್ಯಾಯ"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1kn~1blog~1free-quizlet-alternative.md"
 ---
 
 ಉಚಿತ Quizlet ಖಾತೆಯಲ್ಲೂ ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳನ್ನು ಓದಬಹುದು, ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಬಹುದು, ರೇಖಾಚಿತ್ರಗಳ ಮೂಲಕ ಕಲಿಯಬಹುದು ಮತ್ತು ಚಟುವಟಿಕೆಗಳಲ್ಲಿ ಭಾಗವಹಿಸಬಹುದು. ತೊಂದರೆ ಕಾಣಿಸುವುದು ಆಮೇಲೆ: ಚಂದಾದಾರರಲ್ಲದವರಿಗೆ ಪ್ರತಿ ಸೆಟ್‌ನಲ್ಲಿ ಸೀಮಿತ Learn ಸುತ್ತುಗಳು ಮತ್ತು ಒಂದು ಉಚಿತ ಅಭ್ಯಾಸ Test ಮಾತ್ರ ಸಿಗುತ್ತವೆ. ಆಫ್‌ಲೈನ್ ಅಧ್ಯಯನವು Quizletನ ಪಾವತಿಸಬೇಕಾದ ಸೌಲಭ್ಯಗಳಲ್ಲಿ ಸೇರಿದೆ.

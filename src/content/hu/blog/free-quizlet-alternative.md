@@ -15,6 +15,10 @@ keywords:
   - "RemNote ingyenes csomag"
   - "Mochi ingyenes csomag"
   - "nyílt forráskódú Quizlet-alternatíva"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1hu~1blog~1free-quizlet-alternative.md"
 ---
 
 Az ingyenes Quizlet-fiókkal továbbra is használhatsz tanulókártyákat, gyakorlókérdéseket, ábrákat és feladatokat. A kellemetlen rész később derül ki: előfizetés nélkül készletenként csak korlátozott számú Learn-kör és a Test módban egy ingyenes próbateszt jár, az offline tanulás pedig a fizetős funkciók közé tartozik.

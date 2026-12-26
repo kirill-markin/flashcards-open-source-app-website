@@ -15,6 +15,10 @@ keywords:
   - "RemNote مفت پلان"
   - "Mochi مفت پلان"
   - "Quizlet کا اوپن سورس متبادل"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1ur~1blog~1free-quizlet-alternative.md"
 ---
 
 Quizlet کے مفت اکاؤنٹ سے اب بھی فلیش کارڈز، مشقی سوالات، خاکوں اور سرگرمیوں کے ذریعے پڑھا جا سکتا ہے۔ مشکل کچھ دیر بعد سامنے آتی ہے: سبسکرپشن نہ لینے والوں کو ہر سیٹ کے لیے Learn کے محدود راؤنڈز اور صرف ایک مفت مشقی Test ملتا ہے، جبکہ آف لائن مطالعہ Quizlet کی بامعاوضہ سہولتوں میں شامل ہے۔

@@ -15,6 +15,10 @@ keywords:
   - "RemNote ókeypis áskrift"
   - "Mochi ókeypis áskrift"
   - "opinn hugbúnaður í stað Quizlet"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1is~1blog~1free-quizlet-alternative.md"
 ---
 
 Ókeypis Quizlet-reikningur leyfir þér enn að læra með námskortum, æfingaspurningum, skýringarmyndum og verkefnum. Takmarkanirnar koma síðar í ljós: án áskriftar færðu aðeins takmarkaðan fjölda Learn-umferða fyrir hvert safn, eitt ókeypis æfingapróf í Test fyrir hvert safn og nám án nettengingar er meðal greiddra eiginleika Quizlet.

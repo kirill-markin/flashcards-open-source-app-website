@@ -15,6 +15,10 @@ keywords:
   - "RemNote bezplatný tarif"
   - "Mochi bezplatný tarif"
   - "open source alternativa Quizletu"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1cs~1blog~1free-quizlet-alternative.md"
 ---
 
 Bezplatný účet na Quizletu stále umožňuje učit se s kartičkami, procvičovacími otázkami, diagramy a aktivitami. Omezení se projeví až později: bez předplatného máte u každé sady jen omezený počet kol v režimu Learn, jeden cvičný test zdarma v režimu Test a studium offline patří mezi placené funkce.

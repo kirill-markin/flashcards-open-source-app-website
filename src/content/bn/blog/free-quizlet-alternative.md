@@ -15,6 +15,10 @@ keywords:
   - "RemNote ফ্রি প্ল্যান"
   - "Mochi ফ্রি প্ল্যান"
   - "Quizlet-এর ওপেন সোর্স বিকল্প"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1bn~1blog~1free-quizlet-alternative.md"
 ---
 
 Quizlet-এর ফ্রি অ্যাকাউন্টে এখনও ফ্ল্যাশকার্ড দিয়ে পড়া, প্রশ্নের অনুশীলন করা এবং ডায়াগ্রাম ও নানা কার্যক্রম ব্যবহার করা যায়। অসুবিধাটা সামনে আসে পরে: সাবস্ক্রিপশন না থাকলে প্রতিটি সেটে Learn-এর সীমিত সংখ্যক রাউন্ড এবং একটি ফ্রি অনুশীলনী Test পাওয়া যায়। আর অফলাইনে পড়ার সুবিধা Quizlet-এর পেইড ফিচারের মধ্যে পড়ে।

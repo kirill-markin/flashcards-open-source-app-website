@@ -15,6 +15,10 @@ keywords:
   - "RemNote gratisplan"
   - "Mochi gratisplan"
   - "open source alternativ til Quizlet"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1da~1blog~1free-quizlet-alternative.md"
 ---
 
 Med en gratis Quizlet-konto kan du stadig øve med læringskort, øvelsesspørgsmål, diagrammer og aktiviteter. Begrænsningerne viser sig senere: Uden abonnement får du kun et begrænset antal Learn-runder pr. sæt og én gratis øvelsestest pr. sæt, og offlineøvelser hører til Quizlets betalingsfunktioner.

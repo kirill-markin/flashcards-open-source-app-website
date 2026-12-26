@@ -15,6 +15,10 @@ keywords:
   - "piano gratuito RemNote"
   - "piano gratuito Mochi"
   - "alternativa open source a Quizlet"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1it~1blog~1free-quizlet-alternative.md"
 ---
 
 Un account gratuito di Quizlet permette ancora di studiare con flashcard, domande di esercitazione, diagrammi e attività. La parte scomoda arriva dopo: chi non ha un abbonamento dispone solo di un numero limitato di sessioni Learn per ogni set e di un solo test di esercitazione gratuito per set. Lo studio offline rientra invece tra le funzioni a pagamento.

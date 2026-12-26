@@ -15,6 +15,10 @@ keywords:
   - "безплатен план RemNote"
   - "безплатен план Mochi"
   - "алтернатива на Quizlet с отворен код"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1bg~1blog~1free-quizlet-alternative.md"
 ---
 
 Безплатният акаунт в Quizlet все още ви дава достъп до учебни карти, въпроси за упражнение, схеми и занимания. Неудобството се появява по-късно: без абонамент получавате само ограничен брой сесии в режим Learn за всеки комплект и един безплатен пробен тест в режим Test за комплект, а ученето офлайн е сред платените функции на Quizlet.

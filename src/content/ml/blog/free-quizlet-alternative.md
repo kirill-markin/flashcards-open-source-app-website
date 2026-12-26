@@ -15,6 +15,10 @@ keywords:
   - "RemNote സൗജന്യ പ്ലാൻ"
   - "Mochi സൗജന്യ പ്ലാൻ"
   - "ഓപ്പൺ സോഴ്‌സ് Quizlet ബദൽ"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1ml~1blog~1free-quizlet-alternative.md"
 ---
 
 സൗജന്യ Quizlet അക്കൗണ്ടിൽ ഇപ്പോഴും ഫ്ലാഷ്കാർഡുകൾ, പരിശീലന ചോദ്യങ്ങൾ, രേഖാചിത്രങ്ങൾ, പ്രവർത്തനങ്ങൾ എന്നിവ ഉപയോഗിച്ച് പഠിക്കാം. ബുദ്ധിമുട്ട് പിന്നീട് വരുന്നു: സബ്‌സ്‌ക്രിപ്ഷൻ ഇല്ലാത്തവർക്ക് ഓരോ സെറ്റിലും Learn റൗണ്ടുകൾ പരിമിതമാണ്, ഓരോ സെറ്റിനും ഒരു സൗജന്യ പരിശീലന Test മാത്രമേ ലഭിക്കൂ, ഓഫ്‌ലൈൻ പഠനം Quizlet-ന്റെ പണമടച്ചുള്ള സൗകര്യങ്ങളിലൊന്നാണ്.

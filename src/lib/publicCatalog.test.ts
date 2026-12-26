@@ -837,7 +837,7 @@ test("blog deck association leaves unmapped languages and articles unchanged and
   );
   for (const pagePath of [
     "blog/how-to-make-better-flashcards",
-    "es/blog/asvab-flashcards",
+    "es/blog/how-to-use-claude-for-studying",
   ]) {
     const document = renderMarkdownDocument(pagePath, {
       globalActivitySnapshot: emptyActivitySnapshot,

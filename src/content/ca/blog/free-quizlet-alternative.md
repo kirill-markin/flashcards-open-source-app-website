@@ -15,6 +15,10 @@ keywords:
   - "pla gratuït de RemNote"
   - "pla gratuït de Mochi"
   - "alternativa de codi obert a Quizlet"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1ca~1blog~1free-quizlet-alternative.md"
 ---
 
 Un compte gratuït de Quizlet encara et permet estudiar amb targetes, preguntes de pràctica, diagrames i activitats. Els inconvenients apareixen després: sense subscripció, només tens un nombre limitat de rondes de Learn per conjunt, una prova gratuïta de Test per conjunt, i l'estudi sense connexió és una de les funcions de pagament de Quizlet.

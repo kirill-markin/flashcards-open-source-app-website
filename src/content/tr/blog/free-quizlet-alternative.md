@@ -15,6 +15,10 @@ keywords:
   - "RemNote ücretsiz plan"
   - "Mochi ücretsiz plan"
   - "açık kaynaklı Quizlet alternatifi"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1tr~1blog~1free-quizlet-alternative.md"
 ---
 
 Ücretsiz bir Quizlet hesabıyla hâlâ bilgi kartlarıyla çalışabilir, alıştırma sorularını çözebilir, diyagramları ve etkinlikleri kullanabilirsiniz. Sorun biraz sonra ortaya çıkıyor: Abone olmayanlar her sette Learn modunu yalnızca sınırlı sayıda tur kullanabiliyor ve Test modunda bir ücretsiz deneme sınavı çözebiliyor. Çevrimdışı çalışma da Quizlet'in ücretli özellikleri arasında.

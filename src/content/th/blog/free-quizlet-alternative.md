@@ -15,6 +15,10 @@ keywords:
   - "แผนฟรี RemNote"
   - "แผนฟรี Mochi"
   - "แอปโอเพนซอร์สแทน Quizlet"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1th~1blog~1free-quizlet-alternative.md"
 ---
 
 บัญชี Quizlet แบบฟรียังใช้ทบทวนแฟลชการ์ด (บัตรคำถาม–คำตอบ) ฝึกทำโจทย์ เรียนจากแผนภาพ และทำกิจกรรมได้ แต่ข้อจำกัดจะเริ่มปรากฏทีหลัง: ผู้ที่ไม่ได้สมัครแผนเสียเงินใช้โหมด Learn ได้เพียงจำนวนรอบที่จำกัดต่อชุด ทำแบบทดสอบฝึกหัดในโหมด Test ได้ฟรีหนึ่งครั้งต่อชุด และต้องจ่ายเงินหากต้องการเรียนแบบออฟไลน์

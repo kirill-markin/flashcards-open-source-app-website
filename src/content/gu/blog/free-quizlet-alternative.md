@@ -15,6 +15,10 @@ keywords:
   - "RemNote મફત પ્લાન"
   - "Mochi મફત પ્લાન"
   - "Quizletનો ઓપન સોર્સ વિકલ્પ"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1gu~1blog~1free-quizlet-alternative.md"
 ---
 
 Quizletના મફત એકાઉન્ટમાં હજી પણ ફ્લૅશકાર્ડ, પ્રેક્ટિસ પ્રશ્નો, આકૃતિઓ અને પ્રવૃત્તિઓથી અભ્યાસ કરી શકાય છે. મુશ્કેલી પછી સામે આવે છે: સબ્સ્ક્રિપ્શન ન લેનારને દરેક સેટ માટે Learnના મર્યાદિત રાઉન્ડ અને એક મફત પ્રેક્ટિસ Test મળે છે. ઑફલાઇન અભ્યાસ Quizletની પેઇડ સુવિધાઓમાં આવે છે.

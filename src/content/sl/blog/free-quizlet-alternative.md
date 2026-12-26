@@ -15,6 +15,10 @@ keywords:
   - "brezplačni paket RemNote"
   - "brezplačni paket Mochi"
   - "odprtokodna alternativa Quizletu"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1sl~1blog~1free-quizlet-alternative.md"
 ---
 
 Z brezplačnim računom Quizlet se še vedno lahko učite z učnimi karticami, rešujete vprašanja za vajo ter uporabljate diagrame in dejavnosti. Omejitve postanejo neprijetne pozneje: uporabniki brez naročnine imajo za vsak komplet na voljo le omejeno število krogov v načinu Learn in en brezplačen preizkus znanja v načinu Test, učenje brez povezave pa spada med plačljive funkcije.

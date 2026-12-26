@@ -15,6 +15,10 @@ keywords:
   - "RemNote bezmaksas plāns"
   - "Mochi bezmaksas plāns"
   - "atvērtā pirmkoda Quizlet alternatīva"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1lv~1blog~1free-quizlet-alternative.md"
 ---
 
 Bezmaksas Quizlet kontā joprojām vari mācīties ar kartītēm, pildīt vingrinājumus, izmantot diagrammas un citas aktivitātes. Neērtības sākas vēlāk: bez abonementa katram komplektam ir pieejams tikai ierobežots Learn kārtu skaits un viens bezmaksas izmēģinājuma tests režīmā Test, savukārt mācīšanās bezsaistē ir viena no Quizlet maksas funkcijām.

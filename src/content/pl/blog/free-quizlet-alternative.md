@@ -15,6 +15,10 @@ keywords:
   - "RemNote darmowy plan"
   - "Mochi darmowy plan"
   - "alternatywa dla Quizlet z otwartym kodem źródłowym"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1pl~1blog~1free-quizlet-alternative.md"
 ---
 
 Darmowe konto Quizlet nadal pozwala uczyć się z fiszek, pytań ćwiczeniowych, diagramów i zadań. Ograniczenia dają o sobie znać później: bez subskrypcji liczba rund w trybie Learn jest ograniczona dla każdego zestawu, tryb Test pozwala wykonać jeden darmowy test próbny na zestaw, a nauka offline należy do funkcji płatnych.

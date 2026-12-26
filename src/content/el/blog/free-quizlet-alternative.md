@@ -15,6 +15,10 @@ keywords:
   - "δωρεάν πλάνο RemNote"
   - "δωρεάν πλάνο Mochi"
   - "εναλλακτική του Quizlet ανοιχτού κώδικα"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1el~1blog~1free-quizlet-alternative.md"
 ---
 
 Ένας δωρεάν λογαριασμός Quizlet εξακολουθεί να σου επιτρέπει να μελετάς με κάρτες, ερωτήσεις εξάσκησης, διαγράμματα και δραστηριότητες. Οι περιορισμοί φαίνονται αργότερα: χωρίς συνδρομή έχεις μόνο περιορισμένους γύρους Learn για κάθε σετ, ένα δωρεάν τεστ εξάσκησης στη λειτουργία Test ανά σετ, ενώ η μελέτη εκτός σύνδεσης ανήκει στις λειτουργίες επί πληρωμή του Quizlet.

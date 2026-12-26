@@ -15,6 +15,10 @@ keywords:
   - "طرح رایگان RemNote"
   - "طرح رایگان Mochi"
   - "جایگزین متن‌باز Quizlet"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1fa~1blog~1free-quizlet-alternative.md"
 ---
 
 با حساب رایگان Quizlet هنوز می‌توانید با فلش‌کارت‌ها مطالعه کنید و از سؤال‌های تمرینی، نمودارها و فعالیت‌ها استفاده کنید. محدودیت‌ها کمی بعد خودشان را نشان می‌دهند: کاربران بدون اشتراک برای هر مجموعه فقط تعداد محدودی دور تمرین در حالت Learn و یک آزمون تمرینی رایگان در حالت Test دارند. مطالعهٔ آفلاین هم جزو امکانات پولی Quizlet است.

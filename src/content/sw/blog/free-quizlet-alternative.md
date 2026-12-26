@@ -15,6 +15,10 @@ keywords:
   - "mpango wa bure wa RemNote"
   - "mpango wa bure wa Mochi"
   - "mbadala ya Quizlet yenye msimbo huria"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1sw~1blog~1free-quizlet-alternative.md"
 ---
 
 Akaunti ya bure ya Quizlet bado inakuwezesha kutumia kadi za kujifunzia, maswali ya mazoezi, michoro na shughuli za kujifunza. Kikwazo hujitokeza baadaye: wasio na usajili wa kulipia hupata mizunguko michache tu ya Learn kwa kila seti, jaribio moja la bure la Test kwa kila seti, na kujifunza bila intaneti ni miongoni mwa vipengele vya kulipia vya Quizlet.

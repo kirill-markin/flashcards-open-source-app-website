@@ -15,6 +15,10 @@ keywords:
   - "RemNote bezplatný plán"
   - "Mochi bezplatný plán"
   - "alternatíva ku Quizletu s otvoreným zdrojovým kódom"
+status: retired
+retiredAt: "2026-12-26"
+retirementReason: "Below both retirement attention thresholds after 90 days; no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-26.json#/records/src~1content~1sk~1blog~1free-quizlet-alternative.md"
 ---
 
 Bezplatný účet v Quizlete stále umožňuje učiť sa s kartičkami, precvičovať otázky, používať diagramy a aktivity. Nepríjemná časť príde neskôr: bez predplatného máte pri každej sade len obmedzený počet kôl v režime Learn, jeden cvičný test v režime Test zadarmo a učenie offline patrí medzi platené funkcie Quizletu.
