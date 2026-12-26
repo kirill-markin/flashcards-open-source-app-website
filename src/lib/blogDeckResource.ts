@@ -313,6 +313,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "first-20-element-symbols-quiz": { "zh-hant": "periodic-table-elements-zh-hant" },
   "ions-with-18-electrons": { "zh-hant": "periodic-table-elements-zh-hant" },
   "elements-per-period": { "zh-hant": "periodic-table-elements-zh-hant" },
+  "atomic-number-gaps-in-a-group": { "zh-hant": "periodic-table-elements-zh-hant" },
   "blank-periodic-table-practice": {
     fa: "periodic-table-groups-periods-flashcards-persian",
     "zh-hant": "periodic-table-elements-zh-hant",
