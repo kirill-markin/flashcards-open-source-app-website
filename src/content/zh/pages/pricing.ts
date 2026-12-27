@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "免费开始，升级 Premium 获得更多 AI。",
   description:
-    "Premium 月度订阅包含外观设置和每月最多 1,000 条 AI 消息。如可单独购买外观，一次付费即可永久使用，AI 额度不变。应用内访客每月可发送 3 条 AI 消息，登录后共 7 条，按 UTC 自然月计算。",
+    "订阅 Premium 即可自定义外观，发送更多 AI 消息。如可单独购买外观，一次付费即可永久使用，AI 额度不变。应用内访客每月可发送 3 条 AI 消息，登录后共 7 条，按 UTC 自然月计算。",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "免费开始，升级 Premium 获得更多 AI。",
       intro:
-        "无需信用卡即可免费复习和同步。你可以按月订阅 Premium，也可以在提供单独购买选项时只购买外观设置。自行托管时，AWS 和 AI 服务费用由你承担。",
+        "无需信用卡即可免费复习和同步。你可以订阅 Premium，也可以在提供单独购买选项时只购买外观设置。自行托管时，AWS 和 AI 服务费用由你承担。",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "按月订阅",
+          price: "订阅",
           highlighted: false,
           bullets: [
-            "符合条件的新订阅用户可免费试用 Premium 7 天，需提供付款方式",
-            "每月最多 1,000 条 AI 聊天消息",
+            "符合条件的新订阅用户可免费试用此方案 7 天，需提供付款方式",
+            "可发送更多 AI 聊天消息",
             "主题、颜色、动画和提示",
             "包含免费版的全部功能",
             "你的账户在 Web、iOS 和 Android 上共用一份订阅",

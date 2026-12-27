@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Ücretsiz başlayın. Daha fazla yapay zekâ için Premium.",
   description:
-    "Aylık Premium aboneliğine görünüm ayarları ve 1.000’e kadar yapay zekâ mesajı dahildir. Ayrı satılıyorsa tek ödemeyle görünüm kalıcı olur, mesaj sınırı değişmez. Uygulamada misafire ayda 3, oturum açınca toplam 7 mesaj verilir (UTC).",
+    "Premium ile görünüm ayarlarını değiştirebilir ve yapay zekâya daha fazla mesaj gönderebilirsiniz. Ayrı satılıyorsa tek ödemeyle görünüm kalıcı olur, mesaj sınırı değişmez. Uygulamada misafire ayda 3, oturum açınca toplam 7 mesaj verilir (UTC).",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Ücretsiz başlayın. Daha fazla yapay zekâ için Premium.",
       intro:
-        "Kredi kartı olmadan ücretsiz tekrar yapın ve kartlarınızı eşitleyin. Aylık Premium aboneliğini veya varsa yalnızca görünüm ayarlarını satın almayı seçin. Kendiniz barındırırsanız AWS ve yapay zekâ ücretlerini siz ödersiniz.",
+        "Kredi kartı olmadan ücretsiz tekrar yapın ve kartlarınızı eşitleyin. Premium’a abone olun veya ayrı satılıyorsa yalnızca görünüm ayarlarını satın alın. Kendiniz barındırırsanız AWS ve yapay zekâ ücretlerini siz ödersiniz.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Aylık abonelik",
+          price: "Abonelik",
           highlighted: false,
           bullets: [
-            "Koşulları karşılayan yeni aboneler Premium’u 7 gün ücretsiz deneyebilir. Ödeme yöntemi gereklidir",
-            "Ayda 1.000’e kadar yapay zekâ sohbet mesajı",
+            "Koşulları karşılayan yeni aboneler bu planı 7 gün ücretsiz deneyebilir. Ödeme yöntemi gereklidir",
+            "Yapay zekâ sohbetinde daha fazla mesaj",
             "Temalar, renkler, animasyonlar ve ipuçları",
             "Ücretsiz plandaki her şey",
             "Web, iOS ve Android'de hesabınız için tek abonelik",

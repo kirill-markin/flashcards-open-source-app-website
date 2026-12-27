@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "免費開始，Premium 提供更多 AI 聊天額度",
   description:
-    "按月訂閱 Premium 可使用外觀設定，每月最多可傳送 1,000 則 AI 訊息。若可單獨購買外觀，一次付費即可永久使用，AI 額度不變。App 訪客每月可傳送 3 則 AI 訊息，登入後共 7 則，以 UTC 曆月計算。",
+    "訂閱 Premium 即可自訂外觀，傳送更多 AI 訊息。若可單獨購買外觀，一次付費即可永久使用，AI 額度不變。App 訪客每月可傳送 3 則 AI 訊息，登入後共 7 則，以 UTC 曆月計算。",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "免費開始，Premium 提供更多 AI 聊天額度",
       intro:
-        "不需信用卡即可免費複習與同步。你可以按月訂閱 Premium，也可以在提供單獨購買選項時只買外觀設定。自行架設時，AWS 與 AI 服務費用由你負擔。",
+        "不需信用卡即可免費複習與同步。你可以訂閱 Premium，也可以在提供單獨購買選項時只買外觀設定。自行架設時，AWS 與 AI 服務費用由你負擔。",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "按月訂閱",
+          price: "訂閱",
           highlighted: false,
           bullets: [
-            "符合資格的新訂閱者可免費試用 Premium 7 天，須提供付款方式",
-            "每月最多可傳送 1,000 則 AI 聊天訊息",
+            "符合資格的新訂閱者可免費試用此方案 7 天，須提供付款方式",
+            "可傳送更多 AI 聊天訊息",
             "主題、色彩、動畫與提示",
             "包含免費版的所有功能",
             "同一帳號在網頁版、iOS 和 Android 共用一份訂閱",

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Bắt đầu miễn phí. Premium để dùng AI nhiều hơn.",
   description:
-    "Premium theo tháng có tùy chỉnh giao diện và tối đa 1.000 tin nhắn AI. Nếu có thể mua riêng, bạn trả một lần để dùng giao diện vĩnh viễn, không tăng hạn mức. Khách dùng ứng dụng có 3 tin mỗi tháng (UTC), tổng cộng 7 tin sau khi đăng nhập.",
+    "Với Premium, bạn có thể tùy chỉnh giao diện và gửi nhiều tin nhắn AI hơn. Nếu có thể mua riêng, bạn trả một lần để dùng giao diện vĩnh viễn, không tăng hạn mức. Khách dùng ứng dụng có 3 tin mỗi tháng (UTC), tổng cộng 7 tin sau khi đăng nhập.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Bắt đầu miễn phí. Premium để dùng AI nhiều hơn.",
       intro:
-        "Ôn tập và đồng bộ miễn phí mà không cần thẻ tín dụng. Đăng ký Premium theo tháng hoặc chỉ mua giao diện nếu có tùy chọn này. Nếu tự lưu trữ, bạn trả phí AWS và AI.",
+        "Ôn tập và đồng bộ miễn phí mà không cần thẻ tín dụng. Đăng ký Premium hoặc chỉ mua giao diện nếu có tùy chọn này. Nếu tự lưu trữ, bạn trả phí AWS và AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Đăng ký theo tháng",
+          price: "Gói đăng ký",
           highlighted: false,
           bullets: [
-            "Người đăng ký mới đủ điều kiện được dùng thử Premium miễn phí 7 ngày. Cần cung cấp phương thức thanh toán",
-            "Tối đa 1.000 tin nhắn trò chuyện với AI mỗi tháng",
+            "Người đăng ký mới đủ điều kiện được dùng thử gói này miễn phí 7 ngày. Cần cung cấp phương thức thanh toán",
+            "Gửi nhiều tin nhắn hơn khi trò chuyện với AI",
             "Chủ đề, màu sắc, hiệu ứng chuyển động và gợi ý",
             "Mọi thứ trong gói Miễn phí",
             "Một gói đăng ký cho tài khoản của bạn trên web, iOS và Android",

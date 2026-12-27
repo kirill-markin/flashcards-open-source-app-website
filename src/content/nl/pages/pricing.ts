@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratis om te beginnen. Premium voor meer AI.",
   description:
-    "Premium geeft je stijlen en tot 1.000 AI-berichten per maand. Als de stijlen los te koop zijn, houd je ze na één betaling voorgoed. Je huidige AI-limiet gaat niet omhoog. Als gast in de app krijg je 3 berichten per maand (UTC), na inloggen 7 in totaal.",
+    "Premium geeft je stijlen en meer AI-berichten. Als de stijlen los te koop zijn, houd je ze na één betaling voorgoed. Je huidige AI-limiet gaat niet omhoog. Als gast in de app krijg je 3 berichten per maand (UTC), na inloggen 7 in totaal.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratis om te beginnen. Premium voor meer AI.",
       intro:
-        "Herhaal en synchroniseer gratis zonder creditcard. Kies het maandabonnement op Premium of koop alleen de stijlen als die optie beschikbaar is. Host je Nibomo zelf, dan betaal je voor AWS en AI.",
+        "Herhaal en synchroniseer gratis zonder creditcard. Kies een abonnement op Premium of koop alleen de stijlen als die optie beschikbaar is. Host je Nibomo zelf, dan betaal je voor AWS en AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Maandabonnement",
+          price: "Abonnement",
           highlighted: false,
           bullets: [
-            "Nieuwe abonnees die in aanmerking komen, kunnen Premium 7 dagen gratis proberen. Een betaalmethode is vereist",
-            "Tot 1.000 AI-chatberichten per maand",
+            "Nieuwe abonnees die in aanmerking komen, kunnen dit abonnement 7 dagen gratis proberen. Een betaalmethode is vereist",
+            "Meer AI-chatberichten",
             "Thema’s, kleuren, animaties en tips",
             "Alles uit Gratis",
             "Eén abonnement voor je account op web, iOS en Android",

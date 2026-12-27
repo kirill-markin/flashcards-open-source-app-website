@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratuit pour commencer. Premium pour plus d'IA.",
   description:
-    "Premium comprend les styles et jusqu’à 1 000 messages IA par mois. L’achat à vie des styles, s’il est offert, ne change pas la limite. Dans l’application, les invités ont 3 messages par mois (UTC), 7 au total après connexion.",
+    "Premium comprend les styles et davantage de messages IA. L’achat à vie des styles, s’il est offert, ne change pas la limite. Dans l’application, les invités ont 3 messages par mois (UTC), 7 au total après connexion.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratuit pour commencer. Premium pour plus d'IA.",
       intro:
-        "Révisez et synchronisez gratuitement, sans carte de crédit. Choisissez l’abonnement mensuel Premium ou achetez les styles séparément si l’option est offerte. Si vous hébergez Nibomo, vous payez les frais d’AWS et d’IA.",
+        "Révisez et synchronisez gratuitement, sans carte de crédit. Choisissez l’abonnement Premium ou achetez les styles séparément si l’option est offerte. Si vous hébergez Nibomo, vous payez les frais d’AWS et d’IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Abonnement mensuel",
+          price: "Abonnement",
           highlighted: false,
           bullets: [
-            "Les nouveaux abonnés Premium admissibles ont droit à un essai gratuit de 7 jours. Un mode de paiement est requis",
-            "Jusqu’à 1 000 messages de clavardage avec l’IA par mois",
+            "Les nouveaux abonnés admissibles peuvent essayer ce forfait gratuitement pendant 7 jours. Un mode de paiement est requis",
+            "Plus de messages de clavardage avec l’IA",
             "Thèmes, couleurs, animations et conseils",
             "Tout ce que comprend le forfait Gratuit",
             "Un seul abonnement pour votre compte sur le web, iOS et Android",

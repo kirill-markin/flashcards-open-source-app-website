@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Alusta tasuta. Premiumiga rohkem AI-d.",
   description:
-    "Premium sisaldab välimuse seadeid ja kuni 1000 AI-sõnumit kuus. Kui seadeid saab eraldi osta, saad need ühe maksega jäädavalt ning sõnumilimiit ei muutu. Külalisena saad rakenduses saata 3 sõnumit kuus (UTC), pärast sisselogimist kokku 7.",
+    "Premium sisaldab välimuse seadeid ja rohkem AI-sõnumeid. Kui seadeid saab eraldi osta, saad need ühe maksega jäädavalt ning sõnumilimiit ei muutu. Külalisena saad rakenduses saata 3 sõnumit kuus (UTC), pärast sisselogimist kokku 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Alusta tasuta. Premiumiga rohkem AI-d.",
       intro:
-        "Korda ja sünkrooni tasuta ilma krediitkaardita. Vali Premiumi kuutellimus või osta ainult välimuse seaded, kui neid pakutakse eraldi. Kui majutad Nibomot ise, maksad AWS-i ja AI eest.",
+        "Korda ja sünkrooni tasuta ilma krediitkaardita. Vali Premiumi tellimus või osta ainult välimuse seaded, kui neid pakutakse eraldi. Kui majutad Nibomot ise, maksad AWS-i ja AI eest.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Kuutellimus",
+          price: "Tellimus",
           highlighted: false,
           bullets: [
-            "Tingimustele vastavad uued tellijad saavad Premiumi 7 päeva tasuta proovida. Makseviisi lisamine on kohustuslik",
-            "Kuni 1000 AI-vestlussõnumit kuus",
+            "Tingimustele vastavad uued tellijad saavad seda paketti 7 päeva tasuta proovida. Makseviisi lisamine on kohustuslik",
+            "Rohkem AI-vestlussõnumeid",
             "Teemad, värvid, animatsioonid ja vihjed",
             "Kõik, mis on paketis Tasuta",
             "Üks tellimus sinu kontole veebis, iOS-is ja Androidis",

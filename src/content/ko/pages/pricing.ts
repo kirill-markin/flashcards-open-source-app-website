@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "시작은 무료. 더 많은 AI는 Premium.",
   description:
-    "Premium 월 구독에는 꾸미기 설정과 월 최대 1,000개의 AI 메시지가 포함됩니다. 별도 구매가 가능하면 한 번 결제로 꾸미기 설정을 영구 이용할 수 있습니다. 기존 AI 메시지 한도는 늘어나지 않습니다. 앱 게스트는 매월 3개, 로그인 후에는 총 7개까지 보낼 수 있습니다(UTC 기준).",
+    "Premium을 구독하면 꾸미기 설정을 이용하고 AI 메시지를 더 많이 보낼 수 있습니다. 별도 구매가 가능하면 한 번 결제로 꾸미기 설정을 영구 이용할 수 있습니다. 기존 AI 메시지 한도는 늘어나지 않습니다. 앱 게스트는 매월 3개, 로그인 후에는 총 7개까지 보낼 수 있습니다(UTC 기준).",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "시작은 무료. 더 많은 AI는 Premium.",
       intro:
-        "카드 복습과 동기화는 신용카드 없이 무료로 이용하세요. Premium을 월 단위로 구독하거나 별도 구매가 가능할 때 꾸미기 설정만 구매할 수 있습니다. 직접 호스팅하면 AWS와 AI 비용은 본인이 부담합니다.",
+        "카드 복습과 동기화는 신용카드 없이 무료로 이용하세요. Premium을 구독하거나 별도 구매가 가능할 때 꾸미기 설정만 구매할 수 있습니다. 직접 호스팅하면 AWS와 AI 비용은 본인이 부담합니다.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "월간 구독",
+          price: "구독",
           highlighted: false,
           bullets: [
-            "조건을 충족하는 신규 구독자는 Premium을 7일간 무료로 체험할 수 있습니다. 결제 수단 등록이 필요합니다",
-            "매월 AI 채팅 메시지 최대 1,000개",
+            "조건을 충족하는 신규 구독자는 이 요금제를 7일간 무료로 체험할 수 있습니다. 결제 수단 등록이 필요합니다",
+            "더 많은 AI 채팅 메시지",
             "테마, 색상, 애니메이션, 도움말",
             "무료 요금제의 모든 기능",
             "웹, iOS, Android 어디서나 계정 하나에 구독 하나",

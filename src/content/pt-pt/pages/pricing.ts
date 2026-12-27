@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Comece gratuitamente. Premium para mais IA.",
   description:
-    "O Premium mensal inclui estilos e até 1 000 mensagens de IA. A compra única, se disponível, dá acesso permanente aos estilos sem aumentar o limite. Na aplicação, os visitantes têm 3 mensagens por mês (UTC) e 7 no total após iniciarem sessão.",
+    "O Premium inclui estilos e mais mensagens de IA. A compra única, se disponível, dá acesso permanente aos estilos sem aumentar o limite. Na aplicação, os visitantes têm 3 mensagens por mês (UTC) e 7 no total após iniciarem sessão.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Comece gratuitamente. Premium para mais IA.",
       intro:
-        "Reveja e sincronize gratuitamente, sem cartão de crédito. Escolha a subscrição mensal do Premium ou compre só os estilos se essa opção estiver disponível. Se alojar o Nibomo, suporta os custos da AWS e da IA.",
+        "Reveja e sincronize gratuitamente, sem cartão de crédito. Escolha a subscrição do Premium ou compre só os estilos se essa opção estiver disponível. Se alojar o Nibomo, suporta os custos da AWS e da IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Subscrição mensal",
+          price: "Subscrição",
           highlighted: false,
           bullets: [
-            "Os novos subscritores elegíveis do Premium têm 7 dias de experiência gratuita. É necessário indicar um método de pagamento",
-            "Até 1 000 mensagens de chat com IA por mês",
+            "Os novos subscritores elegíveis podem experimentar este plano gratuitamente durante 7 dias. É necessário indicar um método de pagamento",
+            "Mais mensagens no chat com IA",
             "Temas, cores, animações e sugestões",
             "Tudo o que o plano Gratuito oferece",
             "Uma única subscrição para a sua conta na Web, no iOS e no Android",

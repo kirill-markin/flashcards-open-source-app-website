@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratis untuk memulai. Premium untuk lebih banyak AI.",
   description:
-    "Premium bulanan mencakup tampilan dan hingga 1.000 pesan AI. Jika dijual terpisah, sekali bayar untuk tampilan permanen tanpa menambah batas AI. Tamu di aplikasi mendapat 3 pesan per bulan (UTC), total 7 setelah masuk.",
+    "Premium mencakup pengaturan tampilan dan lebih banyak pesan AI. Jika dijual terpisah, sekali bayar untuk tampilan permanen tanpa menambah batas AI. Tamu di aplikasi mendapat 3 pesan per bulan (UTC), total 7 setelah masuk.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratis untuk memulai. Premium untuk lebih banyak AI.",
       intro:
-        "Ulangi kartu dan sinkronkan secara gratis tanpa kartu kredit. Pilih langganan Premium bulanan atau beli tampilan saja jika tersedia. Jika mengelola hosting sendiri, Anda menanggung biaya AWS dan AI.",
+        "Ulangi kartu dan sinkronkan secara gratis tanpa kartu kredit. Pilih langganan Premium atau beli tampilan saja jika tersedia. Jika mengelola hosting sendiri, Anda menanggung biaya AWS dan AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Langganan bulanan",
+          price: "Langganan",
           highlighted: false,
           bullets: [
-            "Pelanggan baru yang memenuhi syarat dapat mencoba Premium gratis selama 7 hari. Metode pembayaran diperlukan",
-            "Hingga 1.000 pesan obrolan AI per bulan",
+            "Pelanggan baru yang memenuhi syarat dapat mencoba paket ini gratis selama 7 hari. Metode pembayaran diperlukan",
+            "Lebih banyak pesan obrolan AI",
             "Tema, warna, animasi, dan petunjuk",
             "Semua yang ada di paket Gratis",
             "Satu langganan untuk akun Anda di web, iOS, dan Android",

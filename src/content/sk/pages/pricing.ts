@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Začnite zadarmo. Viac AI s Premium.",
   description:
-    "Premium zahŕňa nastavenia vzhľadu a až 1 000 správ v AI chate mesačne. Ak je v ponuke jednorazový nákup, vzhľad získate natrvalo bez zvýšenia limitu. Ako hosť máte v aplikácii 3 správy mesačne (UTC), po prihlásení spolu 7.",
+    "Premium zahŕňa nastavenia vzhľadu a viac správ v AI chate. Ak je v ponuke jednorazový nákup, vzhľad získate natrvalo bez zvýšenia limitu. Ako hosť máte v aplikácii 3 správy mesačne (UTC), po prihlásení spolu 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Začnite zadarmo. Viac AI s Premium.",
       intro:
-        "Opakujte si a synchronizujte zadarmo bez platobnej karty. Vyberte si mesačné predplatné Premium alebo si kúpte len nastavenia vzhľadu, ak sú v ponuke samostatne. Pri vlastnom hostingu platíte za AWS a AI.",
+        "Opakujte si a synchronizujte zadarmo bez platobnej karty. Vyberte si predplatné Premium alebo si kúpte len nastavenia vzhľadu, ak sú v ponuke samostatne. Pri vlastnom hostingu platíte za AWS a AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Mesačné predplatné",
+          price: "Predplatné",
           highlighted: false,
           bullets: [
-            "Noví predplatitelia, ktorí spĺňajú podmienky, si môžu Premium vyskúšať na 7 dní zadarmo. Vyžaduje sa spôsob platby",
-            "Až 1 000 správ v AI chate mesačne",
+            "Noví predplatitelia, ktorí spĺňajú podmienky, si môžu tento plán vyskúšať na 7 dní zadarmo. Vyžaduje sa spôsob platby",
+            "Viac správ v AI chate",
             "Motívy, farby, animácie a tipy",
             "Všetko z bezplatného plánu",
             "Jedno predplatné pre váš účet na webe, v iOS aj Androide",

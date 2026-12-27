@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Začnite brezplačno. Premium za več AI.",
   description:
-    "Premium vključuje nastavitve videza in do 1.000 sporočil v klepetu z AI na mesec. Če je na voljo enkratni nakup, videz obdržite za vedno. Nakup ne poveča vaše trenutne omejitve števila sporočil AI. Gost v aplikaciji ima 3 sporočila na mesec (UTC), po prijavi skupno 7.",
+    "Premium vključuje nastavitve videza in več sporočil v klepetu z AI. Če je na voljo enkratni nakup, videz obdržite za vedno. Nakup ne poveča vaše trenutne omejitve števila sporočil AI. Gost v aplikaciji ima 3 sporočila na mesec (UTC), po prijavi skupno 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Začnite brezplačno. Premium za več AI.",
       intro:
-        "Ponavljajte in sinhronizirajte brezplačno brez kreditne kartice. Izberite mesečno naročnino Premium ali kupite le nastavitve videza, če so na voljo posebej. Če gostovanje uredite sami, plačate stroške AWS in AI.",
+        "Ponavljajte in sinhronizirajte brezplačno brez kreditne kartice. Izberite naročnino Premium ali kupite le nastavitve videza, če so na voljo posebej. Če gostovanje uredite sami, plačate stroške AWS in AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Mesečna naročnina",
+          price: "Naročnina",
           highlighted: false,
           bullets: [
-            "Novi naročniki, ki izpolnjujejo pogoje, lahko Premium brezplačno preizkušajo 7 dni. Navesti je treba način plačila",
-            "Do 1.000 sporočil v klepetu z AI na mesec",
+            "Novi naročniki, ki izpolnjujejo pogoje, lahko ta paket brezplačno preizkušajo 7 dni. Navesti je treba način plačila",
+            "Več sporočil v klepetu z AI",
             "Teme, barve, animacije in namigi",
             "Vse iz brezplačnega paketa",
             "Ena naročnina za vaš račun v spletu, iOS-u in Androidu",

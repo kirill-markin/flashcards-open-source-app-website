@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Aloita ilmaiseksi. Premiumilla enemmän tekoälyä.",
   description:
-    "Premium sisältää ulkoasuasetukset ja enintään 1 000 tekoälyviestiä kuukaudessa. Mahdollinen kertaosto avaa asetukset pysyvästi muuttamatta viestirajaa. Sovelluksessa saat vieraana 3 viestiä kuussa (UTC), kirjautuneena yhteensä 7.",
+    "Premium sisältää ulkoasuasetukset ja enemmän tekoälyviestejä. Mahdollinen kertaosto avaa asetukset pysyvästi muuttamatta viestirajaa. Sovelluksessa saat vieraana 3 viestiä kuussa (UTC), kirjautuneena yhteensä 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Aloita ilmaiseksi. Premiumilla enemmän tekoälyä.",
       intro:
-        "Kertaa ja synkronoi maksutta ilman luottokorttia. Valitse Premium-kuukausitilaus tai osta vain ulkoasuasetukset, jos ne ovat erikseen saatavilla. Jos ylläpidät Nibomoa itse, maksat AWS- ja tekoälykulut.",
+        "Kertaa ja synkronoi maksutta ilman luottokorttia. Valitse Premium-tilaus tai osta vain ulkoasuasetukset, jos ne ovat erikseen saatavilla. Jos ylläpidät Nibomoa itse, maksat AWS- ja tekoälykulut.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Kuukausitilaus",
+          price: "Tilaus",
           highlighted: false,
           bullets: [
-            "Ehdot täyttävät uudet tilaajat voivat kokeilla Premiumia ilmaiseksi 7 päivää. Maksutapa on ilmoitettava",
-            "Enintään 1 000 viestiä tekoälychatissa kuukaudessa",
+            "Ehdot täyttävät uudet tilaajat voivat kokeilla tätä tilausta ilmaiseksi 7 päivää. Maksutapa on ilmoitettava",
+            "Enemmän viestejä tekoälychatissa",
             "Teemat, värit, animaatiot ja vinkit",
             "Kaikki Ilmainen-paketin ominaisuudet",
             "Yksi tilaus tilillesi verkossa, iOS:ssä ja Androidissa",
