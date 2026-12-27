@@ -5291,6 +5291,21 @@
     "bytes": 1995581
   },
   {
+    "publicPath": "/blog/irregular-verbs-missing-forms.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1f7fc093db370e878cb5f3bebfca9c6c7374541aba910d435ba5ef6527307ada.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "1f7fc093db370e878cb5f3bebfca9c6c7374541aba910d435ba5ef6527307ada",
+    "bytes": 244344,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/cb230403e7c45114f70b0fd843ef5d882e72fc80a766b69837696db12412a81f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "cb230403e7c45114f70b0fd843ef5d882e72fc80a766b69837696db12412a81f",
+      "bytes": 2760265
+    }
+  },
+  {
     "publicPath": "/blog/is-anki-open-source.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/433a9522f2617ae51911cc3a997fb1f4ea6f0c749cc38a049fefd78b38f4acb5.png",
     "width": 1672,

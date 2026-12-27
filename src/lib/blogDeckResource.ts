@@ -434,6 +434,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "ipv4-subnetting-practice": { en: "ipv4-subnetting-practice-flashcards" },
   "tcp-half-close": { en: "tcp-sequence-acknowledgment-number-flashcards" },
   "past-simple-vs-past-participle": { en: "past-simple-vs-past-participle-flashcards" },
+  "irregular-verbs-missing-forms": { en: "english-irregular-verbs-flashcards" },
   "past-perfect-simple-vs-continuous": { en: "past-perfect-simple-vs-continuous-flashcards" },
   "comma-before-because": { en: "comma-splice-fused-sentence-flashcards" },
   "comma-splice-vs-fused-sentence": { en: "comma-splice-fused-sentence-flashcards" },
