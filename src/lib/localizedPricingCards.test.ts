@@ -17,28 +17,33 @@ for (const locale of SUPPORTED_LOCALES) {
     const copy = getPricingExperienceCopy(locale);
     assert.deepEqual(free.features, copy.compact.freeFeatures);
     assert.deepEqual(selfHosted.features, copy.compact.selfHostedFeatures);
-    assert.deepEqual(premium.features, copy.compact.premiumFeatures);
+    assert.deepEqual(premium.features, [section.tiers[1].bullets[1], copy.compact.premiumFeatures[1]]);
     assert.deepEqual(styles.features, [copy.compact.stylesFeatures[0]]);
     assert.equal(styles.limitation, copy.compact.stylesFeatures[1]);
     assert.equal(styles.period, copy.compact.lifetime);
-    assert.equal(premium.period, copy.period);
+    assert.equal(premium.monthlyPeriod, copy.period);
 
     const markdown = renderMarketingPageMarkdown(page, locale, { globalActivitySnapshot: homepageSnapshotFixture });
     const sections = markdown.split("\n### ").slice(1);
     for (const [index, plan] of [free, premium, styles, selfHosted].entries()) {
       const summary = sections[index];
       assert.ok(summary.startsWith(formatHeadingText(plan.title)));
-      assert.ok(summary.includes("period" in plan ? plan.period : plan.note));
+      if ("note" in plan) assert.ok(summary.includes(plan.note));
       assert.ok(plan.actionLabel.trim());
       for (const feature of plan.features) assert.ok(feature.trim() && summary.includes(`- ${feature}`));
       if ("href" in plan) assert.ok(summary.includes(`[${plan.actionLabel}](${plan.href})`));
     }
+    assert.equal(sections[1].split("\n")[0], formatHeadingText(premium.title));
+    assert.ok(!sections[1].includes("]("));
+    for (const term of [premium.legacyMessages, premium.trial, premium.monthlyRenewal, premium.copy.annualRenewal, premium.copy.monthlyPayment]) {
+      assert.ok(term.trim() && !markdown.includes(term));
+    }
+    assert.ok(sections[2].includes(styles.period));
     assert.ok(sections[2].includes(`- ${styles.limitation}`));
     assert.ok(!sections[1].includes(styles.limitation));
     assert.ok(!markdown.includes("pricing_country="));
     for (const detail of [
-      section.tiers[0].bullets[0], copy.compact.ownKeyTerms, section.tiers[1].bullets[0],
-      section.tiers[1].bullets[6], copy.stylesTerms, section.tiers[1].bullets[5], copy.regional[6],
+      section.tiers[0].bullets[0], copy.compact.ownKeyTerms, copy.stylesTerms, section.tiers[1].bullets[5], copy.regional[6],
     ]) {
       assert.ok(detail.trim() && terms.some(term => term.includes(detail)));
       assert.ok(sections[4].includes(detail));

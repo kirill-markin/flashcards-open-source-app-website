@@ -48,15 +48,13 @@ export function PricingCards({ section, locale, breadcrumbStructuredData }: {
         regional={copy.regional}
         countrySearch={copy.countrySearch}
         closeLabel={getUiCopy(locale).analyticsConsentWithdrawal.close}
+        termsLabel={copy.compact.termsLabel}
         premiumPlan={plans.premium}
         stylesPlan={plans.styles}
         free={<SideCard plan={plans.free} locale={locale} />}
         selfHosted={<SideCard plan={plans.selfHosted} locale={locale} />}
       >
-        <details className={styles.terms}>
-          <summary>{copy.compact.termsLabel}</summary>
-          {plans.terms.map(term => <p key={term}>{term}</p>)}
-        </details>
+        {plans.terms.map(term => <p key={term}>{term}</p>)}
       </RegionalPremiumOffer>
     </div>
   );

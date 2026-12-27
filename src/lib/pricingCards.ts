@@ -1,6 +1,7 @@
 import { getAppUrl } from "./auth";
 import type { AppLocale } from "./localeConfig";
 import type { PricingTier, PricingTiersSection } from "./content/types";
+import { getPremiumOfferCopy, type PremiumOfferCopy } from "./premiumOfferCopy";
 import { getPricingExperienceCopy } from "./pricingExperienceCopy";
 import { getUiCopy } from "./uiCopy";
 
@@ -17,15 +18,24 @@ export interface SidePlan extends Plan {
   readonly href: string;
 }
 
-export interface PaidPlan extends Plan {
+export interface PremiumPlan extends Plan {
+  readonly features: readonly [messages: string, styles: string];
+  readonly monthlyPeriod: string;
+  readonly monthlyRenewal: string;
+  readonly trial: string;
+  readonly legacyMessages: string;
+  readonly copy: PremiumOfferCopy;
+}
+
+export interface StylesPlan extends Plan {
   readonly period: string;
-  readonly limitation?: string;
+  readonly limitation: string;
 }
 
 interface PricingPlans {
   readonly free: SidePlan;
-  readonly premium: PaidPlan & { readonly href: string };
-  readonly styles: PaidPlan & { readonly limitation: string };
+  readonly premium: PremiumPlan;
+  readonly styles: StylesPlan;
   readonly selfHosted: SidePlan;
   readonly terms: readonly string[];
 }
@@ -51,8 +61,11 @@ export function getPricingCards(section: PricingTiersSection, locale: AppLocale)
       features: compact.freeFeatures, actionLabel: getUiCopy(locale).auth.startStudyingFree, href: getAppUrl(free.cta.href, locale),
     },
     premium: {
-      title: premium.name, period, features: compact.premiumFeatures, actionLabel: compact.premiumAction,
-      href: getAppUrl(premium.cta.href, locale),
+      title: premium.name, actionLabel: compact.premiumAction,
+      features: [requireBullet(premium, 1, locale), compact.premiumFeatures[1]],
+      monthlyPeriod: period, monthlyRenewal: requireBullet(premium, 6, locale),
+      trial: requireBullet(premium, 0, locale), legacyMessages: compact.premiumFeatures[0],
+      copy: getPremiumOfferCopy(locale),
     },
     styles: {
       title: compact.stylesTitle, period: compact.lifetime, features: [appearance],
@@ -65,7 +78,6 @@ export function getPricingCards(section: PricingTiersSection, locale: AppLocale)
     terms: [
       requireBullet(free, 0, locale),
       compact.ownKeyTerms,
-      [requireBullet(premium, 0, locale), requireBullet(premium, 6, locale)].join(" · "),
       stylesTerms,
       [requireBullet(premium, 5, locale), regional[6]].join(" "),
     ],

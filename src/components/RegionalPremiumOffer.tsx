@@ -1,30 +1,22 @@
 "use client";
 
-import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
-import { AuthButton } from "./AuthButton";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { RegionalPricingCards, type RegionalPricingProps } from "./RegionalPricingCards";
 import { PricingCountrySearch } from "./PricingCountrySearch";
-import type { AppLocale } from "@/lib/i18n";
-import { getIntlLocale } from "@/lib/localeConfig";
-import { formatHeadingText } from "@/lib/headingText";
-import type { PaidPlan } from "@/lib/pricingCards";
 import type { PricingExperienceCopy } from "@/lib/pricingExperienceCopy";
-import { fetchRegionalOffer, readPricingCountry, rememberPricingCountry, type PublicRegionalOffer, type RegionalProduct } from "@/lib/regionalPricing";
+import { fetchRegionalOffer, readPricingCountry, rememberPricingCountry, type PublicRegionalOffer, type PremiumPeriod } from "@/lib/regionalPricing";
 import styles from "./PricingCards.module.css";
 
 export function RegionalPremiumOffer({
-  locale, regional, countrySearch, premiumPlan, stylesPlan, free, selfHosted, closeLabel, children,
-}: {
-  readonly locale: AppLocale;
-  readonly regional: PricingExperienceCopy["regional"];
+  countrySearch, closeLabel, ...plans
+}: RegionalPricingProps & {
   readonly countrySearch: PricingExperienceCopy["countrySearch"];
-  readonly premiumPlan: PaidPlan;
-  readonly stylesPlan: PaidPlan;
-  readonly free: ReactNode;
-  readonly selfHosted: ReactNode;
   readonly closeLabel: string;
-  readonly children: ReactNode;
 }): React.JSX.Element {
-  const [pricesFor, changeCountry, chooseCountry, loading, error, retry, , purchasesDisabled, countryUnavailable, storageUnavailable] = regional;
+  const { locale, regional } = plans;
+  const [pricesFor, changeCountry, chooseCountry] = regional;
+  const storageUnavailable = regional[9];
+  const [period, setPeriod] = useState<PremiumPeriod>("annual");
   const [result, setResult] = useState<PublicRegionalOffer | null>(null);
   const [codes, setCodes] = useState<readonly string[]>([]);
   const [country, setCountry] = useState<string | null>(null);
@@ -35,8 +27,6 @@ export function RegionalPremiumOffer({
   const countryDialog = useRef<HTMLDialogElement>(null);
   const countryTrigger = useRef<HTMLButtonElement>(null);
   const countryDialogId = useId();
-  const premiumDetailsId = useId();
-  const stylesDetailsId = useId();
 
   const load = useCallback((selected: string | null): void => {
     request.current?.abort();
@@ -84,6 +74,7 @@ export function RegionalPremiumOffer({
   const selectCountry = (selected: string): void => {
     if (!codes.includes(selected)) return;
     setCountry(selected);
+    setPeriod("annual");
     try {
       rememberPricingCountry(selected, codes);
       setStorageError(false);
@@ -96,59 +87,9 @@ export function RegionalPremiumOffer({
   const countryLabel = country === null ? null
     : pricesFor.replace("{country}", new Intl.DisplayNames(locale, { type: "region" }).of(country) ?? country);
   const countryAction = country === null ? chooseCountry : changeCountry;
-  const premium = result?.offer?.premium;
-  const stylesOffer = result?.offer?.styles;
-  const formatPrice = ({ price }: RegionalProduct): string =>
-    new Intl.NumberFormat(getIntlLocale(locale), { style: "currency", currency: price.currency }).format(price.unitAmount / 100);
-  const renderPriceStatus = (product: RegionalProduct | null | undefined, retryId: string): ReactNode => {
-    if (product === null || product === undefined) {
-      if (status === "loading") return <p role="status">{loading}</p>;
-      if (result?.state === "needs_country") return <p>{chooseCountry}</p>;
-      return <p role="alert">{error} <button type="button" className={styles.retry} onClick={() => startLoad(country)} data-testid={retryId}>{retry}</button></p>;
-    }
-    if (product.salesAvailable) return null;
-    return <p>{product.salesUnavailableReason === "country_unavailable" ? countryUnavailable : purchasesDisabled}</p>;
-  };
 
-  const renderDetails = (plan: PaidPlan, product: RegionalProduct | null | undefined, id: string, retryId: string): ReactNode => (
-    <div id={id}>
-      <h2>{formatHeadingText(plan.title)}</h2>
-      <div className={styles.regionalPrice} aria-live="polite" aria-atomic="true">
-        {product && <p className={styles.price}><strong><bdi>{formatPrice(product)}</bdi></strong><span>{plan.period}</span></p>}
-        {renderPriceStatus(product, retryId)}
-      </div>
-      <ul className={styles.features}>
-        {plan.features.map(feature => <li key={feature}>{feature}</li>)}
-        {plan.limitation && <li className={styles.limitation}>{plan.limitation}</li>}
-      </ul>
-    </div>
-  );
-
-  return <>
-    <section className={styles.threeCards} aria-labelledby="pricing-heading">
-      {free}
-      <article className={styles.premiumCard} data-pricing-plan="premium" data-regional-pricing-state={status}>
-        {renderDetails(premiumPlan, premium, premiumDetailsId, "regional-price-retry")}
-        <div className={styles.action}>
-          {premium?.salesAvailable && country !== null
-            ? <AuthButton locale={locale} placement="pricing_premium" label={premiumPlan.actionLabel} pricingCountry={country} describedBy={premiumDetailsId} />
-            : <button type="button" disabled aria-describedby={premiumDetailsId}>{premiumPlan.actionLabel}</button>}
-        </div>
-        {(stylesOffer !== undefined || (result === null && status === "loading")) && (
-          <section className={styles.stylesOffer} data-testid="regional-styles-offer">
-            {renderDetails(stylesPlan, stylesOffer, stylesDetailsId, "regional-styles-retry")}
-            <div className={styles.action}>
-              {stylesOffer?.salesAvailable && country !== null
-                ? <AuthButton locale={locale} placement="pricing_styles" offer="styles" pricingCountry={country} label={stylesPlan.actionLabel} describedBy={stylesDetailsId} />
-                : <button type="button" disabled aria-describedby={stylesDetailsId}>{stylesPlan.actionLabel}</button>}
-            </div>
-          </section>
-        )}
-      </article>
-      {selfHosted}
-    </section>
-    <div className={styles.footer}>
-      {children}
+  const countryControls = (
+    <>
       <p className={styles.countryCorrection}>
         {countryLabel !== null && <><span>{countryLabel}</span><span aria-hidden="true"> · </span></>}
         <button
@@ -212,6 +153,18 @@ export function RegionalPremiumOffer({
           />
         )}
       </dialog>
-    </div>
-  </>;
+    </>
+  );
+
+  return (
+    <RegionalPricingCards
+      {...plans}
+      result={result}
+      status={status}
+      period={period}
+      onPeriodChange={setPeriod}
+      onRetry={() => startLoad(country)}
+      countryControls={countryControls}
+    />
+  );
 }
