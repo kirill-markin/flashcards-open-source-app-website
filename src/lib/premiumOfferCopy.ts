@@ -389,7 +389,7 @@ const COPY: Readonly<Record<AppLocale, PremiumOfferCopy>> = {
   sw: {
     annualPeriod: "/ mwaka",
     annualRenewal: "Usajili hujisasisha kiotomatiki kila mwaka. Unaweza kughairi wakati wowote na kuendelea kutumia huduma hadi mwisho wa kipindi cha sasa.",
-    monthlyPayment: "Unatozwa mara moja bila kipindi cha majaribio.",
+    monthlyPayment: "Unatozwa papo hapo bila kipindi cha majaribio.",
     messages: "Ujumbe {count} wa AI kwa mwezi (UTC)",
     savings: "Okoa {amount} ukilinganisha na malipo 12 ya kila mwezi",
     existing: "Usajili uliopo unasasishwa kwa masharti yaleyale. Ikiwa ulipokea Premium Lifetime kama zawadi, utaendelea kupata ujumbe 1,000 wa AI kwa mwezi (UTC). Kununua mitindo kando hakuongezi kikomo hicho.",
