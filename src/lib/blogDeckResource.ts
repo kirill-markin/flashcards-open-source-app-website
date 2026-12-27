@@ -408,6 +408,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "three-set-venn-diagram-minimum-maximum": { en: "three-set-venn-diagram-minimum-maximum-flashcards" },
   "three-set-venn-diagram-shading": { en: "three-set-venn-diagram-flashcards" },
+  "four-set-venn-diagram-problems": { en: "three-set-venn-diagram-flashcards" },
   "hypergeometric-distribution-practice": { en: "probability-without-replacement-flashcards" },
   "odds-vs-probability-practice": { en: "odds-vs-probability-flashcards" },
   "relative-risk-vs-odds-ratio-practice": { en: "relative-risk-odds-ratio-flashcards" },

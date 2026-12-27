@@ -3235,6 +3235,21 @@
     "bytes": 2444245
   },
   {
+    "publicPath": "/blog/four-set-venn-diagram-problems.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/e7dd9a530f98ea15bdb7e02d79006d5f5bc7b6ec537d928cb42869ce3bafddf9.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "e7dd9a530f98ea15bdb7e02d79006d5f5bc7b6ec537d928cb42869ce3bafddf9",
+    "bytes": 169026,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d2cd0ee615e7f39937c37ec06f3b2b9d675d47280e93855e2ddea215003908a1.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d2cd0ee615e7f39937c37ec06f3b2b9d675d47280e93855e2ddea215003908a1",
+      "bytes": 2443389
+    }
+  },
+  {
     "publicPath": "/blog/free-quizlet-alternative-v2.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/87ef28da1e456b42403753b6b979dc156a6ca4a33a2a141071475ead23916ae0.png",
     "width": 1536,
