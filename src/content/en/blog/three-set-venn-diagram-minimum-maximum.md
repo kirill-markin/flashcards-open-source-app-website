@@ -100,6 +100,8 @@ Only the last row changes. With `N` campers, the number who skipped all three wo
 
 In all three problems, you could reuse the same six attendance counts. Try the [minimum and maximum overlap flashcards](/catalog/packages/three-set-venn-diagram-minimum-maximum-flashcards/) to practice finding both limits when the group sizes and pair counts change too.
 
+Try both extremes on this problem from the [four-set Venn diagram flashcards](/catalog/packages/four-set-venn-diagram-flashcards/). Of 20 people in both A and B, 8 belong to C and 7 to D. How many of the 20 belong to neither C nor D if the two groups don’t overlap? What if all 7 in D are among the 8 in C?
+
 ## Remember to check outside the circles
 
 It’s easy to stop once all seven regions inside the circles look right. Here’s a flashcard you can use to catch that mistake.
