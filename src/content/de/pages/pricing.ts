@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Kostenlos starten. Premium für mehr KI.",
   description:
-    "Das Premium-Monatsabo bietet Designs und bis zu 1.000 KI-Nachrichten. Der Einmalkauf, sofern verfügbar, gibt dir die Designs dauerhaft, ohne dein aktuelles KI-Limit zu erhöhen. Pro Monat (UTC) hast du als App-Gast 3 Nachrichten, angemeldet insgesamt 7.",
+    "Premium bietet Designs und mehr KI-Nachrichten. Der Einmalkauf, sofern verfügbar, gibt dir die Designs dauerhaft, ohne dein aktuelles KI-Limit zu erhöhen. Pro Monat (UTC) hast du als App-Gast 3 Nachrichten, angemeldet insgesamt 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Kostenlos starten. Premium für mehr KI.",
       intro:
-        "Lerne und synchronisiere kostenlos ohne Kreditkarte. Wähle das Premium-Monatsabo oder, falls verfügbar, den Einzelkauf der Designs. Beim Selbsthosting trägst du die Kosten für AWS und KI.",
+        "Lerne und synchronisiere kostenlos ohne Kreditkarte. Wähle das Premium-Abo oder, falls verfügbar, den Einzelkauf der Designs. Beim Selbsthosting trägst du die Kosten für AWS und KI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Monatsabo",
+          price: "Abo",
           highlighted: false,
           bullets: [
-            "Berechtigte Neuabonnenten können Premium 7 Tage kostenlos testen. Eine Zahlungsmethode ist erforderlich",
-            "Bis zu 1.000 KI-Chatnachrichten pro Monat",
+            "Berechtigte Neuabonnenten können diesen Tarif 7 Tage kostenlos testen. Eine Zahlungsmethode ist erforderlich",
+            "Mehr KI-Chatnachrichten",
             "Designs, Farben, Animationen und Hinweise",
             "Alles aus dem kostenlosen Tarif",
             "Ein Abonnement für dein Konto im Web, auf iOS und Android",

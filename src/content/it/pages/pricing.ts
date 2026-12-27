@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratis per iniziare. Premium per più IA.",
   description:
-    "Premium mensile include gli stili e fino a 1.000 messaggi IA. L’acquisto una tantum, se disponibile, sblocca gli stili per sempre senza alzare il limite. Nell’app hai 3 messaggi al mese (UTC) come ospite e 7 in totale dopo l’accesso.",
+    "Premium include gli stili e più messaggi IA. L’acquisto una tantum, se disponibile, sblocca gli stili per sempre senza alzare il limite. Nell’app hai 3 messaggi al mese (UTC) come ospite e 7 in totale dopo l’accesso.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratis per iniziare. Premium per più IA.",
       intro:
-        "Ripassa e sincronizza gratis senza carta di credito. Scegli l’abbonamento mensile a Premium o acquista solo gli stili, se disponibili separatamente. Se ospiti Nibomo sul tuo account, paghi i costi di AWS e dell’IA.",
+        "Ripassa e sincronizza gratis senza carta di credito. Scegli l’abbonamento a Premium o acquista solo gli stili, se disponibili separatamente. Se ospiti Nibomo sul tuo account, paghi i costi di AWS e dell’IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Abbonamento mensile",
+          price: "Abbonamento",
           highlighted: false,
           bullets: [
-            "I nuovi abbonati a Premium che soddisfano i requisiti possono provarlo gratis per 7 giorni. È necessario un metodo di pagamento",
-            "Fino a 1.000 messaggi nella chat IA al mese",
+            "I nuovi abbonati che soddisfano i requisiti possono provare questo piano gratis per 7 giorni. È necessario un metodo di pagamento",
+            "Più messaggi nella chat IA",
             "Temi, colori, animazioni e suggerimenti",
             "Tutto ciò che è incluso nel piano Gratis",
             "Un solo abbonamento per il tuo account su web, iOS e Android",

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratuït per començar. Premium per a més IA.",
   description:
-    "Premium inclou estils i fins a 1.000 missatges d’IA al mes. La compra única, si s’ofereix, et dona els estils per sempre sense apujar el límit. A l’app tens 3 missatges al mes (UTC) com a convidat i 7 en total en iniciar sessió.",
+    "Premium inclou estils i més missatges d’IA. La compra única, si s’ofereix, et dona els estils per sempre sense apujar el límit. A l’app tens 3 missatges al mes (UTC) com a convidat i 7 en total en iniciar sessió.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratuït per començar. Premium per a més IA.",
       intro:
-        "Repassa i sincronitza de franc, sense targeta de crèdit. Tria la subscripció mensual a Premium o compra només els estils si s’ofereixen per separat. Si allotges Nibomo pel teu compte, pagues els serveis d’AWS i d’IA.",
+        "Repassa i sincronitza de franc, sense targeta de crèdit. Tria la subscripció a Premium o compra només els estils si s’ofereixen per separat. Si allotges Nibomo pel teu compte, pagues els serveis d’AWS i d’IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Subscripció mensual",
+          price: "Subscripció",
           highlighted: false,
           bullets: [
-            "Els nous subscriptors de Premium que compleixin els requisits tenen 7 dies de prova gratuïta. Cal un mètode de pagament",
-            "Fins a 1.000 missatges al xat amb IA al mes",
+            "Els nous subscriptors que compleixin els requisits poden provar aquest pla de franc durant 7 dies. Cal un mètode de pagament",
+            "Més missatges al xat amb IA",
             "Temes, colors, animacions i consells",
             "Tot el que inclou el pla Gratuït",
             "Una sola subscripció per al teu compte al web, iOS i Android",

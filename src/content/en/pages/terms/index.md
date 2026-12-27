@@ -48,9 +48,9 @@ To restore an App Store or Google Play purchase, sign in to the store with the s
 
 ## Stripe Subscriptions
 
-Where Stripe checkout is available, both the monthly price of Nibomo Premium and the one-time price for styles include applicable taxes. Prices may vary by country or store. Stripe Adaptive Pricing may present a local currency price; Stripe shows the final amount and billing currency before you confirm. Purchasing requires a signed-in account with an email address; guests must link an email first.
+Where Stripe checkout is available, both the subscription price for Nibomo Premium and the one-time price for styles include applicable taxes. Prices may vary by country or store. Stripe Adaptive Pricing may present a local currency price; Stripe shows the final amount and billing currency before you confirm. Purchasing requires a signed-in account with an email address; guests must link an email first.
 
-Eligible Stripe customers receive a seven-day free trial with a payment method required. The trial is available once per Stripe customer; previous Apple or Google trials do not affect eligibility. Unless you cancel before the trial ends, your payment method is charged for the monthly subscription. It then renews automatically each month until canceled. Trial reminders state the monthly price; Stripe shows the final charge in the billing currency.
+If the selected offer includes a trial, eligible Stripe customers get a seven-day free trial. A payment method is required. The trial is available once per Stripe customer; previous Apple or Google trials do not affect eligibility. Your payment method is charged the subscription price when the trial ends unless you cancel before then. Without a trial, you’re charged immediately when you subscribe. Your subscription renews automatically at the selected billing interval until canceled. Trial reminders state the subscription price; Stripe shows the final charge in the billing currency.
 
 Use [Subscription settings](https://app.nibomo.com/settings/subscription) to open Stripe's billing portal and manage or cancel your subscription. Ordinary cancellation takes effect at the end of the current trial or paid period; access continues until then. A Stripe purchase does not cancel any separate Apple or Google subscription or replace existing lifetime access.
 

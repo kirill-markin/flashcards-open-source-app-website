@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Începe gratuit. Mai mult AI cu Premium.",
   description:
-    "Premium include stiluri și până la 1.000 de mesaje AI pe lună. Dacă există opțiunea de plată unică, păstrezi stilurile definitiv fără a crește limita. Ca vizitator în aplicație ai 3 mesaje pe lună (UTC), iar după autentificare 7 în total.",
+    "Premium include stiluri și mai multe mesaje AI. Dacă există opțiunea de plată unică, păstrezi stilurile definitiv fără a crește limita. Ca vizitator în aplicație ai 3 mesaje pe lună (UTC), iar după autentificare 7 în total.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Începe gratuit. Mai mult AI cu Premium.",
       intro:
-        "Repetă și sincronizează gratuit, fără card de credit. Alege abonamentul lunar Premium sau cumpără doar stilurile, dacă sunt disponibile separat. Dacă găzduiești singur aplicația, plătești serviciile AWS și AI.",
+        "Repetă și sincronizează gratuit, fără card de credit. Alege abonamentul Premium sau cumpără doar stilurile, dacă sunt disponibile separat. Dacă găzduiești singur aplicația, plătești serviciile AWS și AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Abonament lunar",
+          price: "Abonament",
           highlighted: false,
           bullets: [
-            "Abonații noi eligibili pot încerca Premium gratuit timp de 7 zile. Este necesară o metodă de plată",
-            "Până la 1.000 de mesaje în chatul AI pe lună",
+            "Abonații noi eligibili pot încerca acest plan gratuit timp de 7 zile. Este necesară o metodă de plată",
+            "Mai multe mesaje în chatul AI",
             "Teme, culori, animații și sugestii",
             "Tot ce include planul Gratuit",
             "Un singur abonament pentru contul tău pe web, iOS și Android",

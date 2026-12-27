@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Začněte zdarma. Premium pro víc AI.",
   description:
-    "Premium zahrnuje nastavení vzhledu a až 1 000 zpráv v AI chatu měsíčně. Pokud je v nabídce jednorázový nákup, získáte vzhled natrvalo bez zvýšení limitu. Jako host máte v aplikaci 3 zprávy měsíčně (UTC), po přihlášení celkem 7.",
+    "Premium zahrnuje nastavení vzhledu a více zpráv v AI chatu. Pokud je v nabídce jednorázový nákup, získáte vzhled natrvalo bez zvýšení limitu. Jako host máte v aplikaci 3 zprávy měsíčně (UTC), po přihlášení celkem 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Začněte zdarma. Premium pro víc AI.",
       intro:
-        "Opakujte si a synchronizujte zdarma bez platební karty. Zvolte měsíční předplatné Premium nebo si kupte jen nastavení vzhledu, pokud je v nabídce samostatně. Při vlastním hostování hradíte náklady na AWS a AI.",
+        "Opakujte si a synchronizujte zdarma bez platební karty. Zvolte předplatné Premium nebo si kupte jen nastavení vzhledu, pokud je v nabídce samostatně. Při vlastním hostování hradíte náklady na AWS a AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Měsíční předplatné",
+          price: "Předplatné",
           highlighted: false,
           bullets: [
-            "Noví předplatitelé, kteří splní podmínky, si mohou Premium vyzkoušet na 7 dní zdarma. Je nutné zadat platební metodu",
-            "Až 1 000 zpráv v AI chatu měsíčně",
+            "Noví předplatitelé, kteří splní podmínky, si mohou tento tarif vyzkoušet na 7 dní zdarma. Je nutné zadat platební metodu",
+            "Více zpráv v AI chatu",
             "Motivy, barvy, animace a tipy",
             "Vše z tarifu Zdarma",
             "Jedno předplatné pro váš účet na webu, v iOS i Androidu",

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "無料で始める。AI をもっと使うなら Premium。",
   description:
-    "月額の Premium では外観設定が使え、AI メッセージを月に最大 1,000 件送れます。外観設定の買い切りが可能な場合も、AI の上限は変わりません。アプリではゲストは月に 3 件、ログイン後は合計 7 件までです（UTC 基準）。",
+    "Premium では外観設定が使え、AI メッセージをもっと送れます。外観設定の買い切りが可能な場合も、AI の上限は変わりません。アプリではゲストは月に 3 件、ログイン後は合計 7 件までです（UTC 基準）。",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "無料で始める。AI をもっと使うなら Premium。",
       intro:
-        "復習と同期は無料で、クレジットカードは不要です。月額の Premium のほか、提供されている場合は外観設定だけを買い切ることもできます。セルフホストでは AWS と AI の利用料がかかります。",
+        "復習と同期は無料で、クレジットカードは不要です。Premium のほか、提供されている場合は外観設定だけを買い切ることもできます。セルフホストでは AWS と AI の利用料がかかります。",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "月額サブスクリプション",
+          price: "サブスクリプション",
           highlighted: false,
           bullets: [
-            "対象の新規登録者は Premium を 7 日間無料で試せます。お支払い方法の登録が必要です",
-            "AI チャットのメッセージは月に最大 1,000 件",
+            "対象となる新規加入者はこのプランを 7 日間無料で試せます。お支払い方法の登録が必要です",
+            "AI チャットで送れるメッセージ数が増えます",
             "テーマ、色、アニメーション、ヒント",
             "無料プランのすべての機能",
             "1つのサブスクリプションで、Web、iOS、Android のアカウントに対応",

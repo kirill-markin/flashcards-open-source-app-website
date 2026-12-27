@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Pradėkite nemokamai. Daugiau DI – su Premium.",
   description:
-    "„Premium“ apima išvaizdos nuostatas ir iki 1 000 DI žinučių per mėnesį. Jei nuostatos parduodamos atskirai, mokate kartą ir jos lieka visam laikui, o limitas nesikeičia. Svečias programėlėje turi 3 žinutes per mėnesį (UTC), prisijungęs – iš viso 7.",
+    "Su „Premium“ galite keisti išvaizdos nuostatas ir siųsti daugiau žinučių pokalbyje su DI. Jei nuostatos parduodamos atskirai, mokate kartą ir jos lieka visam laikui, o limitas nesikeičia. Svečias programėlėje turi 3 žinutes per mėnesį (UTC), prisijungęs – iš viso 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Pradėkite nemokamai. Daugiau DI – su Premium.",
       intro:
-        "Kartokite ir sinchronizuokite nemokamai, be banko kortelės. Rinkitės mėnesinę „Premium“ prenumeratą arba įsigykite tik išvaizdos nuostatas, jei jos parduodamos atskirai. Jei prieglobą tvarkote patys, mokate už AWS ir DI.",
+        "Kartokite ir sinchronizuokite nemokamai, be banko kortelės. Rinkitės „Premium“ prenumeratą arba įsigykite tik išvaizdos nuostatas, jei jos parduodamos atskirai. Jei prieglobą tvarkote patys, mokate už AWS ir DI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Mėnesinė prenumerata",
+          price: "Prenumerata",
           highlighted: false,
           bullets: [
-            "Reikalavimus atitinkantys nauji prenumeratoriai gali nemokamai išbandyti „Premium“ 7 dienas. Būtina nurodyti mokėjimo būdą",
-            "Iki 1 000 žinučių pokalbyje su DI per mėnesį",
+            "Reikalavimus atitinkantys nauji prenumeratoriai gali nemokamai išbandyti šį planą 7 dienas. Būtina nurodyti mokėjimo būdą",
+            "Daugiau žinučių pokalbyje su DI",
             "Temos, spalvos, animacijos ir patarimai",
             "Viskas, kas įeina į planą „Nemokamas“",
             "Viena prenumerata jūsų paskyrai naršyklėje, iOS ir Android",

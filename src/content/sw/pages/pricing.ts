@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Anza bila malipo. Premium kwa AI zaidi.",
   description:
-    "Premium inajumuisha mitindo na hadi ujumbe 1,000 wa AI kwa mwezi. Ikiwa inauzwa kando, lipa mara moja upate mitindo ya kudumu bila kuongeza kikomo. Mgeni kwenye programu ana ujumbe 3 kwa mwezi (UTC), na jumla ya 7 baada ya kuingia.",
+    "Ukiwa na Premium, unaweza kubadili mitindo na kutuma ujumbe zaidi kwenye gumzo la AI. Ikiwa inauzwa kando, lipa mara moja upate mitindo ya kudumu bila kuongeza kikomo. Mgeni kwenye programu ana ujumbe 3 kwa mwezi (UTC), na jumla ya 7 baada ya kuingia.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Anza bila malipo. Premium kwa AI zaidi.",
       intro:
-        "Rudia na usawazishe kadi bila malipo wala kadi ya mkopo. Chagua usajili wa kila mwezi wa Premium au ununue mitindo pekee ikiwa inauzwa kando. Ukipangisha Nibomo mwenyewe, unalipia huduma za AWS na AI.",
+        "Rudia na usawazishe kadi bila malipo wala kadi ya mkopo. Chagua usajili wa Premium au ununue mitindo pekee ikiwa inauzwa kando. Ukipangisha Nibomo mwenyewe, unalipia huduma za AWS na AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Usajili wa kila mwezi",
+          price: "Usajili",
           highlighted: false,
           bullets: [
-            "Wasajili wapya wanaostahiki wanaweza kujaribu Premium bila malipo kwa siku 7. Ni lazima waweke njia ya malipo",
-            "Hadi ujumbe 1,000 wa gumzo la AI kwa mwezi",
+            "Wasajili wapya wanaostahiki wanaweza kujaribu mpango huu bila malipo kwa siku 7. Ni lazima waweke njia ya malipo",
+            "Ujumbe zaidi kwenye gumzo la AI",
             "Mandhari, rangi, uhuishaji na vidokezo",
             "Kila kitu kilicho kwenye mpango wa Bila malipo",
             "Usajili mmoja kwa akaunti yako kwenye wavuti, iOS na Android",

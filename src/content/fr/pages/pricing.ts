@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratuit pour commencer. Premium pour plus d'IA.",
   description:
-    "Premium inclut les styles et jusqu’à 1 000 messages IA par mois. L’achat à vie des styles, s’il est proposé, ne change pas la limite. Dans l’appli, les invités ont 3 messages par mois (UTC), 7 au total après connexion.",
+    "Premium inclut les styles et davantage de messages IA. L’achat à vie des styles, s’il est proposé, ne change pas la limite. Dans l’appli, les invités ont 3 messages par mois (UTC), 7 au total après connexion.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratuit pour commencer. Premium pour plus d'IA.",
       intro:
-        "Révisez et synchronisez gratuitement, sans carte bancaire. Optez pour l’abonnement mensuel Premium ou, si l’option existe, achetez uniquement les styles. Si vous hébergez Nibomo, vous payez les frais d’AWS et d’IA.",
+        "Révisez et synchronisez gratuitement, sans carte bancaire. Optez pour l’abonnement Premium ou, si l’option existe, achetez uniquement les styles. Si vous hébergez Nibomo, vous payez les frais d’AWS et d’IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Abonnement mensuel",
+          price: "Abonnement",
           highlighted: false,
           bullets: [
-            "Les nouveaux abonnés Premium éligibles bénéficient de 7 jours d’essai gratuit. Un moyen de paiement est requis",
-            "Jusqu’à 1 000 messages de chat avec l’IA par mois",
+            "Les nouveaux abonnés éligibles peuvent essayer cette formule gratuitement pendant 7 jours. Un moyen de paiement est requis",
+            "Plus de messages dans le chat avec l’IA",
             "Thèmes, couleurs, animations et conseils",
             "Tout ce que comprend la formule Gratuit",
             "Un seul abonnement pour votre compte sur le web, iOS et Android",

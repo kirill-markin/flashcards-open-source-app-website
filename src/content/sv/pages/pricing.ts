@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Börja gratis. Premium för mer AI.",
   description:
-    "Premium ger dig stilar och upp till 1 000 AI-meddelanden per månad. Där engångsköp erbjuds kan du behålla stilarna för alltid utan att din nuvarande AI-gräns höjs. Som gäst i appen får du 3 meddelanden per månad (UTC), totalt 7 när du loggat in.",
+    "Premium ger dig stilar och fler AI-meddelanden. Där engångsköp erbjuds kan du behålla stilarna för alltid utan att din nuvarande AI-gräns höjs. Som gäst i appen får du 3 meddelanden per månad (UTC), totalt 7 när du loggat in.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Börja gratis. Premium för mer AI.",
       intro:
-        "Repetera och synka gratis utan kreditkort. Välj Premium per månad eller köp bara stilarna om det alternativet finns. Om du kör Nibomo själv står du för kostnaderna för AWS och AI.",
+        "Repetera och synka gratis utan kreditkort. Välj Premium eller köp bara stilarna om det alternativet finns. Om du kör Nibomo själv står du för kostnaderna för AWS och AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Månadsabonnemang",
+          price: "Prenumeration",
           highlighted: false,
           bullets: [
-            "Nya prenumeranter som uppfyller villkoren kan prova Premium gratis i 7 dagar. En betalningsmetod krävs",
-            "Upp till 1 000 meddelanden i AI-chatten per månad",
+            "Nya prenumeranter som uppfyller villkoren kan prova den här prenumerationen gratis i 7 dagar. En betalningsmetod krävs",
+            "Fler meddelanden i AI-chatten",
             "Teman, färger, animationer och tips",
             "Allt i Gratis",
             "En prenumeration för ditt konto på webben, iOS och Android",

@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratis para empezar. Premium para más IA.",
   description:
-    "Premium mensual incluye estilos y hasta 1000 mensajes de IA. Si se venden aparte, un pago único te da los estilos para siempre sin subir el límite. En la app tienes 3 mensajes al mes (UTC) como invitado y 7 en total al iniciar sesión.",
+    "Premium incluye estilos y más mensajes de IA. Si se venden aparte, un pago único te da los estilos para siempre sin subir el límite. En la app tienes 3 mensajes al mes (UTC) como invitado y 7 en total al iniciar sesión.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratis para empezar. Premium para más IA.",
       intro:
-        "Repasa y sincroniza gratis sin tarjeta de crédito. Elige la suscripción mensual a Premium o compra solo los estilos si se ofrece esa opción. Si alojas Nibomo en tu cuenta de AWS, pagas los servicios de AWS y de IA.",
+        "Repasa y sincroniza gratis sin tarjeta de crédito. Elige la suscripción a Premium o compra solo los estilos si se ofrece esa opción. Si alojas Nibomo en tu cuenta de AWS, pagas los servicios de AWS y de IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Suscripción mensual",
+          price: "Suscripción",
           highlighted: false,
           bullets: [
-            "Los nuevos suscriptores de Premium que cumplan los requisitos pueden probarlo gratis 7 días. Se requiere un método de pago",
-            "Hasta 1000 mensajes de chat con IA al mes",
+            "Los nuevos suscriptores que cumplan los requisitos pueden probar este plan gratis durante 7 días. Se requiere un método de pago",
+            "Más mensajes de chat con IA",
             "Temas, colores, animaciones y pistas",
             "Todo lo del plan Gratis",
             "Una sola suscripción para tu cuenta en web, iOS y Android",

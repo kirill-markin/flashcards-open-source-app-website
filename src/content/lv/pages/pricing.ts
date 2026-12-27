@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Sāc bez maksas. Vairāk MI ar Premium.",
   description:
-    "Premium ietver izskata iestatījumus un līdz 1000 MI ziņām mēnesī. Ja pieejams vienreizējs pirkums, iestatījumus iegūsti uz visiem laikiem, bet limits nemainās. Viesim lietotnē ir 3 ziņas mēnesī (UTC), pēc pierakstīšanās pavisam 7.",
+    "Premium ietver izskata iestatījumus un vairāk ziņu MI tērzēšanā. Ja pieejams vienreizējs pirkums, iestatījumus iegūsti uz visiem laikiem, bet limits nemainās. Viesim lietotnē ir 3 ziņas mēnesī (UTC), pēc pierakstīšanās pavisam 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Sāc bez maksas. Vairāk MI ar Premium.",
       intro:
-        "Atkārto un sinhronizē bez maksas un bez kredītkartes. Izvēlies Premium mēneša abonementu vai iegādājies tikai izskata iestatījumus, ja tos piedāvā atsevišķi. Ja mitini Nibomo pats, tu sedz AWS un MI izmaksas.",
+        "Atkārto un sinhronizē bez maksas un bez kredītkartes. Izvēlies Premium abonementu vai iegādājies tikai izskata iestatījumus, ja tos piedāvā atsevišķi. Ja mitini Nibomo pats, tu sedz AWS un MI izmaksas.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Mēneša abonements",
+          price: "Abonements",
           highlighted: false,
           bullets: [
-            "Jaunie abonenti, kuri atbilst nosacījumiem, var izmēģināt Premium 7 dienas bez maksas. Jānorāda maksāšanas veids",
-            "Līdz 1000 ziņām MI tērzēšanā mēnesī",
+            "Jaunie abonenti, kuri atbilst nosacījumiem, var izmēģināt šo plānu 7 dienas bez maksas. Jānorāda maksāšanas veids",
+            "Vairāk ziņu MI tērzēšanā",
             "Motīvi, krāsas, animācijas un padomi",
             "Viss, kas ir plānā „Bezmaksas“",
             "Viens abonements tavam kontam tīmeklī, iOS un Android",

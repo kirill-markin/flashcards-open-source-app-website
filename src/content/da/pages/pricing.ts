@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Gratis at komme i gang. Premium for mere AI.",
   description:
-    "Premium giver dig stilarter og op til 1.000 AI-beskeder om måneden. Hvis de sælges separat, får du stilene for altid med én betaling, uden at din nuværende AI-grænse stiger. Som gæst i appen har du 3 beskeder pr. måned (UTC), i alt 7 efter login.",
+    "Med Premium får du flere AI-beskeder og adgang til stilene. Hvis de sælges separat, får du stilene for altid med én betaling, uden at din nuværende AI-grænse stiger. Som gæst i appen har du 3 beskeder pr. måned (UTC), i alt 7 efter login.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Gratis at komme i gang. Premium for mere AI.",
       intro:
-        "Repetér og synkroniser gratis uden kreditkort. Vælg et månedsabonnement på Premium, eller køb kun stilene, hvis de fås separat. Hvis du selv hoster Nibomo, betaler du for AWS og AI.",
+        "Repetér og synkroniser gratis uden kreditkort. Vælg et abonnement på Premium, eller køb kun stilene, hvis de fås separat. Hvis du selv hoster Nibomo, betaler du for AWS og AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Månedsabonnement",
+          price: "Abonnement",
           highlighted: false,
           bullets: [
-            "Nye abonnenter, der opfylder betingelserne, kan prøve Premium gratis i 7 dage. Det kræver en betalingsmetode",
-            "Op til 1.000 beskeder i AI-chatten om måneden",
+            "Nye abonnenter, der opfylder betingelserne, kan prøve dette abonnement gratis i 7 dage. Det kræver en betalingsmetode",
+            "Flere beskeder i AI-chatten",
             "Temaer, farver, animationer og tip",
             "Alt i Gratis",
             "Ét abonnement til din konto på web, iOS og Android",

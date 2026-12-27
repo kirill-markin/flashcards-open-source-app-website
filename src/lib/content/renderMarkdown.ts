@@ -225,7 +225,7 @@ function renderPricingTiersSection(
   lines.push(`## ${copy.heading.map(formatHeadingText).join(" ")}`, "");
   const { free, premium, styles, selfHosted, terms } = getPricingCards(section, locale);
   for (const plan of [free, premium, styles, selfHosted]) {
-    const price = "amount" in plan ? ` — ${plan.amount}` : ` ${plan.period}`;
+    const price = "amount" in plan ? ` — ${plan.amount}` : "period" in plan ? ` ${plan.period}` : "";
     lines.push(`### ${formatHeadingText(plan.title)}${price}`, "");
     if ("note" in plan) lines.push(plan.note, "");
     plan.features.forEach(feature => lines.push(`- ${feature}`));

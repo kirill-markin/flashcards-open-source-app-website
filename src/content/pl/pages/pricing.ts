@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Zacznij za darmo. Więcej AI w Premium.",
   description:
-    "Miesięczna subskrypcja Premium obejmuje style i do 1000 wiadomości AI. Jeśli style są dostępne osobno, kupujesz je raz na zawsze bez zwiększania limitu. Gość w aplikacji ma 3 wiadomości miesięcznie (UTC), po zalogowaniu łącznie 7.",
+    "Subskrypcja Premium obejmuje style i więcej wiadomości na czacie AI. Jeśli style są dostępne osobno, kupujesz je raz na zawsze bez zwiększania limitu. Gość w aplikacji ma 3 wiadomości miesięcznie (UTC), po zalogowaniu łącznie 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Zacznij za darmo. Więcej AI w Premium.",
       intro:
-        "Powtarzaj i synchronizuj fiszki bezpłatnie, bez karty płatniczej. Wybierz miesięczną subskrypcję Premium lub kup same ustawienia wyglądu, jeśli są dostępne osobno. Przy samodzielnym hostingu płacisz za AWS i AI.",
+        "Powtarzaj i synchronizuj fiszki bezpłatnie, bez karty płatniczej. Wybierz subskrypcję Premium lub kup same ustawienia wyglądu, jeśli są dostępne osobno. Przy samodzielnym hostingu płacisz za AWS i AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Miesięczna subskrypcja",
+          price: "Subskrypcja",
           highlighted: false,
           bullets: [
-            "Uprawnieni nowi subskrybenci mogą wypróbować Premium bezpłatnie przez 7 dni. Wymagane jest podanie metody płatności",
-            "Do 1000 wiadomości na czacie AI miesięcznie",
+            "Uprawnieni nowi subskrybenci mogą wypróbować ten plan bezpłatnie przez 7 dni. Wymagane jest podanie metody płatności",
+            "Więcej wiadomości na czacie AI",
             "Motywy, kolory, animacje i wskazówki",
             "Wszystko, co w planie Darmowym",
             "Jedna subskrypcja dla konta w wersji webowej, na iOS i Androidzie",

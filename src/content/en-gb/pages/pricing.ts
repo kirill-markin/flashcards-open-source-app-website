@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Free to start. Premium for more AI.",
   description:
-    "Monthly Premium includes styles and up to 1,000 AI messages. Where offered, buy styles once and keep them forever without increasing your current AI limit. App guests get 3 messages a month (UTC), 7 total after sign-in.",
+    "Premium includes styles and more AI messages. Where offered, buy styles once and keep them forever without increasing your current AI limit. App guests get 3 messages a month (UTC), 7 total after sign-in.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Free to start. Premium for more AI.",
       intro:
-        "Review and sync for free without a credit card. Choose monthly Premium or, where available, buy styles separately. If you self-host, you pay for AWS and AI.",
+        "Review and sync for free without a credit card. Subscribe to Premium or, where available, buy styles separately. If you self-host, you pay for AWS and AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Monthly subscription",
+          price: "Subscription",
           highlighted: false,
           bullets: [
-            "Eligible new Premium subscribers get a 7-day free trial. A payment method is required",
-            "Up to 1,000 AI chat messages per month",
+            "Eligible new subscribers can try this plan free for 7 days. A payment method is required",
+            "More AI chat messages",
             "Themes, colours, animations and hints",
             "Everything in Free",
             "One subscription for your account on web, iOS, and Android",

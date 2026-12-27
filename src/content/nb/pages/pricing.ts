@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Kom i gang gratis. Mer KI med Premium.",
   description:
-    "Premium gir deg stiler og opptil 1 000 KI-meldinger i måneden. Der engangskjøp tilbys, kan du beholde stilene for alltid uten at den nåværende KI-grensen din øker. Som gjest i appen får du 3 meldinger i måneden (UTC), totalt 7 etter innlogging.",
+    "Premium gir deg stiler og flere KI-meldinger. Der engangskjøp tilbys, kan du beholde stilene for alltid uten at den nåværende KI-grensen din øker. Som gjest i appen får du 3 meldinger i måneden (UTC), totalt 7 etter innlogging.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Kom i gang gratis. Mer KI med Premium.",
       intro:
-        "Repeter og synkroniser gratis uten kredittkort. Velg månedsabonnement på Premium eller kjøp bare stilene hvis de selges separat. Drifter du Nibomo selv, betaler du for AWS og KI.",
+        "Repeter og synkroniser gratis uten kredittkort. Abonner på Premium eller kjøp bare stilene hvis de selges separat. Drifter du Nibomo selv, betaler du for AWS og KI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Månedsabonnement",
+          price: "Abonnement",
           highlighted: false,
           bullets: [
-            "Nye abonnenter som oppfyller vilkårene, kan prøve Premium gratis i 7 dager. Du må oppgi en betalingsmåte",
-            "Opptil 1 000 meldinger i KI-chatten per måned",
+            "Nye abonnenter som oppfyller vilkårene, kan prøve dette abonnementet gratis i 7 dager. Du må oppgi en betalingsmåte",
+            "Flere meldinger i KI-chatten",
             "Temaer, farger, animasjoner og tips",
             "Alt i Gratis",
             "Ett abonnement for kontoen din på web, iOS og Android",

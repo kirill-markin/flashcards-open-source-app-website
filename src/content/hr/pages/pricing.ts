@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Besplatno za početak. Premium za više AI-ja.",
   description:
-    "Premium uključuje postavke izgleda i do 1000 AI poruka mjesečno. Ako je dostupna jednokratna kupnja, zauvijek zadržavate izgled bez povećanja limita. Kao gost u aplikaciji imate 3 poruke mjesečno (UTC), a nakon prijave ukupno 7.",
+    "Premium uključuje postavke izgleda i više AI poruka. Ako je dostupna jednokratna kupnja, zauvijek zadržavate izgled bez povećanja limita. Kao gost u aplikaciji imate 3 poruke mjesečno (UTC), a nakon prijave ukupno 7.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Besplatno za početak. Premium za više AI-ja.",
       intro:
-        "Ponavljajte i sinkronizirajte besplatno bez kreditne kartice. Odaberite mjesečnu pretplatu na Premium ili kupite samo postavke izgleda ako se nude zasebno. Ako sami pružate hosting, plaćate troškove AWS-a i AI-ja.",
+        "Ponavljajte i sinkronizirajte besplatno bez kreditne kartice. Odaberite pretplatu na Premium ili kupite samo postavke izgleda ako se nude zasebno. Ako sami pružate hosting, plaćate troškove AWS-a i AI-ja.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Mjesečna pretplata",
+          price: "Pretplata",
           highlighted: false,
           bullets: [
-            "Novi pretplatnici koji ispunjavaju uvjete mogu besplatno isprobati Premium 7 dana. Potrebno je navesti način plaćanja",
-            "Do 1000 poruka u AI razgovoru mjesečno",
+            "Novi pretplatnici koji ispunjavaju uvjete mogu besplatno isprobati ovaj plan 7 dana. Potrebno je navesti način plaćanja",
+            "Više poruka u AI razgovoru",
             "Teme, boje, animacije i savjeti",
             "Sve što nudi plan Besplatno",
             "Jedna pretplata za vaš račun na webu, iOS-u i Androidu",

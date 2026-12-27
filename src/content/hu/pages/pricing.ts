@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Ingyenes kezdés. Több AI a Premiummal.",
   description:
-    "A Premium egyéni megjelenést és havi legfeljebb 1000 AI-üzenetet kínál. Ha elérhető az egyszeri vásárlás, a beállítások örökre megmaradnak, a keret nem nő. Az alkalmazásban vendégként havi 3, belépés után összesen 7 üzeneted van (UTC szerint).",
+    "A Premium egyéni megjelenést és több AI-üzenetet kínál. Ha elérhető az egyszeri vásárlás, a beállítások örökre megmaradnak, a keret nem nő. Az alkalmazásban vendégként havi 3, belépés után összesen 7 üzeneted van (UTC szerint).",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Ingyenes kezdés. Több AI a Premiummal.",
       intro:
-        "Ismételj és szinkronizálj ingyen, bankkártya nélkül. Válaszd a havi Premium-előfizetést, vagy vedd meg csak a megjelenési beállításokat, ha külön is elérhetők. Saját üzemeltetésnél az AWS és az AI költségeit te fizeted.",
+        "Ismételj és szinkronizálj ingyen, bankkártya nélkül. Válaszd a Premium-előfizetést, vagy vedd meg csak a megjelenési beállításokat, ha külön is elérhetők. Saját üzemeltetésnél az AWS és az AI költségeit te fizeted.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Havi előfizetés",
+          price: "Előfizetés",
           highlighted: false,
           bullets: [
-            "A feltételeknek megfelelő új előfizetők 7 napig ingyen kipróbálhatják a Premiumot. Fizetési mód megadása szükséges",
-            "Havonta legfeljebb 1000 üzenet az AI-csevegésben",
+            "A feltételeknek megfelelő új előfizetők 7 napig ingyen kipróbálhatják ezt a csomagot. Fizetési mód megadása szükséges",
+            "Több üzenet az AI-csevegésben",
             "Témák, színek, animációk és tippek",
             "Minden, ami az Ingyenes csomagban benne van",
             "Egyetlen előfizetés a fiókodhoz a weben, iOS-en és Androidon",

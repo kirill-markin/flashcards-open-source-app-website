@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Qala mahhala. I-Premium ukuze uthole i-AI eningi.",
   description:
-    "I-Premium ifaka izitayela nemilayezo ye-AI efika ku-1 000 ngenyanga. Uma zithengiswa zodwa, khokha kanye uzigcine unomphela ngaphandle kokwenyusa umkhawulo. Isivakashi kuhlelo sithola imilayezo engu-3 ngenyanga (UTC), ibe ngu-7 isiyonke ngemva kokungena.",
+    "I-Premium ikuvumela ukuba ushintshe izitayela futhi uthumele imilayezo eminingi engxoxweni ye-AI. Uma zithengiswa zodwa, khokha kanye uzigcine unomphela ngaphandle kokwenyusa umkhawulo. Isivakashi kuhlelo sithola imilayezo engu-3 ngenyanga (UTC), ibe ngu-7 isiyonke ngemva kokungena.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Qala mahhala. I-Premium ukuze uthole i-AI eningi.",
       intro:
-        "Buyekeza futhi uvumelanise amakhadi mahhala ngaphandle kwekhadi lesikweletu. Khetha ukubhalisa kwe-Premium kwanyanga zonke noma uthenge izitayela kuphela uma zithengiswa zodwa. Uma uzisingathela i-Nibomo, ukhokhela i-AWS ne-AI.",
+        "Buyekeza futhi uvumelanise amakhadi mahhala ngaphandle kwekhadi lesikweletu. Khetha ukubhalisa kwe-Premium noma uthenge izitayela kuphela uma zithengiswa zodwa. Uma uzisingathela i-Nibomo, ukhokhela i-AWS ne-AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Ukubhalisa kwanyanga zonke",
+          price: "Ukubhalisa",
           highlighted: false,
           bullets: [
-            "Ababhalisile abasha abafanelekayo bangazama i-Premium mahhala izinsuku ezingu-7. Kudingeka indlela yokukhokha",
-            "Imilayezo yengxoxo ye-AI efika ku-1 000 ngenyanga",
+            "Ababhalisile abasha abafanelekayo bangazama lolu hlelo mahhala izinsuku ezingu-7. Kudingeka indlela yokukhokha",
+            "Imilayezo eyengeziwe engxoxweni ye-AI",
             "Amatimu, imibala, ukugqwayiza namacebiso",
             "Konke okusohlelweni lwamahhala",
             "Ukubhalisa okukodwa kwe-akhawunti yakho kuwebhu, i-iOS ne-Android",

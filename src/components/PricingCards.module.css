@@ -30,6 +30,33 @@
 .planCard .price { margin-block: 8px; }
 .note, .regionalPrice { color: var(--text-secondary); }
 .regionalPrice { display: grid; gap: 8px; min-block-size: calc(var(--amount) * 1.12); align-content: center; margin-block: 8px var(--space); }
+.trial { margin-block-start: 8px; }
+.periods { display: grid; min-inline-size: 0; gap: 8px; border: 0; }
+.period {
+  --amount: 28px;
+  min-inline-size: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.period:has(:checked) { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+.period:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
+.period label { display: flex; gap: 10px; align-items: baseline; padding: 10px 12px; cursor: pointer; }
+.period label:has(:disabled) { cursor: not-allowed; }
+.period input { flex: none; inline-size: 16px; block-size: 16px; accent-color: var(--accent); }
+.periodDetails { display: grid; min-inline-size: 0; gap: 5px; }
+.period .price { font-size: 14px; }
+.period > p { padding: 0 12px 8px; }
+.savings { color: var(--accent-strong); font-weight: 600; }
+@media (min-width: 660px) {
+  .threeCards:has(.periods) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); }
+}
+@media (min-width: 660px) and (max-width: 900px) {
+  .period { --amount: 22px; }
+  .period label { gap: 6px; padding: 8px; }
+  .period .price { font-size: 12px; }
+}
 .stylesOffer { margin-block-start: var(--space); padding-block-start: var(--space); border-block-start: 1px solid var(--border-strong); }
 .features { display: flex; flex-direction: column; gap: 10px; list-style: none; color: var(--text-secondary); }
 .features li { display: flex; gap: 10px; align-items: baseline; }

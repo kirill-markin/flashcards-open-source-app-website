@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Grátis para começar. Premium para mais IA.",
   description:
-    "O Premium mensal inclui estilos e até 1.000 mensagens de IA. A compra avulsa, se disponível, libera os estilos para sempre sem elevar o limite. No app, visitantes têm 3 mensagens por mês (UTC) e 7 no total após o login.",
+    "O Premium inclui estilos e mais mensagens de IA. A compra avulsa, se disponível, libera os estilos para sempre sem elevar o limite. No app, visitantes têm 3 mensagens por mês (UTC) e 7 no total após o login.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Grátis para começar. Premium para mais IA.",
       intro:
-        "Revise e sincronize de graça, sem cartão de crédito. Escolha a assinatura mensal do Premium ou compre só os estilos, se essa opção estiver disponível. Se hospedar o Nibomo por conta própria, você paga pelos serviços da AWS e de IA.",
+        "Revise e sincronize de graça, sem cartão de crédito. Escolha a assinatura do Premium ou compre só os estilos, se essa opção estiver disponível. Se hospedar o Nibomo por conta própria, você paga pelos serviços da AWS e de IA.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Assinatura mensal",
+          price: "Assinatura",
           highlighted: false,
           bullets: [
-            "Novos assinantes do Premium que atendam aos requisitos têm 7 dias de teste grátis. É preciso informar uma forma de pagamento",
-            "Até 1.000 mensagens de chat com IA por mês",
+            "Novos assinantes que atendam aos requisitos podem testar este plano grátis por 7 dias. É preciso informar uma forma de pagamento",
+            "Mais mensagens no chat com IA",
             "Temas, cores, animações e dicas",
             "Tudo o que o plano Grátis oferece",
             "Uma única assinatura para sua conta na web, no iOS e no Android",

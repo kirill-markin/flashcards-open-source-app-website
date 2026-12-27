@@ -3,14 +3,14 @@ import type { PageContent } from "@/lib/content/types";
 export const PRICING_PAGE_CONTENT: PageContent = {
   title: "Mula secara percuma, guna AI lebih banyak dengan Premium",
   description:
-    "Premium bulanan merangkumi gaya dan sehingga 1,000 mesej AI. Jika ditawarkan, bayar sekali untuk gaya kekal tanpa menambah had AI. Tetamu dalam aplikasi mendapat 3 mesej sebulan (UTC), jumlahnya 7 selepas log masuk.",
+    "Premium merangkumi gaya dan lebih banyak mesej AI. Jika ditawarkan, bayar sekali untuk gaya kekal tanpa menambah had AI. Tetamu dalam aplikasi mendapat 3 mesej sebulan (UTC), jumlahnya 7 selepas log masuk.",
   slug: "pricing",
   sections: [
     {
       type: "pricing_tiers",
       title: "Mula secara percuma, guna AI lebih banyak dengan Premium",
       intro:
-        "Ulang kaji dan segerakkan kad secara percuma tanpa kad kredit. Pilih langganan Premium bulanan atau beli gaya sahaja jika tersedia. Jika anda hos sendiri, anda menanggung kos AWS dan AI.",
+        "Ulang kaji dan segerakkan kad secara percuma tanpa kad kredit. Pilih langganan Premium atau beli gaya sahaja jika tersedia. Jika anda hos sendiri, anda menanggung kos AWS dan AI.",
       tiers: [
         {
           type: "auth_tier",
@@ -33,11 +33,11 @@ export const PRICING_PAGE_CONTENT: PageContent = {
         {
           type: "auth_tier",
           name: "Premium",
-          price: "Langganan bulanan",
+          price: "Langganan",
           highlighted: false,
           bullets: [
-            "Pelanggan baharu yang layak boleh mencuba Premium secara percuma selama 7 hari. Kaedah pembayaran diperlukan",
-            "Sehingga 1,000 mesej sembang AI sebulan",
+            "Pelanggan baharu yang layak boleh mencuba pelan ini secara percuma selama 7 hari. Kaedah pembayaran diperlukan",
+            "Lebih banyak mesej sembang AI",
             "Tema, warna, animasi dan petua",
             "Semua yang ditawarkan dalam pelan Percuma",
             "Satu langganan untuk akaun anda pada web, iOS dan Android",
