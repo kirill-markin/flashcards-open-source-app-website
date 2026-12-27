@@ -82,6 +82,8 @@ Adding the supplied pair counts gives `24 + 20 + 18 = 62`. That is neither exact
 
 For exactly two sets, remove those three center contributions: `62 − 3 × 10 = 32`. For at least two sets, keep one center contribution: `62 − 2 × 10 = 42`. The ledger makes both adjustments visible.
 
+Suppose you also label winter photographs D. A winter photograph in the center now counts toward three more pairs, AD, BD and CD. Try the [four-set Venn diagram flashcards](/catalog/packages/four-set-venn-diagram-flashcards/) to practice finding how many items belong to exactly two sets when some belong to all four.
+
 ### Check the union with inclusion–exclusion
 
 The union `A ∪ B ∪ C` means membership in at least one set. With inclusive intersections, the three-set inclusion–exclusion formula is:

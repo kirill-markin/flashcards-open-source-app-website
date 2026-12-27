@@ -108,6 +108,8 @@ You get `150 − 81 + 20 − 2 = 87` cards with at least one stamp. That leaves 
 
 Follow one card with all four stamps through that calculation. You counted it four times, subtracted it six times, added it back four times and subtracted it once more. It contributes `4 − 6 + 4 − 1 = 1` card to the total.
 
+Cover up the AB count in the volunteer’s tally. Can you recover it from the other counts and the 87 cards with at least one stamp? The [four-set Venn diagram flashcards](/catalog/packages/four-set-venn-diagram-flashcards/) give you more practice working backward from the union to find a missing overlap.
+
 ## Three practice problems
 
 1. How many trail cards have A and B but no C? The question says nothing about D.

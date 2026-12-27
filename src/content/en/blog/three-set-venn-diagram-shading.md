@@ -96,6 +96,8 @@ The shaded points belong to **exactly two sets**. For region 4, take the overlap
 
 This time the center is a good place to test a dot. If you simply join the three pairwise intersections, region 7 qualifies for all three. You’d have shaded “at least two.”
 
+Add a fourth set, D. How many regions now represent **exactly two sets**? List the pairs and check your answer against the [four-set Venn diagram flashcards](/catalog/packages/four-set-venn-diagram-flashcards/).
+
 ## Turn a missed region into a flashcard
 
 Suppose you shaded only 3 and 8 in question 3. Pick one point you missed and describe where it is. That way you can use the card even if the next diagram has different numbers.
