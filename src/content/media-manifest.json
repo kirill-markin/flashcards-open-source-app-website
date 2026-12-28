@@ -8380,6 +8380,21 @@
     }
   },
   {
+    "publicPath": "/blog/statistical-vs-non-statistical-questions.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4cc886faadf415fbf04507a4ebaf98291539367d02e8d9dba068a219ad9752b1.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "4cc886faadf415fbf04507a4ebaf98291539367d02e8d9dba068a219ad9752b1",
+    "bytes": 104602,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/01d7b70941a7fd9f06af40e09fa36fda118599ceb8cb06fccf0e611587771502.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "01d7b70941a7fd9f06af40e09fa36fda118599ceb8cb06fccf0e611587771502",
+      "bytes": 1984158
+    }
+  },
+  {
     "publicPath": "/blog/stratified-sampling-vs-randomized-block-design.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/bbe1fc7121a46b544eb31207416d91f4ae3f21b6a844c324a9b2ee776077f491.webp",
     "width": 1536,
