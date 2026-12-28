@@ -2412,6 +2412,21 @@
     }
   },
   {
+    "publicPath": "/blog/early-cold-war-dates-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8d430c4bfcca87f4ae4407ae6941604b97c19186f68f316d6a153b19aa011cf0.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "8d430c4bfcca87f4ae4407ae6941604b97c19186f68f316d6a153b19aa011cf0",
+    "bytes": 129478,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f4675ccd9fee837d46a6b4d496f838a7fa0a34e5360e0852d05a587a0c34b756.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f4675ccd9fee837d46a6b4d496f838a7fa0a34e5360e0852d05a587a0c34b756",
+      "bytes": 2198814
+    }
+  },
+  {
     "publicPath": "/blog/ed-ing-adjectives-practice.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f733c20058942d1de0cf0286a1812c597c4853b5a63ccf17654c33916d2ecdc9.png",
     "width": 1672,
