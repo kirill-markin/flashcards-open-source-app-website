@@ -60,6 +60,8 @@ The same care helps with *halen* and *brengen*. Compare two original practice se
 
 These are useful meanings in this situation, rather than exhaustive translations of either verb. English “take” and “bring” also depend on the speaker's viewpoint; don't force a one-to-one translation for every sentence. The Dutch dictionary entries for [halen](https://nl.wiktionary.org/wiki/halen#Nederlands) and [brengen](https://nl.wiktionary.org/wiki/brengen#Nederlands) give their wider uses.
 
+Can you spot *brengen* in *We brachten de buren twee stukken appeltaart*? Here *brachten* means “brought.” The [Dutch past tense flashcards](/catalog/packages/dutch-irregular-simple-past/) ask you to give the infinitive and the English meaning of each past tense verb.
+
 For each selected verb, distinguish two tasks. First, read a sentence such as *Ik stuur mijn collega een bericht* and explain what *stuur* means there: **send**. Later, hide the verb and complete *Ik ___ mijn collega een bericht* using the cue “send.” The model answer is **stuur**. Understanding the sentence and producing the form are separate attempts. If you supply the infinitive *sturen* as well, the task focuses on forming **ik stuur**; it no longer checks whether you can choose the Dutch verb from English alone.
 
 Keep the answer limited to the requested form. With *schoonmaken*, however, that form has two parts in these main clauses: **Ik maak de tafel schoon.** A gap exercise needs **Ik ___ de tafel ___**, with **maak … schoon** as the answer. [ANW records both parts of this present-tense form](https://anw.ivdnt.org/article/schoonmaken).

@@ -110,6 +110,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     ru: "dutch-home-work-family-vocabulary-ru",
   },
   "dutch-adverbs-time-and-reason-practice": { en: "dutch-adverbs-context-english-speakers" },
+  "dutch-irregular-past-tense-reading": { en: "dutch-irregular-simple-past" },
   "dutch-everyday-object-words-practice": { en: "dutch-everyday-objects-english-speakers" },
   "dutch-separable-verbs-household-russian-practice": { ru: "dutch-separable-household-verbs-russian-speakers" },
   "gmdss-goc-flashcards": { en: "gmdss-goc-radio-concepts" },
