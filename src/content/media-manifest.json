@@ -6206,6 +6206,21 @@
     }
   },
   {
+    "publicPath": "/blog/mesta-v-gorode-po-ispanski.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c951c6893adc451b1445fa803360a547616b0287a0eaafb3093c465f7eb4d984.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c951c6893adc451b1445fa803360a547616b0287a0eaafb3093c465f7eb4d984",
+    "bytes": 205002,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0928b92a10fdd72fc754de520c5b7fb511d7f2a9f687733c3b2078aa92db39e5.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0928b92a10fdd72fc754de520c5b7fb511d7f2a9f687733c3b2078aa92db39e5",
+      "bytes": 2563535
+    }
+  },
+  {
     "publicPath": "/blog/metric-prefixes-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/56a8290e67d297f12507dc531f1da4abb500e6e155b125e5c56bd16a68b19a61.png",
     "width": 1536,

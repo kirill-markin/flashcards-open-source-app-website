@@ -100,6 +100,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "rioplatense-spanish-voseo-household": {
     ru: "rioplatense-spanish-voseo-household-russian-speakers",
   },
+  "mesta-v-gorode-po-ispanski": { ru: "spanish-town-places-russian-speakers" },
   "vos-usted-znakomstvo-na-ispanskom": {
     ru: "rioplatense-spanish-introductions-russian-speakers",
   },
