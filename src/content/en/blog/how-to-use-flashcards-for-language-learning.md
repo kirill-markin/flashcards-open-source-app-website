@@ -163,6 +163,8 @@ I would use production cards selectively:
 
 That keeps the deck useful without turning it into homework theater.
 
+Card 37 in the [everyday Finnish phrases deck](/catalog/packages/finnish-beginner-everyday-phrases/) reads, "In Finnish · Ask someone to repeat what they just said." The answer is "Voitko toistaa?" If you miss the platform number at the ticket counter, you'll want to be able to ask right away.
+
 For English-speaking Russian beginners, the [Russian vocabulary deck](/catalog/packages/russian-beginner-everyday-vocabulary/) combines meaning questions in short contexts with selected English-to-Russian production prompts, using stressed Cyrillic and English instructions.
 
 For French, the [conversational fillers practice guide](/blog/french-conversational-fillers/) uses short exchanges and constrained choices to distinguish meaning, register and overuse, with English explanations.
