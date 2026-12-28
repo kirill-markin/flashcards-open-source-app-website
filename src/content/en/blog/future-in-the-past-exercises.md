@@ -74,6 +74,8 @@ The reference point for all four items is Friday, 9 October, at 4 p.m. The expec
 
 *Would fill* reports Lea’s prediction. *Would email* reports Mira’s promise. Rami’s *was going to put up* reports his intention. The booking makes the past continuous a natural fit for Asha and Bo’s arrangement. *Were going to test* also works if you’re describing their plan. For Lea’s prediction, *was going to fill* works too, especially given the sign-up list.
 
+Compare Mira’s promise with “If I’d had the photo, I would have emailed it by six.” Now she’s imagining a different outcome for Saturday. You can practice this use of *would* in [English conditional exercises with Russian prompts](/catalog/packages/english-would-have-russian-speakers/).
+
 *By noon* sets noon as the latest time, so 11:45 a.m. meets the deadline. *At noon* puts the event at 12 p.m. In the draft, *today* means Monday, 12 October. *The next morning* works for Saturday when it follows a clear reference to Friday.
 
 A corrected Monday recap could read like this.

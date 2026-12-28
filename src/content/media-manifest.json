@@ -9356,6 +9356,21 @@
     "bytes": 2013908
   },
   {
+    "publicPath": "/blog/would-do-would-have-done-raznitsa.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4a209688049099faf0d1c57bcd372a6a15bd86da1f9622a1f1506fc5f5a09b9c.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "4a209688049099faf0d1c57bcd372a6a15bd86da1f9622a1f1506fc5f5a09b9c",
+    "bytes": 224566,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/132e5ea9466f57c607ca4e8b782bc47edd36f02bc07035c1d40b6fe46497336b.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "132e5ea9466f57c607ca4e8b782bc47edd36f02bc07035c1d40b6fe46497336b",
+      "bytes": 2609264
+    }
+  },
+  {
     "publicPath": "/blog/yaponskie-slova-na-kane-ucheba-ofis.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ddf5ff7cacf6381c6c19cf6322392d2d00729ba575b8a250914141bba2a6e1b1.webp",
     "width": 1672,

@@ -98,4 +98,6 @@ For more practice, the [English irregular verbs flashcards](/catalog/packages/en
 
 If you remember *chose* and *chosen* but hesitate over “I’ve ___ a seat,” try [choosing between the simple past and past participle in sentences](/blog/past-simple-vs-past-participle/).
 
+You can also try the seat example with a different time in mind. The [English conditional cards with Russian prompts](/catalog/packages/english-would-have-russian-speakers/) ask what you *would choose* for tomorrow’s flight and what you *would have chosen* yesterday.
+
 *AI tools researched and wrote this worksheet, prepared the answer key and generated the illustration.*

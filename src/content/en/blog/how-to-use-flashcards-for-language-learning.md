@@ -128,6 +128,8 @@ For English phrases, the [English phrasal verb flashcards](/catalog/packages/eng
 
 For tense choice, the [past perfect vs past simple flashcards](/catalog/packages/past-perfect-vs-past-simple-flashcards/) include whole-phrase blanks that distinguish a story moving forward from a look back at an earlier event.
 
+If you read Russian, try keeping the verb fixed and changing the time. In these [English conditional flashcards with Russian prompts](/catalog/packages/english-would-have-russian-speakers/), you supply *would do* for a choice tomorrow, *would be doing* for work in progress now, or *would have done* for a missed chance yesterday.
+
 ## Do not let the deck become a museum of words you never plan to use
 
 This happens a lot with AI-generated decks and imported lists.

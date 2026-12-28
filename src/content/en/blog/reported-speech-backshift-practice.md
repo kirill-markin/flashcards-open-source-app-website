@@ -47,6 +47,8 @@ In Report B, **yesterday** also works for 7 June. **The next day** works when cl
 
 *Would bring* reports Maya's promise from the past. It doesn't establish whether she delivered the sketchbook. That needs a separate statement, such as “She brought it yesterday” or “She didn't bring it yesterday.” [Cambridge's modal-tense reference](https://dictionary.cambridge.org/grammar/british-grammar/modality-tense) explains *would* and *could* as reported forms of *will* and *can*.
 
+Suppose Maya left the sketchbook at home. In “If I’d remembered it, I would have brought it yesterday,” she imagines a different outcome. These [English conditional exercises with Russian prompts](/catalog/packages/english-would-have-russian-speakers/) let you practice that use of *would*.
+
 ## Use tense changes as a reference
 
 **Backshift** means using a verb form further back in the past when reporting speech. Here are common reported speech tense changes after *said* or *told*, illustrated with separate imagined statements:
