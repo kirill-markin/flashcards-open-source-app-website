@@ -60,6 +60,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "polite-requests-japanese-work": { en: "japanese-polite-work-requests" },
   "japanese-new-year-vocabulary-practice": { en: "japanese-new-year-vocabulary" },
+  "japanese-taste-adjectives-practice": { en: "japanese-taste-adjectives" },
   "japanese-countries-nationalities-russian-practice": {
     ru: "japanese-countries-nationalities-russian-speakers",
   },

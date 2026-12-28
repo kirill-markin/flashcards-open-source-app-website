@@ -5526,6 +5526,21 @@
     }
   },
   {
+    "publicPath": "/blog/japanese-taste-adjectives-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/49051ad0fd3c7fa936cce03a84c88e8a90346c8d4d6f120c556562e9f2d0ff07.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "49051ad0fd3c7fa936cce03a84c88e8a90346c8d4d6f120c556562e9f2d0ff07",
+    "bytes": 113508,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/69f4e7f6e4b37c51ee27d7c2845a10a6e71e751005de971e4daf9b178bb155bb.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "69f4e7f6e4b37c51ee27d7c2845a10a6e71e751005de971e4daf9b178bb155bb",
+      "bytes": 2093133
+    }
+  },
+  {
     "publicPath": "/blog/javascript-promise-all-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b523641d2d92ad227cab5d799d9f0d584b8f241cb4a64dc60d5536eec74262df.webp",
     "width": 1672,

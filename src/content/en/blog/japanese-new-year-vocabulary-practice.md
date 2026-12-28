@@ -36,6 +36,8 @@ Your friend sends you a few photos over the next three days. Cover the greetings
 4. **おせち料理** (おせちりょうり), or **おせち**, goes with the assortment. **お雑煮** (おぞうに) goes with the soup. Look at the [two bowls on page 27 of the Japan Foundation’s Irodori lesson](https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_L09.pdf#page=27). One broth is clear and the other is cloudy. Both are お雑煮. Even the shape of the mochi varies by region.
 5. **初詣** (はつもうで, *hatsumōde*) works for either a shrine or a temple. What matters is that it’s her [first visit of the new year to pray](https://www.japan.travel/en/sg/guide/things-do-during-new-year-season/). January 2 works just fine.
 
+If your friend says the broth has a strong flavor, add **味が濃いです** (あじが こいです) to the お雑煮 caption. Compare it with **味が薄いです** (あじが うすいです, “It tastes weak”) in the [Japanese taste flashcards](/catalog/packages/japanese-taste-adjectives/).
+
 ## Which tag would you remove?
 
 Your friend sends one last photo of the shrine. You file it under **お正月** (おしょうがつ), the New Year holiday, and add two tags. One says **元日** and the other says **初詣**.
