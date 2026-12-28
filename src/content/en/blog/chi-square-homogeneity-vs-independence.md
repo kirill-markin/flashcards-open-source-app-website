@@ -27,6 +27,8 @@ Imagine a library system with 1,000 registered users at North and 1,000 at South
 | South | 16 | 24 | 20 | 60 |
 | Total | 48 | 42 | 30 | 120 |
 
+The 32 in the first cell counts North users who chose “Borrow books.” Compare that with the [flashcard about books borrowed per visitor](/catalog/packages/categorical-vs-quantitative-variables-flashcards/). There, each visitor supplies a count. In this survey, each user supplies a category.
+
 ### Study A draws one sample from the whole system
 
 The library draws a simple random sample of 120 distinct users from the system-wide roster. It records each user’s home branch and first-choice service. The 60 North and 60 South users are the counts the library discovers when it sorts the responses.

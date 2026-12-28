@@ -111,6 +111,8 @@ The original conditional was 48/60 = 80%. The joint probability is 48/240 = 20%.
 
 Multiplying 80% by 240 would produce 192 express-and-collected parcels, even though only 60 parcels are express. That contradiction catches the wrong percentage base immediately.
 
+A parcel collected at 4 p.m. and one collected at 5 p.m. both get a yes for “Collected by 6 p.m.?” In the [variable type flashcards](/catalog/packages/categorical-vs-quantitative-variables-flashcards/), classify what a shop records when it asks only whether a delivery took more than 30 minutes.
+
 If no collection size is supplied, you can organize exact proportions using an imagined total such as 100 or 1,000. The resulting entries are scaled weights and may be fractional; they aren't observed headcounts. Rounded percentages may prevent exact reconstruction, so don't silently turn rounded rates into exact counts.
 
 ## Check the totals and the denominator

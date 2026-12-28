@@ -25,6 +25,8 @@ Imagine a simple random sample of **120 distinct adult members** from a large ma
 - Usual session: morning or evening.
 - First-choice workshop: ceramics, textiles, or woodwork.
 
+If the club codes ceramics as 1, textiles as 2 and woodwork as 3, the numbers still name workshops. The [categorical vs. quantitative variables flashcards](/catalog/packages/categorical-vs-quantitative-variables-flashcards/) include other cases where a number stands for a category.
+
 Assume the sampling and response process supports treating members' observations as approximately independent. Everyone supplies one usual session and one first choice, so each member contributes to exactly one cell. These are counts of members, not counts of all workshops they might attend.
 
 | Usual session | Ceramics | Textiles | Woodwork | Total |
