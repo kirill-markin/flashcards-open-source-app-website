@@ -5549,6 +5549,21 @@
     }
   },
   {
+    "publicPath": "/blog/kak-peresprosit-po-ispanski.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0332d9a11500a7a9d3d90eba737f4247eaba428231fa15ded8056ac1bcaef83b.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "0332d9a11500a7a9d3d90eba737f4247eaba428231fa15ded8056ac1bcaef83b",
+    "bytes": 199666,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/810997d31344bcca65474907941302a11cc9aed72e756feb69a57747c83d183e.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "810997d31344bcca65474907941302a11cc9aed72e756feb69a57747c83d183e",
+      "bytes": 2573045
+    }
+  },
+  {
     "publicPath": "/blog/karst-glacial-landforms-bilingual-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b95fd0809efd58dd63b7b11755ea87c601502f6cc77308b95cdd77b7129241e2.webp",
     "width": 1672,
