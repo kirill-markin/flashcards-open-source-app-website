@@ -87,6 +87,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "lebanese-arabic-adjective-agreement-practice": {
     en: "lebanese-arabic-adjective-agreement-flashcards",
   },
+  "lebanese-arabic-noun-plurals-practice": { en: "lebanese-arabic-noun-plurals" },
   "spanische-reflexive-verben-tagesablauf-uebungen": { de: "spanish-reflexive-daily-routines-german-speakers" },
   "ser-oder-estar-adjektive-uebungen": { de: "ser-estar-adjektive-spanisch" },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
