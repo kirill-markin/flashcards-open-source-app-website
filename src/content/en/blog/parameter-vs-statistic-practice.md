@@ -29,6 +29,8 @@ The theater did a census when it checked every order for that show. Its populati
 
 When you write an answer, say which group the number describes and what you measured. For a proportion, name the outcome you counted. For a mean, name the measurement and give its units. [OpenStax examples of parameters and statistics](https://openstax.org/books/statistics/pages/1-1-definitions-of-statistics-probability-and-key-terms).
 
+An order with three student tickets contributes one yes to the theater’s tally. To find the mean number of student tickets per order, divide the total number of student tickets by 500, including orders with no student tickets in the denominator. Try [distinguishing counts from yes/no answers](/catalog/packages/categorical-vs-quantitative-variables-flashcards/) in the flashcards.
+
 ## Five practice problems
 
 Write your answers before looking at the key. Include enough detail that someone could understand each answer without seeing the question. All five scenarios are fictional.

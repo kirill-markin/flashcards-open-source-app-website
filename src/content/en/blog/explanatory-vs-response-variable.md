@@ -58,6 +58,8 @@ On the first graph, draw a vertical line at x = 100. It passes through A, B and 
 
 Notice what happened on the second graph. The finished width helps you estimate an earlier measurement. It couldn’t have caused that earlier measurement. Calling a variable “explanatory” tells you how you’re using it in the analysis.
 
+The widths swap roles, but both stay quantitative. If you used the original width to predict whether the finished tile would fit a frame, you’d have a categorical response. Practice [classifying measurements and yes/no answers](/catalog/packages/categorical-vs-quantitative-variables-flashcards/) with the flashcards.
+
 Sometimes the whole question is “Are these two measurements associated?” If the study gives neither variable a special role, [either one can go on the x-axis](https://online.stat.psu.edu/stat200/Lesson03). If you’re writing your own [investigative question](/blog/investigative-question-ap-statistics/) and you want a prediction, say which measurement you want to predict.
 
 ## Five practice questions

@@ -30,6 +30,8 @@ The club records one row each time a robot makes a run. Every recorded run reach
 
 There are six observational units in this log, one per run. A1 appears four times because it made four recorded runs. **Stayed on course throughout?** is categorical because Yes and No name two outcomes. **Duration** is quantitative because it measures elapsed time in seconds. The IDs serve as labels. `101` identifies a run and `A1` identifies a robot.
 
+Try the hotel example in the [categorical vs. quantitative variables flashcards](/catalog/packages/categorical-vs-quantitative-variables-flashcards/). Which works like the run ID, the room number or the number of guests?
+
 ## Count runs, then count robots
 
 For **“What fraction of recorded runs stayed on course throughout?”**, count the Yes entries in the run log. Runs 101, 102, and 104 qualify, so the answer is **3/6**, or 50%.

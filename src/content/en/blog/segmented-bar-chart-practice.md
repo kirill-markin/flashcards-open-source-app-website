@@ -25,6 +25,8 @@ The café recorded each visitor’s shift and the main item they brought. Those 
 
 Start with *among whom?* To find the share of **daytime visitors** who brought clothing, divide 24 by 40. To find the share of **evening visitors** who brought clothing, divide 32 by 80. If you want the share of **visitors with clothing** who came during the day, divide the same 24 by 56, the clothing column total. The group named after “among” supplies the denominator.
 
+The shift labels tell you when each visitor came. The totals 40 and 80 tell you how many came on each shift. Practice [distinguishing labels from counts](/catalog/packages/categorical-vs-quantitative-variables-flashcards/) with pairs like an oven number and the number of loaves baked in it.
+
 For the chart, the question is how the mix of items varies by shift. Divide each cell by its shift’s row total. Each share is a **conditional relative frequency**. All three shares together give the **conditional distribution** of item type for that shift. [Penn State’s lesson on categorical variables](https://online.stat.psu.edu/stat100/Lesson06)
 
 | Shift | Clothing | Small appliance | Other | Total |

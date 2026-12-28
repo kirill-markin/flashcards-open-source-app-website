@@ -59,6 +59,8 @@ The individual survey item could be:
 
 One student can answer that item. Answering the investigative question requires combining responses and accounting for uncertainty. Students' answers can differ; that expected variation is part of the investigation.
 
+Suppose the council enters 1 for yes and 0 for no. The average of those codes gives the share in favor. One of the [categorical vs. quantitative variables flashcards](/catalog/packages/categorical-vs-quantitative-variables-flashcards/) asks how you’d classify the original answer.
+
 The American Statistical Association's [GAISE II framework](https://www.amstat.org/docs/default-source/amstat-documents/gaiseiiprek-12_full.pdf#page=21), printed pages 13–14, distinguishes statistical investigative questions from questions used to collect individual measurements or responses. A good survey item supplies data for the investigation; it doesn't replace the investigation's purpose.
 
 ## Same variable, three different analysis goals

@@ -53,6 +53,8 @@ The revised Course and Exam Description gives these five units and multiple-choi
 
 Use the percentages to spot neglected units, not to set a quota. Thirty definition cards for Unit 1 are not better coverage than ten that make you identify variables, judge a sampling method, and interpret a distribution.
 
+One of the [categorical vs. quantitative variables flashcards](/catalog/packages/categorical-vs-quantitative-variables-flashcards/) asks you to compare a bus route number with the average number of passengers per trip. For Unit 1, explain why only one of those numbers measures a quantity.
+
 Be especially careful with old regression material. Regression analysis remains in Unit 5, but inference for slopes from the former Unit 9 does not. Keep a card because its exact topic appears in the current framework, not because “regression” appears somewhere on both versions.
 
 A small tag system is enough:

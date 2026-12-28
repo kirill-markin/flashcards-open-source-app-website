@@ -30,6 +30,8 @@ The standard binomial trial model counts successes across a fixed number of tria
 
 Define **X = the number of successes**. Its values must be whole numbers between 0 and n. If a condition fails, this recipe no longer justifies a binomial calculation. Examine the actual process; the counterexamples below show what can change. Also check that you're counting successes, rather than measuring how long you wait for one.
 
+A single roll falls into one of two categories, “six” or “not six.” X counts the sixes. In the [variable type flashcards](/catalog/packages/categorical-vs-quantitative-variables-flashcards/), compare one guest’s reply to an invitation with the number of guests who accept.
+
 [OpenStax's binomial distribution lesson](https://openstax.org/books/introductory-statistics-2e/pages/4-3-binomial-distribution) introduces the model. Cambridge's [NRICH Binomial Conditions problem](https://nrich.maths.org/problems/binomial-conditions) explores why equal success probabilities and independence need separate checks. A historical “40% success rate” alone establishes neither condition for a new sequence of trials.
 
 ## Count positions as well as successes
