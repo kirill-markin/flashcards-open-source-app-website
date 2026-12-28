@@ -121,6 +121,8 @@ Zasłoń klucz odpowiedzi i zapisz swoją pierwszą odpowiedź. W zadaniach 1–
 
 To nie jest wyczerpująca lista odpowiedzi. Przy każdym pełnym zdaniu sprawdź, czy pasuje do opisanej sytuacji i brzmi naturalnie po angielsku. Przy luce sprawdź również podaną konstrukcję. Jeśli masz wątpliwości co do innej odpowiedzi, zapytaj nauczyciela lub zajrzyj do słownika dla uczących się. Nie uznawaj naturalnej prośby za błąd tylko dlatego, że różni się od klucza.
 
+Zdanie „Boli mnie bark” możesz oddać jako *My shoulder hurts*. Pisząc *I injured my shoulder*, dodajesz informację o urazie. Na [polsko-angielskich fiszkach o urazach](/pl/catalog/packages/angielski-urazy-hurt-injured-wounded/) sprawdzisz, kiedy w tej samej relacji pasują zarówno *hurt*, jak i *injured*.
+
 Wybierz kolejne zadanie na podstawie swoich wyników. Jeśli rozumiesz zadanie 2, ale w zadaniu 9 używasz *actually*, wróć do opisu obecnej sytuacji. Jeśli umiesz uzupełnić zadanie 6, ale nie potrafisz sformułować prośby w zadaniu 7, spróbuj ułożyć kilka pełnych zdań bez angielskiej konstrukcji do uzupełnienia. Łączny wynik ze wszystkich dwunastu zadań ukryłby te różnice.
 
 ## Wróć później do kilku zwrotów

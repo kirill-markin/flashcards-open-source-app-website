@@ -125,6 +125,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "everyday-english-vocabulary-practice": {
     ru: "everyday-english-vocabulary-russian-speakers",
   },
+  "hurt-injured-wounded-roznice": { pl: "angielski-urazy-hurt-injured-wounded" },
   "english-vocabulary-polish-speakers": { pl: "english-everyday-vocabulary-polish-speakers" },
   "englische-abstrakte-nomen-uebersetzen": { de: "englisch-abstrakte-nomen-im-kontext" },
   "turkish-greetings-polish-practice": { pl: "turkish-greetings-polish-speakers" },

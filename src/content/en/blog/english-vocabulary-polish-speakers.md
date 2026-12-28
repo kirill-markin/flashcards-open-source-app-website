@@ -121,6 +121,8 @@ Cover the answer key and record your first answer. For 1–2, explain the bold E
 
 These answers aren’t an exhaustive list. For each full sentence, check whether it preserves the situation and uses natural English. For a gap, also check the supplied structure. Ask a teacher or check a learner dictionary if you’re unsure about another answer; don’t mark a natural request wrong just because it differs from the key.
 
+For *Boli mnie bark*, “My shoulder hurts” fits. “I injured my shoulder” adds a detail the speaker didn’t give. The [Polish–English flashcards on injuries](/catalog/packages/angielski-urazy-hurt-injured-wounded/) let you check when *hurt* and *injured* both fit the same report.
+
 Use your results to choose the next task. If you understood item 2 but said *actually* for item 9, practise the present-situation cue again. If you completed item 6 but couldn’t make a request in item 7, try a few complete sentences without an English frame. A total score across all twelve would hide those differences.
 
 ## Bring a few expressions back later

@@ -4892,6 +4892,21 @@
     }
   },
   {
+    "publicPath": "/blog/hurt-injured-wounded-roznice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b8038b6c1e9492d098bc6083348c6e6001390d7b08c715284ff94e0e2acf04cd.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "b8038b6c1e9492d098bc6083348c6e6001390d7b08c715284ff94e0e2acf04cd",
+    "bytes": 129820,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/df064ef281997f2d914a016a1e4d71eb1f18e8b6180c47a9da25342c2a9deffc.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "df064ef281997f2d914a016a1e4d71eb1f18e8b6180c47a9da25342c2a9deffc",
+      "bytes": 2192215
+    }
+  },
+  {
     "publicPath": "/blog/hypergeometric-distribution-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/dd5aa36a5a91c5e1b97e058e97562526e5522788924970be5a25ef6ddeaacc21.webp",
     "width": 1672,
