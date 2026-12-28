@@ -182,6 +182,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "energy-bar-charts-friction-practice": { en: "ap-physics-1-flashcards" },
   "force-displacement-graph-practice": { en: "force-displacement-graph-flashcards" },
   "spring-constant-from-graph": { en: "ap-physics-1-flashcards" },
+  "angliyskie-terminy-mehaniki": { ru: "english-mechanics-terms-russian-speakers" },
   "force-time-graph-impulse-practice": { en: "ap-physics-1-flashcards" },
   "ncea-as92047-energy-concepts": { en: "ncea-level-1-as92047-energy-concepts" },
   "static-kinetic-friction-practice": { en: "ap-physics-1-flashcards" },

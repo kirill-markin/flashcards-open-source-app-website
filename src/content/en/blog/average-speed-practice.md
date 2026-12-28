@@ -119,6 +119,8 @@ The distance is `400 + 400 = 800 m`, so the journey's average speed is `800 / 20
 
 Zero average velocity says the endpoints match. The object still traveled 800 m. Its return speed is 5 m/s even though its return velocity is −5 m/s in the east-positive convention. Use positive path lengths for the average-speed numerator; use signed displacement for average velocity. The [distance and displacement examples](/blog/distance-vs-displacement/) explain how to find those numerators when a route includes turns.
 
+For another round trip, the [English mechanics cards with Russian explanations](/catalog/packages/english-mechanics-terms-russian-speakers/) explain why a cart that returns to its starting point has zero displacement.
+
 If the trip comes as a graph, the [velocity–time graph flashcards](/catalog/packages/velocity-time-graph-flashcards/) let you practice getting distance and displacement from the plotted areas and choosing which one to divide by elapsed time.
 
 ## Check the time budget before solving for a new speed

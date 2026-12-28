@@ -51,6 +51,8 @@ For any trip along one axis, split the route at every reversal. On each part, th
 
 If you got **7 m**, you reported the final coordinate. If you got **3 m for distance**, you allowed the two parts of the trip to cancel. Keep the signed changes and the lengths in separate columns until this distinction feels routine.
 
+The [English mechanics cards for Russian speakers](/catalog/packages/english-mechanics-terms-russian-speakers/) follow a cart out and back. Try explaining the difference between *total distance travelled* and *displacement* in Russian before checking the answers.
+
 ## Negative displacement doesn't require a negative final position
 
 A bead moves directly along a wire from x = +11 cm to x = +3 cm. Its displacement is:

@@ -161,6 +161,21 @@
     "bytes": 2179830
   },
   {
+    "publicPath": "/blog/angliyskie-terminy-mehaniki.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/07dad23cc12ec3fcd43de0052cb93623385a524b8fb960e6cfb067b2f28effb4.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "07dad23cc12ec3fcd43de0052cb93623385a524b8fb960e6cfb067b2f28effb4",
+    "bytes": 103632,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ec2b5a16b3483f550cbf47ffdf71c045043b64662e9f6ac289f7b69f0625c242.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ec2b5a16b3483f550cbf47ffdf71c045043b64662e9f6ac289f7b69f0625c242",
+      "bytes": 1937363
+    }
+  },
+  {
     "publicPath": "/blog/anki-add-field-existing-notes.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/e0088d2ea8ea46fcb4e1b64f17079d36d2e24a221d3206b5024e6474a7804c54.webp",
     "width": 1672,
