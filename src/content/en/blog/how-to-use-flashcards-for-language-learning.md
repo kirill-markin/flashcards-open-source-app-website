@@ -91,6 +91,8 @@ Writing-system cards can use the same two-way pattern while staying intentionall
 
 If katakana is your next script, [this two-way katakana deck](/catalog/packages/basic-katakana-romaji/) covers all 46 modern basic katakana with 92 independently reviewed cards in total: 46 katakana → romaji and 46 romaji → katakana.
 
+Can you read ノート? Try saying “I take notes” in Japanese. The [Japanese classroom flashcards](/catalog/packages/japanese-lesson-vocabulary/) give you the English cue first so you can practice recalling the whole phrase, ノートを取ります (ノートをとります).
+
 For Greek letter-form and name recognition, [Greek Alphabet Flashcards: All 24 Uppercase & Lowercase Letters](/catalog/packages/greek-alphabet-flashcards/) has 72 cards covering all 24 letters through uppercase-to-name, lowercase-to-name, and name-to-symbol recall. It does not teach pronunciation, transliteration, vocabulary, handwriting, or mathematical meanings.
 
 Once you can read basic Greek script, the [Modern Greek everyday vocabulary deck](/catalog/packages/modern-greek-everyday-vocabulary/) adds noun-and-article recall, meanings in short contexts and everyday phrase production with English cues. It supports written practice; it has no audio.

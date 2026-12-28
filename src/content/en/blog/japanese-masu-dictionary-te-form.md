@@ -20,6 +20,8 @@ The **dictionary form** is the form you look up in a dictionary. The **て form*
 
 **Group 2 (ichidan).** Swap ます for る to get the dictionary form or て to get the て form. 教えます (おしえます, “teach”) gives 教える (おしえる) and 教えて (おしえて). 見ます (みます, “see”) is also Group 2. It has the same みます ending as 読みます (よみます, “read”), which is Group 1. Learn the group along with each verb.
 
+Try two prompts from the [Japanese classroom vocabulary deck](/catalog/packages/japanese-lesson-vocabulary/). Use Group 2 教えます for “I teach a friend kanji” and Group 1 習います (ならいます) for “I learn kanji from my teacher.”
+
 **Group 1 (godan).** Drop ます, then replace the last kana using the chart. For 呼びます (よびます, “call someone over”), start with よび. Change び to ぶ for 呼ぶ (よぶ), or replace び with んで for 呼んで (よんで).
 
 | Kana before ます | Dictionary ending | て-form ending |
