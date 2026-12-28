@@ -51,6 +51,8 @@ Check the form you actually want to use, too. The dictionary form **вода́**
 
 Stress marks help you practise written forms, but they don't show every detail of pronunciation. Russian vowel reduction, consonant sounds and intonation still need listening and speaking work. The beginner [Между нами unit goals](https://mezhdunami.org/unit01/goal.shtml) treat stress, vowel reduction, Cyrillic and levels of formality as connected parts of learning to read and speak. Text cards give you no listening test or pronunciation feedback.
 
+If you miss a word in class, try **Повтори́те, пожа́луйста** (“Please repeat that”). The [Russian classroom flashcards](/catalog/packages/russian-classroom-clarification/) use English prompts to help you ask your teacher to repeat a sentence more slowly or tell you which syllable takes the stress.
+
 ## Give recognition and production different questions
 
 For recognition, put the Russian word in a short context and ask for its meaning. For production, describe the situation in English and ask for a useful Russian response.

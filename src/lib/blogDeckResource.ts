@@ -150,6 +150,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "describing-appearance-in-russian": { en: "russian-appearance-hair-eyes-height" },
   "russian-beginner-vocabulary-flashcards": { en: "russian-beginner-everyday-vocabulary" },
+  "russian-classroom-clarification-practice": { en: "russian-classroom-clarification" },
   "russian-clothing-wear-put-on-practice": { en: "russian-clothes-wear-put-on-flashcards" },
   "german-noun-gender-plurals": { ru: "german-noun-gender-plurals-russian-speakers" },
   "german-time-words-articles-practice": { en: "german-time-nouns-articles" },
