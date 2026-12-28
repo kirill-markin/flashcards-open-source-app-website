@@ -2145,6 +2145,21 @@
     }
   },
   {
+    "publicPath": "/blog/describing-appearance-in-russian.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/14d33bb428b9717c73364205f4de163e6e02da01d3d28557dfbd96c263088905.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "14d33bb428b9717c73364205f4de163e6e02da01d3d28557dfbd96c263088905",
+    "bytes": 337558,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ebdd727c1bb31636ebff74139ae25bb8123ee26c949a12e018b8126f05adc84f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ebdd727c1bb31636ebff74139ae25bb8123ee26c949a12e018b8126f05adc84f",
+      "bytes": 3254050
+    }
+  },
+  {
     "publicPath": "/blog/diffusion-vs-osmosis.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/94534d6ba10ac0b71dec50a8c9206dbdf5816ad7a2f358a2ad2c32e180e03f44.png",
     "width": 1672,

@@ -26,6 +26,8 @@ Those are reasonable beginner goals. The [Pushkin Institute's elementary-level c
 
 If a friend is trying to spot you in a crowd, try describing what you have on. The [Russian clothing practice guide](/blog/russian-clothing-wear-put-on-practice/) walks through that sentence and gives you six prompts about wearing and putting on clothes. Use the [Russian clothing flashcards](/catalog/packages/russian-clothes-wear-put-on-flashcards/) to practise those phrases again later.
 
+When several people have the same coat on, a detail like **У меня́ кудря́вые ры́жие во́лосы** (“I have curly red hair”) can help. Practise describing yourself from English cues with the [Russian appearance flashcards](/catalog/packages/russian-appearance-hair-eyes-height/).
+
 Here is a small set to learn before trying the questions below:
 
 | Russian word | Meaning here | One short context |

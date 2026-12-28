@@ -146,6 +146,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "russian-adjective-agreement-describing-people-practice": {
     en: "russian-adjective-agreement-describing-people",
   },
+  "describing-appearance-in-russian": { en: "russian-appearance-hair-eyes-height" },
   "russian-beginner-vocabulary-flashcards": { en: "russian-beginner-everyday-vocabulary" },
   "russian-clothing-wear-put-on-practice": { en: "russian-clothes-wear-put-on-flashcards" },
   "german-noun-gender-plurals": { ru: "german-noun-gender-plurals-russian-speakers" },
