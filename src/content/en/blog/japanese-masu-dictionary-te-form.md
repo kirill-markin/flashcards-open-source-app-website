@@ -16,6 +16,8 @@ keywords:
 
 The **dictionary form** is the form you look up in a dictionary. The **て form** also includes forms ending in で, such as 読んで (よんで). You can use it with ください to make a request, as in 読んでください (“please read”). [Japan Foundation’s dictionary-form guide](https://www.kyozai.jpf.go.jp/kyozai/material/BTS00066/ja/render.do) · [Japan Foundation’s examples with てください](https://www.kyozai.jpf.go.jp/kyozai/material/BTS00149/ja/render.do)
 
+One of the [Japanese workplace request flashcards with English prompts](/catalog/packages/japanese-polite-work-requests/) asks you to rephrase この表を見てください (“Please look at this table”) for a busy manager.
+
 ## From ます to both forms
 
 **Group 2 (ichidan).** Swap ます for る to get the dictionary form or て to get the て form. 教えます (おしえます, “teach”) gives 教える (おしえる) and 教えて (おしえて). 見ます (みます, “see”) is also Group 2. It has the same みます ending as 読みます (よみます, “read”), which is Group 1. Learn the group along with each verb.

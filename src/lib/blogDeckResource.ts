@@ -57,6 +57,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "japanese-destination-and-transport-phrases-practice": {
     en: "japanese-transport-and-destination-english-speakers",
   },
+  "polite-requests-japanese-work": { en: "japanese-polite-work-requests" },
   "japanese-new-year-vocabulary-practice": { en: "japanese-new-year-vocabulary" },
   "japanese-countries-nationalities-russian-practice": {
     ru: "japanese-countries-nationalities-russian-speakers",

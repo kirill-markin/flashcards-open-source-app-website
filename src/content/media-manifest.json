@@ -6982,6 +6982,21 @@
     }
   },
   {
+    "publicPath": "/blog/polite-requests-japanese-work.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3cd1fb7e7dd272acff39205813acee25b2858e12c0866d4f2a01db31d8523e36.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3cd1fb7e7dd272acff39205813acee25b2858e12c0866d4f2a01db31d8523e36",
+    "bytes": 93230,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8c6b082a3c7f90de7ff177eb1fc2df87cefab58ca06bf1f27847ec9274f0e8a8.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "8c6b082a3c7f90de7ff177eb1fc2df87cefab58ca06bf1f27847ec9274f0e8a8",
+      "bytes": 2164295
+    }
+  },
+  {
     "publicPath": "/blog/postgresql-count-filter-vs-case.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/05a01edce5f696c39cb5bd78995adf39a14bd2a1c7c2d3a422bcd8e74912ca81.webp",
     "width": 1672,
