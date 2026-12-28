@@ -489,6 +489,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "how-to-use-flashcards-for-aws-solutions-architect-associate": { en: "aws-solutions-architect-associate-saa-c03-flashcards" },
   "az-900-azure-regionen-hosting-speicher-uebungen": { de: "az-900-azure-architektur-hosting-speicher-deutsch" },
   "az-900-verwaltung-kosten-monitoring-uebungen": { de: "az-900-kosten-verwaltung-monitoring" },
+  "az-900-identitaet-zugriff-sicherheit-uebungen": { de: "az-900-identitaet-zugriff-sicherheit" },
   "ccsp-flashcards": {
     en: "ccsp-2026-exam-flashcards",
     ja: "ccsp-2026-japanese-flashcards",

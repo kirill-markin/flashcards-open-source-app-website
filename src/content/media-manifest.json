@@ -1279,6 +1279,21 @@
     }
   },
   {
+    "publicPath": "/blog/az-900-identitaet-zugriff-sicherheit-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/16475347379419ae3daccfd4e4be0684d8ad822b005fb4c718bf0b641a29ce17.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "16475347379419ae3daccfd4e4be0684d8ad822b005fb4c718bf0b641a29ce17",
+    "bytes": 306564,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3a35875ba7d506e57fa7b06eecf02b115307d183d8a339fe3834868a258878cf.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "3a35875ba7d506e57fa7b06eecf02b115307d183d8a339fe3834868a258878cf",
+      "bytes": 3115522
+    }
+  },
+  {
     "publicPath": "/blog/az-900-verwaltung-kosten-monitoring-uebungen.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3f5a85c955f82dde8b171076404220f6127da1958da66f508ca15287dfb4d933.webp",
     "width": 1672,
