@@ -2207,6 +2207,21 @@
     }
   },
   {
+    "publicPath": "/blog/dochody-wydatki-po-angielsku.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a3fc12fafcd6d54a6af6b5f4578766fc301a682d795aad8adfa0d4556399c659.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "a3fc12fafcd6d54a6af6b5f4578766fc301a682d795aad8adfa0d4556399c659",
+    "bytes": 299408,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5786ad22e34642e97f568456fa0c36d70b633a2668f700ba4c32eb6f5370b0c7.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5786ad22e34642e97f568456fa0c36d70b633a2668f700ba4c32eb6f5370b0c7",
+      "bytes": 2994969
+    }
+  },
+  {
     "publicPath": "/blog/does-anki-work-offline.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f0b27d3e4e01204f9d2af3eb4964cd865eb8949c731af4d42f88f11562af9874.png",
     "width": 1200,

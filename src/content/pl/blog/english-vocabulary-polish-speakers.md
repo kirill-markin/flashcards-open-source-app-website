@@ -49,6 +49,8 @@ Zanim po raz kolejny powtórzysz trudną fiszkę, sprawdź, czy jej pytanie pozw
 
 Jeśli chcesz ćwiczyć konkretnie *borrow*, zawęź polecenie: *Poproś, zaczynając od „Can I…”*. Wtedy pasuje „Can I borrow your bag?”. Dodatkowa instrukcja ułatwia ocenę odpowiedzi, a jednocześnie podpowiada też część odpowiedzi.
 
+Jak powiesz po angielsku „Pożyczyłam od brata 50 funtów”? Zacznij raz od *I*, a raz od *My brother*. Obie wersje przećwiczysz z [polsko-angielskimi fiszkami o dochodach i wydatkach](/pl/catalog/packages/angielski-dochody-wydatki/).
+
 ### Aktualnie: obecna sytuacja czy sprostowanie?
 
 Polskie *aktualnie, obecnie* przetłumacz jako **currently**, **at the moment** lub inne pasujące określenie czasu. **Actually** odnosi się do tego, jak jest naprawdę, i może służyć do sprostowania czyjegoś założenia. Obie strony tego tłumaczenia możesz sprawdzić w Cambridge: [*aktualnie*](https://dictionary.cambridge.org/dictionary/polish-english/aktualnie) i [*actually*](https://dictionary.cambridge.org/dictionary/english-polish/actually).

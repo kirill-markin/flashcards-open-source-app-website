@@ -49,6 +49,8 @@ Cambridge’s [Polish–English entry for *pożyczać*](https://dictionary.cambr
 
 If you specifically want to practise *borrow*, narrow the task: *Poproś, zaczynając od “Can I…”*. Then “Can I borrow your bag?” fits. That extra instruction makes the answer easier to assess, while also giving the learner some help.
 
+Try saying *Pożyczyłam od brata 50 funtów* in English twice. Start with *I* the first time and *My brother* the second. You can practise both versions with the [Polish-to-English flashcards on income and expenses](/catalog/packages/angielski-dochody-wydatki/).
+
 ### Aktualnie: a present situation or a correction?
 
 For *aktualnie, obecnie*, use **currently**, **at the moment**, or another suitable time expression. **Actually** concerns what is really true and can correct an assumption. Cambridge checks both sides of this translation: [*aktualnie*](https://dictionary.cambridge.org/dictionary/polish-english/aktualnie) and [*actually*](https://dictionary.cambridge.org/dictionary/english-polish/actually).
