@@ -85,11 +85,15 @@ You are not only remembering that a word exists. You are learning where it belon
 
 For a concrete Dutch example, try the [home, work and family vocabulary practice](/blog/dutch-everyday-vocabulary-flashcards/). Its English cues separate noun-and-article recall, written plurals, verb meanings and present-tense forms, with eight questions and complete answers.
 
+Can you go from “book” to both كتاب and كتب? The [Lebanese Arabic noun cards](/catalog/packages/lebanese-arabic-noun-plurals/) ask for both forms from an English cue. When you see كتب on its own, try recalling the singular, كتاب.
+
 For Persian, the [everyday Persian vocabulary deck for English speakers](/catalog/packages/persian-everyday-vocabulary/) separates reading script for meaning from selected English-to-script prompts, keeping pronunciation aids on the answer side of recognition cards.
 
 Writing-system cards can use the same two-way pattern while staying intentionally narrow. [Hiragana Flashcards: All 46 Basic Characters with Romaji](/catalog/packages/basic-hiragana-romaji/) contains exactly 92 cards for all 46 modern basic hiragana, split between kana → Hepburn-style learner romaji and romaji → kana recall. It has no audio, vocabulary, stroke order, dakuten, or contracted sounds, so treat it as a focused foundation rather than a complete Japanese course.
 
 If katakana is your next script, [this two-way katakana deck](/catalog/packages/basic-katakana-romaji/) covers all 46 modern basic katakana with 92 independently reviewed cards in total: 46 katakana → romaji and 46 romaji → katakana.
+
+Can you read ノート? Try saying “I take notes” in Japanese. The [Japanese classroom flashcards](/catalog/packages/japanese-lesson-vocabulary/) give you the English cue first so you can practice recalling the whole phrase, ノートを取ります (ノートをとります).
 
 For Greek letter-form and name recognition, [Greek Alphabet Flashcards: All 24 Uppercase & Lowercase Letters](/catalog/packages/greek-alphabet-flashcards/) has 72 cards covering all 24 letters through uppercase-to-name, lowercase-to-name, and name-to-symbol recall. It does not teach pronunciation, transliteration, vocabulary, handwriting, or mathematical meanings.
 
@@ -123,6 +127,8 @@ For Hangul-reading beginners, [Korean vocabulary practice](/blog/korean-vocabula
 For English phrases, the [English phrasal verb flashcards](/catalog/packages/english-phrasal-verbs-flashcards/) pair meaning recall in short contexts with word-order practice, including where object pronouns belong. For verb forms, the [past simple vs past participle flashcards](/catalog/packages/past-simple-vs-past-participle-flashcards/) give you a base verb and a sentence to complete, with the answer and grammatical clue on the back.
 
 For tense choice, the [past perfect vs past simple flashcards](/catalog/packages/past-perfect-vs-past-simple-flashcards/) include whole-phrase blanks that distinguish a story moving forward from a look back at an earlier event.
+
+If you read Russian, try keeping the verb fixed and changing the time. In these [English conditional flashcards with Russian prompts](/catalog/packages/english-would-have-russian-speakers/), you supply *would do* for a choice tomorrow, *would be doing* for work in progress now, or *would have done* for a missed chance yesterday.
 
 ## Do not let the deck become a museum of words you never plan to use
 
@@ -165,7 +171,7 @@ That keeps the deck useful without turning it into homework theater.
 
 Card 37 in the [everyday Finnish phrases deck](/catalog/packages/finnish-beginner-everyday-phrases/) reads, "In Finnish · Ask someone to repeat what they just said." The answer is "Voitko toistaa?" If you miss the platform number at the ticket counter, you'll want to be able to ask right away.
 
-For English-speaking Russian beginners, the [Russian vocabulary deck](/catalog/packages/russian-beginner-everyday-vocabulary/) combines meaning questions in short contexts with selected English-to-Russian production prompts, using stressed Cyrillic and English instructions.
+For English-speaking Russian beginners, the [Russian vocabulary deck](/catalog/packages/russian-beginner-everyday-vocabulary/) combines meaning questions in short contexts with selected English-to-Russian production prompts, using stressed Cyrillic and English instructions. On one card in the [Russian classroom deck](/catalog/packages/russian-classroom-clarification/), you miss just the last word. Ask your teacher to repeat it with **Повтори́те, пожа́луйста, после́днее сло́во.**
 
 For French, the [conversational fillers practice guide](/blog/french-conversational-fillers/) uses short exchanges and constrained choices to distinguish meaning, register and overuse, with English explanations.
 

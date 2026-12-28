@@ -114,6 +114,8 @@ Energy gives speed. The motion history supplies the velocity sign. At 8 m, the p
 
 For the same reason, reverse the sign of the corresponding rightward work when using the graph on a return trip. The usual “below the axis means negative work” shortcut assumes travel toward increasing x.
 
+How would you describe the two visits to 8 m? The [English mechanics cards with Russian explanations](/catalog/packages/english-mechanics-terms-russian-speakers/) ask whether *the same speed* and *the same velocity* are interchangeable on a return trip.
+
 ## Zero total work can hide changing speed
 
 Between 2 m and 6 m, the positive and negative triangles cancel:

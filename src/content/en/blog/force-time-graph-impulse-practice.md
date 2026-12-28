@@ -55,6 +55,8 @@ Each one-second interval forms a triangle with the same base and height. Carry t
 
 At 2 s, the net force and acceleration are both zero. The cart is moving right at `+1.5 m/s`. Once the net force points left after 2 s, momentum decreases. It passes through zero at 3 s, and the cart starts moving left. At a stop, check the signs of momentum just before and just after. A sign change marks a reversal.
 
+To describe the stops at 1 s and 3 s, compare *comes to rest* with *reaches a turning point* in the [English mechanics cards for Russian speakers](/catalog/packages/english-mechanics-terms-russian-speakers/).
+
 ## Six force–time graph practice questions
 
 Use the graph and original starting conditions for questions 1 and 2. Change only the starting momentum for questions 3 and 4. The last two questions give you new force profiles. Take right as positive throughout.

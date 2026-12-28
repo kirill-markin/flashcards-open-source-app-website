@@ -53,6 +53,8 @@ With **extension on the vertical axis** and applied force on the horizontal axis
 
 With **signed restoring force on the vertical axis** and extra extension on the horizontal axis, take downward as positive. The spring pulls upward on the load, so its force goes from `−2 N` at 2 cm to `−4 N` at 6 cm. The slope is `−50 N/m`. Its magnitude gives the positive spring constant.
 
+For a horizontal example, the [English mechanics cards for Russian speakers](/catalog/packages/english-mechanics-terms-russian-speakers/) ask which way the *restoring force* pulls a cart attached to a stretched spring.
+
 ## Use the area to find applied work
 
 The graph’s height at 4 cm gives the total applied force there, 3 N. Now suppose you slowly increase the downward pull on the spring from the 2 cm mark to the 6 cm mark, following the same straight line. The pull and the displacement both point down, so the applied force does positive work. The area between the line and the horizontal axis over that interval is a trapezoid. [OpenStax on work from a force–position graph](https://openstax.org/books/university-physics-volume-1/pages/7-1-work)

@@ -49,6 +49,8 @@ Cambridge’s [Polish–English entry for *pożyczać*](https://dictionary.cambr
 
 If you specifically want to practise *borrow*, narrow the task: *Poproś, zaczynając od “Can I…”*. Then “Can I borrow your bag?” fits. That extra instruction makes the answer easier to assess, while also giving the learner some help.
 
+Try saying *Pożyczyłam od brata 50 funtów* in English twice. Start with *I* the first time and *My brother* the second. You can practise both versions with the [Polish-to-English flashcards on income and expenses](/catalog/packages/angielski-dochody-wydatki/).
+
 ### Aktualnie: a present situation or a correction?
 
 For *aktualnie, obecnie*, use **currently**, **at the moment**, or another suitable time expression. **Actually** concerns what is really true and can correct an assumption. Cambridge checks both sides of this translation: [*aktualnie*](https://dictionary.cambridge.org/dictionary/polish-english/aktualnie) and [*actually*](https://dictionary.cambridge.org/dictionary/english-polish/actually).
@@ -120,6 +122,8 @@ Cover the answer key and record your first answer. For 1–2, explain the bold E
 12. **“Could you say that again, please?”** “Could you repeat that, please?” is another natural request for the words again.
 
 These answers aren’t an exhaustive list. For each full sentence, check whether it preserves the situation and uses natural English. For a gap, also check the supplied structure. Ask a teacher or check a learner dictionary if you’re unsure about another answer; don’t mark a natural request wrong just because it differs from the key.
+
+For *Boli mnie bark*, “My shoulder hurts” fits. “I injured my shoulder” adds a detail the speaker didn’t give. The [Polish–English flashcards on injuries](/catalog/packages/angielski-urazy-hurt-injured-wounded/) let you check when *hurt* and *injured* both fit the same report.
 
 Use your results to choose the next task. If you understood item 2 but said *actually* for item 9, practise the present-situation cue again. If you completed item 6 but couldn’t make a request in item 7, try a few complete sentences without an English frame. A total score across all twelve would hide those differences.
 

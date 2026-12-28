@@ -52,6 +52,8 @@ Schreib zu jeder Aufgabe auf, welches Werkzeug du wählen würdest und welches D
 
 **7.** Öffne in **Microsoft Cost Management** die [Kostenanalyse nach Ressourcengruppe](https://learn.microsoft.com/de-de/azure/cost-management-billing/costs/cost-analysis-built-in-views). Wähle das gemeinsame Abonnement und die erste Woche aus. Jetzt siehst du die erfassten Kosten für Test und Betrieb getrennt. Lief der Test versehentlich das ganze Wochenende weiter, tauchen die zusätzlichen Kosten hier auf. Die Schätzung aus dem Preisrechner bleibt unverändert.
 
+Wie gibst du der Entwicklerin nur für die Testumgebung Verwaltungsrechte? In den [deutschsprachigen Lernkarten zu Rollen und Zugriff in Azure](/de/catalog/packages/az-900-identitaet-zugriff-sicherheit/) wählst du dafür den passenden Gültigkeitsbereich.
+
 **8.** Lege in Cost Management für die Ressourcengruppe der Testumgebung ein [monatliches Budget mit einer Warnung für tatsächliche Kosten](https://learn.microsoft.com/de-de/azure/cost-management-billing/costs/tutorial-acm-create-budgets) an. Hinterlege die E-Mail-Adresse der Chefin. Die Schwelle liegt bei **250 Euro × 0,8 = 200 Euro**. Azure wertet das Budget einmal täglich aus. Die E-Mail kommt also zeitversetzt. Auch bei 250 Euro schaltet das Budget allein keine Ressourcen ab.
 
 ### Würde die Chefin schon eine E-Mail bekommen?

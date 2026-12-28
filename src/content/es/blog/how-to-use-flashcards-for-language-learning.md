@@ -39,6 +39,8 @@ Un idioma no es un inventario de supermercado.
 
 Si el mazo nunca te enseña cómo se comporta esa palabra dentro de una frase, qué preposición suele llevar o cómo suena en uso real, la tarjeta puede ser técnicamente correcta y aun así quedarse corta para comunicarte.
 
+En las [tarjetas de lugares de la ciudad](/es/catalog/packages/spanish-town-places-russian-speakers/), las pistas están en ruso y respondes en español. Primero di, con su artículo, el nombre del lugar donde abres una cuenta. La respuesta es *el banco*. Si vas a recoger tu tarjeta y te preguntan adónde vas, la respuesta cambia a *Voy al banco*. Ahí practicas cómo se unen *a* y *el*.
+
 Por eso las **tarjetas didácticas para aprender idiomas** funcionan mejor cuando enseñan pequeños fragmentos de uso, no solo etiquetas aisladas.
 
 ## Una palabra, una frase, un problema

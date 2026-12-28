@@ -21,6 +21,8 @@ This worksheet uses one urban Lebanese variety of spoken Levantine Arabic. You m
 
 Listen to what changes between *fataḥ* and *byiftaḥ*. The present form begins with *by-*, and the first vowel of *fataḥ* drops out. With *katab* and *byiktub*, the last vowel changes too. Learn each verb as a pair so you can recall the present stem when the time cue changes. [Lebanese Arabic Institute, Book 2 lesson outline](https://www.lebanesearabicinstitute.com/wp-content/uploads/2016/06/Lebanese-Arabic-from-Scratch-Table-of-Contents-Book-02.pdf)
 
+In the rehearsal story, **كتب** means “he wrote” (*katab*). On a school supply list, the same letters can mean “books.” The [Lebanese Arabic noun plural flashcards](/catalog/packages/lebanese-arabic-noun-plurals/) give that reading as *kotob* and ask you for the singular.
+
 ## Keep the time cue and change the person
 
 Start with *byiktub*, “he writes.” If she takes over the same weekly job, it’s **بتكتب** (*btiktub*). If we do it, it’s **منكتب** (*mniktub*). Keep *-iktub* and change the start of the word. Now move “we” to yesterday. You need **كتبنا** (*katabna*), with *-na* at the end. [Yallah Speak’s Beirut conjugation table, which writes the short vowels differently](https://www.yallahspeak.com/worksheets/lebanese-arabic/lebanese-arabic-verbs)

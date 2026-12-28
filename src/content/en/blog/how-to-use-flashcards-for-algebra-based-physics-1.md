@@ -149,6 +149,8 @@ Try prompts such as:
 
 Put the condition in the prompt when a relationship is not universal. That small habit prevents a correct formula from becoming a wrong model.
 
+If a cart on a spring is *at its equilibrium position*, is it necessarily *at rest*? The [English mechanics cards for Russian speakers](/catalog/packages/english-mechanics-terms-russian-speakers/) contrast a cart at rest with one passing through the equilibrium position.
+
 The [buoyancy flashcards](/catalog/packages/buoyancy-archimedes-principle-flashcards/) give you short prompts on which volume to use in Archimedes' principle and what determines whether an object floats, sinks, or is neutrally buoyant.
 
 ## Experiment cards should store decisions, not lab scripts

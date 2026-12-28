@@ -27,6 +27,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "ege-word-stress-task-4-practice": { ru: "ege-2026-russian-orthoepy-flashcards" },
   "ege-word-stress-letter-yo": { ru: "ege-2026-russian-orthoepy-flashcards" },
   "meiji-diet-chronology-practice": { ja: "common-test-japanese-history-chronology-flashcards" },
+  "early-cold-war-dates-practice": { ar: "early-cold-war-dates-arabic" },
   "us-industrial-regions-japanese-geography-practice": { ja: "us-industrial-regions-geography-japanese" },
   "us-agricultural-regions-japanese-geography-practice": { ja: "us-agricultural-regions-geography-japanese" },
   "india-monsoon-cities-japanese-geography-practice": { ja: "india-monsoon-urban-geography-japanese" },
@@ -52,11 +53,14 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "japanese-small-tsu": { en: "basic-hiragana-romaji" },
   "hiragana-and-katakana-practice": { en: "basic-hiragana-romaji" },
   "japanese-masu-dictionary-te-form": { en: "japanese-masu-dictionary-te-form" },
+  "japanese-classroom-vocabulary-practice": { en: "japanese-lesson-vocabulary" },
   "japanese-counters-choose-and-read": { en: "japanese-counters-object-readings" },
   "japanese-destination-and-transport-phrases-practice": {
     en: "japanese-transport-and-destination-english-speakers",
   },
+  "polite-requests-japanese-work": { en: "japanese-polite-work-requests" },
   "japanese-new-year-vocabulary-practice": { en: "japanese-new-year-vocabulary" },
+  "japanese-taste-adjectives-practice": { en: "japanese-taste-adjectives" },
   "japanese-countries-nationalities-russian-practice": {
     ru: "japanese-countries-nationalities-russian-speakers",
   },
@@ -65,6 +69,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "japanese-question-words-russian-practice": {
     ru: "japanese-question-words-russian-speakers",
+  },
+  "yaponskie-slova-na-kane-ucheba-ofis": {
+    ru: "japanese-desk-items-russian-speakers",
   },
   "modern-greek-vocabulary-flashcards": { en: "modern-greek-everyday-vocabulary" },
   "latin-prepositions-conjunctions": { de: "latin-prepositions-conjunctions-german-speakers" },
@@ -80,9 +87,11 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "lebanese-arabic-adjective-agreement-practice": {
     en: "lebanese-arabic-adjective-agreement-flashcards",
   },
+  "lebanese-arabic-noun-plurals-practice": { en: "lebanese-arabic-noun-plurals" },
   "spanische-reflexive-verben-tagesablauf-uebungen": { de: "spanish-reflexive-daily-routines-german-speakers" },
   "ser-oder-estar-adjektive-uebungen": { de: "ser-estar-adjektive-spanisch" },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
+  "monate-datum-spanisch-uebungen": { de: "spanisch-monate-datum" },
   "spanisch-wegbeschreibung-ortsangaben-uebungen": { de: "spanish-street-directions-german-speakers" },
   "wetter-spanisch-hace-hay-esta-uebungen": { de: "spanisch-wetter-ausdruecke" },
   "spanish-restaurant-requests-german-practice": { de: "spanish-restaurant-requests-german-speakers" },
@@ -91,9 +100,11 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "rioplatense-spanish-voseo-household": {
     ru: "rioplatense-spanish-voseo-household-russian-speakers",
   },
+  "mesta-v-gorode-po-ispanski": { ru: "spanish-town-places-russian-speakers" },
   "vos-usted-znakomstvo-na-ispanskom": {
     ru: "rioplatense-spanish-introductions-russian-speakers",
   },
+  "kak-peresprosit-po-ispanski": { ru: "spanish-clarification-russian-speakers" },
   "spanish-verb-forms-french-speakers": { fr: "spanish-verb-forms-french-speakers" },
   "hungarian-shop-cafe-phrases-practice": { ru: "hungarian-shops-cafes-russian-speakers" },
   "dutch-everyday-vocabulary-flashcards": {
@@ -101,11 +112,13 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     ru: "dutch-home-work-family-vocabulary-ru",
   },
   "dutch-adverbs-time-and-reason-practice": { en: "dutch-adverbs-context-english-speakers" },
+  "dutch-irregular-past-tense-reading": { en: "dutch-irregular-simple-past" },
   "dutch-everyday-object-words-practice": { en: "dutch-everyday-objects-english-speakers" },
   "dutch-separable-verbs-household-russian-practice": { ru: "dutch-separable-household-verbs-russian-speakers" },
   "gmdss-goc-flashcards": { en: "gmdss-goc-radio-concepts" },
   "gmdss-goc-hf-distress-channels": { en: "gmdss-goc-hf-distress-channels" },
   "english-sentence-rewrite-practice": { ru: "english-sentence-rewrites-russian-speakers" },
+  "would-do-would-have-done-raznitsa": { ru: "english-would-have-russian-speakers" },
   "result-in-result-from-prichina-sledstvie": { ru: "english-cause-effect-verbs-russian-speakers" },
   "maritime-english-wheel-orders-practice": { ru: "maritime-english-wheel-orders-russian-speakers" },
   "vertical-datum-benchmark-angliyskaya-geodeziya": { ru: "english-surveying-datum-benchmark-russian-speakers" },
@@ -116,7 +129,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "everyday-english-vocabulary-practice": {
     ru: "everyday-english-vocabulary-russian-speakers",
   },
+  "hurt-injured-wounded-roznice": { pl: "angielski-urazy-hurt-injured-wounded" },
   "english-vocabulary-polish-speakers": { pl: "english-everyday-vocabulary-polish-speakers" },
+  "dochody-wydatki-po-angielsku": { pl: "angielski-dochody-wydatki" },
   "englische-abstrakte-nomen-uebersetzen": { de: "englisch-abstrakte-nomen-im-kontext" },
   "turkish-greetings-polish-practice": { pl: "turkish-greetings-polish-speakers" },
   "turkish-numbers-polish-practice": { pl: "turkish-numbers-1-100-polish-speakers" },
@@ -135,7 +150,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "russian-adjective-agreement-describing-people-practice": {
     en: "russian-adjective-agreement-describing-people",
   },
+  "describing-appearance-in-russian": { en: "russian-appearance-hair-eyes-height" },
   "russian-beginner-vocabulary-flashcards": { en: "russian-beginner-everyday-vocabulary" },
+  "russian-classroom-clarification-practice": { en: "russian-classroom-clarification" },
   "russian-clothing-wear-put-on-practice": { en: "russian-clothes-wear-put-on-flashcards" },
   "german-noun-gender-plurals": { ru: "german-noun-gender-plurals-russian-speakers" },
   "german-time-words-articles-practice": { en: "german-time-nouns-articles" },
@@ -165,6 +182,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "energy-bar-charts-friction-practice": { en: "ap-physics-1-flashcards" },
   "force-displacement-graph-practice": { en: "force-displacement-graph-flashcards" },
   "spring-constant-from-graph": { en: "ap-physics-1-flashcards" },
+  "angliyskie-terminy-mehaniki": { ru: "english-mechanics-terms-russian-speakers" },
   "force-time-graph-impulse-practice": { en: "ap-physics-1-flashcards" },
   "ncea-as92047-energy-concepts": { en: "ncea-level-1-as92047-energy-concepts" },
   "static-kinetic-friction-practice": { en: "ap-physics-1-flashcards" },
@@ -445,6 +463,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     es: "terminologia-medica-prefijos-raices-sufijos",
   },
   "german-clinical-anatomy-findings-practice": { de: "german-clinical-anatomy-findings-flashcards" },
+  "smartmekanismer-nociception-ovningar": { sv: "smartmekanismer-nociception" },
   "us-constitutional-amendments-flashcards": { en: "us-constitutional-amendments" },
   "us-citizenship-test-flashcards": {
     en: "us-citizenship-test",
@@ -477,6 +496,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "how-to-use-flashcards-for-aws-solutions-architect-associate": { en: "aws-solutions-architect-associate-saa-c03-flashcards" },
   "az-900-azure-regionen-hosting-speicher-uebungen": { de: "az-900-azure-architektur-hosting-speicher-deutsch" },
   "az-900-verwaltung-kosten-monitoring-uebungen": { de: "az-900-kosten-verwaltung-monitoring" },
+  "az-900-identitaet-zugriff-sicherheit-uebungen": { de: "az-900-identitaet-zugriff-sicherheit" },
   "ccsp-flashcards": {
     en: "ccsp-2026-exam-flashcards",
     ja: "ccsp-2026-japanese-flashcards",

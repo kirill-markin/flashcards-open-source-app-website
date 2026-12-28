@@ -73,6 +73,8 @@ If the spelling was right and the stress was off, try 4–6 again aloud. Come ba
 
 The companion flashcards give you a Russian adjective cue and a noun, so you can practice recalling one nominative ending at a time. [Russian Adjectives for Describing People](/catalog/packages/russian-adjective-agreement-describing-people/)
 
+In **тёмные во́лосы** (“dark hair”), the adjective agrees with the plural **во́лосы** even when you describe one person. Try recalling the whole phrase from an English cue in the [Russian appearance flashcards](/catalog/packages/russian-appearance-hair-eyes-height/).
+
 Once you’re comfortable choosing an ending here, try the blue-jacket examples in the clothing guide. You’ll see what happens to the adjective when the noun changes case. The beginner vocabulary guide has everyday words and help reading stress marks. [Russian clothing practice guide](/blog/russian-clothing-wear-put-on-practice/) · [Beginner Russian vocabulary guide](/blog/russian-beginner-vocabulary-flashcards/)
 
 *AI tools drafted and edited this worksheet, including its practice examples. Teaching and dictionary references support the grammar and word forms.*

@@ -44,6 +44,8 @@ A few clues if you need them. *De tuin* is the garden. Noor went inside *om een 
 
 English “then” works twice here. In “The cake was still on the table **then**,” you could replace it with “at three.” That’s *toen*. In “**Then** she went inside,” you could say “after the photo.” That’s *daarna*. The [Dutch teachers’ guide to *dan*, *toen* and *daarna*](https://grammaticavoornt2docenten.nl/grammatica/dan-toen-en-daarna/) gives more examples.
 
+Read *Daarna ging ze naar binnen* again. *Daarna* gives you “then” and *ging* gives you “went,” from *gaan*. Try spotting *ging* and *zat* in a different story with the [Dutch past tense flashcards](/catalog/packages/dutch-irregular-simple-past/).
+
 ## Did the dog make the cake fall?
 
 Imagine two guests saw what happened. Which guest could add “I have no idea what made it fall” without contradicting themselves?

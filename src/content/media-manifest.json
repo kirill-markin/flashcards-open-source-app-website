@@ -161,6 +161,21 @@
     "bytes": 2179830
   },
   {
+    "publicPath": "/blog/angliyskie-terminy-mehaniki.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/07dad23cc12ec3fcd43de0052cb93623385a524b8fb960e6cfb067b2f28effb4.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "07dad23cc12ec3fcd43de0052cb93623385a524b8fb960e6cfb067b2f28effb4",
+    "bytes": 103632,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ec2b5a16b3483f550cbf47ffdf71c045043b64662e9f6ac289f7b69f0625c242.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ec2b5a16b3483f550cbf47ffdf71c045043b64662e9f6ac289f7b69f0625c242",
+      "bytes": 1937363
+    }
+  },
+  {
     "publicPath": "/blog/anki-add-field-existing-notes.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/e0088d2ea8ea46fcb4e1b64f17079d36d2e24a221d3206b5024e6474a7804c54.webp",
     "width": 1672,
@@ -1279,6 +1294,21 @@
     }
   },
   {
+    "publicPath": "/blog/az-900-identitaet-zugriff-sicherheit-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/16475347379419ae3daccfd4e4be0684d8ad822b005fb4c718bf0b641a29ce17.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "16475347379419ae3daccfd4e4be0684d8ad822b005fb4c718bf0b641a29ce17",
+    "bytes": 306564,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3a35875ba7d506e57fa7b06eecf02b115307d183d8a339fe3834868a258878cf.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "3a35875ba7d506e57fa7b06eecf02b115307d183d8a339fe3834868a258878cf",
+      "bytes": 3115522
+    }
+  },
+  {
     "publicPath": "/blog/az-900-verwaltung-kosten-monitoring-uebungen.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3f5a85c955f82dde8b171076404220f6127da1958da66f508ca15287dfb4d933.webp",
     "width": 1672,
@@ -2175,6 +2205,21 @@
     }
   },
   {
+    "publicPath": "/blog/describing-appearance-in-russian.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/14d33bb428b9717c73364205f4de163e6e02da01d3d28557dfbd96c263088905.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "14d33bb428b9717c73364205f4de163e6e02da01d3d28557dfbd96c263088905",
+    "bytes": 337558,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ebdd727c1bb31636ebff74139ae25bb8123ee26c949a12e018b8126f05adc84f.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ebdd727c1bb31636ebff74139ae25bb8123ee26c949a12e018b8126f05adc84f",
+      "bytes": 3254050
+    }
+  },
+  {
     "publicPath": "/blog/diffusion-vs-osmosis.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/94534d6ba10ac0b71dec50a8c9206dbdf5816ad7a2f358a2ad2c32e180e03f44.png",
     "width": 1672,
@@ -2234,6 +2279,21 @@
       "height": 941,
       "sha256": "c6db19722921c0a9dfc49c66c479762ed2e223eeb8dd7e040cd42311bb99d301",
       "bytes": 3085160
+    }
+  },
+  {
+    "publicPath": "/blog/dochody-wydatki-po-angielsku.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a3fc12fafcd6d54a6af6b5f4578766fc301a682d795aad8adfa0d4556399c659.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "a3fc12fafcd6d54a6af6b5f4578766fc301a682d795aad8adfa0d4556399c659",
+    "bytes": 299408,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/5786ad22e34642e97f568456fa0c36d70b633a2668f700ba4c32eb6f5370b0c7.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5786ad22e34642e97f568456fa0c36d70b633a2668f700ba4c32eb6f5370b0c7",
+      "bytes": 2994969
     }
   },
   {
@@ -2427,6 +2487,21 @@
     }
   },
   {
+    "publicPath": "/blog/dutch-irregular-past-tense-reading.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ad20928e97874bb9f0db58d295693db94de0e403e7b7cc355cd06a92d8468a4e.webp",
+    "width": 1671,
+    "height": 941,
+    "sha256": "ad20928e97874bb9f0db58d295693db94de0e403e7b7cc355cd06a92d8468a4e",
+    "bytes": 222020,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/1aa8723e5567ee8660f87e1c5b424a699b6b700766a889ff3fd67a4084b84bab.png",
+      "width": 1671,
+      "height": 941,
+      "sha256": "1aa8723e5567ee8660f87e1c5b424a699b6b700766a889ff3fd67a4084b84bab",
+      "bytes": 2738866
+    }
+  },
+  {
     "publicPath": "/blog/dutch-separable-verbs-household-russian-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a6a05a0b82b11ba69b586dd1eb7552b8a52d3a8de1842837744d55db2ef2b044.webp",
     "width": 1672,
@@ -2439,6 +2514,21 @@
       "height": 941,
       "sha256": "f760abbae4f88601028e71656bcbf3e31c6d2df827b89a621be05dde4aba4355",
       "bytes": 2187671
+    }
+  },
+  {
+    "publicPath": "/blog/early-cold-war-dates-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8d430c4bfcca87f4ae4407ae6941604b97c19186f68f316d6a153b19aa011cf0.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "8d430c4bfcca87f4ae4407ae6941604b97c19186f68f316d6a153b19aa011cf0",
+    "bytes": 129478,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/f4675ccd9fee837d46a6b4d496f838a7fa0a34e5360e0852d05a587a0c34b756.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f4675ccd9fee837d46a6b4d496f838a7fa0a34e5360e0852d05a587a0c34b756",
+      "bytes": 2198814
     }
   },
   {
@@ -4907,6 +4997,21 @@
     }
   },
   {
+    "publicPath": "/blog/hurt-injured-wounded-roznice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b8038b6c1e9492d098bc6083348c6e6001390d7b08c715284ff94e0e2acf04cd.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "b8038b6c1e9492d098bc6083348c6e6001390d7b08c715284ff94e0e2acf04cd",
+    "bytes": 129820,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/df064ef281997f2d914a016a1e4d71eb1f18e8b6180c47a9da25342c2a9deffc.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "df064ef281997f2d914a016a1e4d71eb1f18e8b6180c47a9da25342c2a9deffc",
+      "bytes": 2192215
+    }
+  },
+  {
     "publicPath": "/blog/hypergeometric-distribution-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/dd5aa36a5a91c5e1b97e058e97562526e5522788924970be5a25ef6ddeaacc21.webp",
     "width": 1672,
@@ -5406,6 +5511,21 @@
     }
   },
   {
+    "publicPath": "/blog/japanese-classroom-vocabulary-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9801334d814a12976257449c56b65055233147f33b12fc2339e07ae624516bfb.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "9801334d814a12976257449c56b65055233147f33b12fc2339e07ae624516bfb",
+    "bytes": 275486,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9927d925ce4a580c2993cd3030088bcec2405770a30ce99f002a2f5a37b27024.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9927d925ce4a580c2993cd3030088bcec2405770a30ce99f002a2f5a37b27024",
+      "bytes": 2925280
+    }
+  },
+  {
     "publicPath": "/blog/japanese-counters-choose-and-read.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d75055e8424c5245eac91c25ac02141b60ad524acec16d672cdee9de0df46436.webp",
     "width": 1672,
@@ -5526,6 +5646,21 @@
     }
   },
   {
+    "publicPath": "/blog/japanese-taste-adjectives-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/49051ad0fd3c7fa936cce03a84c88e8a90346c8d4d6f120c556562e9f2d0ff07.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "49051ad0fd3c7fa936cce03a84c88e8a90346c8d4d6f120c556562e9f2d0ff07",
+    "bytes": 113508,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/69f4e7f6e4b37c51ee27d7c2845a10a6e71e751005de971e4daf9b178bb155bb.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "69f4e7f6e4b37c51ee27d7c2845a10a6e71e751005de971e4daf9b178bb155bb",
+      "bytes": 2093133
+    }
+  },
+  {
     "publicPath": "/blog/javascript-promise-all-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b523641d2d92ad227cab5d799d9f0d584b8f241cb4a64dc60d5536eec74262df.webp",
     "width": 1672,
@@ -5561,6 +5696,21 @@
       "height": 941,
       "sha256": "a1ebf46acf225b20d3ae25b9b694daef602a08018e2462095bc24114f5643269",
       "bytes": 2691712
+    }
+  },
+  {
+    "publicPath": "/blog/kak-peresprosit-po-ispanski.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0332d9a11500a7a9d3d90eba737f4247eaba428231fa15ded8056ac1bcaef83b.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "0332d9a11500a7a9d3d90eba737f4247eaba428231fa15ded8056ac1bcaef83b",
+    "bytes": 199666,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/810997d31344bcca65474907941302a11cc9aed72e756feb69a57747c83d183e.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "810997d31344bcca65474907941302a11cc9aed72e756feb69a57747c83d183e",
+      "bytes": 2573045
     }
   },
   {
@@ -5803,6 +5953,21 @@
       "height": 941,
       "sha256": "6813a08a5e0106eb99e56ea49320714384b4670e30e17ec4d218e066be1c68d9",
       "bytes": 2113274
+    }
+  },
+  {
+    "publicPath": "/blog/lebanese-arabic-noun-plurals-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a6d0cf50409a4d6acdfe4e8d24acaf928cd6ddcee89db6ac11718782af6423e9.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "a6d0cf50409a4d6acdfe4e8d24acaf928cd6ddcee89db6ac11718782af6423e9",
+    "bytes": 288588,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9a5ef21c97596c7fafcc0038ddeb320df63603e636ec49b85b52ff16ab598c37.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9a5ef21c97596c7fafcc0038ddeb320df63603e636ec49b85b52ff16ab598c37",
+      "bytes": 2962572
     }
   },
   {
@@ -6083,6 +6248,21 @@
       "height": 941,
       "sha256": "1bf42cef335ddebac43aef244ad9a0be10e8715be4b34ea1083e810f25050571",
       "bytes": 2372505
+    }
+  },
+  {
+    "publicPath": "/blog/mesta-v-gorode-po-ispanski.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c951c6893adc451b1445fa803360a547616b0287a0eaafb3093c465f7eb4d984.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c951c6893adc451b1445fa803360a547616b0287a0eaafb3093c465f7eb4d984",
+    "bytes": 205002,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0928b92a10fdd72fc754de520c5b7fb511d7f2a9f687733c3b2078aa92db39e5.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0928b92a10fdd72fc754de520c5b7fb511d7f2a9f687733c3b2078aa92db39e5",
+      "bytes": 2563535
     }
   },
   {
@@ -6461,6 +6641,21 @@
       "height": 941,
       "sha256": "1300d56150c6cce8e99005d37139e662f7e7fa7661cbed1e709f02def2bbd5e2",
       "bytes": 2133350
+    }
+  },
+  {
+    "publicPath": "/blog/monate-datum-spanisch-uebungen.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3172c5ac69ef22336133c44216c2e8e0a5d8252dec88cac8eea17741b4b98465.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3172c5ac69ef22336133c44216c2e8e0a5d8252dec88cac8eea17741b4b98465",
+    "bytes": 155648,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/03045b79424fcb5a5b7f42a7ec5dde6a72dde3746be254588642d7dee881d99c.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "03045b79424fcb5a5b7f42a7ec5dde6a72dde3746be254588642d7dee881d99c",
+      "bytes": 2390633
     }
   },
   {
@@ -6979,6 +7174,21 @@
       "height": 941,
       "sha256": "fc8d223ce8762f5963e52d4eb4250c77c68766968d7bae95c5dd45100eda7a93",
       "bytes": 2772359
+    }
+  },
+  {
+    "publicPath": "/blog/polite-requests-japanese-work.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/3cd1fb7e7dd272acff39205813acee25b2858e12c0866d4f2a01db31d8523e36.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "3cd1fb7e7dd272acff39205813acee25b2858e12c0866d4f2a01db31d8523e36",
+    "bytes": 93230,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/8c6b082a3c7f90de7ff177eb1fc2df87cefab58ca06bf1f27847ec9274f0e8a8.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "8c6b082a3c7f90de7ff177eb1fc2df87cefab58ca06bf1f27847ec9274f0e8a8",
+      "bytes": 2164295
     }
   },
   {
@@ -7866,6 +8076,21 @@
     }
   },
   {
+    "publicPath": "/blog/russian-classroom-clarification-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/133faaee16423441cc611470375884a86ac402985a17a7ea1006e4afa63f7c33.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "133faaee16423441cc611470375884a86ac402985a17a7ea1006e4afa63f7c33",
+    "bytes": 264458,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/46051464a1779d9588885d6c4cc786430c6520d6c6287235aa72c8bff1ff26c1.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "46051464a1779d9588885d6c4cc786430c6520d6c6287235aa72c8bff1ff26c1",
+      "bytes": 2839913
+    }
+  },
+  {
     "publicPath": "/blog/russian-clothing-wear-put-on-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/7aa17d0d6b87047161e9201ce2801d6b5fd5541ec1b542bb89c4bd5a05f7b447.webp",
     "width": 1672,
@@ -8106,6 +8331,21 @@
     "height": 941,
     "sha256": "0cbe8cc07553da1d032a21bdffc46188364b948f2fcb815ae1cce89d53ceb429",
     "bytes": 2902568
+  },
+  {
+    "publicPath": "/blog/smartmekanismer-nociception-ovningar.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ca81e9b7c3a3ae587d3ee70f5b979d1e09279a2dddc02be7881370008b5ba4a8.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "ca81e9b7c3a3ae587d3ee70f5b979d1e09279a2dddc02be7881370008b5ba4a8",
+    "bytes": 187034,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/06e914b3402493678bd2547f270c3a54eb80222fc30023ca4af19cb7747698ee.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "06e914b3402493678bd2547f270c3a54eb80222fc30023ca4af19cb7747698ee",
+      "bytes": 2566538
+    }
   },
   {
     "publicPath": "/blog/solos-e-subleito-pavimentacao-exercicios.webp",
@@ -9174,6 +9414,36 @@
     "height": 941,
     "sha256": "dc53f6bf7b9ea299a4cf189d0854c41b9eaaeb9db91ab3874410d47616179a25",
     "bytes": 2013908
+  },
+  {
+    "publicPath": "/blog/would-do-would-have-done-raznitsa.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4a209688049099faf0d1c57bcd372a6a15bd86da1f9622a1f1506fc5f5a09b9c.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "4a209688049099faf0d1c57bcd372a6a15bd86da1f9622a1f1506fc5f5a09b9c",
+    "bytes": 224566,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/132e5ea9466f57c607ca4e8b782bc47edd36f02bc07035c1d40b6fe46497336b.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "132e5ea9466f57c607ca4e8b782bc47edd36f02bc07035c1d40b6fe46497336b",
+      "bytes": 2609264
+    }
+  },
+  {
+    "publicPath": "/blog/yaponskie-slova-na-kane-ucheba-ofis.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ddf5ff7cacf6381c6c19cf6322392d2d00729ba575b8a250914141bba2a6e1b1.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "ddf5ff7cacf6381c6c19cf6322392d2d00729ba575b8a250914141bba2a6e1b1",
+    "bytes": 175128,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/66a453338219fa534d59bff2eb6465b3fa80be24a8b32ef49c9c185e68dd8c6b.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "66a453338219fa534d59bff2eb6465b3fa80be24a8b32ef49c9c185e68dd8c6b",
+      "bytes": 2458318
+    }
   },
   {
     "publicPath": "/blog/youtube-to-flashcards.png",

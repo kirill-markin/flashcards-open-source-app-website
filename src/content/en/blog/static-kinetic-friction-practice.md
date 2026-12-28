@@ -74,6 +74,8 @@ In the last row, velocity is leftward while acceleration is rightward. The block
 
 That `+7 m/s²` applies only while it slides left. When it stops, check static friction again. A 16 N push can be balanced by 16 N of static friction, so the block can stay stopped. Carrying the left-sliding equation beyond that transition would use the wrong friction state.
 
+A cart is slowing down on a straight track and its acceleration points right. Which way is it moving? The [English mechanics cards for Russian speakers](/catalog/packages/english-mechanics-terms-russian-speakers/) explain how the direction of acceleration during braking tells you which way the cart is moving.
+
 ## Follow a slide until it stops, then check again
 
 Now let the block start at `x = 0` with velocity `+2 m/s`. Apply a constant 8 N push rightward. While it slides right, friction is 12 N leftward:

@@ -49,6 +49,8 @@ Zanim po raz kolejny powtórzysz trudną fiszkę, sprawdź, czy jej pytanie pozw
 
 Jeśli chcesz ćwiczyć konkretnie *borrow*, zawęź polecenie: *Poproś, zaczynając od „Can I…”*. Wtedy pasuje „Can I borrow your bag?”. Dodatkowa instrukcja ułatwia ocenę odpowiedzi, a jednocześnie podpowiada też część odpowiedzi.
 
+Jak powiesz po angielsku „Pożyczyłam od brata 50 funtów”? Zacznij raz od *I*, a raz od *My brother*. Obie wersje przećwiczysz z [polsko-angielskimi fiszkami o dochodach i wydatkach](/pl/catalog/packages/angielski-dochody-wydatki/).
+
 ### Aktualnie: obecna sytuacja czy sprostowanie?
 
 Polskie *aktualnie, obecnie* przetłumacz jako **currently**, **at the moment** lub inne pasujące określenie czasu. **Actually** odnosi się do tego, jak jest naprawdę, i może służyć do sprostowania czyjegoś założenia. Obie strony tego tłumaczenia możesz sprawdzić w Cambridge: [*aktualnie*](https://dictionary.cambridge.org/dictionary/polish-english/aktualnie) i [*actually*](https://dictionary.cambridge.org/dictionary/english-polish/actually).
@@ -120,6 +122,8 @@ Zasłoń klucz odpowiedzi i zapisz swoją pierwszą odpowiedź. W zadaniach 1–
 12. **„Could you say that again, please?”** „Could you repeat that, please?” to inna naturalna prośba o powtórzenie wypowiedzi.
 
 To nie jest wyczerpująca lista odpowiedzi. Przy każdym pełnym zdaniu sprawdź, czy pasuje do opisanej sytuacji i brzmi naturalnie po angielsku. Przy luce sprawdź również podaną konstrukcję. Jeśli masz wątpliwości co do innej odpowiedzi, zapytaj nauczyciela lub zajrzyj do słownika dla uczących się. Nie uznawaj naturalnej prośby za błąd tylko dlatego, że różni się od klucza.
+
+Zdanie „Boli mnie bark” możesz oddać jako *My shoulder hurts*. Pisząc *I injured my shoulder*, dodajesz informację o urazie. Na [polsko-angielskich fiszkach o urazach](/pl/catalog/packages/angielski-urazy-hurt-injured-wounded/) sprawdzisz, kiedy w tej samej relacji pasują zarówno *hurt*, jak i *injured*.
 
 Wybierz kolejne zadanie na podstawie swoich wyników. Jeśli rozumiesz zadanie 2, ale w zadaniu 9 używasz *actually*, wróć do opisu obecnej sytuacji. Jeśli umiesz uzupełnić zadanie 6, ale nie potrafisz sformułować prośby w zadaniu 7, spróbuj ułożyć kilka pełnych zdań bez angielskiej konstrukcji do uzupełnienia. Łączny wynik ze wszystkich dwunastu zadań ukryłby te różnice.
 

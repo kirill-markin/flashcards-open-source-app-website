@@ -32,6 +32,8 @@ Apply that rule when **did is present**. Some past-simple questions have no *did
 
 In perfect structures, *have*, *has*, and *had* act as helping verbs: “They have begun,” “She has written,” “We had eaten.” The main verb takes its past-participle form. An adverb can come between the two: “They have already begun.” The [British Council's participles guide](https://africa.teachingenglish.org.uk/classroom/grammar/participles) explains these combinations and the use of participles in passive sentences.
 
+In “If the pool had opened on time, I **would have swum** twenty lengths before breakfast,” *have* still calls for *swum*, even though you’d say “I *swam* yesterday.” Try supplying the whole phrase in these [English conditional exercises with Russian prompts](/catalog/packages/english-would-have-russian-speakers/).
+
 ## A small irregular-verb reference
 
 These seven verbs cover the examples and practice below. For more forms, use the [British Council irregular-verbs list](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/irregular-verbs).

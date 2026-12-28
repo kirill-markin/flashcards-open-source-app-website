@@ -85,6 +85,8 @@ In this graph:
 
 The cart has zero velocity at 0, 7, and 13 s. During the plotted 13 seconds, there's no interval of rest. That would require a horizontal segment **on** the time axis. Reaching zero at 7 s allows the cart to reverse without waiting there.
 
+At 6 s and 8 s the cart has the same *speed*. Would you also say it has the same *velocity*? The [English mechanics flashcards with Russian explanations](/catalog/packages/english-mechanics-terms-russian-speakers/) ask that question about a cart passing the same mark in opposite directions.
+
 ## When the endpoint-average shortcut works
 
 For one straight velocity segment, average velocity is `(initial velocity + final velocity) / 2`. Multiply by the duration to find displacement. This shortcut follows from [constant-acceleration motion](https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration).

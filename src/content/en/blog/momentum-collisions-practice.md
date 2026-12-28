@@ -177,6 +177,8 @@ After solving a full problem, turn a repeated mistake into a short retrieval pro
 | Does rebound imply an elastic collision? | No. Compare the system's initial and final kinetic energies. |
 | What sign goes into an impulse calculation? | Signed final velocity minus signed initial velocity. |
 
+If you subtracted the two speeds in question 7, try the [English mechanics cards with Russian explanations](/catalog/packages/english-mechanics-terms-russian-speakers/). One asks why a cart passing the same mark at the same speed can have two different velocities.
+
 The [AP Physics 1 flashcards in English](/catalog/packages/ap-physics-1-flashcards/) contain 400 text cards across the broader eight-unit course, including momentum, impulse, and collision conditions. Use them to review the conditions and concepts alongside numerical practice.
 
 Answering from memory and spacing reviews over time supports long-term retention. Keep solving fresh problems too: a short card can rehearse a condition, while a full problem checks whether you choose and apply it correctly. The [physics flashcard guide](/blog/how-to-use-flashcards-for-algebra-based-physics-1/) explains that division of work.

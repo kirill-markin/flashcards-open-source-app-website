@@ -29,6 +29,8 @@ Start with “she’s happy.” If her friends are happy too, say **هنّي م�
 
 Now change “he’s young” to **هنّي زغار** (*hinne zghār*, “they’re young”). The vowel inside *zghīr* changes from *ī* to *ā*. This is a broken plural, where the word changes shape. Learn the plural alongside the singular forms so you can recall which pattern each adjective uses. [Borer and Ouwayda’s example of “young” for a group of people, p. 13](https://hborer.sllf.qmul.ac.uk/Downloads/2010-AGLOW.pdf#page=13)
 
+Nouns can have broken plurals too. Try going from **مفاتيح** (*mafātīḥ*, “keys”) back to **مفتاح** (*meftāḥ*, “key”) in the [Lebanese Arabic noun plural flashcards](/catalog/packages/lebanese-arabic-noun-plurals/).
+
 ## Fill in eight blanks
 
 Use the bold English word to pick the adjective. Check who it describes, then say or write just the adjective that fills the blank. Try all eight before you scroll to the answers.

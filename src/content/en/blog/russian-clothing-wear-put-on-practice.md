@@ -64,6 +64,8 @@ Say each answer aloud before checking. Start with **пе́ред прогу́л�
 5. **Пе́ред прогу́лкой я надева́ю перча́тки.** **Надева́ю** describes the repeated act of putting the gloves on.
 6. **Сего́дня у́тром она́ наде́ла колго́тки.** **Наде́ла** is the feminine past form and describes the completed action.
 
+Suppose two women at the station are wearing blue jackets. Add **У неё зелёные глаза́** (“She has green eyes”) to answer 3. The [Russian appearance flashcards](/catalog/packages/russian-appearance-hair-eyes-height/) let you practice picking someone out from two clues.
+
 If **си́няя ку́ртка** came easily but **в си́ней ку́ртке** took a second, try the same switch with **но́вая руба́шка** (“a new shirt”). “She’s wearing a new shirt” is **Она́ в но́вой руба́шке**. Hide the answer and try it again tomorrow.
 
 The [Russian clothing flashcards](/catalog/packages/russian-clothes-wear-put-on-flashcards/) give you English cues for clothes and footwear, plus prompts for choosing a verb or case. Say the Russian answer before flipping the card and try it again in later sessions. [Retrieval practice](https://learninglab.psych.purdue.edu/downloads/2008/2008_Karpicke_Roediger_Science.pdf) and [spacing out review](https://www.yorku.ca/ncepeda/publications/CVRWP2008.html) can help you recall what you learn later.
