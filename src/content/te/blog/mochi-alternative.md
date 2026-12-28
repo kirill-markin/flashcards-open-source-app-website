@@ -15,6 +15,10 @@ keywords:
   - "Mochi హోస్టింగ్"
   - "Markdown ఫ్లాష్‌కార్డులు"
   - "Mochi స్పేస్డ్ రిపిటిషన్"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1te~1blog~1mochi-alternative.md"
 ---
 
 Mochiలో మొదట కనిపించేది Markdown డాక్యుమెంట్; సాధారణంగా ఉండే ముందు, వెనుక వైపుల ఫారం కాదు. మూడు డ్యాష్‌లు ఉన్న లైన్‌ను చేరిస్తే, ఆ డాక్యుమెంట్‌కు రివ్యూ చేయగల వైపులు ఏర్పడతాయి. దాన్ని నోట్‌గానే ఉంచవచ్చు, మరో కార్డుకు లింక్ చేయవచ్చు లేదా ఆర్కైవ్ చేయవచ్చు. ఆర్కైవ్ చేసినా దాన్ని వెతికి చూడవచ్చు; రివ్యూ క్యూలోకి మాత్రం రాదు.

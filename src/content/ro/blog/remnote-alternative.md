@@ -13,6 +13,10 @@ keywords:
   - "alternativă open source la RemNote"
   - "alternativă la RemNote cu găzduire proprie"
   - "aplicație offline pentru carduri de învățare"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ro~1blog~1remnote-alternative.md"
 ---
 
 RemNote își etichetează exportul pentru Anki drept **Flashcards Only** (Doar carduri de învățare). Elementele din liste care nu conțin carduri sunt omise, iar pachetul nu include sistemul de notițe conectate, PDF-urile sau modul de lucru din Reader. O altă aplicație poate accepta fiecare întrebare și răspuns, lăsând în urmă tocmai sistemul care făcea acele carduri utile.

@@ -13,6 +13,10 @@ keywords:
   - "açık kaynaklı remnote alternatifi"
   - "kendi sunucunda barındırılan remnote alternatifi"
   - "çevrimdışı bilgi kartı uygulaması"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1tr~1blog~1remnote-alternative.md"
 ---
 
 RemNote, Anki dışa aktarımını **Flashcards Only (Yalnızca bilgi kartları)** olarak adlandırıyor. Kart içermeyen maddeler atlanıyor; bu paket, bağlantılı notlarınızı, PDF'lerinizi veya Reader ile çalışma düzeninizi kapsamıyor. Yeni uygulama bütün soruları ve cevapları kabul etse bile bu kartları yararlı kılan sistemi geride bırakabilir.

@@ -13,6 +13,10 @@ keywords:
   - "RemNote ਦਾ ਓਪਨ ਸੋਰਸ ਬਦਲ"
   - "RemNote ਦਾ ਸੈਲਫ਼-ਹੋਸਟ ਕੀਤਾ ਬਦਲ"
   - "ਆਫ਼ਲਾਈਨ ਫਲੈਸ਼ਕਾਰਡ ਐਪ"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1pa~1blog~1remnote-alternative.md"
 ---
 
 RemNote ਆਪਣੇ Anki ਐਕਸਪੋਰਟ ਨੂੰ **Flashcards Only** ਕਹਿੰਦਾ ਹੈ, ਭਾਵ ਸਿਰਫ਼ ਫਲੈਸ਼ਕਾਰਡ। ਜਿਨ੍ਹਾਂ ਬੁਲੇਟਾਂ ਨਾਲ ਕਾਰਡ ਨਹੀਂ ਹਨ, ਉਹ ਛੱਡ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਇਸ ਪੈਕੇਜ ਵਿੱਚ ਤੁਹਾਡੇ ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਨੋਟ, PDF ਜਾਂ Reader ਨਾਲ ਪੜ੍ਹਨ ਦਾ ਪੂਰਾ ਤਰੀਕਾ ਨਹੀਂ ਆਉਂਦਾ। ਕੋਈ ਬਦਲ ਹਰ ਸਵਾਲ ਤੇ ਜਵਾਬ ਲੈ ਸਕਦਾ ਹੈ, ਪਰ ਉਹ ਪ੍ਰਣਾਲੀ ਫਿਰ ਵੀ ਪਿੱਛੇ ਰਹਿ ਸਕਦੀ ਹੈ ਜਿਸ ਨੇ ਉਨ੍ਹਾਂ ਕਾਰਡਾਂ ਨੂੰ ਲਾਭਦਾਇਕ ਬਣਾਇਆ ਸੀ।

@@ -15,6 +15,10 @@ keywords:
   - "mochi mitināšana"
   - "markdown mācību kartītes"
   - "mochi intervālu atkārtošana"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1lv~1blog~1mochi-alternative.md"
 ---
 
 Mochi kartītes veidošanu sāk ar Markdown dokumentu, nevis ierastajiem laukiem kartītes priekšpusei un aizmugurei. Pievienojiet rindu ar trim defisēm, un dokuments sadalās pusēs, ko var izmantot atkārtošanai. Atstājiet to kā piezīmi, sasaistiet ar citu kartīti vai arhivējiet, lai tas paliktu atrodams meklēšanā, nenonākot atkārtošanas rindā.

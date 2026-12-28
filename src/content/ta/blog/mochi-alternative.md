@@ -15,6 +15,10 @@ keywords:
   - "mochi ஹோஸ்டிங்"
   - "markdown கற்றல் அட்டைகள்"
   - "mochi ஸ்பேஸ்டு ரெபிடிஷன்"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ta~1blog~1mochi-alternative.md"
 ---
 
 Mochi ஒரு Markdown ஆவணத்திலிருந்து தொடங்குகிறது; வழக்கமான முன்பக்கம்–பின்பக்கம் படிவத்திலிருந்து அல்ல. மூன்று சிறுகோடுகளைக் கொண்ட ஒரு வரியைச் சேர்த்தால், அந்த ஆவணத்தில் மறுபார்வைக்கான தனித்தனி பக்கங்கள் உருவாகும். அதை ஒரு குறிப்பாகவே வைத்திருக்கலாம், மற்றொரு அட்டையுடன் இணைக்கலாம், அல்லது மறுபார்வை வரிசையில் வராமல் தேடலில் மட்டும் கிடைக்குமாறு காப்பகப்படுத்தலாம்.

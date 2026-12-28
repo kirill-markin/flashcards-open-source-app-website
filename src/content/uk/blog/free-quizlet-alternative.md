@@ -15,6 +15,10 @@ keywords:
   - "безкоштовний тариф RemNote"
   - "безкоштовний тариф Mochi"
   - "альтернатива Quizlet з відкритим кодом"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1uk~1blog~1free-quizlet-alternative.md"
 ---
 
 Безкоштовний обліковий запис Quizlet досі дає змогу вчитися за картками, відповідати на тренувальні запитання, працювати зі схемами та виконувати навчальні завдання. Незручності виникають згодом: без передплати доступна лише обмежена кількість раундів Learn для кожного набору й один безкоштовний тренувальний тест у режимі Test на набір, а навчання офлайн належить до платних можливостей Quizlet.

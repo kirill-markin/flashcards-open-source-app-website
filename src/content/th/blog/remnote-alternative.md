@@ -13,6 +13,10 @@ keywords:
   - "แอปโอเพนซอร์สแทน RemNote"
   - "ทางเลือกแทน RemNote ที่โฮสต์เองได้"
   - "แอปแฟลชการ์ดออฟไลน์"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1th~1blog~1remnote-alternative.md"
 ---
 
 RemNote ระบุชื่อการส่งออกสำหรับ Anki ว่า **Flashcards Only** หรือเฉพาะแฟลชการ์ด รายการหัวข้อย่อยที่ไม่มีการ์ดจะถูกข้ามไป และแพ็กเกจที่ได้ก็ไม่ได้รวมระบบโน้ตที่เชื่อมโยงกัน PDF หรือขั้นตอนการเรียนผ่าน Reader แอปปลายทางอาจรับคำถามและคำตอบไปได้ครบ แต่ยังทิ้งระบบที่ทำให้การ์ดเหล่านั้นมีประโยชน์ไว้ข้างหลัง

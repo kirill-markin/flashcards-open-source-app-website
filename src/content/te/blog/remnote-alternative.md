@@ -13,6 +13,10 @@ keywords:
   - "ఓపెన్ సోర్స్ RemNote ప్రత్యామ్నాయం"
   - "సెల్ఫ్ హోస్టెడ్ RemNote ప్రత్యామ్నాయం"
   - "ఆఫ్‌లైన్ ఫ్లాష్‌కార్డుల యాప్"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1te~1blog~1remnote-alternative.md"
 ---
 
 RemNote తన Anki ఎక్స్‌పోర్ట్‌కు **Flashcards Only** అని పేరు పెట్టింది. కార్డులు లేని బుల్లెట్ పాయింట్లను అది వదిలేస్తుంది. ఆ ప్యాకేజీలో మీ అనుసంధానించిన నోట్స్, PDFలు, Reader పనివిధానం ఉండవు. ప్రత్యామ్నాయ యాప్ ప్రతి ప్రశ్నను, సమాధానాన్ని తీసుకున్నా, ఆ కార్డులను ఉపయోగకరంగా చేసిన వ్యవస్థ మాత్రం వెనుకే మిగిలిపోవచ్చు.

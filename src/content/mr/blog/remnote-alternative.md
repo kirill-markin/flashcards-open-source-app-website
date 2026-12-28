@@ -13,6 +13,10 @@ keywords:
   - "RemNote ओपन सोर्स पर्याय"
   - "स्वतः होस्ट करता येणारा RemNote पर्याय"
   - "ऑफलाइन फ्लॅशकार्ड्स ॲप"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1mr~1blog~1remnote-alternative.md"
 ---
 
 RemNote आपल्या Anki एक्स्पोर्टला **Flashcards Only** म्हणते. कार्ड्स नसलेले मुद्दे वगळले जातात आणि त्या पॅकेजमध्ये तुमच्या एकमेकांशी जोडलेल्या नोट्स, PDF किंवा Reader मधील अभ्यासाची पद्धत मिळत नाही. दुसरे ॲप प्रत्येक प्रश्न आणि उत्तर स्वीकारू शकते, पण त्या कार्ड्सना उपयोगी बनवणारी संपूर्ण व्यवस्था मागे राहू शकते.

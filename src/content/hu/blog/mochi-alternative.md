@@ -15,6 +15,10 @@ keywords:
   - "mochi saját üzemeltetés"
   - "markdown tanulókártyák"
   - "mochi időközönkénti ismétlés"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1hu~1blog~1mochi-alternative.md"
 ---
 
 A Mochiban egy Markdown-dokumentummal kezdesz, nem a megszokott előlap–hátlap űrlappal. Írj egy sorba három kötőjelet, és a dokumentum ismételhető oldalakra válik szét. Meghagyhatod jegyzetnek, összekapcsolhatod egy másik kártyával, vagy archiválhatod, hogy kereshető maradjon, de ne kerüljön az ismétlési sorba.

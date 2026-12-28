@@ -15,6 +15,10 @@ keywords:
   - "mochi priegloba"
   - "markdown mokymosi kortelės"
   - "mochi intervalinis kartojimas"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1lt~1blog~1mochi-alternative.md"
 ---
 
 Naudodamiesi Mochi, pradedate nuo Markdown dokumento, o ne įprastos formos su priekine ir galine kortelės puse. Pridėkite eilutę su trimis brūkšneliais, ir dokumentas įgis kartojimui skirtas puses. Galite palikti jį kaip užrašą, susieti su kita kortele arba archyvuoti, kad jis liktų pasiekiamas per paiešką, bet nepatektų į kartojimo eilę.

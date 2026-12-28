@@ -15,6 +15,10 @@ keywords:
   - "Mochi होस्टिंग"
   - "Markdown फ्लॅशकार्ड्स"
   - "Mochi स्पेस्ड रिपिटिशन"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1mr~1blog~1mochi-alternative.md"
 ---
 
 Mochi मध्ये सुरुवात Markdown दस्तऐवजापासून होते. कार्डच्या पुढच्या आणि मागच्या बाजूंसाठी वेगवेगळ्या चौकटी भरण्याची गरज नसते. तीन डॅश असलेली एक ओळ घातली की त्या दस्तऐवजात उजळणीसाठी वेगवेगळ्या बाजू तयार होतात. तो नोट म्हणून ठेवा, दुसऱ्या कार्डशी जोडा किंवा संग्रहित करा, म्हणजे उजळणीच्या रांगेत न येताही तो शोधता येईल.

@@ -15,6 +15,10 @@ keywords:
   - "plano gratuito do RemNote"
   - "plano gratuito do Mochi"
   - "alternativa ao Quizlet de código aberto"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1pt~1blog~1free-quizlet-alternative.md"
 ---
 
 Uma conta gratuita do Quizlet ainda deixa você estudar flashcards, praticar com perguntas, usar diagramas e fazer atividades. A parte chata aparece depois: quem não assina tem apenas um número limitado de rodadas do Learn por conjunto, um teste de prática gratuito no modo Test por conjunto, e o estudo offline está entre os recursos pagos do Quizlet.

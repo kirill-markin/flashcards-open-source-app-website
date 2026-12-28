@@ -13,6 +13,10 @@ keywords:
   - "திறந்த மூல remnote மாற்று"
   - "சுய ஹோஸ்டிங் remnote மாற்று"
   - "ஆஃப்லைன் கற்றல் அட்டை செயலி"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ta~1blog~1remnote-alternative.md"
 ---
 
 RemNote தனது Anki ஏற்றுமதிக்கு **Flashcards Only (கற்றல் அட்டைகள் மட்டும்)** என்று பெயரிட்டுள்ளது. அட்டைகள் இல்லாத பட்டியல் குறிப்புகள் தவிர்க்கப்படுகின்றன; அந்தத் தொகுப்பில் உங்கள் இணைக்கப்பட்ட குறிப்புகள், PDF-கள் அல்லது Reader பயன்பாட்டு முறை முழுவதும் இருப்பதில்லை. ஒரு மாற்றுச் செயலி எல்லாக் கேள்விகளையும் பதில்களையும் ஏற்றுக்கொண்டாலும், அந்த அட்டைகளைப் பயனுள்ளதாக்கிய அமைப்பு பழைய செயலியிலேயே விடுபடலாம்.

@@ -13,6 +13,10 @@ keywords:
   - "nyílt forráskódú remnote alternatíva"
   - "saját üzemeltetésű remnote alternatíva"
   - "offline tanulókártya alkalmazás"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1hu~1blog~1remnote-alternative.md"
 ---
 
 A RemNote az Anki-exportját **Flashcards Only**, azaz „csak tanulókártyák” felirattal jelöli. A kártyát nem tartalmazó felsoroláspontok kimaradnak, a csomag pedig nem viszi magával az összekapcsolt jegyzeteidet, PDF-jeidet vagy a Readerben kialakított munkafolyamatodat. Egy másik alkalmazás átveheti az összes kérdést és választ úgy is, hogy közben hátrahagyja azt a rendszert, amely hasznossá tette a kártyákat.

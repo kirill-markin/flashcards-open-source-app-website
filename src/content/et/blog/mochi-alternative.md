@@ -15,6 +15,10 @@ keywords:
   - "mochi majutamine"
   - "markdowni õpikaardid"
   - "mochi intervallkordus"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1et~1blog~1mochi-alternative.md"
 ---
 
 Mochis alustad Markdowni dokumendist, mitte tavalisest esi- ja tagakülje vormist. Lisa rida kolme sidekriipsuga ning dokument jaguneb külgedeks, mida saad õppimisel ükshaaval avada. Jäta see märkmeks, seo teise kaardiga või arhiveeri, et see oleks endiselt otsitav, kuid ei jõuaks kordamisjärjekorda.

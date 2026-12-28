@@ -13,6 +13,10 @@ keywords:
   - "alternativa open source a remnote"
   - "alternativa a remnote self hosted"
   - "app flashcard offline"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1it~1blog~1remnote-alternative.md"
 ---
 
 RemNote chiama la sua esportazione per Anki **Flashcards Only**, cioè solo flashcard. I punti elenco senza carte vengono saltati e il pacchetto non riproduce gli appunti collegati, i PDF o il modo in cui lavori con Reader. Un'altra app può accettare ogni domanda e risposta, lasciandosi comunque alle spalle il sistema che rendeva utili quelle carte.

@@ -15,6 +15,10 @@ keywords:
   - "mochi hosting"
   - "markdown læringskort"
   - "mochi intervalbaseret repetition"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1da~1blog~1mochi-alternative.md"
 ---
 
 Mochi begynder med et Markdown-dokument frem for en almindelig formular med for- og bagside. Tilføj en linje med tre bindestreger, og dokumentet får sider, du kan repetere. Behold det som en note, link til et andet kort, eller arkivér det, så du stadig kan søge efter det, uden at det kommer i repetitionskøen.

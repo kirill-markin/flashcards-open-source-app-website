@@ -15,6 +15,10 @@ keywords:
   - "mochi hýsing"
   - "markdown námsspjöld"
   - "mochi dreifðar endurtekningar"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1is~1blog~1mochi-alternative.md"
 ---
 
 Mochi byrjar á Markdown-skjali í stað hefðbundins eyðublaðs með framhlið og bakhlið. Bættu við línu með þremur bandstrikum og skjalið fær hliðar sem hægt er að rifja upp. Þú getur líka látið það vera glósu, tengt það við annað spjald eða sett það í geymslu svo það finnist áfram í leit án þess að fara í upprifjunarbiðröðina.

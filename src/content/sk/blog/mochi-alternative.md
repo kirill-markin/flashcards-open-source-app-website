@@ -15,6 +15,10 @@ keywords:
   - "hostovanie mochi"
   - "kartičky v markdowne"
   - "intervalové opakovanie mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1sk~1blog~1mochi-alternative.md"
 ---
 
 Mochi začína dokumentom v Markdowne, nie bežným formulárom pre prednú a zadnú stranu. Pridajte riadok s tromi spojovníkmi a dokument získa strany na opakovanie. Môžete ho nechať ako poznámku, prepojiť s inou kartičkou alebo archivovať, aby sa dal naďalej vyhľadať bez zaradenia do radu na opakovanie.

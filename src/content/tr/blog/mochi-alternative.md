@@ -15,6 +15,10 @@ keywords:
   - "mochi barındırma"
   - "markdown bilgi kartları"
   - "mochi aralıklı tekrar"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1tr~1blog~1mochi-alternative.md"
 ---
 
 Mochi, alışılmış ön ve arka yüz alanlarından oluşan bir form yerine bir Markdown belgesiyle başlar. Üç tire içeren bir satır eklediğinizde belge, tekrar yapabileceğiniz yüzlere ayrılır. Belgeyi not olarak bırakabilir, başka bir karta bağlayabilir veya tekrar kuyruğuna girmeden aramalarda bulunabilmesi için arşivleyebilirsiniz.

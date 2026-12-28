@@ -13,6 +13,10 @@ keywords:
   - "开源 AI 学习应用"
   - "StudyFetch 间隔重复"
   - "AI 闪卡应用"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1zh~1blog~1studyfetch-alternative.md"
 ---
 
 StudyFetch 于 2026 年 7 月 13 日推出了 Spaced Learning Hub（间隔学习中心）。这次更新让不少旧版对比失去了参考价值：StudyFetch 已不再只是用 AI 生成学习材料，再把长期复习交给其他应用。现在，它会把所有闪卡集集中到一处，列出新卡和到期卡片，允许把多个学习集合并成一次复习，并让你在复习时继续使用 Spark.E。

@@ -13,6 +13,10 @@ keywords:
   - "alternativa RemNoteu otvorenog koda"
   - "alternativa RemNoteu na vlastitom poslužitelju"
   - "aplikacija za kartice za učenje bez interneta"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1hr~1blog~1remnote-alternative.md"
 ---
 
 RemNote svoj izvoz za Anki označava kao **Flashcards Only** (samo kartice). Stavke popisa bez kartica preskaču se, a taj paket ne sadrži vaše povezane bilješke, PDF-ove ni način rada u Readeru. Zamjenska aplikacija može prihvatiti svako pitanje i odgovor, a ipak ostaviti po strani sustav zahvaljujući kojem su te kartice bile korisne.

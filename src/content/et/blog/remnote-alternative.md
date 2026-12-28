@@ -13,6 +13,10 @@ keywords:
   - "avatud lähtekoodiga remnote alternatiiv"
   - "ise majutatav remnote alternatiiv"
   - "võrguühenduseta õpikaartide rakendus"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1et~1blog~1remnote-alternative.md"
 ---
 
 RemNote nimetab oma Anki eksporti **Flashcards Only** ehk „Ainult õpikaardid”. Kaartideta loendipunktid jäetakse vahele ning pakett ei sisalda sinu omavahel seotud märkmeid, PDF-e ega Readeri töövoogu. Asendusrakendus võib vastu võtta kõik küsimused ja vastused, jättes siiski maha süsteemi, mis tegi need kaardid kasulikuks.

@@ -12,6 +12,10 @@ keywords:
   - "IELTS 学習フロー"
   - "IELTS 間隔反復"
 image: "/blog/how-to-use-flashcards-for-the-ielts.png"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ja~1blog~1how-to-use-flashcards-for-the-ielts.md"
 ---
 
 400枚ある IELTS デッキなのに、Listening でキーワードが言い換えられた瞬間に崩れ、Speaking Part 2 で言葉が止まり、Task 2 では1文目のあとに話が流れていく。そういうデッキは実際によくあります。

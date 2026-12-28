@@ -15,6 +15,10 @@ keywords:
   - "การโฮสต์ Mochi"
   - "แฟลชการ์ด Markdown"
   - "การทบทวนแบบเว้นระยะ Mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1th~1blog~1mochi-alternative.md"
 ---
 
 Mochi เริ่มจากเอกสาร Markdown แทนแบบฟอร์มด้านหน้าและด้านหลังที่คุ้นเคย เพียงเพิ่มบรรทัดที่มีขีดกลางสามตัว เอกสารก็จะมีด้านต่าง ๆ สำหรับทบทวน คุณจะเก็บไว้เป็นโน้ต เชื่อมลิงก์ไปยังการ์ดอีกใบ หรือเก็บเข้าคลังเพื่อให้ยังค้นหาได้โดยไม่เข้าสู่คิวทบทวนก็ได้

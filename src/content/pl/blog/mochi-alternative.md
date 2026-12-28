@@ -15,6 +15,10 @@ keywords:
   - "hosting Mochi"
   - "fiszki Markdown"
   - "Mochi powtórki rozłożone w czasie"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1pl~1blog~1mochi-alternative.md"
 ---
 
 W Mochi zaczynasz od dokumentu Markdown, a nie od tradycyjnego formularza z przodem i tyłem fiszki. Dodaj wiersz z trzema myślnikami, a dokument zyska strony do powtarzania. Możesz też zostawić go jako notatkę, połączyć z inną fiszką lub zarchiwizować, by nadal dało się go wyszukać, ale nie trafiał do kolejki powtórek.

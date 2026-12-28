@@ -13,6 +13,10 @@ keywords:
   - "ওপেন সোর্স RemNote বিকল্প"
   - "সেলফ-হোস্টেড RemNote বিকল্প"
   - "অফলাইন ফ্ল্যাশকার্ড অ্যাপ"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1bn~1blog~1remnote-alternative.md"
 ---
 
 RemNote তার Anki এক্সপোর্টের নাম দিয়েছে **Flashcards Only**, অর্থাৎ শুধু ফ্ল্যাশকার্ড। যেসব বুলেটে কার্ড নেই, সেগুলো বাদ পড়ে; আর এই প্যাকেজে আপনার পরস্পর সংযুক্ত নোট, PDF বা Reader-এ পড়াশোনার পুরো পদ্ধতি থাকে না। বিকল্প অ্যাপটি প্রতিটি প্রশ্ন ও উত্তর নিতে পারলেও, কার্ডগুলোকে কাজে লাগানোর পুরো ব্যবস্থাটি পুরোনো অ্যাপেই রয়ে যেতে পারে।
