@@ -379,6 +379,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "metric-prefixes-flashcards": { en: "metric-prefix-flashcards" },
   "resistor-color-code-practice": { en: "resistor-color-code-flashcards" },
   "si-base-and-derived-units": { en: "si-units-flashcards" },
+  "capacitor-charge-voltage-graph": { en: "si-units-flashcards" },
   "converting-squared-cubed-units": { en: "squared-cubed-unit-conversion-flashcards" },
   "density-unit-cancellation-practice": { en: "squared-cubed-unit-conversion-flashcards" },
   "area-unit-conversion-practice": { ru: "si-prefix-conversion-flashcards-russian" },
