@@ -1637,6 +1637,36 @@
     }
   },
   {
+    "publicPath": "/blog/capacitor-charge-voltage-graph.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/a91330b65b38c87a7a805d733cd59cc73e2f781be08ffe3238f40ff7f948f6ec.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "a91330b65b38c87a7a805d733cd59cc73e2f781be08ffe3238f40ff7f948f6ec",
+    "bytes": 167962,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/0044e2d6042b8ca0cee9bbe25e4aea14ae4b0f0d522161d25780a59dd4b4874a.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0044e2d6042b8ca0cee9bbe25e4aea14ae4b0f0d522161d25780a59dd4b4874a",
+      "bytes": 2326262
+    }
+  },
+  {
+    "publicPath": "/blog/capacitor-graph-axes.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/af2988917530ee5a1007638add511fc318856a41fda0883409e477661e647f00.webp",
+    "width": 2160,
+    "height": 1040,
+    "sha256": "af2988917530ee5a1007638add511fc318856a41fda0883409e477661e647f00",
+    "bytes": 45940,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b5d210e089983db2b3390c9e764cc66e6b21a2078011e1291b7540bcb3ee04dc.png",
+      "width": 2160,
+      "height": 1040,
+      "sha256": "b5d210e089983db2b3390c9e764cc66e6b21a2078011e1291b7540bcb3ee04dc",
+      "bytes": 125563
+    }
+  },
+  {
     "publicPath": "/blog/ccsp-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b62975e3d2243e43d8c00ecea0b5ac1db7b453fd2b7bf53a37cfdb094dbb71ad.png",
     "width": 1672,
