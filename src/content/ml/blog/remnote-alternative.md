@@ -13,6 +13,10 @@ keywords:
   - "ഓപ്പൺ സോഴ്സ് remnote ബദൽ"
   - "സ്വയം ഹോസ്റ്റ് ചെയ്യാവുന്ന remnote ബദൽ"
   - "ഓഫ്‌ലൈൻ ഫ്ലാഷ്കാർഡ് ആപ്പ്"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ml~1blog~1remnote-alternative.md"
 ---
 
 RemNote അതിന്റെ Anki എക്സ്പോർട്ടിന് **Flashcards Only** എന്നാണ് പേരിട്ടിരിക്കുന്നത്. കാർഡുകളില്ലാത്ത ബുള്ളറ്റുകൾ ഒഴിവാക്കപ്പെടും; പരസ്പരം ബന്ധിപ്പിച്ച നോട്ടുകളോ PDF-കളോ Reader-ലെ പ്രവർത്തനരീതിയോ ആ പാക്കേജിൽ ഉണ്ടാകില്ല. ഓരോ ചോദ്യവും ഉത്തരവും പുതിയ ആപ്പിലേക്ക് എത്തിയാലും, ആ കാർഡുകളെ പ്രയോജനകരമാക്കിയ സംവിധാനം പിന്നിലാകാം.

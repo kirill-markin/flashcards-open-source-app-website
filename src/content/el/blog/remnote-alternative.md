@@ -13,6 +13,10 @@ keywords:
   - "εναλλακτική του remnote ανοιχτού κώδικα"
   - "εναλλακτική του remnote με αυτοφιλοξενία"
   - "εφαρμογή καρτών μελέτης εκτός σύνδεσης"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1el~1blog~1remnote-alternative.md"
 ---
 
 Το RemNote ονομάζει την εξαγωγή του για το Anki **Flashcards Only** — μόνο κάρτες μελέτης. Τα σημεία της λίστας που δεν περιέχουν κάρτες παραλείπονται, και το πακέτο δεν περιλαμβάνει το σύστημα συνδεδεμένων σημειώσεων, τα PDF ή τη διαδικασία μελέτης σου στο Reader. Μια άλλη εφαρμογή μπορεί να δεχτεί κάθε ερώτηση και απάντηση, αφήνοντας όμως πίσω το σύστημα που έκανε αυτές τις κάρτες χρήσιμες.

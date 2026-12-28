@@ -15,6 +15,10 @@ keywords:
   - "kuhosti mochi"
   - "kadi za kujifunzia za markdown"
   - "kurudia kwa vipindi katika mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1sw~1blog~1mochi-alternative.md"
 ---
 
 Mochi huanza na hati ya Markdown badala ya fomu ya kawaida yenye sehemu za mbele na nyuma. Ongeza mstari wenye vistari vitatu na hati hiyo inakuwa na pande unazoweza kutumia kufanya marudio. Unaweza kuiacha kama dokezo, kuiunganisha na kadi nyingine, au kuihifadhi kwenye kumbukumbu ili iendelee kupatikana kwa utafutaji bila kuingia kwenye foleni ya marudio.

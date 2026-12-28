@@ -13,6 +13,10 @@ keywords:
   - "open-source alternatíva k remnote"
   - "alternatíva k remnote s vlastným hostovaním"
   - "aplikácia na učebné kartičky offline"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1sk~1blog~1remnote-alternative.md"
 ---
 
 RemNote označuje svoj export do Anki ako **Flashcards Only**, teda iba kartičky. Odrážky bez kartičiek sa preskočia a balík neobsahuje váš systém prepojených poznámok, PDF ani spôsob práce s nástrojom Reader. Nová aplikácia môže prijať každú otázku aj odpoveď, no systém, vďaka ktorému boli tieto kartičky užitočné, môže zostať v pôvodnej aplikácii.

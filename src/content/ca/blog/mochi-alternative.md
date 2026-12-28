@@ -15,6 +15,10 @@ keywords:
   - "allotjament de Mochi"
   - "targetes d'estudi Markdown"
   - "repetició espaiada amb Mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ca~1blog~1mochi-alternative.md"
 ---
 
 Mochi parteix d'un document Markdown, no del formulari habitual amb anvers i revers. Afegeix-hi una línia amb tres guionets i el document passa a tenir cares per repassar. També el pots deixar com a nota, enllaçar-lo a una altra targeta o arxivar-lo perquè continuï apareixent a les cerques sense entrar a la cua de repassos.

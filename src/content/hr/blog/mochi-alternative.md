@@ -15,6 +15,10 @@ keywords:
   - "Mochi hosting"
   - "kartice za učenje u Markdownu"
   - "Mochi razmaknuto ponavljanje"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1hr~1blog~1mochi-alternative.md"
 ---
 
 Mochi počinje dokumentom u Markdownu, a ne uobičajenim obrascem za prednju i stražnju stranu kartice. Dodajte redak s tri crtice i dokument dobiva strane za ponavljanje. Ostavite ga kao bilješku, povežite ga s drugom karticom ili ga arhivirajte kako bi ostao pretraživ bez ulaska u red za ponavljanje.

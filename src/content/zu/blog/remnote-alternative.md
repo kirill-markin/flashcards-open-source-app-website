@@ -13,6 +13,10 @@ keywords:
   - "enye indlela enekhodi evulekile esikhundleni se-RemNote"
   - "enye indlela yokuzisingathela esikhundleni se-RemNote"
   - "uhlelo lwamakhadi okufunda ngaphandle kwe-inthanethi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1zu~1blog~1remnote-alternative.md"
 ---
 
 I-RemNote ibiza ukukhiphela kwayo idatha ku-Anki ngokuthi **Flashcards Only** (Amakhadi okufunda kuphela). Amaphuzu ohlu angenawo amakhadi ayeqiwa, futhi iphakheji ayiqukethe amanothi akho axhumene, ama-PDF noma indlela yakho yokusebenza nge-Reader. Olunye uhlelo lungamukela yonke imibuzo nezimpendulo kodwa lushiye emuva uhlelo olwalwenza lawo makhadi abe wusizo.

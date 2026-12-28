@@ -13,6 +13,10 @@ keywords:
   - "open source alternativ til remnote"
   - "alternativ til remnote med egen hosting"
   - "offline app til læringskort"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1da~1blog~1remnote-alternative.md"
 ---
 
 RemNote kalder sin Anki-eksport **Flashcards Only**. Punkter uden kort springes over, og pakken indeholder hverken dit system af sammenkædede noter, dine PDF'er eller din arbejdsgang i Reader. En anden app kan importere alle spørgsmål og svar, selv om det system, der gjorde kortene nyttige, ikke følger med.

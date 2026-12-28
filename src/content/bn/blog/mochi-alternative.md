@@ -15,6 +15,10 @@ keywords:
   - "Mochi হোস্টিং"
   - "Markdown ফ্ল্যাশকার্ড"
   - "Mochi বিরতিযুক্ত পুনরাবৃত্তি"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1bn~1blog~1mochi-alternative.md"
 ---
 
 Mochi-তে শুরুটা হয় একটি Markdown ডকুমেন্ট দিয়ে, কার্ডের সামনে ও পেছনের লেখা বসানোর প্রচলিত ফর্ম দিয়ে নয়। শুধু তিনটি ড্যাশ আছে এমন একটি লাইন যোগ করলেই ডকুমেন্টটি রিভিউয়ের জন্য আলাদা দিকে ভাগ হয়ে যায়। চাইলে সেটিকে নোট হিসেবে রাখুন, অন্য কার্ডের সঙ্গে লিংক করুন, অথবা আর্কাইভ করুন, যাতে রিভিউ কিউতে না ঢুকেও সেটি খুঁজে পাওয়া যায়।

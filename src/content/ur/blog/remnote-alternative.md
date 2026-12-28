@@ -13,6 +13,10 @@ keywords:
   - "RemNote کا اوپن سورس متبادل"
   - "RemNote کا سیلف ہوسٹڈ متبادل"
   - "آف لائن فلیش کارڈز ایپ"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ur~1blog~1remnote-alternative.md"
 ---
 
 RemNote اپنے Anki ایکسپورٹ کو **Flashcards Only**، یعنی صرف فلیش کارڈز، کہتا ہے۔ جن نکات کے ساتھ کارڈ نہیں ہوتے وہ چھوڑ دیے جاتے ہیں، اور اس پیکیج میں آپ کے باہم جڑے نوٹس، PDFs یا Reader کا پورا طریقۂ کار شامل نہیں ہوتا۔ متبادل ایپ ہر سوال اور جواب قبول کر سکتی ہے، پھر بھی وہ نظام پیچھے رہ سکتا ہے جس کی وجہ سے یہ کارڈز مفید تھے۔

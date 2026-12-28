@@ -15,6 +15,10 @@ keywords:
   - "mochi ഹോസ്റ്റിങ്"
   - "markdown ഫ്ലാഷ്കാർഡുകൾ"
   - "mochi സ്പേസ്ഡ് റെപ്പറ്റിഷൻ"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ml~1blog~1mochi-alternative.md"
 ---
 
 മുൻവശവും പിൻവശവും പൂരിപ്പിക്കുന്ന പതിവ് ഫോമിനു പകരം ഒരു Markdown രേഖയിലാണ് Mochi തുടങ്ങുന്നത്. മൂന്ന് ഡാഷുകൾ മാത്രമുള്ള ഒരു വരി ചേർത്താൽ ആ രേഖയ്ക്ക് റിവ്യൂ ചെയ്യാവുന്ന വശങ്ങൾ ലഭിക്കും. അതിനെ ഒരു നോട്ടായി നിലനിർത്താം, മറ്റൊരു കാർഡുമായി ബന്ധിപ്പിക്കാം, അല്ലെങ്കിൽ ആർക്കൈവ് ചെയ്യാം. ആർക്കൈവ് ചെയ്താൽ റിവ്യൂ ക്യൂവിൽ വരാതെ തന്നെ തിരയുമ്പോൾ അത് കണ്ടെത്താനാകും.

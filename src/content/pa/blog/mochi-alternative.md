@@ -15,6 +15,10 @@ keywords:
   - "Mochi ਹੋਸਟਿੰਗ"
   - "Markdown ਫਲੈਸ਼ਕਾਰਡ"
   - "Mochi ਸਪੇਸਡ ਰਿਪੀਟੀਸ਼ਨ"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1pa~1blog~1mochi-alternative.md"
 ---
 
 Mochi ਦੀ ਸ਼ੁਰੂਆਤ Markdown ਦਸਤਾਵੇਜ਼ ਤੋਂ ਹੁੰਦੀ ਹੈ, ਰਵਾਇਤੀ ਅਗਲੇ ਅਤੇ ਪਿਛਲੇ ਪਾਸੇ ਵਾਲੇ ਫਾਰਮ ਤੋਂ ਨਹੀਂ। ਤਿੰਨ ਡੈਸ਼ਾਂ ਵਾਲੀ ਲਾਈਨ ਜੋੜੋ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਦੇ ਅਜਿਹੇ ਪਾਸੇ ਬਣ ਜਾਂਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਦੀ ਦੁਹਰਾਈ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ। ਇਸ ਨੂੰ ਨੋਟ ਹੀ ਰਹਿਣ ਦਿਓ, ਕਿਸੇ ਹੋਰ ਕਾਰਡ ਨਾਲ ਲਿੰਕ ਕਰੋ, ਜਾਂ ਆਰਕਾਈਵ ਕਰ ਦਿਓ ਤਾਂ ਜੋ ਇਹ ਦੁਹਰਾਈ ਦੀ ਕਤਾਰ ਵਿੱਚ ਆਏ ਬਿਨਾਂ ਖੋਜ ਵਿੱਚ ਮਿਲਦਾ ਰਹੇ।

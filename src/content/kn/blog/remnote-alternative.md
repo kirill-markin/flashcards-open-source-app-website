@@ -13,6 +13,10 @@ keywords:
   - "ಓಪನ್ ಸೋರ್ಸ್ RemNote ಪರ್ಯಾಯ"
   - "ಸ್ವಂತ ಹೋಸ್ಟಿಂಗ್ RemNote ಪರ್ಯಾಯ"
   - "ಆಫ್‌ಲೈನ್ ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್ ಆ್ಯಪ್"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1kn~1blog~1remnote-alternative.md"
 ---
 
 RemNote ತನ್ನ Anki ಎಕ್ಸ್‌ಪೋರ್ಟ್‌ಗೆ **Flashcards Only** ಎಂದು ಹೆಸರಿಟ್ಟಿದೆ. ಕಾರ್ಡ್‌ಗಳಿಲ್ಲದ ಬುಲೆಟ್ ಅಂಶಗಳನ್ನು ಅದು ಬಿಟ್ಟುಬಿಡುತ್ತದೆ. ಆ ಪ್ಯಾಕೇಜ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸಂಪರ್ಕಿತ ನೋಟ್‌ಗಳು, PDFಗಳು ಅಥವಾ Readerನಲ್ಲಿ ಓದುವ ಸಂಪೂರ್ಣ ವಿಧಾನ ಇರುವುದಿಲ್ಲ. ಬದಲಿ ಆ್ಯಪ್ ಪ್ರತಿಯೊಂದು ಪ್ರಶ್ನೆ ಮತ್ತು ಉತ್ತರವನ್ನು ಸ್ವೀಕರಿಸಿದರೂ, ಆ ಕಾರ್ಡ್‌ಗಳನ್ನು ಉಪಯುಕ್ತವಾಗಿಸಿದ ವ್ಯವಸ್ಥೆ ಹಿಂದೆಯೇ ಉಳಿಯಬಹುದು.

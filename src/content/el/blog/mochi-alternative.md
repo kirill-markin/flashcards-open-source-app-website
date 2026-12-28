@@ -15,6 +15,10 @@ keywords:
   - "φιλοξενία mochi"
   - "κάρτες μελέτης markdown"
   - "mochi επανάληψη σε διαστήματα"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1el~1blog~1mochi-alternative.md"
 ---
 
 Το Mochi ξεκινά με ένα έγγραφο Markdown αντί για τη συνηθισμένη φόρμα μπροστινής και πίσω όψης. Πρόσθεσε μια γραμμή με τρεις παύλες και το έγγραφο αποκτά όψεις για επανάληψη. Άφησέ το ως σημείωση, σύνδεσέ το με άλλη κάρτα ή αρχειοθέτησέ το ώστε να παραμένει αναζητήσιμο χωρίς να μπαίνει στην ουρά επαναλήψεων.

@@ -12,6 +12,10 @@ keywords:
   - "FE Electrical 抽认卡"
   - "FE 公式 抽认卡"
   - "FE 间隔重复"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1zh~1blog~1how-to-use-flashcards-for-the-fe-exam.md"
 ---
 
 上周，有人给我看了一道 FE 练习题的错题，最后问题就出在一个不起眼的单位换算上。建模没错，公式没错，计算也没错。只是其中一个数值停留在了错误的单位体系里，整道题的答案就一路偏掉了。

@@ -13,6 +13,10 @@ keywords:
   - "RemNoteનો ઓપન-સોર્સ વિકલ્પ"
   - "RemNoteનો સેલ્ફ-હોસ્ટેડ વિકલ્પ"
   - "ઑફલાઇન ફ્લૅશકાર્ડ એપ"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1gu~1blog~1remnote-alternative.md"
 ---
 
 RemNote તેના Anki એક્સપોર્ટને **Flashcards Only** એટલે કે માત્ર ફ્લૅશકાર્ડ કહે છે. કાર્ડ વિનાના બુલેટ મુદ્દા તેમાં સામેલ થતા નથી, અને આ પૅકેજમાં તમારી જોડાયેલી નોટ્સ, PDF કે Readerની કાર્યપદ્ધતિ આવતી નથી. બીજી એપ દરેક પ્રશ્ન અને જવાબ સ્વીકારી લે, છતાં એ કાર્ડને ઉપયોગી બનાવતી વ્યવસ્થા પાછળ રહી શકે છે.

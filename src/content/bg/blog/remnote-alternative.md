@@ -13,6 +13,10 @@ keywords:
   - "алтернатива на RemNote с отворен код"
   - "алтернатива на RemNote на собствен хостинг"
   - "приложение за флашкарти офлайн"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1bg~1blog~1remnote-alternative.md"
 ---
 
 RemNote обозначава експорта си за Anki като **Flashcards Only („Само флашкарти“)**. Елементите от списъци, които не съдържат карти, се пропускат, а пакетът не включва свързаните ви бележки, PDF файловете или начина ви на работа в Reader. Друго приложение може да приеме всеки въпрос и отговор, но да не прехвърли системата, благодарение на която тези карти са били полезни.

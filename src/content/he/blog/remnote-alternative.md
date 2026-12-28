@@ -13,6 +13,10 @@ keywords:
   - "חלופה ל-RemNote בקוד פתוח"
   - "חלופה ל-RemNote באירוח עצמי"
   - "אפליקציית כרטיסיות לימוד ללא אינטרנט"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1he~1blog~1remnote-alternative.md"
 ---
 
 RemNote מסמנת את הייצוא שלה ל-Anki בשם **Flashcards Only — כרטיסיות בלבד**. סעיפים שאין בהם כרטיסיות אינם נכללים, והחבילה אינה מכילה את מערכת הרשומות המקושרות, קובצי ה-PDF או תהליך העבודה שלכם ב-Reader. חלופה יכולה לקלוט כל שאלה ותשובה, ובכל זאת להשאיר מאחור את המערכת שהפכה את הכרטיסיות האלה לשימושיות.

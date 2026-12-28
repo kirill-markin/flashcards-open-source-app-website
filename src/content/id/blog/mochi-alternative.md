@@ -15,6 +15,10 @@ keywords:
   - "hosting mochi"
   - "kartu belajar markdown"
   - "pengulangan berjarak mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1id~1blog~1mochi-alternative.md"
 ---
 
 Mochi dimulai dari dokumen Markdown, bukan formulir depan-belakang yang biasa dipakai untuk kartu. Tambahkan satu baris berisi tiga tanda hubung, dan dokumen itu memiliki sisi-sisi yang bisa dipakai untuk pengulangan. Anda bisa membiarkannya sebagai catatan, menautkannya ke kartu lain, atau mengarsipkannya agar tetap bisa dicari tanpa masuk antrean pengulangan.

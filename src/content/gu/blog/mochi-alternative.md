@@ -15,6 +15,10 @@ keywords:
   - "Mochi હોસ્ટિંગ"
   - "Markdown ફ્લૅશકાર્ડ"
   - "Mochi અંતરાલ પુનરાવર્તન"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1gu~1blog~1mochi-alternative.md"
 ---
 
 Mochiમાં શરૂઆત Markdown દસ્તાવેજથી થાય છે, આગળ અને પાછળની બાજુ માટે અલગ ખાણાં ધરાવતા પરંપરાગત ફૉર્મથી નહીં. ત્રણ ડૅશ ધરાવતી એક લાઇન ઉમેરો એટલે દસ્તાવેજમાં રિવ્યૂ માટે અલગ બાજુઓ બની જાય છે. તેને નોટ તરીકે રાખો, બીજા કાર્ડ સાથે જોડો અથવા આર્કાઇવ કરો, જેથી તે રિવ્યૂની કતારમાં આવ્યા વિના શોધી શકાય.

@@ -13,6 +13,10 @@ keywords:
   - "opinn hugbúnaður í stað remnote"
   - "valkostur við remnote í eigin hýsingu"
   - "námskortaforrit án nettengingar"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1is~1blog~1remnote-alternative.md"
 ---
 
 RemNote merkir Anki-útflutninginn sinn **Flashcards Only**, eða eingöngu námskort. Punktum sem innihalda engin kort er sleppt og pakkinn flytur ekki með sér samtengdu glósurnar þínar, PDF-skjölin eða vinnuflæðið í Reader. Annað forrit getur tekið við hverri spurningu og hverju svari en samt skilið eftir kerfið sem gerði kortin gagnleg.

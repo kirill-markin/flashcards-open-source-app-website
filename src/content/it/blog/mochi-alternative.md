@@ -15,6 +15,10 @@ keywords:
   - "hosting Mochi"
   - "flashcard Markdown"
   - "ripetizione dilazionata Mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1it~1blog~1mochi-alternative.md"
 ---
 
 Mochi parte da un documento Markdown, anziché dal classico modulo con fronte e retro. Aggiungi una riga con tre trattini e il documento si divide in più lati da ripassare. Puoi lasciarlo come appunto, collegarlo a un'altra flashcard oppure archiviarlo, così resta ricercabile senza entrare nella coda dei ripassi.

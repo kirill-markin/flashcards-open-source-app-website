@@ -13,6 +13,10 @@ keywords:
   - "alternativa a remnote de codi obert"
   - "alternativa a remnote amb allotjament propi"
   - "app de targetes d'estudi sense connexió"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ca~1blog~1remnote-alternative.md"
 ---
 
 RemNote anomena la seva exportació a Anki **Flashcards Only**: només targetes d'estudi. Els punts de l'esquema que no tenen targetes s'ometen, i el paquet no inclou el teu sistema de notes enllaçades, PDF ni la manera de treballar amb Reader. Una alternativa pot acceptar totes les preguntes i respostes i, tot i així, deixar enrere el sistema que feia útils aquelles targetes.

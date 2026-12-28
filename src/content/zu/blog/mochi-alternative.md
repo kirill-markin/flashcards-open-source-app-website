@@ -15,6 +15,10 @@ keywords:
   - "ukusingatha i-Mochi"
   - "amakhadi okufunda e-Markdown"
   - "i-spaced repetition ye-Mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1zu~1blog~1mochi-alternative.md"
 ---
 
 I-Mochi iqala ngombhalo we-Markdown, hhayi ngefomu elivamile lengaphambili nengemuva. Faka umugqa onodwi abathathu bese umbhalo uba nezinhlangothi ongazibuyekeza. Ungawushiya uyinothi, uwuxhumanise nelinye ikhadi, noma uwugcine kungobo yomlando ukuze usatholakale lapho usesha ngaphandle kokungena emgqeni wokubuyekeza.

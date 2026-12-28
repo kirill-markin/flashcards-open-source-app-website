@@ -15,6 +15,10 @@ keywords:
   - "găzduire Mochi"
   - "carduri de învățare Markdown"
   - "repetiție spațiată Mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ro~1blog~1mochi-alternative.md"
 ---
 
 Mochi pornește de la un document Markdown, nu de la un formular obișnuit cu față și verso. Adaugi o linie cu trei cratime și documentul capătă fețe pe care le poți recapitula. Îl poți lăsa ca notiță, îl poți lega de alt card sau îl poți arhiva, ca să rămână disponibil la căutare fără să intre în coada de recapitulare.

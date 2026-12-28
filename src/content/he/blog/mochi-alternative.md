@@ -15,6 +15,10 @@ keywords:
   - "אירוח Mochi"
   - "כרטיסיות לימוד Markdown"
   - "חזרה מרווחת ב-Mochi"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1he~1blog~1mochi-alternative.md"
 ---
 
 Mochi מתחילה במסמך Markdown, ולא בטופס רגיל עם צד קדמי וצד אחורי. הוסיפו שורה עם שלושה מקפים, והמסמך יקבל צדדים שאפשר לתרגל. אפשר להשאיר אותו כרשומה, לקשר אותו לכרטיסייה אחרת או להעביר אותו לארכיון, כך שיישאר זמין לחיפוש בלי להיכנס לתור החזרות.

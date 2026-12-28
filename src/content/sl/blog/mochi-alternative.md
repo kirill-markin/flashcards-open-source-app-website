@@ -15,6 +15,10 @@ keywords:
   - "gostovanje mochija"
   - "učne kartice markdown"
   - "mochi časovno razmaknjeno ponavljanje"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1sl~1blog~1mochi-alternative.md"
 ---
 
 V Mochiju začnete z dokumentom v Markdownu, ne z običajnim obrazcem za sprednjo in zadnjo stran kartice. Dodajte vrstico s tremi vezaji in dokument dobi strani za ponavljanje. Lahko ga pustite kot zapisek, povežete z drugo kartico ali arhivirate, da ostane dostopen pri iskanju, ne da bi se uvrstil v čakalno vrsto za ponavljanje.

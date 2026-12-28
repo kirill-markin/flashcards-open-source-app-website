@@ -15,6 +15,10 @@ keywords:
   - "хостинг на Mochi"
   - "флашкарти с Markdown"
   - "Mochi интервално повторение"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1bg~1blog~1mochi-alternative.md"
 ---
 
 Mochi започва с Markdown документ, а не с обичайния формуляр с полета за лицето и гърба на картата. Добавете ред с три тирета и документът се разделя на страни за преговор. Можете да го оставите като бележка, да го свържете с друга карта или да го архивирате, така че да остава достъпен за търсене, без да влиза в опашката за преговор.

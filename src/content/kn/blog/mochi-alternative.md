@@ -15,6 +15,10 @@ keywords:
   - "Mochi ಹೋಸ್ಟಿಂಗ್"
   - "Markdown ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳು"
   - "Mochi ಸ್ಪೇಸ್ಡ್ ರಿಪಿಟಿಷನ್"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1kn~1blog~1mochi-alternative.md"
 ---
 
 Mochiಯಲ್ಲಿ ಆರಂಭವಾಗುವುದು Markdown ದಾಖಲೆಯಿಂದ; ಸಾಂಪ್ರದಾಯಿಕ ಮುಂಭಾಗ ಮತ್ತು ಹಿಂಭಾಗದ ಫಾರ್ಮ್‌ನಿಂದಲ್ಲ. ಮೂರು ಡ್ಯಾಶ್‌ಗಳಿರುವ ಒಂದು ಸಾಲು ಸೇರಿಸಿದರೆ, ಆ ದಾಖಲೆಯಲ್ಲಿ ರಿವ್ಯೂ ಮಾಡಬಹುದಾದ ಬದಿಗಳು ರೂಪುಗೊಳ್ಳುತ್ತವೆ. ಅದನ್ನು ನೋಟ್ ಆಗಿಯೇ ಇಟ್ಟುಕೊಳ್ಳಬಹುದು, ಮತ್ತೊಂದು ಕಾರ್ಡ್‌ಗೆ ಲಿಂಕ್ ಮಾಡಬಹುದು, ಅಥವಾ ಆರ್ಕೈವ್ ಮಾಡಬಹುದು; ಆಗ ಅದು ರಿವ್ಯೂ ಸರದಿಗೆ ಬರುವುದಿಲ್ಲ, ಆದರೆ ಹುಡುಕಾಟದಲ್ಲಿ ಸಿಗುತ್ತದೆ.

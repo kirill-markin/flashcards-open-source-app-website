@@ -13,6 +13,10 @@ keywords:
   - "alternatywa dla RemNote open source"
   - "alternatywa dla RemNote własny hosting"
   - "aplikacja do fiszek offline"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1pl~1blog~1remnote-alternative.md"
 ---
 
 RemNote oznacza eksport do Anki jako **Flashcards Only**, czyli „tylko fiszki”. Punkty bez fiszek są pomijane, a pakiet nie odtwarza twojego systemu powiązanych notatek, PDF-ów i pracy w Readerze. Inna aplikacja może przyjąć wszystkie pytania i odpowiedzi, a mimo to nie zachować systemu, dzięki któremu te fiszki były przydatne.

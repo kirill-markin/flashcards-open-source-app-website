@@ -15,6 +15,10 @@ keywords:
   - "Mochi ہوسٹنگ"
   - "Markdown فلیش کارڈز"
   - "Mochi اسپیسڈ ریپیٹیشن"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1ur~1blog~1mochi-alternative.md"
 ---
 
 Mochi کی شروعات ایک Markdown دستاویز سے ہوتی ہے، سامنے اور پیچھے کا مواد بھرنے والے روایتی فارم سے نہیں۔ تین ڈیش والی ایک سطر شامل کریں تو اسی دستاویز کے ایسے رخ بن جاتے ہیں جن کی دہرائی کی جا سکتی ہے۔ اسے نوٹ ہی رہنے دیں، دوسرے کارڈ سے جوڑیں، یا آرکائیو کر دیں تاکہ وہ دہرائی کی قطار میں آئے بغیر تلاش میں ملتا رہے۔

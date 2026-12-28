@@ -13,6 +13,10 @@ keywords:
   - "atvirojo kodo remnote alternatyva"
   - "savarankiškai talpinama remnote alternatyva"
   - "mokymosi kortelių programėlė be interneto"
+status: retired
+retiredAt: "2026-12-28"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-28.json#/records/src~1content~1lt~1blog~1remnote-alternative.md"
 ---
 
 RemNote eksportą į Anki vadina **Flashcards Only** („Tik mokymosi kortelės“). Sąrašo punktai be kortelių praleidžiami, o paketas neperkelia susietų užrašų, PDF ar darbo su Reader. Kita programa gali priimti visus klausimus ir atsakymus, tačiau palikti nuošalyje sistemą, dėl kurios tos kortelės buvo naudingos.
