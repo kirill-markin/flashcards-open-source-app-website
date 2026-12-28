@@ -9176,6 +9176,21 @@
     "bytes": 2013908
   },
   {
+    "publicPath": "/blog/yaponskie-slova-na-kane-ucheba-ofis.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ddf5ff7cacf6381c6c19cf6322392d2d00729ba575b8a250914141bba2a6e1b1.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "ddf5ff7cacf6381c6c19cf6322392d2d00729ba575b8a250914141bba2a6e1b1",
+    "bytes": 175128,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/66a453338219fa534d59bff2eb6465b3fa80be24a8b32ef49c9c185e68dd8c6b.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "66a453338219fa534d59bff2eb6465b3fa80be24a8b32ef49c9c185e68dd8c6b",
+      "bytes": 2458318
+    }
+  },
+  {
     "publicPath": "/blog/youtube-to-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/791cdf53b745777a1b34e2174bd0ae27590cbe573b6d52d8f2c34fdefcf3b830.png",
     "width": 1672,

@@ -66,6 +66,9 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "japanese-question-words-russian-practice": {
     ru: "japanese-question-words-russian-speakers",
   },
+  "yaponskie-slova-na-kane-ucheba-ofis": {
+    ru: "japanese-desk-items-russian-speakers",
+  },
   "modern-greek-vocabulary-flashcards": { en: "modern-greek-everyday-vocabulary" },
   "latin-prepositions-conjunctions": { de: "latin-prepositions-conjunctions-german-speakers" },
   "latin-core-nouns-verbs-practice": { de: "latin-core-nouns-verbs-german-speakers" },
