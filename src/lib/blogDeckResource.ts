@@ -83,6 +83,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "spanische-reflexive-verben-tagesablauf-uebungen": { de: "spanish-reflexive-daily-routines-german-speakers" },
   "ser-oder-estar-adjektive-uebungen": { de: "ser-estar-adjektive-spanisch" },
   "spanish-flashcards": { de: "everyday-spanish-german-speakers" },
+  "monate-datum-spanisch-uebungen": { de: "spanisch-monate-datum" },
   "spanisch-wegbeschreibung-ortsangaben-uebungen": { de: "spanish-street-directions-german-speakers" },
   "wetter-spanisch-hace-hay-esta-uebungen": { de: "spanisch-wetter-ausdruecke" },
   "spanish-restaurant-requests-german-practice": { de: "spanish-restaurant-requests-german-speakers" },

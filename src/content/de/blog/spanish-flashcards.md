@@ -194,6 +194,8 @@ Rückseite: ¿Puede repetir el nombre de la estación, por favor?
 
 Sag den Satz bei der nächsten Wiederholung aus dem Gedächtnis. Probier ihn danach mit einer Uhrzeit aus, etwa mit *¿Puede repetir la hora, por favor?*
 
+Schlag in Schritt 3 den 22. Juli vor. *¿Qué tal el veintidós de julio?* Wie du nach einer Verschiebung den neuen Termin nennst, übst du mit den [Deutsch-Spanisch-Karteikarten zu Monaten und Datum](/de/catalog/packages/spanisch-monate-datum/).
+
 Mit den 60 [Spanisch-Karteikarten für den Alltag](/de/catalog/packages/everyday-spanish-german-speakers/) übst du ähnliche Situationen auf A1–A2-Niveau. Die Fragen und Erklärungen sind auf Deutsch, die Antworten auf Spanisch. Die Karten helfen dir etwa beim Nachfragen, Bestellen und Verabreden.
 
 In den [Übungen zur Wegbeschreibung auf Spanisch](/de/blog/spanisch-wegbeschreibung-ortsangaben-uebungen/) beschreibst du den Weg zu einem Museum und entscheidest, wie du auf dem Rückweg an derselben Ampel abbiegst.

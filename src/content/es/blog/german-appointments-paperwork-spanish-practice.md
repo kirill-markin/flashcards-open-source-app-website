@@ -73,6 +73,8 @@ Lee estos avisos ficticios y deja una nota en español para cada uno. Escribe qu
 
 ## Repasa las pistas que se te escaparon
 
+Si confundes *Juni* y *Juli*, prueba las doce primeras tarjetas del [mazo de meses y fechas con instrucciones en alemán](/es/catalog/packages/spanisch-monate-datum/). Lees el mes en alemán y lo dices en español.
+
 Si en el primer ejercicio anotaste el 7 de mayo y pasaste por alto las 12, vuelve a leer *spätestens* junto a la fecha y la hora. Si en el cuarto te quedaste con *reichen*, léelo de nuevo con el *nach* del final. Puedes practicar otros prefijos separables en la [guía de verbos alemanes con preposición y construcciones reflexivas](/es/blog/german-verb-constructions-spanish-speakers/).
 
 El [mazo de alemán para citas y trámites con explicaciones en español](/es/catalog/packages/german-appointments-paperwork-spanish-speakers/) incluye otros avisos breves. Lee el fragmento, di qué significa o qué harías y gira la tarjeta para comprobarlo. Vuelve a intentarlo en sesiones separadas. Practicar la recuperación y espaciar el repaso puede ayudarte a recordar el vocabulario a largo plazo. [Estudio de práctica de recuperación de vocabulario](https://pubmed.ncbi.nlm.nih.gov/18276894/) y [estudio sobre el espaciado](https://pubmed.ncbi.nlm.nih.gov/19076480/).
