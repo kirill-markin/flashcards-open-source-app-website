@@ -437,6 +437,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
     en: "random-sampling-vs-random-assignment-flashcards",
   },
   "experimental-unit-practice": { en: "random-sampling-vs-random-assignment-flashcards" },
+  "factors-levels-treatments": { en: "ap-statistics-flashcards" },
   "survey-bias-practice": { en: "random-sampling-vs-random-assignment-flashcards" },
   "negative-reinforcement-vs-punishment": { en: "operant-conditioning-flashcards" },
   "proactive-vs-retroactive-interference": { en: "proactive-retroactive-interference-flashcards" },
