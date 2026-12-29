@@ -77,6 +77,8 @@ Use the graph and original starting conditions for questions 1 and 2. Change onl
 5. **Applied impulse `+8 N·s`, friction impulse `−2 N·s`, momentum change `+6 kg·m/s`, and final velocity `+5 m/s`.** Multiply each force by 2 s and add the impulses to find the change in momentum. The cart starts with `2 kg × (+2 m/s) = +4 kg·m/s`, so it ends with `+10 kg·m/s`. Divide by 2 kg.
 6. **Both trials end at `0 kg·m/s`.** Each force profile supplies `+4 N·s`. In trial A, momentum reaches zero at 2 s, so the cart spends zero seconds at rest during the trial. In trial B it reaches zero at 1 s. With zero net force from 1 to 2 s, it stays at rest for 1 s.
 
+Now work backward from a reversal. In one of the [momentum and collisions flashcards](/catalog/packages/momentum-and-collisions-flashcards/), a 0.5 kg cart hits a stop at `+6 m/s` and rebounds at `−2 m/s`. What net impulse did it receive?
+
 ## What to recall on the next problem
 
 Try answering each prompt from memory a day or two after you finish the worksheet. Recalling the answer before checking it and spacing those reviews over time helps you retain the rules.

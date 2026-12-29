@@ -154,6 +154,8 @@ Use a blank page and keep only the force graph and starting conditions visible. 
 
 For an energy bar chart version of question 5, picture a block sliding on a fixed track. Assume the thermal energy from sliding stays in the block and track. With both inside the system, draw +8 J as an inward work arrow and show a 2 J thermal gain in the final bars. For more practice placing work arrows and checking the final bars, try the [energy bar chart flashcards with friction](/catalog/packages/energy-bar-charts-friction-flashcards/).
 
+Try question 7 with a different starting velocity. In the [momentum and collisions flashcards](/catalog/packages/momentum-and-collisions-flashcards/), a 2 kg cart receives the same `+8 N·s` impulse but starts at `−3 m/s`. Which way does it move afterward?
+
 ## Keep a short prompt for the mistake you made
 
 After a full problem, save the decision you missed rather than copying every line of arithmetic:
