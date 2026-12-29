@@ -120,6 +120,8 @@ For a claimed pair, name the sources, receivers, and interaction. For calculatio
 8. **They aren't partners: both have the rope as source.** Rope → hand pairs with hand → rope. Rope → sled pairs with sled → rope. Equal tension at the ends of this ideal rope doesn't turn its two separate contacts into one interaction pair.
 9. **The external 20 N push remains.** Only the internal box-to-box forces cancel: `20 N − 12 N + 12 N = 20 N`. The 5 kg system accelerates at `20 N / 5 kg = 4 m/s²` rightward. Internal cancellation doesn't imply zero net external force.
 
+Question 6 compares accelerations at one instant. The [momentum and collisions flashcards](/catalog/packages/momentum-and-collisions-flashcards/) ask you to compare velocity changes over the whole collision. If a 1 kg cart and a 3 kg cart collide in isolation, which has the larger `|Δv|`?
+
 ## Turn a missed distinction into one small card
 
 Keep the full worked problem on paper. Make a recall card for the step you missed:

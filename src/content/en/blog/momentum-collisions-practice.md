@@ -118,6 +118,8 @@ Momentum alone also accepts the proposed velocities `−5 m/s` and `+5 m/s`: `2(
 
 For a **passive collision**, with no external energy input or stored energy released into motion, `K_final ≤ K_initial`. Our proposed 62.5 J outcome violates that bound. It would require an extra 45 J supplied to translational motion, for example by releasing stored energy during the interaction. Its momentum sum is valid; its energy requirement rules it out under the passive assumption.
 
+Try classifying another rebound in the [momentum and collisions flashcards](/catalog/packages/momentum-and-collisions-flashcards/). Two isolated carts bounce apart, and their total kinetic energy drops from `18 J` to `11 J`. What kind of collision was it?
+
 ## Follow the impulse received by each cart
 
 For each constant-mass cart, calculate the **net impulse** from its own velocity change:
