@@ -2948,6 +2948,21 @@
     "bytes": 2307450
   },
   {
+    "publicPath": "/blog/factors-levels-treatments.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/25a5827e45bdcd943f877b04da3a26b45d51d9ffd95de746e6c8301ae06186b8.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "25a5827e45bdcd943f877b04da3a26b45d51d9ffd95de746e6c8301ae06186b8",
+    "bytes": 189088,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/403a0d90c8aed467a6647bb50913329980907722b1a781a166ce6b9ecdc08dd8.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "403a0d90c8aed467a6647bb50913329980907722b1a781a166ce6b9ecdc08dd8",
+      "bytes": 2435585
+    }
+  },
+  {
     "publicPath": "/blog/find-delete.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/569665bb69a98faa1e800e5d597f0aec0a26891e70b384d8f1106e82cc91cd2b.webp",
     "width": 1672,
