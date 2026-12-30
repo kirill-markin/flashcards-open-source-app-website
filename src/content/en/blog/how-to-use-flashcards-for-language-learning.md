@@ -128,6 +128,8 @@ For English phrases, the [English phrasal verb flashcards](/catalog/packages/eng
 
 For tense choice, the [past perfect vs past simple flashcards](/catalog/packages/past-perfect-vs-past-simple-flashcards/) include whole-phrase blanks that distinguish a story moving forward from a look back at an earlier event.
 
+In the [present perfect vs past simple flashcards](/catalog/packages/present-perfect-vs-past-simple-flashcards/), you ask a friend, “Have you ever slept in a tent?” When they say they've done it once, you ask, “Where did you camp?” The conversation gives you a reason to switch tenses.
+
 If you read Russian, try keeping the verb fixed and changing the time. In these [English conditional flashcards with Russian prompts](/catalog/packages/english-would-have-russian-speakers/), you supply *would do* for a choice tomorrow, *would be doing* for work in progress now, or *would have done* for a missed chance yesterday.
 
 ## Do not let the deck become a museum of words you never plan to use

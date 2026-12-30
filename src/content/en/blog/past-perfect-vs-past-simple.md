@@ -65,7 +65,7 @@ Past perfect simple uses **had + past participle** for every subject:
 
 *Had wrote* mixes the forms. Once you've chosen past perfect, use the participle. The [past simple vs past participle guide](/blog/past-simple-vs-past-participle/) helps with that part of the decision.
 
-Past perfect can also describe a state lasting up to a past moment: “At the start of the tournament, I **had known** my teammate for three years.” Knowing that person may continue afterward; the tense doesn't say the relationship ended. Present perfect looks back from now instead: “I **have known** my teammate for three years.” For that time frame, use the [present perfect vs past simple lesson](/blog/present-perfect-vs-past-simple/).
+Past perfect can also describe a state lasting up to a past moment: “At the start of the tournament, I **had known** my teammate for three years.” Knowing that person may continue afterward; the tense doesn't say the relationship ended. Present perfect looks back from now instead: “I **have known** my teammate for three years.” The [present perfect vs past simple lesson](/blog/present-perfect-vs-past-simple/) and [practice cards](/catalog/packages/present-perfect-vs-past-simple-flashcards/) help you decide whether a period reaches the present or ended in the past.
 
 Once you've found the past moment, use the [past perfect simple vs continuous flashcards](/catalog/packages/past-perfect-simple-vs-continuous-flashcards/) to practice reporting a completed result or describing earlier activity.
 

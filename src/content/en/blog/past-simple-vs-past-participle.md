@@ -58,6 +58,8 @@ Some verbs have three different forms; others share the last two. Compare “I f
 
 Once you've chosen the structure, the verb form follows: **went** works in an affirmative past-simple statement; **gone** follows *have* in the present perfect. “Have went” mixes the two forms.
 
+If you know both forms but aren't sure when to use each one, try the [present perfect vs past simple flashcards](/catalog/packages/present-perfect-vs-past-simple-flashcards/). Read the situation and say the whole sentence before checking your answer.
+
 The name *past participle* doesn't mean the whole sentence must refer to the past. In “The poster **will be drawn** tomorrow,” *drawn* is a past participle, but the action is in the future. This is a passive sentence: someone will draw the poster, and the poster receives the action. The helping verbs and context establish the time.
 
 ## Try eight sentences before checking the answers
