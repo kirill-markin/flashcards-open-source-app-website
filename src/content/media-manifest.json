@@ -3226,6 +3226,21 @@
     }
   },
   {
+    "publicPath": "/blog/first-36-element-symbols-quiz.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b2749c7192a65773178e641b6baa6c879928c214e68f88229b511eb0bc209a52.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "b2749c7192a65773178e641b6baa6c879928c214e68f88229b511eb0bc209a52",
+    "bytes": 204746,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/29f39c8c943b0b75f41495d170b869238a43159528a390809e113da1dfbc02dc.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "29f39c8c943b0b75f41495d170b869238a43159528a390809e113da1dfbc02dc",
+      "bytes": 2463844
+    }
+  },
+  {
     "publicPath": "/blog/first-ionization-energy-period-3.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/150b8a0683280d13108e7a39657f7088bbdef1c40b49f18443e1a8f561173e2d.webp",
     "width": 1672,
