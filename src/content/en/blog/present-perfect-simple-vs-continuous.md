@@ -41,7 +41,7 @@ Mina puts the tape down and walks outside. Someone notices adhesive on her hands
 
 A break ends a spell of work without finishing the remaining boxes. “I've been packing boxes” alone doesn't establish either that she is still working or that every box is ready. “I've packed six boxes” establishes six completed boxes in this context. It doesn't say she's finished all the work; there may be more boxes to pack.
 
-This lesson compares two present-perfect forms. If you need to place an event at a definite past time, such as “Mina packed them yesterday,” use the separate [present perfect vs past simple lesson](/blog/present-perfect-vs-past-simple/).
+This lesson compares two present-perfect forms. If you need to place an event at a definite past time, such as “Mina packed them yesterday,” use the separate [present perfect vs past simple lesson](/blog/present-perfect-vs-past-simple/). You can also [practice that choice with flashcards](/catalog/packages/present-perfect-vs-past-simple-flashcards/) by giving a running total and then reporting the final count.
 
 ## Duration doesn't force a continuous form
 

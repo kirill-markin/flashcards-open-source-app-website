@@ -128,6 +128,8 @@ A card such as “I ___ a camera for five years” leaves out whether the owners
 
 For tense-choice practice, leave the whole verb phrase blank or ask for a correction. “Lin has ___ this violin” already supplies the perfect structure and mostly tests the participle. The [language-learning guide](/blog/how-to-use-flashcards-for-language-learning/) covers the wider review routine.
 
+Two of the [42 present perfect vs past simple flashcards](/catalog/packages/present-perfect-vs-past-simple-flashcards/) ask about the same bike. On one card, you still own it. On the other, you've sold it. Keep *for six years* in both answers and say each sentence aloud before you check it.
+
 Try a fresh pair before finishing. A library's calendar records two completed events in the current month and four last month. More events are planned this month. Using *hold*, give its current month's total up to now, then report last month's total.
 
 The models are “The library **has held** two events so far this month” and “The library **held** four events last month.” Explain which time frame reaches now. On a later review, change the situation and the verb so you have to choose the tense again.
