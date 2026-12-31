@@ -13,6 +13,10 @@ keywords:
   - "FSRS సిమ్యులేటర్"
   - "FSRS పారామీటర్ల ఆప్టిమైజేషన్"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1te~1blog~1fsrs-settings.md"
 ---
 
 Ankiలో లక్ష్య రిటెన్షన్‌ను 90% నుంచి 95%కి పెంచడం చిన్న మార్పులా అనిపిస్తుంది. కానీ పని కేవలం ఐదు శాతం పెరుగుతుందని దాని అర్థం కాదు. లక్ష్యం పెరిగేకొద్దీ FSRS రివ్యూల మధ్య విరామాలను తగ్గించాలి. చాలాకాలంగా చదువుతున్న కార్డుల సేకరణలో దానివల్ల రివ్యూ జాబితా బాగా పెరగవచ్చు. **Reschedule cards on change** కూడా ఆన్ చేస్తే, ఆ అదనపు రివ్యూలలో కొన్ని వెంటనే చేయాల్సి రావచ్చు.

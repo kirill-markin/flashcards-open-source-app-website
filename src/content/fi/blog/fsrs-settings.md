@@ -13,6 +13,10 @@ keywords:
   - "FSRS-simulaattori"
   - "FSRS-parametrien optimointi"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1fi~1blog~1fsrs-settings.md"
 ---
 
 Ankin muistamistavoitteen nostaminen 90 prosentista 95 prosenttiin kuulostaa pieneltä muutokselta. Työmäärä ei kuitenkaan kasva vain viidellä prosentilla. FSRS:n on lyhennettävä kertausvälejä tavoitteen noustessa, ja pitkään käytössä olleen kokoelman kertausjono voi kasvaa huomattavasti. Jos otat samalla käyttöön **Reschedule cards on change** -asetuksen, osa lisätyöstä voi tulla eteen heti.

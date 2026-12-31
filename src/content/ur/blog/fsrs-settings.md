@@ -13,6 +13,10 @@ keywords:
   - "FSRS سمیولیٹر"
   - "FSRS پیرامیٹرز کی اصلاح"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1ur~1blog~1fsrs-settings.md"
 ---
 
 Anki میں یاد رکھنے کا مطلوبہ ہدف 90% سے 95% کرنا معمولی تبدیلی لگتی ہے۔ مگر اس کا مطلب کام میں صرف پانچ فیصد اضافہ نہیں۔ ہدف بڑھنے پر FSRS کو دہرائی کے وقفے کم کرنے پڑتے ہیں، اور کافی عرصے سے زیرِ استعمال کارڈز کے مجموعے میں دہرائی کی قطار خاصی لمبی ہو سکتی ہے۔ اگر آپ **Reschedule cards on change** بھی آن کر دیں تو اس اضافی کام کا کچھ حصہ فوراً سامنے آ سکتا ہے۔

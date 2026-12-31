@@ -13,6 +13,10 @@ keywords:
   - "FSRS सिम्युलेटर"
   - "FSRS पॅरामीटर्स ऑप्टिमाइझ करणे"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1mr~1blog~1fsrs-settings.md"
 ---
 
 Anki मधील अपेक्षित स्मरणदर 90% वरून 95% करणे हा छोटासा बदल वाटतो. पण त्यामुळे काम फक्त पाच टक्क्यांनी वाढत नाही. लक्ष्य वाढले की FSRS ला उजळण्यांमधील अंतर कमी करावे लागते, आणि बराच काळ वापरात असलेल्या संग्रहात उजळणीसाठी खूप जास्त कार्डे येऊ शकतात. त्यासोबत **Reschedule cards on change** सुरू केले, तर त्यातील काही काम लगेच समोर येऊ शकते.

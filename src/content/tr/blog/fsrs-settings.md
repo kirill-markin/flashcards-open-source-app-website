@@ -13,6 +13,10 @@ keywords:
   - "FSRS simülatörü"
   - "FSRS parametrelerini optimize etme"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1tr~1blog~1fsrs-settings.md"
 ---
 
 Anki'de hedeflenen hatırlama oranını %90'dan %95'e çıkarmak küçük bir değişiklik gibi görünüyor. Ama bu, çalışma yükünün yüzde beş artması demek değil. Hedef yükseldikçe FSRS'nin aralıkları kısaltması gerekir; uzun süredir çalıştığınız bir koleksiyonda tekrar kuyruğu belirgin biçimde ağırlaşabilir. **Değişiklikte kartları yeniden zamanla (Reschedule cards on change)** seçeneğini de açarsanız bu yükün bir kısmı hemen karşınıza çıkabilir.

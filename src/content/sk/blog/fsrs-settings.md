@@ -13,6 +13,10 @@ keywords:
   - "simulátor FSRS"
   - "optimalizácia parametrov FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1sk~1blog~1fsrs-settings.md"
 ---
 
 Zvýšenie požadovanej miery zapamätania v Anki z 90 % na 95 % vyzerá ako malá zmena. Neznamená však o päť percent viac práce. S rastúcim cieľom musí FSRS skracovať intervaly a v zbierke, ktorú používate už dlho, môže výrazne pribudnúť kartičiek na opakovanie. Ak zároveň zapnete **Reschedule cards on change** (preplánovanie kartičiek pri zmene), časť týchto opakovaní sa môže objaviť okamžite.

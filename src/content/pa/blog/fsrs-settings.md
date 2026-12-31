@@ -13,6 +13,10 @@ keywords:
   - "FSRS ਸਿਮੂਲੇਟਰ"
   - "FSRS ਪੈਰਾਮੀਟਰ ਔਪਟੀਮਾਈਜ਼ ਕਰੋ"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1pa~1blog~1fsrs-settings.md"
 ---
 
 Anki ਵਿੱਚ ਯਾਦ ਰਹਿਣ ਦਾ ਟੀਚਾ 90% ਤੋਂ 95% ਕਰਨਾ ਮਾਮੂਲੀ ਤਬਦੀਲੀ ਲੱਗ ਸਕਦਾ ਹੈ। ਪਰ ਇਸ ਨਾਲ ਕੰਮ ਸਿਰਫ਼ ਪੰਜ ਪ੍ਰਤੀਸ਼ਤ ਨਹੀਂ ਵਧਦਾ। ਟੀਚਾ ਵਧਣ ਨਾਲ FSRS ਨੂੰ ਰਿਵਿਊਆਂ ਵਿਚਕਾਰਲੇ ਵਕਫ਼ੇ ਘਟਾਉਣੇ ਪੈਂਦੇ ਹਨ, ਅਤੇ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਪੜ੍ਹੇ ਜਾ ਰਹੇ ਸੰਗ੍ਰਹਿ ਵਿੱਚ ਰਿਵਿਊ ਦੀ ਕਤਾਰ ਕਾਫ਼ੀ ਵੱਡੀ ਹੋ ਸਕਦੀ ਹੈ। ਜੇ ਤੁਸੀਂ **Reschedule cards on change** ਵੀ ਚਾਲੂ ਕਰ ਦਿੰਦੇ ਹੋ, ਤਾਂ ਉਸ ਵਾਧੂ ਕੰਮ ਦਾ ਕੁਝ ਹਿੱਸਾ ਤੁਰੰਤ ਸਾਹਮਣੇ ਆ ਸਕਦਾ ਹੈ।

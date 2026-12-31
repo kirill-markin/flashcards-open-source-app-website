@@ -13,6 +13,10 @@ keywords:
   - "FSRS simuliatorius"
   - "FSRS parametrų optimizavimas"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1lt~1blog~1fsrs-settings.md"
 ---
 
 Norimo įsiminimo lygio padidinimas Anki nuo 90 % iki 95 % atrodo nedidelis pokytis. Tačiau tai nereiškia, kad darbo padaugės penkiais procentais. Didėjant šiai reikšmei, FSRS turi trumpinti intervalus, todėl ilgai naudojamoje kolekcijoje kartojimo eilė gali gerokai išaugti. Jei dar įjungsite **Reschedule cards on change**, dalis šio krūvio gali atsirasti iš karto.

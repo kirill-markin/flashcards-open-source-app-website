@@ -12,6 +12,10 @@ keywords:
   - "Copilot フラッシュカード FSRS"
   - "Microsoft 365 Copilot 学習アプリ"
   - "AIチューター フラッシュカード"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1ja~1blog~1how-to-turn-microsoft-copilot-study-and-learn-into-flashcards.md"
 ---
 
 昨日、Microsoft 365 Copilot を開いて、PowerPoint を1本と PDF を1本入れてみました。すると Study and Learn が、かなり整った学習セッションに変えてくれました。最初に理解度を確かめ、いきなり答えを出しすぎず、ちゃんと考えさせながら進めてくれる。ここは良い設計です。ただ、よくある問題は残ります。2日後には、途中で迷ったところから先に薄れていきました。

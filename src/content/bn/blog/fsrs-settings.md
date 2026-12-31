@@ -13,6 +13,10 @@ keywords:
   - "FSRS সিমুলেটর"
   - "FSRS প্যারামিটার অপ্টিমাইজেশন"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1bn~1blog~1fsrs-settings.md"
 ---
 
 Anki-তে কাঙ্ক্ষিত রিটেনশন, অর্থাৎ মনে রাখার লক্ষ্য, 90% থেকে 95% করা সামান্য পরিবর্তন মনে হতে পারে। কিন্তু এতে কাজের পরিমাণ মাত্র পাঁচ শতাংশ বাড়ে না। লক্ষ্য যত বাড়ে, FSRS-কে রিভিউয়ের মধ্যকার ব্যবধান তত কমাতে হয়। দীর্ঘদিনের কার্ড সংগ্রহ থাকলে রিভিউয়ের তালিকা অনেক বড় হয়ে যেতে পারে। সঙ্গে **Reschedule cards on change** চালু করলে সেই বাড়তি কাজের কিছুটা সঙ্গে সঙ্গেই এসে পড়তে পারে।

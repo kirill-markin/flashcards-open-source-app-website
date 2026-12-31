@@ -15,6 +15,10 @@ keywords:
   - "хостинг Mochi"
   - "навчальні картки Markdown"
   - "інтервальне повторення Mochi"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1uk~1blog~1mochi-alternative.md"
 ---
 
 У Mochi робота починається з документа Markdown, а не зі звичної форми з лицьовою та зворотною сторонами. Додайте рядок із трьома дефісами — і документ отримає сторони для повторення. Залиште його нотаткою, зв’яжіть з іншою карткою або заархівуйте, щоб він залишався доступним у пошуку, але не потрапляв до черги повторень.

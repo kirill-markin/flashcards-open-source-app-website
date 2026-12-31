@@ -13,6 +13,10 @@ keywords:
   - "סימולטור FSRS"
   - "אופטימיזציה של פרמטרי FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1he~1blog~1fsrs-settings.md"
 ---
 
 העלאת שיעור שימור הידע הרצוי ב-Anki מ-90% ל-95% נשמעת כמו שינוי קטן. היא לא מגדילה את העבודה בחמישה אחוזים בלבד. ככל שהיעד עולה, FSRS חייב לקצר את המרווחים, ובאוסף ותיק תור החזרות עלול לגדול מאוד. אם מפעילים גם את **Reschedule cards on change** (תזמון כרטיסיות מחדש בעת שינוי), חלק מהעומס הזה עלול להגיע מיד.

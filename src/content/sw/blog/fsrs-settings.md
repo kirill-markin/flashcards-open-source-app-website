@@ -13,6 +13,10 @@ keywords:
   - "kiigaji cha FSRS"
   - "kuboresha vigezo vya FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1sw~1blog~1fsrs-settings.md"
 ---
 
 Kubadilisha kiwango lengwa cha kukumbuka katika Anki kutoka 90% hadi 95% kunaonekana kuwa mabadiliko madogo. Haimaanishi ongezeko la asilimia tano tu la kazi. FSRS lazima ifupishe muda kati ya marudio kadiri lengo linavyopanda, na mkusanyiko wa kadi uliotumika kwa muda mrefu unaweza kuwa na marudio mengi zaidi yanayosubiri. Ukiwasha pia **Reschedule cards on change**, sehemu ya kazi hiyo inaweza kujitokeza mara moja.
