@@ -122,6 +122,8 @@ find -L ./find-empty-lab -type d -empty -print
 
 The first command prints `blank-link` alongside `blank.log` and `staged/.keep`. The second prints `leaf-link` alongside `queue/leaf` and `unused`. `-print` uses the path that `find` reached, so a target can appear under its own path and under an alias. [See how `-P`, `-H`, and `-L` handle symlinks](/blog/find-follow-symlinks/). The [GNU find symlink flashcards](/catalog/packages/gnu-find-symlink-flashcards/) give you more practice predicting which alias paths `find` prints.
 
+If you appended a line through `blank-link`, `blank.log` would no longer be empty. The [Linux hard link and symlink flashcards](/catalog/packages/linux-hard-links-vs-symbolic-links-flashcards/) ask you to predict which file changes when you write through a link.
+
 ## Recall the depth-zero case
 
 Tomorrow, try answering from memory. What does `find -P ./find-empty-lab/unused -type d -empty -print` print, and what changes when you add `-mindepth 1`? The first command prints the starting directory. The second prints nothing because testing starts at depth 1. Come back to the question in a few days and explain why before checking. Retrieving the answer after a gap helps you remember it longer. For more drills on starting points, minimum and maximum depth, and exact levels, try the [28-card GNU `find` depth deck in English](/catalog/packages/gnu-find-depth-flashcards/).
