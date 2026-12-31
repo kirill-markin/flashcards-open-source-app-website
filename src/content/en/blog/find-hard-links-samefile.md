@@ -57,6 +57,8 @@ cmp reports/current.txt reports/copy.txt
 
 The inode number comes first. The link count is the number after the permissions. `current.txt`, `april.txt`, and `extra.txt` share an inode number and each shows a link count of `3`. The copy has its own inode and a link count of `1`. `cmp` exits successfully with no output because the bytes match. `-samefile` tests file identity, so the copy stays out of the results.
 
+Would `extra.txt` and `shortcut.txt` both still work if you renamed `reports/current.txt`? Try similar questions in the [Linux hard link and symlink flashcards](/catalog/packages/linux-hard-links-vs-symbolic-links-flashcards/).
+
 On macOS, you can also use `stat` to verify a match if your search spans volumes. This prints the device number, inode number, and path. Both numbers match for these names in the lab.
 
 ```sh

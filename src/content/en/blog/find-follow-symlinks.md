@@ -79,6 +79,8 @@ find-links-lab/
 
 There is no `missing.txt`. Its link is *dangling*: the stored path doesn't resolve to an existing target. Relative link targets are resolved from the directory containing the link. That's why `../shared` in `project/dir-link` reaches the sibling directory.
 
+The [Linux hard link and symlink flashcards](/catalog/packages/linux-hard-links-vs-symbolic-links-flashcards/) let you practice working out where a relative path leads after you move the symlink.
+
 The nine searches below were executed with native `/usr/bin/find` on macOS 26.6.1 arm64 on October 22, 2026, local time; setup used CPython 3.14.7. Each search exited with status 0 and no diagnostic output. GNU behavior was checked against documentation; this fixture wasn't executed on GNU/Linux.
 
 Keep the starting paths exactly as shown, without a trailing slash. Displayed result sets are sorted for readability; the order in your terminal may differ.
