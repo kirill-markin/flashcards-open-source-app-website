@@ -9239,6 +9239,21 @@
     }
   },
   {
+    "publicPath": "/blog/us-cities-and-state-codes.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/9be1c46a6a1d106410c3c490168536e170572ecb9933c61226748bab5868345a.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "9be1c46a6a1d106410c3c490168536e170572ecb9933c61226748bab5868345a",
+    "bytes": 268834,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/68682b6492bb890b5bbc8cfa0ba1b41d62aa842f2453882f5a47cf3a791bf302.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "68682b6492bb890b5bbc8cfa0ba1b41d62aa842f2453882f5a47cf3a791bf302",
+      "bytes": 2750260
+    }
+  },
+  {
     "publicPath": "/blog/us-citizenship-test-flashcards.png",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/376e74650a40b5c3c30963c9ab63b133894ab2d0c064942dafc390e94bd92509.png",
     "width": 1672,

@@ -212,6 +212,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   },
   "miami-fl-airport-codes": { es: "us-state-abbreviations-flashcards-es" },
   "us-address-form-practice": { es: "us-state-abbreviations-flashcards-es" },
+  "us-cities-and-state-codes": { th: "us-state-abbreviations-flashcards-th" },
   "us-state-capitals": { es: "us-state-capitals-flashcards-spanish" },
   "us-state-abbreviations": {
     en: "us-state-abbreviations-flashcards",
