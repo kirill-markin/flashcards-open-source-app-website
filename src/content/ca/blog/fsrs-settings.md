@@ -13,6 +13,10 @@ keywords:
   - "simulador FSRS"
   - "optimitzar paràmetres FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1ca~1blog~1fsrs-settings.md"
 ---
 
 Passar la retenció desitjada d'Anki del 90% al 95% sembla un canvi petit. Però no significa un augment del 5% de la feina. FSRS ha d'escurçar els intervals a mesura que augmenta l'objectiu, i una col·lecció amb un llarg historial pot acabar amb una cua de repàs molt més carregada. Si també actives **Reschedule cards on change** —reprogramar les targetes quan es modifica la configuració—, part d'aquesta feina pot arribar de cop.

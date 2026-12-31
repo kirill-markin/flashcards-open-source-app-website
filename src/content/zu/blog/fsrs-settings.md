@@ -13,6 +13,10 @@ keywords:
   - "isilingisi se-FSRS"
   - "ukulungisa amapharamitha e-FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1zu~1blog~1fsrs-settings.md"
 ---
 
 Ukushintsha amathuba okukhumbula owafunayo ku-Anki asuke ku-90% aye ku-95% kuzwakala kuwushintsho oluncane. Kodwa akusho ukuthi umsebenzi ukhula ngamaphesenti amahlanu. I-FSRS kufanele inciphise izikhawu njengoba umgomo ukhuphuka, futhi iqoqo osunesikhathi ulifunda lingakudalela umsebenzi omningi kakhulu wokubuyekeza. Uma uvula nokuthi **Reschedule cards on change**, omunye walowo msebenzi ungafika ngokushesha.

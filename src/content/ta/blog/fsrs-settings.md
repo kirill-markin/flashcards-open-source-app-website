@@ -13,6 +13,10 @@ keywords:
   - "FSRS சிமுலேட்டர்"
   - "FSRS அளவுருக்களை மேம்படுத்துதல்"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1ta~1blog~1fsrs-settings.md"
 ---
 
 Anki-இல் விரும்பிய நினைவுத் தக்கவைப்பை 90%-இலிருந்து 95%-ஆக உயர்த்துவது சிறிய மாற்றமாகத் தோன்றலாம். ஆனால் படிப்புச் சுமை ஐந்து சதவீதம் மட்டுமே அதிகரிக்கும் என்று அர்த்தமல்ல. இலக்கு உயரும்போது FSRS இடைவெளிகளைக் குறைக்க வேண்டும். நீண்ட காலமாகப் பயன்படுத்தும் அட்டைத் தொகுப்பில் மீள்பார்வைக்குக் காத்திருக்கும் அட்டைகள் கணிசமாக அதிகரிக்கலாம். **Reschedule cards on change** என்பதையும் இயக்கினால், அந்தச் சுமையின் ஒரு பகுதி உடனடியாகவே வரலாம்.

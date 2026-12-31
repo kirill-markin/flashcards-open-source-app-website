@@ -13,6 +13,10 @@ keywords:
   - "FSRS-i simulaator"
   - "FSRS-i parameetrite optimeerimine"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1et~1blog~1fsrs-settings.md"
 ---
 
 Anki soovitud meelespüsimise tõstmine 90%-lt 95%-le kõlab väikese muudatusena. Töömaht ei kasva aga lihtsalt viis protsenti. Kõrgema sihi puhul peab FSRS kordamisintervalle lühendama ning pikalt kasutatud kaardikogu kordamisjärjekord võib märgatavalt kasvada. Kui lülitad sisse ka valiku **Reschedule cards on change**, võib osa lisatööst saabuda kohe.

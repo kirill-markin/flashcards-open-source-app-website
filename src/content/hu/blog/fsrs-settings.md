@@ -13,6 +13,10 @@ keywords:
   - "FSRS szimulátor"
   - "FSRS paraméterek optimalizálása"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1hu~1blog~1fsrs-settings.md"
 ---
 
 Apró változtatásnak tűnik, ha az Ankiban 90%-ról 95%-ra emeled a kívánt felidézési arányt. Ez azonban nem csupán öt százalékkal több munkát jelent. Ahogy emelkedik a célérték, az FSRS-nek rövidítenie kell az ismétlések közötti időt, és egy régóta használt gyűjteményben jóval több ismétlés gyűlhet össze. Ha a **Reschedule cards on change** beállítást is bekapcsolod, ennek egy része azonnal esedékessé válhat.

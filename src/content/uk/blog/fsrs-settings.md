@@ -13,6 +13,10 @@ keywords:
   - "симулятор FSRS"
   - "оптимізація параметрів FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1uk~1blog~1fsrs-settings.md"
 ---
 
 Підвищення бажаного рівня запам’ятовування в Anki з 90% до 95% здається невеликою зміною. Але це не означає, що роботи побільшає лише на п’ять відсотків. Зі зростанням цільового рівня FSRS мусить скорочувати інтервали, і в колекції, якою ви користуєтеся давно, черга повторень може суттєво зрости. Якщо водночас увімкнути **Reschedule cards on change**, частина цього навантаження може з’явитися відразу.

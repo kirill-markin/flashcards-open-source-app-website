@@ -13,6 +13,10 @@ keywords:
   - "προσομοιωτής FSRS"
   - "βελτιστοποίηση παραμέτρων FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1el~1blog~1fsrs-settings.md"
 ---
 
 Η αύξηση της επιθυμητής συγκράτησης στο Anki από 90% σε 95% ακούγεται μικρή. Δεν σημαίνει όμως 5% περισσότερη δουλειά. Το FSRS πρέπει να μικρύνει τα διαστήματα καθώς ανεβαίνει ο στόχος, και μια συλλογή που μελετάτε καιρό μπορεί να αποκτήσει πολύ περισσότερες εκκρεμείς επαναλήψεις. Αν ενεργοποιήσετε και το **Reschedule cards on change**, μέρος αυτού του φόρτου μπορεί να εμφανιστεί αμέσως.

@@ -13,6 +13,10 @@ keywords:
   - "simulator FSRS"
   - "optimasi parameter FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1id~1blog~1fsrs-settings.md"
 ---
 
 Menaikkan target retensi Anki dari 90% menjadi 95% terdengar seperti perubahan kecil. Namun, beban belajarnya tidak sekadar naik lima persen. FSRS harus memperpendek interval saat target dinaikkan, dan koleksi yang sudah lama dipelajari bisa menghasilkan antrean pengulangan yang jauh lebih berat. Jika Anda juga mengaktifkan **Reschedule cards on change**, sebagian beban itu bisa langsung muncul.

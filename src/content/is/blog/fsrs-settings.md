@@ -13,6 +13,10 @@ keywords:
   - "FSRS hermir"
   - "besta FSRS stika"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1is~1blog~1fsrs-settings.md"
 ---
 
 Að hækka æskilegt minnishlutfall í Anki úr 90% í 95% hljómar eins og lítil breyting. Vinnan eykst þó ekki bara um fimm prósent. FSRS þarf að stytta bilið milli upprifjana þegar markmiðið hækkar, og í safni sem hefur verið lengi í notkun getur upprifjunarröðin orðið miklu þyngri. Ef þú virkjar líka **Reschedule cards on change** getur hluti þeirrar vinnu fallið til strax.

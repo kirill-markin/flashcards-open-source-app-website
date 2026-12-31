@@ -9,6 +9,10 @@ keywords:
   - "Quizlet Import aus Excel"
   - "Google Sheets in Quizlet importieren"
   - "Quizlet Import mit Tabulatoren"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1de~1blog~1how-to-import-flashcards-into-quizlet.md"
 ---
 
 „Red, green, blue“ sieht nach einer ganz normalen Karteikartenantwort aus. Wenn du aber Kommas als Trennzeichen zwischen Begriff und Definition verwendest, ist durch die Kommas in der Antwort nicht mehr eindeutig, wo die Definition beginnt. Ein paar Satzzeichen können aus einer vorbereiteten Wortliste eine Menge Nacharbeit machen.

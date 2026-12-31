@@ -13,6 +13,10 @@ keywords:
   - "симулатор FSRS"
   - "оптимизация на параметрите на FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1bg~1blog~1fsrs-settings.md"
 ---
 
 Промяната на желаното запомняне в Anki от 90% на 95% звучи като малка корекция. Това обаче не означава пет процента повече работа. При по-висока цел FSRS трябва да скъси интервалите и една колекция с дълга история на преговорите може да натрупа значително повече карти за преговор. Ако включите и **Reschedule cards on change**, част от това натоварване може да се появи веднага.

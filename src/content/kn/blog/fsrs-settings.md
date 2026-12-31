@@ -13,6 +13,10 @@ keywords:
   - "FSRS ಸಿಮ್ಯುಲೇಟರ್"
   - "FSRS ಪ್ಯಾರಾಮೀಟರ್ ಆಪ್ಟಿಮೈಸೇಶನ್"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1kn~1blog~1fsrs-settings.md"
 ---
 
 Ankiಯಲ್ಲಿ ನೆನಪಿನ ಗುರಿಯನ್ನು 90%ರಿಂದ 95%ಕ್ಕೆ ಏರಿಸುವುದು ಸಣ್ಣ ಬದಲಾವಣೆಯಂತೆ ಕಾಣುತ್ತದೆ. ಆದರೆ ಕೆಲಸದ ಹೊರೆ ಕೇವಲ ಐದು ಶೇಕಡಾ ಹೆಚ್ಚುತ್ತದೆ ಎಂದರ್ಥವಲ್ಲ. ಗುರಿ ಹೆಚ್ಚಿದಂತೆ FSRS ರಿವ್ಯೂಗಳ ನಡುವಿನ ಅಂತರವನ್ನು ಕಡಿಮೆ ಮಾಡಬೇಕಾಗುತ್ತದೆ. ಬಹಳ ಕಾಲದಿಂದ ಬಳಸುತ್ತಿರುವ ಸಂಗ್ರಹದಲ್ಲಿ ಇದು ರಿವ್ಯೂಗಳ ಸರದಿಯನ್ನು ಸಾಕಷ್ಟು ದೊಡ್ಡದಾಗಿಸಬಹುದು. ಜೊತೆಗೆ **ಬದಲಾವಣೆ ಮಾಡಿದಾಗ ಕಾರ್ಡ್‌ಗಳ ದಿನಾಂಕಗಳನ್ನು ಮರುನಿಗದಿಪಡಿಸಿ (Reschedule cards on change)** ಆಯ್ಕೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದರೆ, ಆ ಹೊರೆಯ ಒಂದು ಭಾಗ ತಕ್ಷಣವೇ ಬರಬಹುದು.

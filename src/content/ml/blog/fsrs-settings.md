@@ -13,6 +13,10 @@ keywords:
   - "FSRS സിമുലേറ്റർ"
   - "FSRS പാരാമീറ്ററുകൾ ഒപ്റ്റിമൈസ് ചെയ്യുക"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1ml~1blog~1fsrs-settings.md"
 ---
 
 Anki-യിലെ ലക്ഷ്യമിടുന്ന ഓർമ്മനിലനിർത്തൽ 90%-ൽനിന്ന് 95% ആക്കുന്നത് ചെറിയൊരു മാറ്റമായി തോന്നാം. പക്ഷേ പഠനഭാരം അഞ്ചുശതമാനം മാത്രം കൂടുമെന്നല്ല അതിന്റെ അർഥം. ലക്ഷ്യം ഉയരുമ്പോൾ FSRS റിവ്യൂകൾക്കിടയിലെ ഇടവേള കുറയ്ക്കണം. ഏറെക്കാലമായി പഠിക്കുന്ന കാർഡുകളുടെ ശേഖരമാണെങ്കിൽ റിവ്യൂ ചെയ്യാനുള്ളവ ഗണ്യമായി കൂടാം. ഒപ്പം **Reschedule cards on change** പ്രവർത്തനക്ഷമമാക്കിയാൽ, ആ അധികജോലിയുടെ ഒരു ഭാഗം ഉടൻതന്നെ വരാം.

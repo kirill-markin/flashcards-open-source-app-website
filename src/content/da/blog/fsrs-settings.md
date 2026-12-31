@@ -13,6 +13,10 @@ keywords:
   - "FSRS-simulator"
   - "optimer FSRS-parametre"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1da~1blog~1fsrs-settings.md"
 ---
 
 At hæve Ankis ønskede fastholdelse fra 90 % til 95 % lyder som en lille ændring. Det giver ikke bare fem procent mere arbejde. FSRS må forkorte intervallerne, når målet stiger, og en samling, du har arbejdet med længe, kan få en langt tungere repetitionskø. Slår du samtidig **Reschedule cards on change** til, kan en del af arbejdet komme med det samme.

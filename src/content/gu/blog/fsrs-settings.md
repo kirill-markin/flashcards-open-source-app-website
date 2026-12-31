@@ -13,6 +13,10 @@ keywords:
   - "FSRS સિમ્યુલેટર"
   - "FSRS પેરામીટર ઑપ્ટિમાઇઝ કરવા"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1gu~1blog~1fsrs-settings.md"
 ---
 
 Ankiમાં યાદ રાખવાનું ઇચ્છિત લક્ષ્ય 90%થી વધારીને 95% કરવું નાનો ફેરફાર લાગે છે. પણ તેનો અર્થ કામમાં માત્ર પાંચ ટકાનો વધારો થતો નથી. લક્ષ્ય વધે તેમ FSRSએ રિવ્યૂ વચ્ચેના અંતર ઘટાડવા પડે છે, અને લાંબા સમયથી વપરાતા કાર્ડ સંગ્રહમાં રિવ્યૂની કતાર ઘણી મોટી થઈ શકે છે. જો સાથે **Reschedule cards on change** ચાલુ કરો, તો આ વધારાના કામનો થોડો ભાગ તરત જ સામે આવી શકે છે.

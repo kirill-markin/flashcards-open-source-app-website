@@ -13,6 +13,10 @@ keywords:
   - "symulator FSRS"
   - "optymalizacja parametrów FSRS"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1pl~1blog~1fsrs-settings.md"
 ---
 
 Podniesienie docelowej retencji w Anki z 90% do 95% brzmi jak drobna zmiana. Nie oznacza jednak wzrostu nakładu pracy o pięć procent. Wraz ze wzrostem celu FSRS musi skracać odstępy, a kolekcja używana od dłuższego czasu może wygenerować znacznie większą kolejkę powtórek. Jeśli włączysz też opcję **Reschedule cards on change**, część tej pracy może pojawić się od razu.

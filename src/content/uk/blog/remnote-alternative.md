@@ -13,6 +13,10 @@ keywords:
   - "альтернатива RemNote з відкритим кодом"
   - "альтернатива RemNote для власного розгортання"
   - "застосунок навчальних карток офлайн"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1uk~1blog~1remnote-alternative.md"
 ---
 
 RemNote позначає експорт до Anki як **Flashcards Only («Лише картки»)**. Пункти без карток пропускаються, а пакет не відтворює вашу систему пов’язаних нотаток, бібліотеку PDF чи роботу з Reader. Інший застосунок може прийняти кожне запитання й відповідь, але залишити за бортом систему, завдяки якій ці картки були корисними.

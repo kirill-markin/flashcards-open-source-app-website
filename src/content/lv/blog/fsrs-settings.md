@@ -13,6 +13,10 @@ keywords:
   - "FSRS simulators"
   - "FSRS parametru optimizācija"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1lv~1blog~1fsrs-settings.md"
 ---
 
 Anki vēlamā atcerēšanās līmeņa palielināšana no 90% līdz 95% izklausās pēc nelielas izmaiņas. Taču tas nenozīmē tikai par pieciem procentiem vairāk darba. Paaugstinoties mērķim, FSRS ir jāsaīsina intervāli, un kolekcijā, ar kuru mācāties jau ilgāku laiku, atkārtojamo kartīšu rinda var kļūt krietni garāka. Ja ieslēdzat arī **Reschedule cards on change**, daļa šīs slodzes var parādīties uzreiz.

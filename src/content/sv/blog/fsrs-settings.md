@@ -13,6 +13,10 @@ keywords:
   - "FSRS-simulator"
   - "optimera FSRS-parametrar"
   - "FSRS-6"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1sv~1blog~1fsrs-settings.md"
 ---
 
 Att höja den önskade retentionen i Anki från 90 % till 95 % låter som en liten förändring. Men det innebär inte fem procent mer arbete. FSRS måste korta intervallen när målet höjs, och en samling som du har arbetat med länge kan få en betydligt längre repetitionskö. Om du samtidigt aktiverar **Reschedule cards on change** kan en del av det arbetet dyka upp direkt.

@@ -15,6 +15,10 @@ keywords:
   - "hospedagem do Mochi"
   - "flashcards em markdown"
   - "repetição espaçada no Mochi"
+status: retired
+retiredAt: "2026-12-31"
+retirementReason: "Below both retirement attention thresholds after 90 days with no verified material use."
+retirementEvidence: "docs/content-retirement/2026-12-31.json#/records/src~1content~1pt~1blog~1mochi-alternative.md"
 ---
 
 O Mochi começa com um documento Markdown, não com o formulário comum de frente e verso. Adicione uma linha com três hifens e o documento ganha lados que dá para revisar. Ou deixe como nota, ligue a outro cartão, ou arquive para que continue aparecendo nas buscas sem entrar na fila de revisão.
