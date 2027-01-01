@@ -171,6 +171,8 @@ Here `μA` and `μB` describe the respective depots' delivery populations in the
 
 Record each student's intention as yes or no. The 40 responses give a sample proportion; the target parameter `p` concerns all current club members. The membership-list sample doesn't supply a basis for extending this question to everyone at the school. Intent to attend is also the measured outcome, so the question doesn't estimate eventual attendance.
 
+In the [flashcards on sample and population proportions](/catalog/packages/parameter-vs-statistic-flashcards/), a club polls 35 of its 90 members. Which symbol would you use for the share of those 35 who want a later start?
+
 ### 5. Give the association a specific comparison
 
 > Among this university's enrolled students, does population mean self-reported nightly sleep duration during the previous week differ between students who missed at least one morning class that week and students who missed none?

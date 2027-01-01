@@ -57,6 +57,8 @@ Pick a problem and cover the answer. Recall which group the summary describes, t
 
 To practice defining a group and an outcome before gathering data, try the [AP Statistics investigative question examples](/blog/investigative-question-ap-statistics/). To see how a sample proportion can help you estimate a population proportion, try the [confidence interval interpretation exercises](/blog/ap-statistics-confidence-interval-interpretation/).
 
+In the [parameter vs. statistic flashcards](/catalog/packages/parameter-vs-statistic-flashcards/), all 18 singers in one choir vote and half say yes. Is that 50% a parameter for the choir? What about all 90 singers at the festival?
+
 For practice across the course, browse the [English AP Statistics flashcard deck](/catalog/packages/ap-statistics-flashcards/).
 
 *AI assisted with research, drafting, and editing and generated the illustration. The exercises are unofficial.*

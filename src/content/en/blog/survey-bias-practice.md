@@ -49,6 +49,8 @@ Keep the 120 observed answers fixed. Suppose each of the other 80 students would
 
 The **36% to 76% range** gives the lowest and highest possible yes shares for the **200 invitees** under those assumptions. The range carries no confidence level. A school-wide estimate would require a separate analysis. If the missing students would say yes less often than the respondents, 60% overstates support among the invitees. If they'd say yes more often, it understates support. If both groups would say yes at the same rate, 60% is also the share for all 200. The replies alone leave all three possibilities open.
 
+Try a town survey in the [parameter vs. statistic flashcards](/catalog/packages/parameter-vs-statistic-flashcards/). Of the 540 households that reply, 70% compost. What can you say about all 900 households?
+
 ## Six survey bias practice questions
 
 Try the questions before checking the answers. When you name a potential bias, point to the detail that creates it and explain how it could affect the results.

@@ -138,6 +138,8 @@ A school randomly selects 80 names from its debate-club membership list. All sel
 
 **Answer:** this is a random sample from the debate-club list. The sampling frame excludes nonmembers, so the random selection doesn't justify school-wide generalization. Under the stated conditions, the relevant population is the club membership covered by the list. There is no treatment assignment.
 
+Try the cycling club example in the [parameter vs. statistic flashcards](/catalog/packages/parameter-vs-statistic-flashcards/). Why might surveying only club members overstate the share of students who cycle to school?
+
 ### 4. A random invitation with few responses
 
 A college randomly selects 500 enrolled students and emails a survey about library opening hours. Only 70 respond. The analyst calls those 70 a representative random sample because the invitations were random.

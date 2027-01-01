@@ -60,6 +60,8 @@ All six pairs are equally likely, so the probability of drawing a pair with a me
 
 You can work out the exact sampling distribution here because you can list every possible sample. [Penn State’s lesson on sampling distributions](https://online.stat.psu.edu/stat500/Lesson04) walks through another example.
 
+A and C both have a mean of 5 minutes. Which mean is the statistic? The [flashcards on sample and population means](/catalog/packages/parameter-vs-statistic-flashcards/) give you a similar puzzle with a crate of apples.
+
 ## What if you plot the range?
 
 Keep the six pairs. For each pair, subtract the shorter prep time from the longer one. That’s the **range**. Where do the two dots at 5 go now? Which value gets the most dots?

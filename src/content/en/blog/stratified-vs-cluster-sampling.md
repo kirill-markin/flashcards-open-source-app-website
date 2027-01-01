@@ -37,6 +37,8 @@ Use a complete rider roster for each departure. Randomly draw three distinct rid
 
 Every draw takes three riders each from A and B, all with a no, and three each from C and D, all with a yes. The stratified estimate is **6/12 = 1/2** every time.
 
+Which fraction did you calculate from the sample, 6/12 or 12/24? The [parameter vs. statistic flashcards](/catalog/packages/parameter-vs-statistic-flashcards/) include another case where the two proportions match.
+
 ## Draw two whole departures
 
 Use the full departure list and randomly draw two distinct departures, giving every pair the same chance. Record the outcome for all six riders on each selected departure. Here each departure is a cluster, and the departure is the sampling unit. The rider is the observational unit, the unit you record an outcome for. Each rider comes into the sample when their departure does, so their chance of inclusion is **2/4 = 1/2**.

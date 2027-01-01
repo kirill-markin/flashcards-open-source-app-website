@@ -42,6 +42,8 @@ Row B’s 58% is the sample proportion, calculated from its 116 yes responses. I
 
 After you draw a sample and calculate its endpoints, both the interval and the population proportion are fixed. That interval either captures the proportion or misses it.
 
+In the [parameter vs. statistic flashcards](/catalog/packages/parameter-vs-statistic-flashcards/), a sample and a census of an orchard both show 10% of trees bearing fruit. Which 10% would you write as *p*?
+
 ## Repair these four answers
 
 Write your own sentences before reading the answer key. Use the same library scenario throughout.
