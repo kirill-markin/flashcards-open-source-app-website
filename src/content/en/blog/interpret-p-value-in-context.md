@@ -27,6 +27,8 @@ Now imagine drawing sample after sample of 100 students from that same roster. E
 
 If you write “There’s a 3.59% chance that half the school supports the change,” you’ve put a probability on the very thing you assumed.
 
+The council observed `p̂ = 0.59` in the sample. Use the [flashcards on proportions](/catalog/packages/parameter-vs-statistic-flashcards/) to practice choosing between `p` and `p̂`.
+
 For other problems involving a simple random sample, try filling in this sentence.
 
 > Assuming [the null hypothesis in context], there’s about a [p-value as a percentage] chance of getting [the observed result or one at least as extreme] in a simple random sample of [sample size].

@@ -142,7 +142,7 @@ Keep the population attached to the notation.
 
 **Back:** The statistic is the sample proportion, `p-hat = 0.62`. The parameter is `p`, the unknown true proportion of the defined voter population with the stated response.
 
-Vary the context so you learn the distinction rather than one script.
+Vary the context with the [parameter vs. statistic flashcards](/catalog/packages/parameter-vs-statistic-flashcards/). Try correcting a report that uses `p` for the share of microchipped cats in a sample.
 
 ### 4. Contextual-interpretation cards
 

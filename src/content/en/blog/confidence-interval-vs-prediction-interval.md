@@ -57,7 +57,7 @@ Rounded endpoints: 49.17–50.83 mm
 
 The **margin** is the distance from the center to either endpoint. The **full width** is twice the margin: approximately **1.65 mm** here. Calling the margin the width creates a factor-of-two error.
 
-This interval estimates μ. Individual spacer lengths can fall outside it.
+This interval estimates μ. Individual spacer lengths can fall outside it. Use the [parameter vs. statistic flashcards](/catalog/packages/parameter-vs-statistic-flashcards/) to practice identifying which population mean x̄ estimates.
 
 ## Add the next spacer's variation
 

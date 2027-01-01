@@ -56,6 +56,8 @@ The original times remain 2 or 6 minutes. Averaging changes the distribution we'
 
 Here **n = 2**: each mean averages two observations. The number of possible pairs doesn't determine n.
 
+If you drew another pair, which mean could change, x̄ or μ? Practice [telling sample and population means apart](/catalog/packages/parameter-vs-statistic-flashcards/) with flashcards.
+
 ## The two SEM formulas mean different things
 
 For independent observations drawn from the same distribution, with finite population variance:
