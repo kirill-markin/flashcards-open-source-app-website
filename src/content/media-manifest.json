@@ -2092,6 +2092,21 @@
     "bytes": 2218017
   },
   {
+    "publicPath": "/blog/counting-atoms-in-chemical-formulas.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/47590ace5aa3770b2b70d51137cb49d897d9be40c71e7b5ce841f68207443365.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "47590ace5aa3770b2b70d51137cb49d897d9be40c71e7b5ce841f68207443365",
+    "bytes": 161122,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/cdb84caf8ad210649b19eb62b9ce557ed6c0220577effbe32a06d86383404861.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "cdb84caf8ad210649b19eb62b9ce557ed6c0220577effbe32a06d86383404861",
+      "bytes": 2321827
+    }
+  },
+  {
     "publicPath": "/blog/cram-csv-to-nibomo.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/c389def3cbf6df5bb404372e65c501ebaffb7ffcf586827a21527bd594f3ab03.webp",
     "width": 1672,

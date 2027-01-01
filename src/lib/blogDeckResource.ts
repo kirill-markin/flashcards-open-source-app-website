@@ -331,6 +331,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "kak-nayti-chislo-neytronov": { ru: "atomic-number-mass-number-flashcards-russian" },
   "periodic-table-atomic-number-order": { ar: "periodic-table-elements-ar" },
   "one-letter-element-symbols": { ja: "periodic-table-elements-ja" },
+  "counting-atoms-in-chemical-formulas": { ja: "periodic-table-elements-ja" },
   "first-20-element-symbols-quiz": { "zh-hant": "periodic-table-elements-zh-hant" },
   "ions-with-18-electrons": { "zh-hant": "periodic-table-elements-zh-hant" },
   "elements-per-period": { "zh-hant": "periodic-table-elements-zh-hant" },
