@@ -8166,6 +8166,21 @@
     }
   },
   {
+    "publicPath": "/blog/sample-vs-sampling-distribution.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/24ae2a4bd01d7307d8cb5c1894a059a6dff7130bbf89c105e8b3d1b4f72c97b9.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "24ae2a4bd01d7307d8cb5c1894a059a6dff7130bbf89c105e8b3d1b4f72c97b9",
+    "bytes": 301586,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/ee70deb9df9757326e6e406390fc223b62facb63694bee255f144aae3ee4f3aa.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ee70deb9df9757326e6e406390fc223b62facb63694bee255f144aae3ee4f3aa",
+      "bytes": 2915762
+    }
+  },
+  {
     "publicPath": "/blog/sanger-sequencing-chromatogram.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/4fb25058b92a226c7381deb2b4689cfb71f2526388a73bf8fff1a659a2689995.webp",
     "width": 1672,

@@ -481,6 +481,7 @@ const PACKAGE_SLUG_BY_ARTICLE_AND_LOCALE: Readonly<
   "prospective-vs-retrospective-memory": { en: "ap-psychology-flashcards" },
   "ap-statistics-flashcards": { en: "ap-statistics-flashcards" },
   "parameter-vs-statistic-practice": { en: "ap-statistics-flashcards" },
+  "sample-vs-sampling-distribution": { en: "ap-statistics-flashcards" },
   "ap-statistics-confidence-interval-interpretation": { en: "ap-statistics-flashcards" },
   "ap-statistics-random-digit-simulation-practice": { en: "probability-without-replacement-flashcards" },
   "investigative-question-ap-statistics": { en: "statistical-investigative-questions-flashcards" },
