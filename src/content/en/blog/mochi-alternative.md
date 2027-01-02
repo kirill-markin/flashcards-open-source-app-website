@@ -21,7 +21,7 @@ Mochi starts with a Markdown document, not a conventional front-and-back form. A
 
 That small separator explains who **Mochi flashcards** suit. Mochi is a strong fit for someone who wants notes and spaced repetition in the same local-first app, especially if Markdown, backlinks, and a simple Remembered/Forgot review feel natural. It is less convincing for an established Anki owner whose collection depends on generated card variants, custom HTML/CSS, JavaScript, add-ons, or detailed scheduler controls.
 
-For a one-device workflow, the free plan is more than a trial: no sign-up is required, and Mochi documents unlimited offline use. The catch is that cross-device sync belongs to the **US$5-per-month Pro plan**. For an Anki user, the harder cost is migration loss. Mochi can import an Anki package and its review history, but it cannot preserve every template, style, script, scheduler setting, or add-on behavior.
+For a one-device workflow, the free plan is more than a trial: no sign-up is required, and Mochi documents unlimited offline use. The catch is that cross-device sync requires the **paid Pro plan**. For an Anki user, the harder cost is migration loss. Mochi can import an Anki package and its review history, but it cannot preserve every template, style, script, scheduler setting, or add-on behavior.
 
 > **Disclosure:** I am Kirill Markin, and I build [Nibomo](/). An AI assistant ran the Anki import test for this review. The broader comparison is based on published sources. There are no affiliate links. Mochi and Anki remain the main comparison. My product appears only as a clearly labeled alternative near the end.
 
@@ -45,7 +45,7 @@ For a one-device workflow, the free plan is more than a trial: no sign-up is req
 | Review flow | New cards first enter a learning phase; learned cards use Forgot / Remembered | Cards use Again / Hard / Good / Easy |
 | Scheduling | Mochi's own algorithm by default; FSRS is optional | FSRS or legacy SM-2, with broader FSRS tuning tools |
 | Free use | No sign-up and unlimited offline use | Free desktop apps and free AnkiWeb sync; official iOS app is paid |
-| Cross-device sync | Pro, US$5 per month | Free through AnkiWeb |
+| Cross-device sync | Pro, US$6 billed monthly or US$60 billed annually | Free through AnkiWeb |
 | Platforms | Web, macOS, Windows, Linux, iOS, Android | Windows, macOS, Linux, AnkiWeb, official AnkiMobile, independent AnkiDroid |
 | Portable formats | Native `.mochi`, Markdown, and CSV exports | Native `.colpkg` and `.apkg`, plus tab-separated text |
 | Data and hosting boundary | Local-first; the core app is not presented as open source, and no supported self-hosted sync service is documented | Main repository is AGPL-licensed; an official self-hosted sync server is documented |
@@ -69,10 +69,10 @@ The [daily review](https://mochi.cards/docs/getting-started/reviewing-cards/) ha
 
 ## Is Mochi free, and what works offline?
 
-Yes, but “free” and “offline” mean different things depending on where you run it. [Mochi's current pricing](https://mochi.cards/) lists:
+Yes, but “free” and “offline” mean different things depending on where you run it. [Mochi's current pricing](https://mochi.cards/pricing/) lists:
 
 - **Free:** US$0 forever, no sign-up required, with unlimited offline use.
-- **Pro:** US$5 per month, adding sync across devices, deck publishing, dynamic fields, AI integration, and email support.
+- **Pro:** US$6 billed monthly or US$60 billed annually (equivalent to US$5 per month). Pro adds sync across devices, deck publishing, dynamic fields, AI integration, and email support.
 
 Mochi runs on macOS, Windows, Linux, iOS, Android, and the web. Its [download and installation guide](https://mochi.cards/docs/getting-started/download-and-install/) draws the practical boundary:
 
@@ -121,7 +121,7 @@ Choose Mochi's binary review if pass/fail keeps the session clear. Choose Anki i
 
 For one-device desktop study, both apps can cost nothing. The cost appears in a different place when more devices enter the workflow.
 
-Mochi charges **US$5 per month** for Pro sync and bundles it with publishing, dynamic fields, AI integration, and support. Anki's desktop apps are free, and the [official Anki site](https://apps.ankiweb.net/) describes AnkiWeb synchronization as free. AnkiMobile is the paid official iPhone and iPad app; AnkiDroid is a free, independently developed Android client.
+Mochi bundles cross-device sync with publishing, dynamic fields, AI integration, and support in its paid Pro plan. Anki's desktop apps are free, and the [official Anki site](https://apps.ankiweb.net/) describes AnkiWeb synchronization as free. AnkiMobile is the paid official iPhone and iPad app; AnkiDroid is a free, independently developed Android client.
 
 So “Which is cheaper?” depends on your devices:
 
@@ -211,7 +211,7 @@ Mochi is a good fit when:
 - Markdown is already how you write and think;
 - notes and review cards belong in the same linked workspace;
 - you want a small Remembered/Forgot decision instead of four grades;
-- one-device offline use covers the free workflow, or Pro sync is worth US$5 per month;
+- one-device offline use covers the free workflow, or you are willing to pay for Pro sync;
 - your collection is new or simple enough that a conversion from Anki is low-risk.
 
 Stay with Anki when:
