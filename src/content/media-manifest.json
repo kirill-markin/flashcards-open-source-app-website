@@ -6046,6 +6046,21 @@
     }
   },
   {
+    "publicPath": "/blog/lewis-dot-symbols-practice.webp",
+    "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/51cfaa673e74945cca5cea9a8b5e95fb31ede798e56e5acac4f09e564bff5c69.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "51cfaa673e74945cca5cea9a8b5e95fb31ede798e56e5acac4f09e564bff5c69",
+    "bytes": 276752,
+    "original": {
+      "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/d8274d47dc5bb9d84a93076372fb9ba6e8975a16f0cd6e18318be0a3a5d9a3f5.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d8274d47dc5bb9d84a93076372fb9ba6e8975a16f0cd6e18318be0a3a5d9a3f5",
+      "bytes": 2849310
+    }
+  },
+  {
     "publicPath": "/blog/lie-vs-lay-practice.webp",
     "url": "https://czaixyl0esghkd4s.public.blob.vercel-storage.com/marketing/b4ba23075ea7e5d1d5ff89b62bcf33449015a3d727f3062a86f165d16227dc2c.webp",
     "width": 1672,
